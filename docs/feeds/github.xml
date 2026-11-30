@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 03:42:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:01:37 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>Claude Opus 4.8 (fast) のサポート終了</title>
+      <link>https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026</link>
+      <guid isPermaLink="false">github-changelog-ca05aa11881f9341a83a</guid>
+      <pubDate>Mon, 30 Nov 2026 21:12:27 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilotは、すべての利用環境においてClaude Opus 4.8 (fast)の提供を2026年11月30日付で終了しました。対象となる機能には、Copilot Chat、インライン編集、質問モード、エージェントモード、およびコード補完が含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;全GitHub Copilot体験におけるClaude Opus 4.8 (fast)の提供終了&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot for JetBrainsの自動化機能などのアップデート</title>
+      <link>https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains</link>
+      <guid isPermaLink="false">github-changelog-99f1203c621dbf07d918</guid>
+      <pubDate>Mon, 30 Nov 2026 19:59:59 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot for JetBrains&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot for JetBrainsのアップデートにより、自動化機能、モデルの追加、変更レビューの拡張が提供されます。また、設定の操作性が向上し、チャットセッションの信頼性も改善されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自動化機能の追加&lt;/li&gt;&lt;li&gt;利用可能なモデルオプションの拡充&lt;/li&gt;&lt;li&gt;変更レビュー機能の拡張&lt;/li&gt;&lt;li&gt;設定画面のナビゲーション改善&lt;/li&gt;&lt;li&gt;チャットセッションの信頼性向上&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot for JetBrains</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.118-2 リリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.118-2</link>
@@ -1987,26 +2007,6 @@
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
       <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilotコードレビュー：APIサポートと新しいデフォルトの処理負荷レベル</title>
-      <link>https://github.blog/changelog/2026-10-02-copilot-code-review-api-support-and-new-default-effort-level</link>
-      <guid isPermaLink="false">github-changelog-be3b1d34107991259e7d</guid>
-      <pubDate>Fri, 02 Oct 2026 19:13:50 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotのコードレビュー機能がRESTおよびGraphQL APIを通じてリクエスト可能になりました。また、各リクエストのレビュー処理負荷レベルを設定できるようになり、「Balanced」が新しいデフォルトとして設定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;RESTおよびGraphQL APIを通じたGitHub Copilotコードレビューのリクエスト機能を追加&lt;/li&gt;&lt;li&gt;リクエストごとにレビューの処理負荷レベルを設定することが可能に&lt;/li&gt;&lt;li&gt;「Balanced」レベルが新たなデフォルトとして適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-02-copilot-code-review-api-support-and-new-default-effort-level"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.92-2のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.92-2</link>
-      <guid isPermaLink="false">github-copilot-cli-402081249</guid>
-      <pubDate>Fri, 02 Oct 2026 19:04:04 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.92-2がリリースされました。Windows環境におけるサンドボックス化されたコマンドのファイル一時保存の修正や、プロンプトモードセッションのフック動作の改善が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Windows上のサンドボックス化されたコマンドが許可された一時ディレクトリに一時ファイルを書き込むようになり、一時ファイルをリネームして配置するツールが正常に動作するようになりました&lt;/li&gt;&lt;li&gt;プロンプトモードセッションが、Stopフックの継続処理完了後に単一のsessionEndフックを実行するように修正されました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.92-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>low</category>
     </item>
   </channel>
 </rss>

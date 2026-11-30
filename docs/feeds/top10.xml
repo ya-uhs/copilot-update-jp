@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 03:42:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:01:37 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>Claude Opus 4.8 (fast) のサポート終了</title>
+      <link>https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026</link>
+      <guid isPermaLink="false">github-changelog-ca05aa11881f9341a83a</guid>
+      <pubDate>Mon, 30 Nov 2026 21:12:27 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilotは、すべての利用環境においてClaude Opus 4.8 (fast)の提供を2026年11月30日付で終了しました。対象となる機能には、Copilot Chat、インライン編集、質問モード、エージェントモード、およびコード補完が含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;全GitHub Copilot体験におけるClaude Opus 4.8 (fast)の提供終了&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>high</category>
+    </item>
     <item>
       <title>Visual Studio Code 1.148 — Copilot / Chat / Agents</title>
       <link>https://code.visualstudio.com/updates/v1_148</link>
@@ -39,14 +49,14 @@
       <category>high</category>
     </item>
     <item>
-      <title>GitHub Copilot CLI v1.0.115-8</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.115-8</link>
-      <guid isPermaLink="false">github-copilot-cli-455867204</guid>
-      <pubDate>Mon, 23 Nov 2026 19:10:51 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.115-8 では、`--usage-output-file` がサブエージェントの使用状況を名前単位で集計し、起動回数を報告するよう改善されました。Assisted Permissions が最初のレビューが停止または失敗した際に別モデルを試行し、同一リクエストに対しては同一セッション内で承認を再利用できるようになり、不要な承認プロンプトが減少します。その他、セッション再開時にフッターに現在のモデルと推論コストを表示、`/worktree new` の作成確認表示の安定化、複数リンクワークツリーや大容量ディレクトリを含むリポジトリでのサンドボックス化された `git add`/`commit` が可能になりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;`--usage-output-file` がサブエージェント名で使用状況をグループ化し、起動回数を報告&lt;/li&gt;&lt;li&gt;Assisted Permissions が失敗時に別レビュー・モデルを試行し、同一リクエストの承認を再利用できるよう改善&lt;/li&gt;&lt;li&gt;セッション再開時にフッターに現在のモデルと推論コストを表示&lt;/li&gt;&lt;li&gt;`/worktree new` が新しいセッションへの切替後に作成確認を確実に表示&lt;/li&gt;&lt;li&gt;多数のリンクワークツリーや大容量 `.git` ディレクトリを含むリポジトリでサンドボックス化された `git add` と `commit` が可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.115-8"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>high</category>
+      <title>GitHub Copilot for JetBrainsの自動化機能などのアップデート</title>
+      <link>https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains</link>
+      <guid isPermaLink="false">github-changelog-99f1203c621dbf07d918</guid>
+      <pubDate>Mon, 30 Nov 2026 19:59:59 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot for JetBrains&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot for JetBrainsのアップデートにより、自動化機能、モデルの追加、変更レビューの拡張が提供されます。また、設定の操作性が向上し、チャットセッションの信頼性も改善されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自動化機能の追加&lt;/li&gt;&lt;li&gt;利用可能なモデルオプションの拡充&lt;/li&gt;&lt;li&gt;変更レビュー機能の拡張&lt;/li&gt;&lt;li&gt;設定画面のナビゲーション改善&lt;/li&gt;&lt;li&gt;チャットセッションの信頼性向上&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot for JetBrains</category>
+      <category>unknown</category>
+      <category>medium</category>
     </item>
     <item>
       <title>GitHub Copilot CLI v1.0.118-0 のリリース</title>
@@ -96,16 +106,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.117-2がリリースされました。拡張機能の読み込み動作の修正やビルトイン検索の安定性向上、共有セッションの再開機能の改善、PowerShellフックでの終了コードの保持が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;copilot help extensionsコマンドのメッセージを修正し、拡張機能の起動条件を正確に反映させるようにしました。&lt;/li&gt;&lt;li&gt;Copilotがフラグやパスのリストをテキストとして送信した際、ビルトイン検索が失敗する不具合を修正しました。&lt;/li&gt;&lt;li&gt;選択されたモデルが利用できない場合でも共有セッションを再開できるようにし、/modelコマンドで別のモデルを選択可能にしました。&lt;/li&gt;&lt;li&gt;Windows環境のPowerShellフックでネイティブプログラムの終了コードを保持するように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.117-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Viva: Copilot Analytics のアクセス管理機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=578862</link>
-      <guid isPermaLink="false">m365-roadmap-4f73048acffc57b03afe</guid>
-      <pubDate>Thu, 26 Nov 2026 00:16:54 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;管理者は、Microsoft Viva InsightsのCopilot Analyticsにおけるアクセス権限やユーザーの操作権限を製品内で直接管理できるようになりました。ロール割り当てとアクセス権限が1つの管理画面に統合され、管理者はユーザーの役割とデータ範囲を組み合わせたアクセスポリシーを作成できます。既存のロール割り当てはそのまま維持され、ユーザーは自動的にシステム定義のアクセスポリシーに移行されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Global administrators、AI administrators、Viva Insights administrators向けにロール割り当てと権限を統合した新しいAccess Managementエクスペリエンスを提供&lt;/li&gt;&lt;li&gt;権限セット（ユーザーの操作権限）とパーティション（閲覧可能な人口統計とデータセット）を組み合わせたアクセスポリシーの作成が可能&lt;/li&gt;&lt;li&gt;アクセスポリシーの割り当て先として、個別のユーザー、Microsoft Entraセキュリティグループ、組織属性（グループマネージャー向け）を指定可能&lt;/li&gt;&lt;li&gt;既存のロール割り当ては継続して機能し、ユーザーは自動的にシステム定義のアクセスポリシーへ移行&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=578862"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
       <category>medium</category>
     </item>
   </channel>
