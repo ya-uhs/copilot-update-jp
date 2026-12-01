@@ -5,9 +5,39 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 26 Nov 2026 03:56:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:23:04 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/roadmap.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Teams: 会議の記録とノートに対する機密ラベルの継承</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582254</link>
+      <guid isPermaLink="false">m365-roadmap-24e18a9c806e456efef6</guid>
+      <pubDate>Mon, 30 Nov 2026 23:56:15 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;会議の記録とノートが、会議の機密ラベルを自動的に継承する機能が追加されます。管理者が機密ラベルポリシーでラベル継承を有効にすると、MP4形式の会議記録やLoopノートに同じラベルが適用され、データ保護とアクセスの制御が維持されます。これにより、トランスクリプトに基づくCopilotやエージェントの応答にも機密性が正しく反映されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;会議のMP4記録とLoopノートへの機密ラベルの自動継承&lt;/li&gt;&lt;li&gt;管理者が機密ラベルポリシーでラベル継承を有効化可能&lt;/li&gt;&lt;li&gt;トランスクリプトに基づくCopilotおよびエージェントの応答への機密性の反映&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582254"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot：Copilotの応答コピー時の引用動作のカスタマイズ</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581795</link>
+      <guid isPermaLink="false">m365-roadmap-80d1246ba555b3931a32</guid>
+      <pubDate>Mon, 30 Nov 2026 23:56:15 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotにおいて、応答をコピーする際に引用を含めるかどうかを選択できるようになります。引用付きの「Copy with sources」機能はデフォルトで有効になっており、オフにすることで手動で引用を削除する手間なくクリーンなテキストをコピーして再利用できます。本機能は2026年12月に一般提供（GA）が予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;応答をコピーする際の引用（citations）の含め方を選択可能にする機能の追加&lt;/li&gt;&lt;li&gt;「Copy with sources」機能の導入（デフォルトで有効）&lt;/li&gt;&lt;li&gt;引用を含めずにクリーンなテキストのみをコピーするオอฟ切り替えの提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581795"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: 拡張プロンプトカテゴリの導入</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581736</link>
+      <guid isPermaLink="false">m365-roadmap-e51fb49c520e08056db7</guid>
+      <pubDate>Mon, 30 Nov 2026 23:56:15 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotライセンスを持つユーザーによるCopilot Chatの使用状況を詳細に把握できる拡張プロンプトカテゴリが導入されます。プロンプトは13のカテゴリと41のサブカテゴリに分類され、従来の4つのレガシーカテゴリを置き換えます。一般提供（GA）は2026年12月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot Chatのプロンプトを13のカテゴリと41のサブカテゴリに分類&lt;/li&gt;&lt;li&gt;Microsoft Copilot Dashboardにおける従来の4つのレガシーカテゴリ（Ask and find、Catch up、Draft and brainstorm、Other）を置き換え&lt;/li&gt;&lt;li&gt;一般提供（GA）の時期は2026年12月&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581736"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] Microsoft Viva: Copilot Analytics のアクセス管理機能</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=578862</link>
@@ -977,36 +1007,6 @@
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>high</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 SalesとMicrosoft 365 Copilot Coworkの連携機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=576850</link>
-      <guid isPermaLink="false">m365-roadmap-bc09827ad055e44ceb4a</guid>
-      <pubDate>Fri, 16 Oct 2026 19:09:47 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;管理者は組織内におけるCopilot Coworkへのアクセスを制御可能であり、Dynamics 365 Salesプラグインがデフォルトでインストールされます。販売担当者はCopilot Cowork内で売上スキルを利用し、顧客や商談、パイプラインの文脈把握、リスク特定、業務の優先順位付け、ビジネスパフォーマンスの分析を行うことができます。これにより、複数のシステムから手動で情報を収集する必要性が削減されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;管理者が組織内のCopilot Coworkへのアクセスを制御可能&lt;/li&gt;&lt;li&gt;Dynamics 365 SalesプラグインがCopilot Coworkにデフォルトでインストールされ、利用可能に&lt;/li&gt;&lt;li&gt;顧客、商談、パイプラインの文脈把握やリスクの特定、業務の優先順位付けなどの売上スキルを提供&lt;/li&gt;&lt;li&gt;ビジネスパフォーマンス、パイプラインの健康状態、営業実行のトレンドを分析可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=576850"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Dataverse: Microsoft EntraエージェントIDを使用したCopilot向けDataverseエージェントユーザーの作成</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=576843</link>
-      <guid isPermaLink="false">m365-roadmap-4bc9157109f4b22e6a93</guid>
-      <pubDate>Fri, 16 Oct 2026 19:09:45 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;組織は、Microsoft EntraエージェントIDを使用してAIエージェントをプロビジョニングし、Dataverseデータに安全にアクセスさせることが可能になります。最小特権のセキュリティロールに基づいた専用のDataverseエージェントユーザーを作成することで、自律的またはユーザーの代わりに実行するタスクに必要なアクセス権のみを付与します。これにより、Dataverse環境全体でセキュリティとコンプライアンスのポリシーを適用し、データアクセスや変更の追跡性を維持できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft EntraエージェントIDを使用したDataverseエージェントユーザーのプロビジョニング機能を追加&lt;/li&gt;&lt;li&gt;最小特権のセキュリティロールに基づく専用エージェントユーザーの作成に対応&lt;/li&gt;&lt;li&gt;エージェントによるアクションの完全な監査と、データアクセスおよび変更の追跡性をサポート&lt;/li&gt;&lt;li&gt;管理者、メーカー、マーケター向けに自動的に有効化&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=576843"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 ビジネス中央: 監査役およびITスタッフ向け権限分析用新APIの導入</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=576841</link>
-      <guid isPermaLink="false">m365-roadmap-2970975dc3c9aeb888b4</guid>
-      <pubDate>Fri, 16 Oct 2026 19:09:43 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;本リリースウェーブでは、権限システムに関する読み取り専用APIが導入され、Business Central外でのセキュリティや監査の分析・レポート作成が可能になります。Power BIやMicrosoft Copilot Studioなどのツールと連携することで、高度なレポートやインテリジェントなエージェントの作成が実現します。また、新APIを利用するための新しい権限セットもあわせて提供されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;権限システムに関する読み取り専用APIの導入&lt;/li&gt;&lt;li&gt;権限セットオブジェクト、スコープ、拡張機能情報、セキュリティグループおよびユーザーマッピングのクエリ対応&lt;/li&gt;&lt;li&gt;新権限APIを利用するための新しい権限セットの追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=576841"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>

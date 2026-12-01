@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:01:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:23:03 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/important.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.118-3</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.118-3</link>
+      <guid isPermaLink="false">github-copilot-cli-464170750</guid>
+      <pubDate>Tue, 01 Dec 2026 01:49:05 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の新バージョン 1.0.118-3 がプレビュー段階でリリースされました。デフォルトでツール呼び出しのトランスクリプトが1行にまとめられ、Ctrl+O で詳細表示に切り替えられます。環境変数 `COPILOT_ALLOW_PROCESS_SPAWN=0` を設定すると子プロセスの起動が抑制でき、SDK セッションで拡張機能の除外も可能になりました。多数のバグ修正とパフォーマンス改善が含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;デフォルトでツール呼び出しのトランスクリプトを簡潔に表示し、Ctrl+O で折りたたみ・展開を切り替えられるようにした&lt;/li&gt;&lt;li&gt;`COPILOT_ALLOW_PROCESS_SPAWN=0` を設定して子プロセス（シェルコマンドや Git など）の起動を防止できるオプションを追加&lt;/li&gt;&lt;li&gt;MCP サーバー起動時の警告をまとめて表示し、冗長な出力を削減した&lt;/li&gt;&lt;li&gt;PowerShell フックの実行速度を向上させ、タイムアウト発生リスクを低減した&lt;/li&gt;&lt;li&gt;ファイル編集時に改行コード（LF/CRLF）を保持し、差分が意図した変更のみになるよう修正した&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.118-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>high</category>
+    </item>
     <item>
       <title>Claude Opus 4.8 (fast) のサポート終了</title>
       <link>https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026</link>

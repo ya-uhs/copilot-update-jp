@@ -5,9 +5,49 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:01:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:23:03 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.118-3</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.118-3</link>
+      <guid isPermaLink="false">github-copilot-cli-464170750</guid>
+      <pubDate>Tue, 01 Dec 2026 01:49:05 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の新バージョン 1.0.118-3 がプレビュー段階でリリースされました。デフォルトでツール呼び出しのトランスクリプトが1行にまとめられ、Ctrl+O で詳細表示に切り替えられます。環境変数 `COPILOT_ALLOW_PROCESS_SPAWN=0` を設定すると子プロセスの起動が抑制でき、SDK セッションで拡張機能の除外も可能になりました。多数のバグ修正とパフォーマンス改善が含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;デフォルトでツール呼び出しのトランスクリプトを簡潔に表示し、Ctrl+O で折りたたみ・展開を切り替えられるようにした&lt;/li&gt;&lt;li&gt;`COPILOT_ALLOW_PROCESS_SPAWN=0` を設定して子プロセス（シェルコマンドや Git など）の起動を防止できるオプションを追加&lt;/li&gt;&lt;li&gt;MCP サーバー起動時の警告をまとめて表示し、冗長な出力を削減した&lt;/li&gt;&lt;li&gt;PowerShell フックの実行速度を向上させ、タイムアウト発生リスクを低減した&lt;/li&gt;&lt;li&gt;ファイル編集時に改行コード（LF/CRLF）を保持し、差分が意図した変更のみになるよう修正した&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.118-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Teams: 会議の記録とノートに対する機密ラベルの継承</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582254</link>
+      <guid isPermaLink="false">m365-roadmap-24e18a9c806e456efef6</guid>
+      <pubDate>Mon, 30 Nov 2026 23:56:15 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;会議の記録とノートが、会議の機密ラベルを自動的に継承する機能が追加されます。管理者が機密ラベルポリシーでラベル継承を有効にすると、MP4形式の会議記録やLoopノートに同じラベルが適用され、データ保護とアクセスの制御が維持されます。これにより、トランスクリプトに基づくCopilotやエージェントの応答にも機密性が正しく反映されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;会議のMP4記録とLoopノートへの機密ラベルの自動継承&lt;/li&gt;&lt;li&gt;管理者が機密ラベルポリシーでラベル継承を有効化可能&lt;/li&gt;&lt;li&gt;トランスクリプトに基づくCopilotおよびエージェントの応答への機密性の反映&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582254"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot：Copilotの応答コピー時の引用動作のカスタマイズ</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581795</link>
+      <guid isPermaLink="false">m365-roadmap-80d1246ba555b3931a32</guid>
+      <pubDate>Mon, 30 Nov 2026 23:56:15 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotにおいて、応答をコピーする際に引用を含めるかどうかを選択できるようになります。引用付きの「Copy with sources」機能はデフォルトで有効になっており、オフにすることで手動で引用を削除する手間なくクリーンなテキストをコピーして再利用できます。本機能は2026年12月に一般提供（GA）が予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;応答をコピーする際の引用（citations）の含め方を選択可能にする機能の追加&lt;/li&gt;&lt;li&gt;「Copy with sources」機能の導入（デフォルトで有効）&lt;/li&gt;&lt;li&gt;引用を含めずにクリーンなテキストのみをコピーするオอฟ切り替えの提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581795"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: 拡張プロンプトカテゴリの導入</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581736</link>
+      <guid isPermaLink="false">m365-roadmap-e51fb49c520e08056db7</guid>
+      <pubDate>Mon, 30 Nov 2026 23:56:15 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotライセンスを持つユーザーによるCopilot Chatの使用状況を詳細に把握できる拡張プロンプトカテゴリが導入されます。プロンプトは13のカテゴリと41のサブカテゴリに分類され、従来の4つのレガシーカテゴリを置き換えます。一般提供（GA）は2026年12月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot Chatのプロンプトを13のカテゴリと41のサブカテゴリに分類&lt;/li&gt;&lt;li&gt;Microsoft Copilot Dashboardにおける従来の4つのレガシーカテゴリ（Ask and find、Catch up、Draft and brainstorm、Other）を置き換え&lt;/li&gt;&lt;li&gt;一般提供（GA）の時期は2026年12月&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581736"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>Claude Opus 4.8 (fast) のサポート終了</title>
       <link>https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026</link>
@@ -1967,46 +2007,6 @@
       <category>GitHub Copilot CLI</category>
       <category>Pre-release</category>
       <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.104-0 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.104-0</link>
-      <guid isPermaLink="false">github-copilot-cli-422196361</guid>
-      <pubDate>Fri, 23 Oct 2026 18:49:26 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.104-0がリリースされました。実験的モードを有効にしなくてもAssisted Permissionsを利用できるようになり、保存されたAuto設定が無効な場合にデフォルト設定へフォールバックする修正が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;実験的モードを有効にしなくてもAssisted Permissionsを利用可能に改善&lt;/li&gt;&lt;li&gt;保存されたAuto設定が利用できない場合、毎ターンの失敗を避けてデフォルト設定にフォールバックするよう修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.104-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>法務向け Microsoft Copilot の発表</title>
-      <link>https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-microsoft-copilot-for-legal/4564246</link>
-      <guid isPermaLink="false">m365-blog-768428ce1d7499680c84</guid>
-      <pubDate>Fri, 23 Oct 2026 15:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoftは、法務業務を対象としたMicrosoft Copilotを発表しました。法務業務では前例や組織基準、規制など複数の要素が複雑に関係することが多いため、この新機能はそうした業務を支援することを目的としています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;法務業務向けのMicrosoft Copilotが発表されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-microsoft-copilot-for-legal/4564246"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot in Visual Studio 9月アップデート</title>
-      <link>https://github.blog/changelog/2026-10-22-github-copilot-in-visual-studio-september-update-2</link>
-      <guid isPermaLink="false">github-changelog-a45f5dfbc3465c866620</guid>
-      <pubDate>Fri, 23 Oct 2026 00:17:51 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;2026年9月のGitHub Copilot in Visual Studioのアップデートにより、チャット画面から直接プルリクエストの確認や、チームで信頼されているAIモデルの利用、脆弱なパッケージの即座の修正が可能になりました。開発作業における可視性と効率性が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;チャットを離れることなくプルリクエストを探索可能に&lt;/li&gt;&lt;li&gt;チームが信頼するAIモデルの利用に対応&lt;/li&gt;&lt;li&gt;Visual Studioが検知した脆弱なパッケージの即時修正機能を追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-22-github-copilot-in-visual-studio-september-update-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Business Central: Copilotおよびエージェント - Copilot拡張機能向けのAIリソース利用</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=577820</link>
-      <guid isPermaLink="false">m365-roadmap-85837fc2c94942828c7c</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:39 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Business CentralにおけるCopilotの拡張において、Microsoftが管理するAzure OpenAIリソースをデフォルトのAIリソースとして利用できるようになります。これにより、インフラ管理の削減、オンボードの簡素化、セキュリティおよびコンプライアンスの向上が図られます。また、特定のモデルが必要な場合は、自身のAzure OpenAIサブスクリプションを持ち込むことも可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoftが管理するAzure OpenAIリソースを利用することで、インフラ管理やアップデート、トラブルシューティングの運用負荷が軽減されます。&lt;/li&gt;&lt;li&gt;独自サブスクリプションが必要な場合を除き、デフォルトのBusiness Central AIリソースの利用が推奨されています。&lt;/li&gt;&lt;li&gt;SetManagedResourceAuthorizationメソッドを使用して認証を行うことで、デフォルトのツールキットAIリソースを利用できます。&lt;/li&gt;&lt;li&gt;カスタムモデルや微調整されたモデルなどが必要な場合は、自身のAzure OpenAIサブスクリプションを持ち込んで利用することが可能です。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577820"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>

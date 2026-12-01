@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:01:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:23:03 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.118-3</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.118-3</link>
+      <guid isPermaLink="false">github-copilot-cli-464170750</guid>
+      <pubDate>Tue, 01 Dec 2026 01:49:05 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の新バージョン 1.0.118-3 がプレビュー段階でリリースされました。デフォルトでツール呼び出しのトランスクリプトが1行にまとめられ、Ctrl+O で詳細表示に切り替えられます。環境変数 `COPILOT_ALLOW_PROCESS_SPAWN=0` を設定すると子プロセスの起動が抑制でき、SDK セッションで拡張機能の除外も可能になりました。多数のバグ修正とパフォーマンス改善が含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;デフォルトでツール呼び出しのトランスクリプトを簡潔に表示し、Ctrl+O で折りたたみ・展開を切り替えられるようにした&lt;/li&gt;&lt;li&gt;`COPILOT_ALLOW_PROCESS_SPAWN=0` を設定して子プロセス（シェルコマンドや Git など）の起動を防止できるオプションを追加&lt;/li&gt;&lt;li&gt;MCP サーバー起動時の警告をまとめて表示し、冗長な出力を削減した&lt;/li&gt;&lt;li&gt;PowerShell フックの実行速度を向上させ、タイムアウト発生リスクを低減した&lt;/li&gt;&lt;li&gt;ファイル編集時に改行コード（LF/CRLF）を保持し、差分が意図した変更のみになるよう修正した&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.118-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>high</category>
+    </item>
     <item>
       <title>Claude Opus 4.8 (fast) のサポート終了</title>
       <link>https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026</link>
@@ -49,6 +59,36 @@
       <category>high</category>
     </item>
     <item>
+      <title>[提供予定・ロードマップ] Microsoft Teams: 会議の記録とノートに対する機密ラベルの継承</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582254</link>
+      <guid isPermaLink="false">m365-roadmap-24e18a9c806e456efef6</guid>
+      <pubDate>Mon, 30 Nov 2026 23:56:15 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;会議の記録とノートが、会議の機密ラベルを自動的に継承する機能が追加されます。管理者が機密ラベルポリシーでラベル継承を有効にすると、MP4形式の会議記録やLoopノートに同じラベルが適用され、データ保護とアクセスの制御が維持されます。これにより、トランスクリプトに基づくCopilotやエージェントの応答にも機密性が正しく反映されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;会議のMP4記録とLoopノートへの機密ラベルの自動継承&lt;/li&gt;&lt;li&gt;管理者が機密ラベルポリシーでラベル継承を有効化可能&lt;/li&gt;&lt;li&gt;トランスクリプトに基づくCopilotおよびエージェントの応答への機密性の反映&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582254"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot：Copilotの応答コピー時の引用動作のカスタマイズ</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581795</link>
+      <guid isPermaLink="false">m365-roadmap-80d1246ba555b3931a32</guid>
+      <pubDate>Mon, 30 Nov 2026 23:56:15 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotにおいて、応答をコピーする際に引用を含めるかどうかを選択できるようになります。引用付きの「Copy with sources」機能はデフォルトで有効になっており、オフにすることで手動で引用を削除する手間なくクリーンなテキストをコピーして再利用できます。本機能は2026年12月に一般提供（GA）が予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;応答をコピーする際の引用（citations）の含め方を選択可能にする機能の追加&lt;/li&gt;&lt;li&gt;「Copy with sources」機能の導入（デフォルトで有効）&lt;/li&gt;&lt;li&gt;引用を含めずにクリーンなテキストのみをコピーするオอฟ切り替えの提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581795"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: 拡張プロンプトカテゴリの導入</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581736</link>
+      <guid isPermaLink="false">m365-roadmap-e51fb49c520e08056db7</guid>
+      <pubDate>Mon, 30 Nov 2026 23:56:15 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotライセンスを持つユーザーによるCopilot Chatの使用状況を詳細に把握できる拡張プロンプトカテゴリが導入されます。プロンプトは13のカテゴリと41のサブカテゴリに分類され、従来の4つのレガシーカテゴリを置き換えます。一般提供（GA）は2026年12月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot Chatのプロンプトを13のカテゴリと41のサブカテゴリに分類&lt;/li&gt;&lt;li&gt;Microsoft Copilot Dashboardにおける従来の4つのレガシーカテゴリ（Ask and find、Catch up、Draft and brainstorm、Other）を置き換え&lt;/li&gt;&lt;li&gt;一般提供（GA）の時期は2026年12月&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581736"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
       <title>GitHub Copilot for JetBrainsの自動化機能などのアップデート</title>
       <link>https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains</link>
       <guid isPermaLink="false">github-changelog-99f1203c621dbf07d918</guid>
@@ -64,46 +104,6 @@
       <guid isPermaLink="false">github-copilot-cli-461021114</guid>
       <pubDate>Fri, 27 Nov 2026 20:08:25 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.118-0がリリースされ、サンドボックスポリシーやサブエージェントの表示機能、検索結果のトランスクリプト表示が改善されました。また、組織カスタムモデルの適用、GitHubリモート追加時のタブ自動有効化、およびMCPツールの出力スキーマに関する不具合などが修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;/sandbox policy において、マネージド設定からの証明書を含む、サンドボックスが信頼する追加のCA証明書のパスを表示するように修正しました。&lt;/li&gt;&lt;li&gt;サブエージェントが独自の子エージェントを起動する場合の /tasks フッターに、推論の労力とコンテキスト階層を表示するようにしました。&lt;/li&gt;&lt;li&gt;自動修正されたフラグを使用した grep および rg 検索のマッチ件数と、展開時のクリーンな結果を詳細トランスクリプトに表示するようにしました。&lt;/li&gt;&lt;li&gt;セッション再開後を含め、Ctrl+Cで中断されたシェルコマンドを保留中ではなく中断として表示するように修正しました。&lt;/li&gt;&lt;li&gt;MCPツールが出力スキーマで null の anyOf を宣伝している場合にインタラクティブターンが失敗する問題を修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.118-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.117 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.117</link>
-      <guid isPermaLink="false">github-copilot-cli-460609837</guid>
-      <pubDate>Fri, 27 Nov 2026 13:04:12 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.117がリリースされ、カスタムCA証明書のサポート追加やMCPサーバーの権限管理の改善が行われました。また、ターミナル表示の修正、サンドボックスおよび権限機能の安全性向上、各種バグフィックスが含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;カスタムCA証明書を信頼するための sandbox.userPolicy.network.extraCaCertificates 設定を追加しました。&lt;/li&gt;&lt;li&gt;MCPサーバー名の権限適用範囲を調整し、ビルトイン要求の自動承認を防ぐようにしました。&lt;/li&gt;&lt;li&gt;autopilotモードの開始時に、すべての拡張機能を一括拒否せず個別に確認するようにしました。&lt;/li&gt;&lt;li&gt;選択したモデルが利用できない場合でも、共有セッションを再開して /model でモデルを変更できるようにしました。&lt;/li&gt;&lt;li&gt;計画モードにおいて、アシステッド権限が自動承認を行わずに事前に確認を求めるように変更しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.117"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.117-5のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.117-5</link>
-      <guid isPermaLink="false">github-copilot-cli-460047115</guid>
-      <pubDate>Fri, 27 Nov 2026 01:02:40 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIの最新バージョンv1.0.117-5がリリースされました。ユーザー設定または管理された設定において、カスタムCA証明書を信頼するための新しい設定項目が追加されました。これにより、TLSインターセプティングプロキシを介したサンドボックス環境でのコマンド実行がサポートされます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;sandbox.userPolicy.network.extraCaCertificates設定を追加し、ユーザー設定または管理された設定でカスタムCA証明書を信頼できるようにした&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.117-5"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.117-3のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.117-3</link>
-      <guid isPermaLink="false">github-copilot-cli-459864130</guid>
-      <pubDate>Thu, 26 Nov 2026 20:17:35 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.117-3がリリースされ、アシステッドパーミッションの改善やMCPサーバーの承認処理、自動パイロット起動時の確認プロンプトなどの不具合が修正されました。また、ワークツリーでのGit操作の復旧やセッション終了時の処理改善なども含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;アシステッドパーミッションが、同一セッション内でプロセスIDにより開始されたプロセスを停止した際不要な確認プロンプトを回避できるよう改善&lt;/li&gt;&lt;li&gt;MCPサーバー名が組み込みの許可タイプと一致する場合に、サーバーのツール承認がCopilotの組み込みリクエストまで誤って承認してしまう不具合を修正&lt;/li&gt;&lt;li&gt;自動パイロット起動時、すべての拡張機能を拒否するのではなく、各拡張機能の起動前に確認を行うよう変更&lt;/li&gt;&lt;li&gt;Forgeドラフト拒否時に元のバイナリスキルアセットを復元し、生成後の編集内容を保持&lt;/li&gt;&lt;li&gt;/mcp searchでレジストリサーバーがインストールできない理由を表示するよう修正し、無限のインストーラースピナーを解消&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.117-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.117-2のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.117-2</link>
-      <guid isPermaLink="false">github-copilot-cli-458857519</guid>
-      <pubDate>Thu, 26 Nov 2026 02:03:04 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.117-2がリリースされました。拡張機能の読み込み動作の修正やビルトイン検索の安定性向上、共有セッションの再開機能の改善、PowerShellフックでの終了コードの保持が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;copilot help extensionsコマンドのメッセージを修正し、拡張機能の起動条件を正確に反映させるようにしました。&lt;/li&gt;&lt;li&gt;Copilotがフラグやパスのリストをテキストとして送信した際、ビルトイン検索が失敗する不具合を修正しました。&lt;/li&gt;&lt;li&gt;選択されたモデルが利用できない場合でも共有セッションを再開できるようにし、/modelコマンドで別のモデルを選択可能にしました。&lt;/li&gt;&lt;li&gt;Windows環境のPowerShellフックでネイティブプログラムの終了コードを保持するように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.117-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
       <category>medium</category>
