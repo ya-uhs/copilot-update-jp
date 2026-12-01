@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:23:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:13:25 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.119-0 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.119-0</link>
+      <guid isPermaLink="false">github-copilot-cli-465461436</guid>
+      <pubDate>Tue, 01 Dec 2026 21:31:41 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.119-0がリリースされました。今回のアップデートでは、対応端末でのローカルセッション自動再開機能の追加、アシステッドパーミッションの改善、および多数の不具合修正が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;プログラム再開プロトコル（OSC 7577）をサポートするターミナルでのローカルCopilot CLIセッションの自動再開機能を追加しました。&lt;/li&gt;&lt;li&gt;アシステッドパーミッションにおいて、現在のセッションでCopilotのファイルツールのみによって変更された適格なローカルGitコミットの確認をスキップできるようになりました。&lt;/li&gt;&lt;li&gt;エンタープライズのpermissions.askルールに一致するアクションをアシステッドパーミッションが自動承認しないように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.119-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.118 のアップデート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.118</link>
+      <guid isPermaLink="false">github-copilot-cli-464747498</guid>
+      <pubDate>Tue, 01 Dec 2026 12:34:57 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.118では、ツール実行結果の表示形式の改善や、SDKセッションオプションの追加が行われました。また、プラグインのロード処理や設定の維持に関する不具合修正、およびセキュリティ・パフォーマンスの向上が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ツール呼び出しの各実行を1行に折りたたむ簡潔なトランスクリプト表示をデフォルトで実装しました。&lt;/li&gt;&lt;li&gt;セッション所有の拡張機能を除外するSDKセッションオプションを追加しました。&lt;/li&gt;&lt;li&gt;Copilot CLI起動前に `COPILOT_ALLOW_PROCESS_SPAWN=0` を設定することで、ランタイムによる子プロセスの起動を防止できるようになりました。&lt;/li&gt;&lt;li&gt;プラグイン設定が有効化中に変更された際、セッションで利用不可になるのではなく正しいプラグインをロードするように修正しました。&lt;/li&gt;&lt;li&gt;ファイル編集時にLFとCRLFが混在するファイルの改行コードを維持し、意図した変更のみがdiffに表示されるようにしました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.118"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.118-3</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.118-3</link>
@@ -1986,26 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.92では、設定管理サブコマンドの追加、環境ピッカーの導入、およびMCPサーバーや認証機能の改善が行われました。サンドボックス環境におけるシェル実行、キャッシュ書き込み、Git認証の安定性が向上しています。また、音声ランタイムのエラー詳細化、コンテキスト制限超過時の処理改善、各種バグ修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;設定のリスト表示、読み取り、設定、削除を行う `copilot config` サブコマンドを追加&lt;/li&gt;&lt;li&gt;ローカル実行とクラウド実行を切り替える、会話前のCtrl+E環境ピッカーを追加&lt;/li&gt;&lt;li&gt;Entra保護されたMCPサーバーにおけるアクセストークン専用認証情報のサイレント更新に対応&lt;/li&gt;&lt;li&gt;サンドボックス化されたシェルが、明示的に設定されない限り周囲のGITHUB_TOKENを非公開にするように変更&lt;/li&gt;&lt;li&gt;リタイアしたモデルをモデルピッカーおよびサポートされるCLI選択肢から削除&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.92"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.92-5のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.92-5</link>
-      <guid isPermaLink="false">github-copilot-cli-403782354</guid>
-      <pubDate>Mon, 05 Oct 2026 14:04:54 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.92-5がリリースされました。Microsoft Entraサインイン後のアカウント選択機能の改善や、/logoutコマンドによるOAuthセッションのサインアウト機能が追加されています。また、Entraで保護されたMCPサーバーにおけるアクセストークン専用認証情報のサイレント更新に関するバグが修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft Entraサインイン後に使用するアカウントを選択可能にし、/logoutコマンドでそれらのOAuthセッションをサインアウトできるように改善しました。&lt;/li&gt;&lt;li&gt;Entraで保護されたMCPサーバーがアクセストークン専用の認証情報をサイレント更新できる問題を修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.92-5"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.92-4 のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.92-4</link>
-      <guid isPermaLink="false">github-copilot-cli-403175150</guid>
-      <pubDate>Sun, 04 Oct 2026 19:32:32 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.92-4がリリースされ、設定管理用の`copilot config`サブコマンドの追加や、初回起動および多数のMCPサーバー接続時の応答性向上の改善が行われました。また、HTTP+SSE MCP接続のハングアップ防止、音声ランタイムのインストールエラー表示の改善、大規模リクエスト時の自動再試行などの多数の不具合修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;設定のリスト、読み取り、設定、削除を行う `copilot config` サブコマンドを追加&lt;/li&gt;&lt;li&gt;バンドルされたCLIパッケージを子プロセスで抽出し、初回起動時のパフォーマンスを改善&lt;/li&gt;&lt;li&gt;多数のMCPサーバーに同時接続する際の起動時の応答性を向上&lt;/li&gt;&lt;li&gt;レガシーなHTTP+SSE MCP接続が無期限にハングアップしないよう修正&lt;/li&gt;&lt;li&gt;大規模なAnthropicリクエストがプロバイダのサイズ制限で拒否された際、画像のダウンスケールや添付ファイルの削除後に再試行するよう修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.92-4"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
       <category>medium</category>
     </item>
   </channel>

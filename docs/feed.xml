@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:23:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:13:25 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.119-0 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.119-0</link>
+      <guid isPermaLink="false">github-copilot-cli-465461436</guid>
+      <pubDate>Tue, 01 Dec 2026 21:31:41 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.119-0がリリースされました。今回のアップデートでは、対応端末でのローカルセッション自動再開機能の追加、アシステッドパーミッションの改善、および多数の不具合修正が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;プログラム再開プロトコル（OSC 7577）をサポートするターミナルでのローカルCopilot CLIセッションの自動再開機能を追加しました。&lt;/li&gt;&lt;li&gt;アシステッドパーミッションにおいて、現在のセッションでCopilotのファイルツールのみによって変更された適格なローカルGitコミットの確認をスキップできるようになりました。&lt;/li&gt;&lt;li&gt;エンタープライズのpermissions.askルールに一致するアクションをアシステッドパーミッションが自動承認しないように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.119-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.118 のアップデート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.118</link>
+      <guid isPermaLink="false">github-copilot-cli-464747498</guid>
+      <pubDate>Tue, 01 Dec 2026 12:34:57 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.118では、ツール実行結果の表示形式の改善や、SDKセッションオプションの追加が行われました。また、プラグインのロード処理や設定の維持に関する不具合修正、およびセキュリティ・パフォーマンスの向上が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ツール呼び出しの各実行を1行に折りたたむ簡潔なトランスクリプト表示をデフォルトで実装しました。&lt;/li&gt;&lt;li&gt;セッション所有の拡張機能を除外するSDKセッションオプションを追加しました。&lt;/li&gt;&lt;li&gt;Copilot CLI起動前に `COPILOT_ALLOW_PROCESS_SPAWN=0` を設定することで、ランタイムによる子プロセスの起動を防止できるようになりました。&lt;/li&gt;&lt;li&gt;プラグイン設定が有効化中に変更された際、セッションで利用不可になるのではなく正しいプラグインをロードするように修正しました。&lt;/li&gt;&lt;li&gt;ファイル編集時にLFとCRLFが混在するファイルの改行コードを維持し、意図した変更のみがdiffに表示されるようにしました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.118"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.118-3</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.118-3</link>
@@ -1987,26 +2007,6 @@
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot in Teamsによる通知のコード化</title>
-      <link>https://github.blog/changelog/2026-10-23-turn-notifications-into-code-with-github-copilot-in-teams</link>
-      <guid isPermaLink="false">github-changelog-400d918642962961b890</guid>
-      <pubDate>Fri, 23 Oct 2026 21:29:58 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Teams向けの新しいうGitHubアプリにより、通知とGitHub Copilotが統合されました。チームは会話から離れることなく、課題を修正へとつなげ、より迅速にコードをリリースできるようになります。チャンネルやグループでの通知受領が可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Teams向けの新しいうGitHubアプリで通知とGitHub Copilotを統合&lt;/li&gt;&lt;li&gt;会話を離れずに課題から修正への移行とコードの迅速なリリースを支援&lt;/li&gt;&lt;li&gt;チャンネルやグループでの通知機能を提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-23-turn-notifications-into-code-with-github-copilot-in-teams"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.104-1 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.104-1</link>
-      <guid isPermaLink="false">github-copilot-cli-422325471</guid>
-      <pubDate>Fri, 23 Oct 2026 21:28:36 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.104-1がリリースされました。本アップデートには、各種の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;各種の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.104-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
-      <category>low</category>
     </item>
   </channel>
 </rss>

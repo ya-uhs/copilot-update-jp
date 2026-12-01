@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:23:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:13:25 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -39,24 +39,24 @@
       <category>high</category>
     </item>
     <item>
-      <title>GitHub Copilot CLI v1.0.116-0</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.116-0</link>
-      <guid isPermaLink="false">github-copilot-cli-457051348</guid>
-      <pubDate>Tue, 24 Nov 2026 16:43:35 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の v1.0.116-0 では、組織管理 MCP サーバーの接続警告を抑制し起動時にサインイン要件をサマリ表示する改善や、サンドボックスでブロックされたコマンドに対しセッションで無効化できる旨を通知する機能が追加されました。また、/restart 時に選択したカスタムエージェントが保持され、設定ファイルのコメントや末尾カンマを許容して MCP サーバーをロードできるようになり、長時間の Copilot Fusion 応答遅延が軽減されました。さらに、拡張機能の有効/無効制御やログ出力先の統一、Bun コマンドのキャッシュ利用など多数のバグ修正と機能強化が含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;組織管理 MCP サーバーの遅延接続警告をスキップし、起動サマリでサインイン要件を表示&lt;/li&gt;&lt;li&gt;サンドボックスがコマンドをブロックした際に、セッションでサンドボックスを無効化できる旨を通知&lt;/li&gt;&lt;li&gt;/restart コマンドで選択したカスタムエージェントが保持され、--agent オプションに戻らない&lt;/li&gt;&lt;li&gt;.mcp.json と .github/mcp.json のコメントや末尾カンマを許容してワークスペース MCP サーバーをロード&lt;/li&gt;&lt;li&gt;/diff がディレクトリを多数のファイルで置き換えるシンボリックリンクのパッチを正しく表示&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.116-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <title>GitHub Copilot CLI v1.0.119-0 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.119-0</link>
+      <guid isPermaLink="false">github-copilot-cli-465461436</guid>
+      <pubDate>Tue, 01 Dec 2026 21:31:41 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.119-0がリリースされました。今回のアップデートでは、対応端末でのローカルセッション自動再開機能の追加、アシステッドパーミッションの改善、および多数の不具合修正が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;プログラム再開プロトコル（OSC 7577）をサポートするターミナルでのローカルCopilot CLIセッションの自動再開機能を追加しました。&lt;/li&gt;&lt;li&gt;アシステッドパーミッションにおいて、現在のセッションでCopilotのファイルツールのみによって変更された適格なローカルGitコミットの確認をスキップできるようになりました。&lt;/li&gt;&lt;li&gt;エンタープライズのpermissions.askルールに一致するアクションをアシステッドパーミッションが自動承認しないように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.119-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
-      <category>high</category>
+      <category>medium</category>
     </item>
     <item>
-      <title>GitHub Copilot CLI v1.0.115</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.115</link>
-      <guid isPermaLink="false">github-copilot-cli-456773309</guid>
-      <pubDate>Tue, 24 Nov 2026 13:03:50 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の v1.0.115 では、ACP エディタでの構造化質問機能や Windows のサンドボックスパッケージクエリのデフォルト有効化など、複数の機能強化が行われました。また、Gemini 4 Hydrogen や GPT‑6.2 Astra といった新しいモデルが利用可能になり、/model コマンドから直接管理できるようになりました。さらに、/sandbox ポリシー表示やタイムラインタイムスタンプ表示など、ユーザーインターフェイスの改善も多数含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ACP エディタで構造化された確認質問をサポートし、フォーム対応エディタで利用可能にした。&lt;/li&gt;&lt;li&gt;Windows でサンドボックスパッケージクエリをデフォルトで有効化し、sandbox.userPolicy.capabilities を空配列に設定することでオプトアウトできるようにした。&lt;/li&gt;&lt;li&gt;Gemini 4 Hydrogen と GPT‑6.2 Astra をモデルピッカーに追加し、/model コマンドから新モデルを選択・管理できるようにした。&lt;/li&gt;&lt;li&gt;showTimelineTimestamps 設定を追加し、タイムライン項目に開始時刻・終了時刻・経過時間を表示できるようにした。&lt;/li&gt;&lt;li&gt;サンドボックス化された Git の add/commit が多数のリンクされた worktree や大容量ディレクトリでも動作するよう改善した。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.115"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <title>GitHub Copilot CLI v1.0.118 のアップデート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.118</link>
+      <guid isPermaLink="false">github-copilot-cli-464747498</guid>
+      <pubDate>Tue, 01 Dec 2026 12:34:57 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.118では、ツール実行結果の表示形式の改善や、SDKセッションオプションの追加が行われました。また、プラグインのロード処理や設定の維持に関する不具合修正、およびセキュリティ・パフォーマンスの向上が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ツール呼び出しの各実行を1行に折りたたむ簡潔なトランスクリプト表示をデフォルトで実装しました。&lt;/li&gt;&lt;li&gt;セッション所有の拡張機能を除外するSDKセッションオプションを追加しました。&lt;/li&gt;&lt;li&gt;Copilot CLI起動前に `COPILOT_ALLOW_PROCESS_SPAWN=0` を設定することで、ランタイムによる子プロセスの起動を防止できるようになりました。&lt;/li&gt;&lt;li&gt;プラグイン設定が有効化中に変更された際、セッションで利用不可になるのではなく正しいプラグインをロードするように修正しました。&lt;/li&gt;&lt;li&gt;ファイル編集時にLFとCRLFが混在するファイルの改行コードを維持し、意図した変更のみがdiffに表示されるようにしました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.118"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Release</category>
-      <category>high</category>
+      <category>medium</category>
     </item>
     <item>
       <title>[提供予定・ロードマップ] Microsoft Teams: 会議の記録とノートに対する機密ラベルの継承</title>
