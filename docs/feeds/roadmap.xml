@@ -5,9 +5,79 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:23:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:27:16 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/roadmap.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot：Copilot応答をWord、Excel、PowerPoint、PDFへエクスポート機能</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582253</link>
+      <guid isPermaLink="false">m365-roadmap-531acf816e3afeca23df</guid>
+      <pubDate>Tue, 01 Dec 2026 23:59:32 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotのチャット応答を、Word、Excel、PowerPoint、PDFなどの多様な形式へエクスポートできるようになりました。エクスポートはモデルによって生成されるため、形式間でコンテンツをスムーズに変換でき、編集や共有が容易になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;チャット応答をPowerPoint、Excel、PDFドキュメントへエクスポートする機能の追加&lt;/li&gt;&lt;li&gt;モデル生成による、形式間でのシームレスなコンテンツ変換対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582253"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: Copilot Workspacesで共有コンテンツをセクションごとに整理可能に</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582069</link>
+      <guid isPermaLink="false">m365-roadmap-392d2fce92e6fe149876</guid>
+      <pubDate>Tue, 01 Dec 2026 23:59:32 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Copilot Workspacesにおいて、ファイルやページなどの共有コンテンツを「Planning」「Research」「Deliverables」などの名前付きセクションにグループ化できるようになりました。セクションの作成、並べ替え、コンテンツの移動、折りたたみや展開が可能であり、ワークスペース内の全員に同じ構成が共有されます。一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ファイルやページなどのコンテンツを名前付きセクションにグループ化&lt;/li&gt;&lt;li&gt;セクションの作成、並べ替え、コンテンツの移動、展開・折りたたみのサポート&lt;/li&gt;&lt;li&gt;ワークスペース参加者全員での共通の構成の共有&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582069"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: Copilot Workspacesで既存プロジェクトを参考資料として追加可能に</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582068</link>
+      <guid isPermaLink="false">m365-roadmap-f6b88b812d20fd14ae09</guid>
+      <pubDate>Tue, 01 Dec 2026 23:59:32 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Copilot Workspacesにおいて、「コンテンツの追加」から既存のプロジェクトを他のファイルや参照と同様にリンクできるようになりました。ワークスペース内のCopilotは、ファイルを複製することなく、プロジェクトのコンテキストや出力からサポート対象のファイルを利用してチャット応答に反映させます。一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;「コンテンツの追加」機能を使用して、既存のプロジェクトをCopilot Workspacesにリンク可能になった&lt;/li&gt;&lt;li&gt;ファイルを複製することなく、プロジェクトのコンテキストや出力をワークスペース内のチャット応答に活用できるようになった&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582068"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Clipchamp: Copilotを使用したPowerPointからの動画作成機能</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582054</link>
+      <guid isPermaLink="false">m365-roadmap-db3aa1251ab4e36f2388</guid>
+      <pubDate>Tue, 01 Dec 2026 23:59:32 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft Clipchamp&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;CopilotとClipchampを連携させ、PowerPointプレゼンテーションから魅力的な動画を作成する新しい機能が追加されます。ユーザーはPowerPointから直接動画を作成できるようになり、既存のプレゼンテーションを効果的な動画コンテンツへ容易に再利用できるようになります。一般提供（GA）は2026年12月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;CopilotとClipchampを使用してPowerPointプレゼンテーションを動画へ変換する機能の導入&lt;/li&gt;&lt;li&gt;PowerPointから直接動画を作成し、既存資料を動画コンテンツとして再利用することが可能&lt;/li&gt;&lt;li&gt;GA（一般提供）予定時期は2026年12月&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582054"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft Clipchamp</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Power Platform ガバナンスと管理: Monitorにおける低遅延のアラートとメトリック</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581785</link>
+      <guid isPermaLink="false">m365-roadmap-412c9dc81e21dada729e</guid>
+      <pubDate>Tue, 01 Dec 2026 23:59:32 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Power PlatformのMonitor機能において、ビジネスに不可欠なリソースのアラート規則を1日1回から1時間に1回へ短縮して確認できるようになりました。管理者はサポートされているメトリックに対してデータレビュー期間を1時間に設定し、より迅速に問題の検知と対応が可能になります。本機能はPower Platform管理者センターおよびMicrosoft 365管理者センターの双方で利用可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Monitor機能でビジネスに不可欠なリソースのアラート規則を1時間に1回チェックできるように変更&lt;/li&gt;&lt;li&gt;管理者はサポート対象のアプリ、フロー、またはエージェントの特定メトリックに対してデータレビュー期間を1時間に設定可能&lt;/li&gt;&lt;li&gt;メトリックチャートを時間単位の表示に切り替えて過去24時間の状況を確認可能&lt;/li&gt;&lt;li&gt;テナントあたり最大10個までの時間単位ルールを設定可能（無効なルールも上限に含まれる）&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581785"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Power Platform ガバナンスおよび管理: APIまたはPAC CLIを通じたMonitorメトリクスのエクスポート</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581784</link>
+      <guid isPermaLink="false">m365-roadmap-b874d85fb028b474265b</guid>
+      <pubDate>Tue, 01 Dec 2026 23:59:32 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;テナント管理者は、新規のPower Platform APIエンドポイントまたはPower Platform CLI（PAC CLI）を使用して、Power Platform管理センターやMicrosoft管理センターからMonitorメトリクスをエクスポートできるようになります。エクスポートされたデータはOpenTelemetry（OTLP JSON）形式の日次メトリクス合計として取得され、組織が管理する場所に保存可能です。これにより、30日間の保持期間を超えた履歴の保存や、他の運用データとの統合が可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;テナント管理者は、APIまたはPAC CLI経由でMonitorメトリクスをOpenTelemetry（OTLP JSON）形式でエクスポート可能になります。&lt;/li&gt;&lt;li&gt;サポートされるリソースには、Power Apps、Power Automate、Copilot StudioエージェントおよびCopilot Managed Runtimeアプリが含まれます。&lt;/li&gt;&lt;li&gt;プレビュー期間中はテナント管理者のみがエクスポートを実行できます。&lt;/li&gt;&lt;li&gt;プレビュー提供は2026年11月、一般提供（GA）は2027年2月の予定です。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581784"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Clipchamp: WebアプリのClipchamp PlayerにおけるCopilot機能とインターフェイスの改善</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=580874</link>
+      <guid isPermaLink="false">m365-roadmap-76d5aabba6eb9e9aff00</guid>
+      <pubDate>Tue, 01 Dec 2026 23:59:32 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft ClipchampのWebアプリ内にあるClipchamp Playerにおいて、Microsoft 365 Copilotを活用した機能とインターフェイスの改善が提供されます。プレイヤー画面から離れることなく、動画に関する質問や主要情報の把握、動画コンテンツとの対話が可能になり、動画からのインサイト取得が迅速化されます。本機能は2026年12月に一般提供（GA）が予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Clipchamp Player（Webアプリ）におけるMicrosoft 365 Copilotエクスペリエンスの強化&lt;/li&gt;&lt;li&gt;プレイヤー画面を開いたまま動画に対する質問や主要情報の把握、コンテンツとの対話が可能に&lt;/li&gt;&lt;li&gt;動画からのインサイト抽出の迅速化&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=580874"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] Microsoft Teams: 会議の記録とノートに対する機密ラベルの継承</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=582254</link>
@@ -937,76 +1007,6 @@
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Viva：Copilot AnalyticsでのAgent 365レポート機能の提供開始</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=575292</link>
-      <guid isPermaLink="false">m365-roadmap-ec80e627185c33926b5e</guid>
-      <pubDate>Fri, 16 Oct 2026 22:00:35 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Viva Insights（Copilot Analytics）内のAgent 365 Dashboardにおいて、Agent 365ライセンスなしでエージェントのインサイト閲覧が可能になりました。顧客はMicrosoftプラットフォームで構築されたエージェントのレポートを統合的に確認でき、作成者や作成目的のコンテキストも把握できます。本機能のGA（一般提供）時期は2026年10月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Agent 365ライセンスなしでのAgent 365 Dashboardにおけるエージェントインサイトの閲覧が可能に&lt;/li&gt;&lt;li&gt;Microsoftプラットフォームで構築されたエージェントに関するレポートの統合的な表示&lt;/li&gt;&lt;li&gt;各エージェントの作成者と作成目的に関するコンテキストの確認&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=575292"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Field Service: Scheduling Operations Agentによる複数リソースの最適化</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=576884</link>
-      <guid isPermaLink="false">m365-roadmap-c1b29a4407f6a906b514</guid>
-      <pubDate>Fri, 16 Oct 2026 19:10:11 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;本リリースでは、Scheduling Operations Agentの最適化機能が拡張され、複数リソースのサポートが追加されます。エージェントはリソースの空き状況、スケジュール、未割当の要件を考慮し、設定された制約と目的に沿った最適なスケジュール案を提案します。ディスパッチャーは、変更を適用する前に提案されたスケジュールを確認および比較することができます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;スケジュールボードから直接最大5つのリソースのスケジュールを最適化&lt;/li&gt;&lt;li&gt;最適化プランを使用して最大30人のリソースのスケジュールを最適化&lt;/li&gt;&lt;li&gt;カスタムの目標と重み付け目標の作成&lt;/li&gt;&lt;li&gt;最適化プランで使用するカスタム最適化スコープの作成&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=576884"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Contact Center: 相談および転送時のピン留めされた連絡先とキューの利用</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=576875</link>
-      <guid isPermaLink="false">m365-roadmap-b33bb4ac82e4894d81cf</guid>
-      <pubDate>Fri, 16 Oct 2026 19:10:04 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Copilot Service 管理センターにおいて、管理者は担当者向けのピン留めされた連絡先やキューを設定および管理できるようになります。管理者は、顧客設定ページからピン留めを有効にしたり、特定の連絡先やキューを割り当てたり、ビジネスユニットに基づいてアイテムを表示させることが可能です。これにより、複数の相談先や転送先の追跡にかかる手間を削減し、担当者がより迅速で信頼性の高いサポートを提供できるようにします。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot Service 管理センターでのピン留めされた連絡先とキューの設定および管理機能の追加&lt;/li&gt;&lt;li&gt;Customer settings の Manage pins および Admin pins ページを通じたピン留め機能の有効化&lt;/li&gt;&lt;li&gt;ビジネスユニットに基づく担当者へのピン留めアイテムの表示&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=576875"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Business Central: 承認ワークフロー分析向けの新API提供</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=576864</link>
-      <guid isPermaLink="false">m365-roadmap-82f0d5e24ec6e86c1b63</guid>
-      <pubDate>Fri, 16 Oct 2026 19:09:56 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Business Centralにおいて、承認ワークフローシステム向けの読み取り専用APIが導入されます。これにより、Power BIやMicrosoft Copilot Studioなどを活用したセキュリティおよび監査レポートの作成が可能になります。また、API利用に必要な新たな権限セットも追加され、ガバナンスと透明性が向上します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ワークフロー、ユーザー、アクション履歴などを照会するための読み取り専用APIの導入&lt;/li&gt;&lt;li&gt;承認APIの利用を許可する新しい権限セットの追加&lt;/li&gt;&lt;li&gt;Power BIやMicrosoft Copilot Studio等との連携による監査・分析・自動化の強化&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=576864"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Customer Service: ワークフォースエンゲージメント管理 - プランニンググループによるアドヒアランス トラッカーのフィルタリング</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=576855</link>
-      <guid isPermaLink="false">m365-roadmap-f927deecb98b5ba5e513</guid>
-      <pubDate>Fri, 16 Oct 2026 19:09:50 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Customer Serviceのワークフォースエンゲージメント管理において、アドヒアランス トラッカーにプランニンググループフィルター機能が追加されます。スーパーバイザーは特定のプランニンググループで表示を絞り込み、既存のシフトプランやサービス担当者フィルターと組み合わせることが可能です。設定されたフィルターはセッション間で保存され、フィルタリングされた範囲に基づいてアドヒアランス率や例外件数が再計算されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;アドヒアランス トラッカーにプランニンググループフィルターを追加し、特定のグループに表示を限定することが可能に&lt;/li&gt;&lt;li&gt;既存のシフトプランおよびサービス代表者フィルターとの組み合わせや、セッション間でのフィルター選択の保持に対応&lt;/li&gt;&lt;li&gt;フィルタリングされた範囲に基づくアドヒアランス率およびアウト・オブ・アドヒアランス数の再計算機能を提供&lt;/li&gt;&lt;li&gt;Copilot Service workspaceの「Workforce management &amp;gt; Adherence tracker」からアクセス可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=576855"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Customer Service: 計画グループによる遵守率の履歴分析の絞り込み</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=576854</link>
-      <guid isPermaLink="false">m365-roadmap-5d7f90a0b18ff2ecaec3</guid>
-      <pubDate>Fri, 16 Oct 2026 19:09:50 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Customer Serviceのワークフォースエンゲージメント管理において、遵守率の履歴分析レポートに計画グループフィルターが追加されました。管理者は特定の計画グループを選択して結果を絞り込み、グループ単位での遵守パフォーマンスを確認できるようになります。本機能を利用するには、管理者によるPower Platform管理センターからのパッケージインストールが必要です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;遵守率の履歴分析レポートに計画グループフィルターを追加&lt;/li&gt;&lt;li&gt;計画グループ、日付範囲、その他のパラメーターを組み合わせた表示が可能&lt;/li&gt;&lt;li&gt;担当者のスケジュールされたシフトに基づいて計画グループと関連付け&lt;/li&gt;&lt;li&gt;Power Platform管理センターからのWorkforce Management for Customer Serviceパッケージのインストールが前提条件&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=576854"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Customer Service: Copilot and AI innovation - Copilot Coworkを活用した担当者向けインサイトとアクションのオーケストレーション</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=576851</link>
-      <guid isPermaLink="false">m365-roadmap-d72fa780f64d94ef86a8</guid>
-      <pubDate>Fri, 16 Oct 2026 19:09:47 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 CopilotのCopilot Cowork向けDynamics 365 Customer Serviceプラグインが提供されます。管理者が有効化することで、サービス担当者はケースの優先順位付けや要約、返信の下書き作成などの各種スキルを利用できるようになります。これにより、手動での検索作業を削減し、多段階のケースワークフローの効率化を支援します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;サービス担当者向けにCopilot Coworkプラグインを標準提供（管理者の有効化が必要）&lt;/li&gt;&lt;li&gt;ケースの優先順位付け、重要度の確認、受付時のブリーフィング機能を提供&lt;/li&gt;&lt;li&gt;根本原因と解決策の要約、関連ナレッジ記事のマッチング、返信案の作成機能を提供&lt;/li&gt;&lt;li&gt;エスカレーションや引き継ぎの管理、カスタムスキルによるワークフローの調整をサポート&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=576851"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>high</category>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,59 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 22:13:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:27:16 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.119-4 の更新情報</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.119-4</link>
+      <guid isPermaLink="false">github-copilot-cli-465908270</guid>
+      <pubDate>Wed, 02 Dec 2026 06:38:43 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.119-4がリリースされ、セッションディレクトリ変更ツールの追加やプラグイン更新処理の改善が行われました。また、自動選択モデルのAPIエンドポイントに関するリクエスト失敗の防止や、UI・操作性の不具合修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;設定に Change session directory ツールを追加し、エージェントがセッション中のツールを既存の別ディレクトリへ移動できるようにした&lt;/li&gt;&lt;li&gt;プラグインの更新時に変更があったプラグインと最新のプラグインをレポートし、変更のないプラグインの再インストールを回避するようにした&lt;/li&gt;&lt;li&gt;Auto が現在のセッションにリストされておらず異なる API エンドポイントを必要とするモデルを選択した際のリクエスト失敗を防止&lt;/li&gt;&lt;li&gt;/restart と同時にエディタのショートカットが押された場合に、再起動した CLI の上で外部エディタが開かないように修正&lt;/li&gt;&lt;li&gt;送信前に Enter で実行し Ctrl+C でキャンセルしたプロンプトを、上キーで新しい順に呼び出せるようにした&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.119-4"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.119-3 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.119-3</link>
+      <guid isPermaLink="false">github-copilot-cli-465804211</guid>
+      <pubDate>Wed, 02 Dec 2026 04:12:29 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.119-3がリリースされ、シェルコマンドのディレクトリ移動に関する挙動や、セッション中断時の未送信プロンプトの回復、Ctrl+Cによる中断表示などの不具合が修正されました。また、オフラインモードでのカスタムプロバイダーの動作改善や、Workspace MCPサーバーの読み込み安定化、Microsoft Entraテナント間でのMCPサーバーサインイン時のアカウント選択機能の修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;cdコマンドに続くシェルコマンドが、ターミナルの前回のディレクトリではなくcdが設定した値を正しく参照するように修正しました。&lt;/li&gt;&lt;li&gt;/clearまたは/resetによるセッション終了時にプロンプトフックが実行中の場合、未送信のプロンプトを消失させずに回復するようにしました。&lt;/li&gt;&lt;li&gt;Ctrl+Cで中断されたサブエージェントおよびツール呼び出しについて、簡潔なトランスクリプト内で失敗ではなくキャンセルとして表示するようにしました。&lt;/li&gt;&lt;li&gt;モデルが利用不可またはプロンプトフックによりブロックされた場合、プロンプトと応答を別々の行に維持するようにしました。&lt;/li&gt;&lt;li&gt;オフラインモードにおいて、--model、/clear、/newがカスタムプロバイダーのリストするモデルで正常に動作するように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.119-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.119-2 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.119-2</link>
+      <guid isPermaLink="false">github-copilot-cli-465702276</guid>
+      <pubDate>Wed, 02 Dec 2026 01:49:02 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.119-2では、いくつかのバグ修正が行われました。Ctrl+Cで中断されたサブエージェントやツール呼び出しの表示改善や、プロンプト失敗時のレイアウト維持、ワークスペースMCPサーバーとツールの読み込み安定化が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Ctrl+Cで中断されたサブエージェントおよびツール呼び出しのトランスクリプト表示を「失敗」から「キャンセル」に変更&lt;/li&gt;&lt;li&gt;利用不可モデルやプロンプトフックによりプロンプトが失敗した際、プロンプトと応答をそれぞれ独立した行に維持するように修正&lt;/li&gt;&lt;li&gt;/cdコマンド中のフォルダー信頼プロンプトを承認した後に、ワークスペースMCPサーバーとツールが確実に読み込まれるように改善&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.119-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.119-1</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.119-1</link>
+      <guid isPermaLink="false">github-copilot-cli-465610162</guid>
+      <pubDate>Tue, 01 Dec 2026 23:40:16 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;**Fixed** - On Windows, pnpm 12 installs and uv tool commands work in the sandbox, and dotnet builds start without waiting for the MSBuild server to time out. - Copilot CLI automatically resumes a session waiting on a background agent when that agent fails, without requiring another prompt. - Honor nested preferences in settings.json when keys use snake_case or UPPER_CASE, such as show_branch under footer. - Install MCP servers that require credentials even when COPILOT_HOME is set to a relative path. - In Mission Control sessions, Assisted Permissions now takes your answers to Copilot&amp;#x27;s questions into account when reviewing later actions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.119-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>unclassified</category>
+    </item>
+    <item>
+      <title>Targeted organization model rules are closing down</title>
+      <link>https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/</link>
+      <guid isPermaLink="false">github-changelog-683bb7efdaa1276c0c6b</guid>
+      <pubDate>Tue, 01 Dec 2026 22:10:45 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down appeared first on The GitHub Blog .&lt;/p&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>unclassified</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.119-0 リリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.119-0</link>
@@ -1957,56 +2007,6 @@
       <category>GitHub Copilot in VS Code</category>
       <category>Release</category>
       <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot使用状況メトリクスにおけるエージェント活動量低下の修正</title>
-      <link>https://github.blog/changelog/2026-10-06-update-your-ide-to-restore-agent-activity-in-copilot-usage-metrics</link>
-      <guid isPermaLink="false">github-changelog-f833eccb65deeb7db0bf</guid>
-      <pubDate>Tue, 06 Oct 2026 23:43:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Rolling Out&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotの使用量が増加しているにもかかわらず、エージェントの活動量やエージェント経由のコード行数が減少して表示される問題の原因が特定されました。現在、この問題を解消するための修正が順次展開されています。影響を受けるユーザーはIDEをアップデートすることで、正しいメトリクスを復元できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot使用状況メトリクスでエージェント活動量が低下して表示される不具合の修正を展開&lt;/li&gt;&lt;li&gt;IDEのアップデートによるメトリクスの復元&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-06-update-your-ide-to-restore-agent-activity-in-copilot-usage-metrics"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>Rolling Out</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.93-2 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.93-2</link>
-      <guid isPermaLink="false">github-copilot-cli-405005553</guid>
-      <pubDate>Tue, 06 Oct 2026 18:03:12 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.93-2がリリースされました。エンタープライズ向けのネットワーク制限機能の追加、モデルピッカーの推奨モデルの更新、および各種不具合の修正と設定ファイルの読み込み仕様の変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;enterprise permissions.limitToを追加し、ネットワークリクエストに対する管理ドメイン境界を強制&lt;/li&gt;&lt;li&gt;モデルピッカーの推奨リストを更新し、GPT-6.1 Sol、GPT-6 Astra/Luna、Claude 5.5モデルを優先&lt;/li&gt;&lt;li&gt;GitHub.com Connectorユーザーがその場でGitHub CLI権限を拡張し、サインイン方法を変更せずに接続を再試行できるように修正&lt;/li&gt;&lt;li&gt;起動時に--context long_contextを適用し、/contextで正確なコンテキスト許容量を表示するよう修正&lt;/li&gt;&lt;li&gt;必要なGitHubスコープを持たないConnectorの接続時に、認証エラーで失敗する代わりに承認の更新を促すように変更&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.93-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.93-1 のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.93-1</link>
-      <guid isPermaLink="false">github-copilot-cli-404237018</guid>
-      <pubDate>Tue, 06 Oct 2026 02:08:22 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI のバージョン v1.0.93-1 がリリースされました。このバージョンには、不具合の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;不具合の修正と変更の実施&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.93-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.93-0 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.93-0</link>
-      <guid isPermaLink="false">github-copilot-cli-404176787</guid>
-      <pubDate>Mon, 05 Oct 2026 23:47:49 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.93-0がリリースされました。サンドボックスが無効な場合にウォーム状態の言語サーバーがLSPリクエスト間で常駐し続ける問題が修正されました。また、省略表示されたコンパクトなシェルコマンドをクリックして展開できるようになりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;サンドボックスが無効な環境において、LSPリクエスト間でウォーム状態の言語サーバーが起動し続ける不具合を修正&lt;/li&gt;&lt;li&gt;省略表示されたコンパクトなシェルコマンドをクリックした際に行全体を展開する機能を追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.93-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.92 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.92</link>
-      <guid isPermaLink="false">github-copilot-cli-404054639</guid>
-      <pubDate>Mon, 05 Oct 2026 19:42:08 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.92では、設定管理サブコマンドの追加、環境ピッカーの導入、およびMCPサーバーや認証機能の改善が行われました。サンドボックス環境におけるシェル実行、キャッシュ書き込み、Git認証の安定性が向上しています。また、音声ランタイムのエラー詳細化、コンテキスト制限超過時の処理改善、各種バグ修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;設定のリスト表示、読み取り、設定、削除を行う `copilot config` サブコマンドを追加&lt;/li&gt;&lt;li&gt;ローカル実行とクラウド実行を切り替える、会話前のCtrl+E環境ピッカーを追加&lt;/li&gt;&lt;li&gt;Entra保護されたMCPサーバーにおけるアクセストークン専用認証情報のサイレント更新に対応&lt;/li&gt;&lt;li&gt;サンドボックス化されたシェルが、明示的に設定されない限り周囲のGITHUB_TOKENを非公開にするように変更&lt;/li&gt;&lt;li&gt;リタイアしたモデルをモデルピッカーおよびサポートされるCLI選択肢から削除&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.92"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>
