@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:23:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:14:17 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/important.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>Visual Studio Code 1.149 — Copilot / Chat / Agents</title>
+      <link>https://code.visualstudio.com/updates/v1_149</link>
+      <guid isPermaLink="false">vscode-d181d065399fb08758be</guid>
+      <pubDate>Wed, 02 Dec 2026 17:14:06 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot in VS Code&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Visual Studio Codeの最新リリースでは、Dev Containersでのエージェントセッション実行機能が大幅に改善され、Gitクレデンシャルの転送やWSLコンテナのサポートが追加されました。また、Agentsウィンドウにおけるセッションのキーボード操作、プルリクエストへのコメント追加、テストファイルの分離機能が導入されています。さらに、実験的なモデルルーター設定エディターや、セキュリティレビューでのシークレット検出機能、リアルタイムのチャット応答統計機能も追加されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Dev Containersでのエージェントセッション実行におけるGitクレデンシャル自動転送やWSLコンテナ対応などの機能改善&lt;/li&gt;&lt;li&gt;Agentsウィンドウでのキーボードによるセッション配置や、プルリクエストへの直接コメント追加機能&lt;/li&gt;&lt;li&gt;Changesビューにおけるテストファイルの分離表示機能&lt;/li&gt;&lt;li&gt;モデルルーターの設定や管理を行うための新しい実験的エディターとルーティング判断の詳細表示&lt;/li&gt;&lt;li&gt;セキュリティレビューにおけるシークレット検出機能（Preview）と、チャット応答の統計情報をリアルタイム表示する機能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://code.visualstudio.com/updates/v1_149"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot in VS Code</category>
+      <category>Release</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>ターゲット組織モデルルールの終了</title>
+      <link>https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/</link>
+      <guid isPermaLink="false">github-changelog-683bb7efdaa1276c0c6b</guid>
+      <pubDate>Tue, 01 Dec 2026 22:10:45 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Copilot BusinessおよびCopilot Enterprise向けのターゲット組織モデルルールのプレビューが終了します。github.comおよびGHE.comにおけるCopilotのターゲットモデルルールのサポートは、1月12日に終了します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot BusinessおよびCopilot Enterpriseのターゲット組織モデルルールのプレビュー終了&lt;/li&gt;&lt;li&gt;github.comおよびGHE.comでのサポートが1月12日に終了&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>Preview</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.118-3</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.118-3</link>
@@ -16,6 +36,16 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の新バージョン 1.0.118-3 がプレビュー段階でリリースされました。デフォルトでツール呼び出しのトランスクリプトが1行にまとめられ、Ctrl+O で詳細表示に切り替えられます。環境変数 `COPILOT_ALLOW_PROCESS_SPAWN=0` を設定すると子プロセスの起動が抑制でき、SDK セッションで拡張機能の除外も可能になりました。多数のバグ修正とパフォーマンス改善が含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;デフォルトでツール呼び出しのトランスクリプトを簡潔に表示し、Ctrl+O で折りたたみ・展開を切り替えられるようにした&lt;/li&gt;&lt;li&gt;`COPILOT_ALLOW_PROCESS_SPAWN=0` を設定して子プロセス（シェルコマンドや Git など）の起動を防止できるオプションを追加&lt;/li&gt;&lt;li&gt;MCP サーバー起動時の警告をまとめて表示し、冗長な出力を削減した&lt;/li&gt;&lt;li&gt;PowerShell フックの実行速度を向上させ、タイムアウト発生リスクを低減した&lt;/li&gt;&lt;li&gt;ファイル編集時に改行コード（LF/CRLF）を保持し、差分が意図した変更のみになるよう修正した&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.118-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Pre-release</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>Microsoft 365 Copilot リリースノート（2026年12月1日）</title>
+      <link>https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-01-2026</link>
+      <guid isPermaLink="false">m365-release-notes-aaeb42f523b9093b9dbe</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの2026年12月1日更新では、基本プランへのPlanner Agentチャットの追加や、サードパーティサービスに対するフェデレーテッドCopilotコネクタの書き込み・更新・削除アクションのサポートが導入されました。さらに、Copilot CoworkでのCustomer Serviceプラグインの提供や、Sales agentにおける商談調査の対話型サポート、Dynamics 365 Contact Center向けの自然言語プレイブックによる会話オーケストレーション機能が追加されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft 365 Copilot Planner: 基本プランに自然言語でのQ&amp;amp;A、スマートなタスク検出、プラン内でのタスク管理が可能なPlanner Agentチャットを追加&lt;/li&gt;&lt;li&gt;フェデレーテッドCopilotコネクタ: Copilot Chat内から直接サードパーティサービス上のコンテンツの作成、更新、削除アクションをサポート（ユーザーによる確認と管理者による制御が必要）&lt;/li&gt;&lt;li&gt;Copilot Cowork: 管理者が有効化することで、ケースの優先順位付け、緊急度確認、返草案作成などを支援するCustomer Serviceプラグインを提供&lt;/li&gt;&lt;li&gt;Sales agent: 商談調査に関する対話型の質問をサポートし、Salesワークフロー内で直接アクション指向のインサイトを提供&lt;/li&gt;&lt;li&gt;Dynamics 365 Contact Center: 自然言語プレイブックを活用した動的な優先度エスカレーション、複数条件によるオーバーフロー処理、担当者割り当て、ブルズアイルーティングなどの会話オーケストレーション機能を導入&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-01-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Release</category>
       <category>high</category>
     </item>
     <item>

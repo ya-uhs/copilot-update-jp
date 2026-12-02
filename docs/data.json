@@ -1,5 +1,335 @@
 [
   {
+    "id": "github-copilot-cli-465908270",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-4",
+    "published_at": "2026-12-02T06:38:43Z",
+    "title_original": "GitHub Copilot CLI v1.0.119-4",
+    "excerpt_original": "**Added** - Enable the Change session directory tool in Settings to let the agent move the session's tools to another existing directory mid-session without reloading project configuration. **Fixed** - Plugin updates report which plugins changed and which are already up to date, without reinstalling unchanged plugins. - Prevent request failures when Auto selects a model that isn't listed in the current session and requires a different API endpoint. - Prevent an editor shortcut pressed with /restart from opening an external editor over the restarted CLI. - Press Up to recall, newest first, prompts you submitted with Enter and canceled with Ctrl+C before they were sent. - Press Esc to close /settings after saving without waiting for MCP servers to reconnect. /mcp shows which servers are restarting. - The concise transcript shows tool calls as awaiting approval instead of making them look like they are already running. - Managed plugins from local directories no longer show redundant installation notices during update checks.",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.119-4 の更新情報",
+    "summary_ja": "GitHub Copilot CLI v1.0.119-4がリリースされ、セッションディレクトリ変更ツールの追加やプラグイン更新処理の改善が行われました。また、自動選択モデルのAPIエンドポイントに関するリクエスト失敗の防止や、UI・操作性の不具合修正が含まれています。",
+    "changes": [
+      "設定に Change session directory ツールを追加し、エージェントがセッション中のツールを既存の別ディレクトリへ移動できるようにした",
+      "プラグインの更新時に変更があったプラグインと最新のプラグインをレポートし、変更のないプラグインの再インストールを回避するようにした",
+      "Auto が現在のセッションにリストされておらず異なる API エンドポイントを必要とするモデルを選択した際のリクエスト失敗を防止",
+      "/restart と同時にエディタのショートカットが押された場合に、再起動した CLI の上で外部エディタが開かないように修正",
+      "送信前に Enter で実行し Ctrl+C でキャンセルしたプロンプトを、上キーで新しい順に呼び出せるようにした"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI users",
+      "Developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-02T07:27:04Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-02T07:27:02Z"
+  },
+  {
+    "id": "github-copilot-cli-465804211",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-3",
+    "published_at": "2026-12-02T04:12:29Z",
+    "title_original": "GitHub Copilot CLI v1.0.119-3",
+    "excerpt_original": "**Fixed** - Shell commands that start with `cd` into the working directory and then read `~-`, `$_` or the previous directory now see the values that `cd` sets, instead of the terminal's previous directory. - Recover an unsent prompt instead of silently losing it when /clear or /reset closes the session while a prompt hook is running. - Show sub-agent and tool calls interrupted with Ctrl+C as cancelled, not failed, in the concise transcript. - Keep prompts and replies on their own rows after a prompt fails with an unavailable model or is blocked by a prompt hook. - In offline mode, --model, /clear and /new work with a model that a custom provider lists itself instead of failing to start a session. - Workspace MCP servers and tools load reliably after you accept the folder trust prompt during /cd. - Signing in to an MCP server in another Microsoft Entra tenant asks which account to use when your default work account belongs to a different tenant, instead of reporting success with a token the server then rejects.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.119-3 リリースノート",
+    "summary_ja": "GitHub Copilot CLI v1.0.119-3がリリースされ、シェルコマンドのディレクトリ移動に関する挙動や、セッション中断時の未送信プロンプトの回復、Ctrl+Cによる中断表示などの不具合が修正されました。また、オフラインモードでのカスタムプロバイダーの動作改善や、Workspace MCPサーバーの読み込み安定化、Microsoft Entraテナント間でのMCPサーバーサインイン時のアカウント選択機能の修正が含まれています。",
+    "changes": [
+      "cdコマンドに続くシェルコマンドが、ターミナルの前回のディレクトリではなくcdが設定した値を正しく参照するように修正しました。",
+      "/clearまたは/resetによるセッション終了時にプロンプトフックが実行中の場合、未送信のプロンプトを消失させずに回復するようにしました。",
+      "Ctrl+Cで中断されたサブエージェントおよびツール呼び出しについて、簡潔なトランスクリプト内で失敗ではなくキャンセルとして表示するようにしました。",
+      "モデルが利用不可またはプロンプトフックによりブロックされた場合、プロンプトと応答を別々の行に維持するようにしました。",
+      "オフラインモードにおいて、--model、/clear、/newがカスタムプロバイダーのリストするモデルで正常に動作するように修正しました。"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-02T07:27:06Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-02T07:27:04Z"
+  },
+  {
+    "id": "github-copilot-cli-465702276",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-2",
+    "published_at": "2026-12-02T01:49:02Z",
+    "title_original": "GitHub Copilot CLI v1.0.119-2",
+    "excerpt_original": "**Fixed** - Show sub-agent and tool calls interrupted with Ctrl+C as cancelled, not failed, in the concise transcript. - Keep prompts and replies on their own rows after a prompt fails with an unavailable model or is blocked by a prompt hook. - Workspace MCP servers and tools load reliably after you accept the folder trust prompt during /cd.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.119-2 リリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.119-2では、いくつかのバグ修正が行われました。Ctrl+Cで中断されたサブエージェントやツール呼び出しの表示改善や、プロンプト失敗時のレイアウト維持、ワークスペースMCPサーバーとツールの読み込み安定化が含まれています。",
+    "changes": [
+      "Ctrl+Cで中断されたサブエージェントおよびツール呼び出しのトランスクリプト表示を「失敗」から「キャンセル」に変更",
+      "利用不可モデルやプロンプトフックによりプロンプトが失敗した際、プロンプトと応答をそれぞれ独立した行に維持するように修正",
+      "/cdコマンド中のフォルダー信頼プロンプトを承認した後に、ワークスペースMCPサーバーとツールが確実に読み込まれるように改善"
+    ],
+    "target_user": [
+      "Developers",
+      "GitHub Copilot CLI Users"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2026-12-02T07:27:07Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-02T07:27:06Z"
+  },
+  {
+    "id": "m365-roadmap-531acf816e3afeca23df",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582253",
+    "published_at": "2026-12-01T23:59:32Z",
+    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Export Copilot responses to Word, Excel, PowerPoint, and PDF",
+    "excerpt_original": "Users can now export their chat responses to more formats, including PowerPoint, Excel, and PDF documents. Exports are now model-generated, allowing content to be transformed seamlessly across formats, making content easier to edit, share, and use across Microsoft 365. GA date: December CY2026",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft 365 Copilot：Copilot応答をWord、Excel、PowerPoint、PDFへエクスポート機能",
+    "summary_ja": "Microsoft 365 Copilotのチャット応答を、Word、Excel、PowerPoint、PDFなどの多様な形式へエクスポートできるようになりました。エクスポートはモデルによって生成されるため、形式間でコンテンツをスムーズに変換でき、編集や共有が容易になります。",
+    "changes": [
+      "チャット応答をPowerPoint、Excel、PDFドキュメントへエクスポートする機能の追加",
+      "モデル生成による、形式間でのシームレスなコンテンツ変換対応"
+    ],
+    "target_user": [
+      "Microsoft 365 Copilot users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-02T07:27:08Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-02T07:27:07Z"
+  },
+  {
+    "id": "m365-roadmap-392d2fce92e6fe149876",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582069",
+    "published_at": "2026-12-01T23:59:32Z",
+    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Copilot Workspaces - Organize shared workspace content into sections",
+    "excerpt_original": "In Copilot Workspaces, you can now group files, pages, and other content into named sections such as Planning, Research, and Deliverables. Create and reorder sections, move content between them, and expand or collapse each section as needed. Everyone in the workspace sees the same organization. GA date: January CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft 365 Copilot: Copilot Workspacesで共有コンテンツをセクションごとに整理可能に",
+    "summary_ja": "Copilot Workspacesにおいて、ファイルやページなどの共有コンテンツを「Planning」「Research」「Deliverables」などの名前付きセクションにグループ化できるようになりました。セクションの作成、並べ替え、コンテンツの移動、折りたたみや展開が可能であり、ワークスペース内の全員に同じ構成が共有されます。一般提供（GA）は2027年1月を予定しています。",
+    "changes": [
+      "ファイルやページなどのコンテンツを名前付きセクションにグループ化",
+      "セクションの作成、並べ替え、コンテンツの移動、展開・折りたたみのサポート",
+      "ワークスペース参加者全員での共通の構成の共有"
+    ],
+    "target_user": [
+      "Copilot Workspaces ユーザー"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-02T07:27:09Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-02T07:27:08Z"
+  },
+  {
+    "id": "m365-roadmap-f6b88b812d20fd14ae09",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582068",
+    "published_at": "2026-12-01T23:59:32Z",
+    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Copilot Workspaces - Add an existing Project as a reference",
+    "excerpt_original": "In Copilot Workspaces, you can now link an existing Project in Copilot from \"Add content\" just like you add files and other references. Copilot in the Workspace can use supported files from the project’s context and outputs to inform chat responses in the workspace, without copying those files. GA date: January CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft 365 Copilot: Copilot Workspacesで既存プロジェクトを参考資料として追加可能に",
+    "summary_ja": "Copilot Workspacesにおいて、「コンテンツの追加」から既存のプロジェクトを他のファイルや参照と同様にリンクできるようになりました。ワークスペース内のCopilotは、ファイルを複製することなく、プロジェクトのコンテキストや出力からサポート対象のファイルを利用してチャット応答に反映させます。一般提供（GA）は2027年1月を予定しています。",
+    "changes": [
+      "「コンテンツの追加」機能を使用して、既存のプロジェクトをCopilot Workspacesにリンク可能になった",
+      "ファイルを複製することなく、プロジェクトのコンテキストや出力をワークスペース内のチャット応答に活用できるようになった"
+    ],
+    "target_user": [
+      "Microsoft 365 Copilot users",
+      "Copilot Workspaces users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-02T07:27:11Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-02T07:27:09Z"
+  },
+  {
+    "id": "m365-roadmap-db3aa1251ab4e36f2388",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582054",
+    "published_at": "2026-12-01T23:59:32Z",
+    "title_original": "[Roadmap] Microsoft Clipchamp: Create videos from PowerPoint with Copilot",
+    "excerpt_original": "We're introducing a new way to transform PowerPoint presentations into engaging, shareable videos using Copilot and Clipchamp. Users can create videos directly from PowerPoint, making it easier to repurpose existing presentations into compelling video content. GA date: December CY2026",
+    "product": "Microsoft Clipchamp",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft Clipchamp: Copilotを使用したPowerPointからの動画作成機能",
+    "summary_ja": "CopilotとClipchampを連携させ、PowerPointプレゼンテーションから魅力的な動画を作成する新しい機能が追加されます。ユーザーはPowerPointから直接動画を作成できるようになり、既存のプレゼンテーションを効果的な動画コンテンツへ容易に再利用できるようになります。一般提供（GA）は2026年12月を予定しています。",
+    "changes": [
+      "CopilotとClipchampを使用してPowerPointプレゼンテーションを動画へ変換する機能の導入",
+      "PowerPointから直接動画を作成し、既存資料を動画コンテンツとして再利用することが可能",
+      "GA（一般提供）予定時期は2026年12月"
+    ],
+    "target_user": [
+      "Microsoft 365 ユーザー"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-02T07:27:12Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-02T07:27:11Z"
+  },
+  {
+    "id": "m365-roadmap-412c9dc81e21dada729e",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=581785",
+    "published_at": "2026-12-01T23:59:32Z",
+    "title_original": "[Roadmap] Microsoft Power Platform governance and administration: Low-latency alerts and metrics in Monitor",
+    "excerpt_original": "What's changing: Monitor can now check alert rules on business-critical resources every hour instead of once a day. When admins create an alert rule, they can set the Data review period to 1 hour for a supported metric on a specific app, flow or agent. You can edit the Data review period on an alert rule once it has been set. The rule is checked against hourly data and can fire each hour that its threshold is crossed. Admins can also switch the metric chart to an hourly view to see what happened over the last 24 hours. For example, if the success rate of an approval flow drops during the morning peak, admins hear about it within hours instead of the next day. How this affects your organization: Metrics and products supported in the Power Platform admin center: Canvas and code apps: time to interactive, app open success rate, data request latency and data request success rate Model-driven apps: app open success rate Cloud flows: success rate Copilot Studio agents: agent session success rate Metrics and products supported in the Microsoft 365 admin center: Copilot Managed Runtime apps: time to interactive, app open success rate, data request latency, data request success rate and app session count Limits: Low-latency rules apply to one resource each, with one hourly rule per resource per metric. In each experience, every tenant has up to 10 hourly rules. Hourly rules that are turned off still count toward the limit. These alert rules are not real time. Rules are checked hourly once data is available. What you can do to prepare: Pick the few resources where finding a problem the same day matters most. To create a rule for Power Platform assets, open Monitor in the Power Platform admin center, select a resource and choose + New alert rule. Pick a metric marked with the clock icon and set the Data review period to 1 hour. To create a rule for Copilot Managed Runtime apps, go to the Microsoft 365 admin center, click on Apps in the left navigation, then all Apps. Select your desired app from the list, click on \"Monitor\" in the resource pane, and then + New alert rule. Pick a metric and set Data review period to 1 hour. Learn more: Power Platform: https://learn.microsoft.com/en-us/power-platform/admin/monitoring/alerts Copilot Managed Runtime apps: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/apps/visibility-monitoring?view=o365-worldwide GA date: March CY2027 Preview date: November CY2026",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft Power Platform ガバナンスと管理: Monitorにおける低遅延のアラートとメトリック",
+    "summary_ja": "Microsoft Power PlatformのMonitor機能において、ビジネスに不可欠なリソースのアラート規則を1日1回から1時間に1回へ短縮して確認できるようになりました。管理者はサポートされているメトリックに対してデータレビュー期間を1時間に設定し、より迅速に問題の検知と対応が可能になります。本機能はPower Platform管理者センターおよびMicrosoft 365管理者センターの双方で利用可能です。",
+    "changes": [
+      "Monitor機能でビジネスに不可欠なリソースのアラート規則を1時間に1回チェックできるように変更",
+      "管理者はサポート対象のアプリ、フロー、またはエージェントの特定メトリックに対してデータレビュー期間を1時間に設定可能",
+      "メトリックチャートを時間単位の表示に切り替えて過去24時間の状況を確認可能",
+      "テナントあたり最大10個までの時間単位ルールを設定可能（無効なルールも上限に含まれる）"
+    ],
+    "target_user": [
+      "管理者"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-02T07:27:13Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-02T07:27:12Z"
+  },
+  {
+    "id": "m365-roadmap-b874d85fb028b474265b",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=581784",
+    "published_at": "2026-12-01T23:59:32Z",
+    "title_original": "[Roadmap] Microsoft Power Platform governance and administration: Export Monitor metrics via API or PAC CLI",
+    "excerpt_original": "What's changing: Tenant admins can now export Monitor metrics out of the Power Platform admin center or the Microsoft admin center through a new Power Platform API endpoint or the Power Platform CLI (PAC CLI). The export returns daily metric totals for selected resources in OpenTelemetry (OTLP JSON) format. Admins can store the data in a location they manage and use it to: Keep history beyond Monitor's 30-day window Share insights with operations colleagues who don't have access to Monitor Combine Monitor data with other operational data in OpenTelemetry-compatible tools such as Datadog or Splunk How this affects your organization: Supported resources: Power Apps (canvas, model-driven and code apps), Power Automate (cloud and desktop flows) and Copilot Studio agents and Copilot Managed Runtime apps. What each request covers: one environment, resource type, and 1–10 resource IDs. Dates must be at least one day old and within the last 30 days. What isn't included: Exports contain daily totals only, with no hourly, real-time or current-day data. Logs, recommendation text and triggered-alert records aren't included. Who can export: Only tenant admins during the preview. Environment admins will be supported in a future release What admins manage: Exports don't schedule themselves or deliver data anywhere. Your organization controls storage, scheduling, ingestion, retention and access to exported copies. What you can do to prepare: Turn on tenant-level analytics in the Power Platform admin center so that Monitor metrics are available. Decide where exported data will be stored, who can access it and how long it's kept. List the resource IDs you want to export and set up a regular export schedule. GA date: February CY2027 Preview date: November CY2026",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft Power Platform ガバナンスおよび管理: APIまたはPAC CLIを通じたMonitorメトリクスのエクスポート",
+    "summary_ja": "テナント管理者は、新規のPower Platform APIエンドポイントまたはPower Platform CLI（PAC CLI）を使用して、Power Platform管理センターやMicrosoft管理センターからMonitorメトリクスをエクスポートできるようになります。エクスポートされたデータはOpenTelemetry（OTLP JSON）形式の日次メトリクス合計として取得され、組織が管理する場所に保存可能です。これにより、30日間の保持期間を超えた履歴の保存や、他の運用データとの統合が可能になります。",
+    "changes": [
+      "テナント管理者は、APIまたはPAC CLI経由でMonitorメトリクスをOpenTelemetry（OTLP JSON）形式でエクスポート可能になります。",
+      "サポートされるリソースには、Power Apps、Power Automate、Copilot StudioエージェントおよびCopilot Managed Runtimeアプリが含まれます。",
+      "プレビュー期間中はテナント管理者のみがエクスポートを実行できます。",
+      "プレビュー提供は2026年11月、一般提供（GA）は2027年2月の予定です。"
+    ],
+    "target_user": [
+      "Tenant admins"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-02T07:27:14Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-02T07:27:13Z"
+  },
+  {
+    "id": "m365-roadmap-76d5aabba6eb9e9aff00",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=580874",
+    "published_at": "2026-12-01T23:59:32Z",
+    "title_original": "[Roadmap] Microsoft Clipchamp: Copilot features and interface improvements for Clipchamp Player in web app",
+    "excerpt_original": "Enhancements to the Copilot experience in Clipchamp Player help deliver insights from your videos faster on the web. Ask questions, understand key information, and interact with video content through a familiar Microsoft 365 Copilot experience, all without leaving the player. GA date: December CY2026",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft Clipchamp: WebアプリのClipchamp PlayerにおけるCopilot機能とインターフェイスの改善",
+    "summary_ja": "Microsoft ClipchampのWebアプリ内にあるClipchamp Playerにおいて、Microsoft 365 Copilotを活用した機能とインターフェイスの改善が提供されます。プレイヤー画面から離れることなく、動画に関する質問や主要情報の把握、動画コンテンツとの対話が可能になり、動画からのインサイト取得が迅速化されます。本機能は2026年12月に一般提供（GA）が予定されています。",
+    "changes": [
+      "Clipchamp Player（Webアプリ）におけるMicrosoft 365 Copilotエクスペリエンスの強化",
+      "プレイヤー画面を開いたまま動画に対する質問や主要情報の把握、コンテンツとの対話が可能に",
+      "動画からのインサイト抽出の迅速化"
+    ],
+    "target_user": [
+      "Microsoft 365ユーザー",
+      "Clipchamp利用者"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-02T07:27:16Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-02T07:27:14Z"
+  },
+  {
+    "id": "github-copilot-cli-465610162",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-1",
+    "published_at": "2026-12-01T23:40:16Z",
+    "title_original": "GitHub Copilot CLI v1.0.119-1",
+    "excerpt_original": "**Fixed** - On Windows, pnpm 12 installs and uv tool commands work in the sandbox, and dotnet builds start without waiting for the MSBuild server to time out. - Copilot CLI automatically resumes a session waiting on a background agent when that agent fails, without requiring another prompt. - Honor nested preferences in settings.json when keys use snake_case or UPPER_CASE, such as show_branch under footer. - Install MCP servers that require credentials even when COPILOT_HOME is set to a relative path. - In Mission Control sessions, Assisted Permissions now takes your answers to Copilot's questions into account when reviewing later actions.",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.119-1のアップデート",
+    "summary_ja": "GitHub Copilot CLI v1.0.119-1がリリースされ、Windows環境でのpnpmやuv、dotnetに関する不具合が修正されました。また、バックグラウンドエージェントの自動再開機能や、settings.jsonにおけるネストされた設定のサポートが改善されています。さらに、MCPサーバーのインストールやMission Controlセッションの権限管理に関する修正も含まれています。",
+    "changes": [
+      "Windows環境において、pnpm 12のインストールやuv toolコマンドがサンドボックス内で動作するように修正",
+      "dotnetビルドがMSBuildサーバーのタイムアウトを待たずに開始するように改善",
+      "バックグラウンドエージェントが失敗した際、追加のプロンプトなしでセッションが自動的に再開されるよう修正",
+      "settings.jsonでsnake_caseやUPPER_CASEを使用している場合に、ネストされた設定が正しく適用されるように修正",
+      "COPILOT_HOMEが相対パスに設定されている場合でも、認証情報を必要とするMCPサーバーのインストールが可能に"
+    ],
+    "target_user": [
+      "Developers",
+      "GitHub Copilot CLI Users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-02T17:14:12Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-02T17:14:11Z"
+  },
+  {
+    "id": "github-changelog-683bb7efdaa1276c0c6b",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+    "published_at": "2026-12-01T22:10:45Z",
+    "title_original": "Targeted organization model rules are closing down",
+    "excerpt_original": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "Preview",
+    "title_ja": "ターゲット組織モデルルールの終了",
+    "summary_ja": "Copilot BusinessおよびCopilot Enterprise向けのターゲット組織モデルルールのプレビューが終了します。github.comおよびGHE.comにおけるCopilotのターゲットモデルルールのサポートは、1月12日に終了します。",
+    "changes": [
+      "Copilot BusinessおよびCopilot Enterpriseのターゲット組織モデルルールのプレビュー終了",
+      "github.comおよびGHE.comでのサポートが1月12日に終了"
+    ],
+    "target_user": [
+      "Copilot Business users",
+      "Copilot Enterprise users"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-02T17:14:14Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-02T17:14:12Z"
+  },
+  {
     "id": "github-copilot-cli-465461436",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-0",
@@ -81,6 +411,37 @@
     "source_id": "github-copilot-cli",
     "family": "github",
     "translation_attempted_at": "2026-12-01T10:22:55Z"
+  },
+  {
+    "id": "m365-release-notes-aaeb42f523b9093b9dbe",
+    "source": "Microsoft 365 Copilot Release Notes",
+    "source_url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-01-2026",
+    "published_at": "2026-12-01T00:00:00Z",
+    "title_original": "Microsoft 365 Copilot release notes — December 01, 2026",
+    "excerpt_original": "Updates released between November 17, 2026, and December 01, 2026. Microsoft 365 Copilot Planner: Planner Agent chat in Basic Plans [Windows, Web] Introducing built-in Planner Agent chat with natural language Q&A, smart task discovery, and in-plan task management. Details: What changed: Planner now includes an integrated Agent chat feature in basic plans, enabling users to interact using natural language queries. Previously, this feature was limited or unavailable in basic plans. Users can discover tasks intelligently and manage them directly within the Planner interface, improving task handling efficiency. Why: Adding Planner Agent chat to basic plans lowers the barrier for task management and enhances user productivity. Users can now: Ask questions about tasks using natural language Discover relevant tasks automatically Manage tasks without leaving the chat interface Try this: Open Planner and select a plan. Click the Agent chat icon to start a conversation. Ask questions like 'What tasks are due this week?' or 'Show my assigned tasks.' Why this matters: This update simplifies task management and improves user engagement by providing conversational access to Planner features. Business impact: Teams can coordinate and manage tasks more efficiently without switching between tools or interfaces. Personal impact: Users save time by quickly finding and updating tasks through natural language interactions. Federated Copilot connectors support write, update, and delete actions [Windows, Web] Federated Copilot connectors now enable Microsoft 365 Copilot to create, update, and delete content in third-party services directly within Copilot Chat, improving workflow continuity. Details: What changed: Previously, federated Copilot connectors (Microsoft Copilot Platform type) only allowed Microsoft 365 Copilot to read data from third-party services in real time. Now, these connectors support write, update, and delete actions, allowing users to complete tasks without leaving Copilot Chat. Copilot performs these actions using the user's own account and permissions on the third-party service. Each create, update, or delete action requires explicit user confirmation before execution. Administrators can review and disable connectors with read and write/delete capabilities in the Microsoft 365 admin center to enforce organizational policies. Why: This update removes workflow interruptions caused by switching between Copilot and third-party services. Users can now: Perform content creation, updates, and deletions directly within Copilot Chat. Maintain security by requiring explicit confirmation for each action. Allow admins to control connector permissions to meet compliance requirements. Try this: In Copilot Chat, initiate a task involving a supported third-party service. When prompted, review and confirm create, update, or delete actions before they run. Admins can open the Microsoft 365 admin center, navigate to connector settings, and disable any connectors that do not comply with policies. Why this matters: Allowing write, update, and delete actions within Copilot Chat streamlines workflows and maintains security by requiring user confirmation and admin oversight. Business impact: Teams can complete tasks involving third-party services faster without switching apps, while admins retain control over connector permissions to protect organizational data. Personal impact: Users save time by managing third-party content directly in Copilot Chat and reduce task friction with clear action confirmations. Use Copilot Cowork to orchestrate service work [Web] The Customer Service plugin in Copilot Cowork is available out of the box and helps representatives prioritize cases, review urgency, draft responses, and manage escalations after an administrator enables it. Details: What changed: Copilot Cowork now includes a Customer Service plugin that administrators can enable in Cowork settings for service representatives. The plugin surfaces high-attention cases, reviews severity against urgency signals, provides intake briefings with customer history and service-level agreement (SLA) context, and suggests likely causes and resolutions. It also matches knowledge articles, identifies content gaps, drafts customer email replies for review, and assembles information for escalations and handoffs. Human review checkpoints help support governance before changes are committed. Why: Service representatives often spend time gathering information across cases, histories, and knowledge sources. This change brings Customer Service skills into Copilot Cowork to reduce manual research and support consistent case handling. Try this: Open Copilot Cowork and review prioritized cases after the Customer Service plugin is enabled. Ask Copilot to summarize a case, including customer history and SLA details. Review and edit a generated customer reply before sending it. Why this matters: Representatives can access case insights and recommended actions in one place instead of manually collecting information from multiple sources. Business impact: Service teams can standardize triage, escalation, and case resolution workflows while maintaining human oversight for customer-facing actions. Personal impact: Representatives spend less time researching case history and more time resolving customer issues. Learn: Use Customer Service skills in Copilot Cowork Connect Dynamics 365 CX MCP Server - Service through Agent 365 Tooling Gateway Turning Copilot into a system of action with Dynamics 365 Sales and Service plug-ins in Copilot Cowork Chat with Sales agent about opportunity insights [Web] Sellers can ask questions about opportunity research in Sales agent and start with concise, action-oriented insights before requesting deeper analysis. Details: What changed: Sales agent now supports conversational questions about opportunity research directly within the sales workflow. Users can start with concise, action-focused guidance and then request additional analysis when more detail is needed. This approach provides opportunity insights in context rather than requiring users to search through separate research outputs. Why: Sales conversations and deal decisions often require different levels of detail at different stages. This update helps users get immediate guidance while retaining the ability to explore supporting analysis when necessary. Try this: Open Sales agent and ask a question about an opportunity. Review the action-oriented insight provided for the opportunity. Request deeper analysis when you need additional context or validation. Why this matters: Contextual access to opportunity research helps sellers make informed decisions without disrupting their workflow. Business impact: Sales teams can evaluate opportunities more efficiently and keep deal discussions focused on the most relevant information. Personal impact: Sellers spend less time searching for research and can access deeper insights only when needed. Dynamics 365 Contact Center: Unified routing - Orchestrate conversation distribution with natural language playbooks [Web] Conversation orchestration in Dynamics 365 Contact Center keeps every conversation actively managed throughout its lifecycle, from initiation through resolution. Instead of applying fixed rules at different stages of a conversation journey, conversation orchestration monitors each conversation as conditions evolve, like wait time increases, fast-filling queues, or service representatives going offline, and responds automatically with the right action. For example, administrators can define the intent using natural-language playbooks as follows: \"If a premium customer waits for more than three minutes and no senior agents are available, increase their priority and offer a callback.\" Conversation orchestration then handles how it's run in real time. You can configure playbooks per scenario through guided templates that keep instructions focused and reliable. Built-in validation catches conflicts before anything goes live, so that you confidently publish changes without needing to test every edge case manually. The key capabilities are as follows: Dynamic priority escalation : In traditional systems, conversation priority is typically set once, at entry, and never revisited. This means a customer who has been waiting for 10 minutes competes for the same expert as another customer who has just arrived, and a conversation that's transferred mid-journey resets to whatever the new queue's default priority is. Dynamic priority escalation fixes this by continuously re-evaluating priority as the conversation progresses. You define the conditions such as wait time thresholds, queue transfers, customer tier, or other context and conversation orchestration adjusts priority automatically throughout the conversation lifecycle. High-value or long-waiting customers move forward without anyone watching the queue manually. Overflow handling across multiple conditions : Conversation orchestration supports a broader set of business triggered overflow conditions, allowing organizations to respond intelligently as queue conditions change. Administrators can define actions when a queue is outside operating hours, when all representatives in a queue are signed out or unavailable, when queue wait time exceeds a defined threshold, or when the number of waiting conversations surpasses a specified limit. Depending on the situation, orchestration can automatically offer callbacks, route conversations to alternate queues, expand assignment eligibility, notify supervisors, or deliver contextual customer messages. This ensures customers are never left waiting without a defined path forward. Admins can also configure overflow handling for direct inward dial calls now, when reps are not available or don't accept the calls. Assign to a previously engaged or preferred representative : Customers often need to repeat information when they are connected to a new representative for every interaction. Conversation orchestration helps maintain continuity by reconnecting customers with previously engaged or preferred representatives whenever possible. Assignment decisions take into account historical interactions, queue membership alignment, representative availability, and workload capacity. For asynchronous conversations, organizations can choose to honor representative presence status and active conversation limits before reconnecting customers, ensuring returning conversations are assigned only when the preferred representative has capacity to engage. When the preferred or previously engaged representative is unavailable, conversations seamlessly fall back to the next best qualified representative. This reduces customer effort, improves resolution efficiency, and delivers a more personalized support experience. Bullseye routing : Finding the right representative often requires balancing expertise with response times. Bullseye routing enables organizations to gradually expand the pool of eligible representatives when a conversation isn't assigned within a defined timeframe. Administrators can define progressive routing rings that begin with the most qualified representatives and then expand to broader groups based on skills, proficiency levels, teams, or other business criteria. This approach maximizes the likelihood of connecting customers with the best-qualified representative while ensuring conversations don't wait indefinitely for a specific resource. These capabilities are the first in a broad and growing set of orchestration scenarios that conversation orchestration will support across the full conversation lifecycle, spanning overflow management, priority handling, assignment strategies, in-conversation messaging, and escalation. Each new capability builds on the same natural-language playbook foundation, so organizations can adopt new scenarios without rebuilding what they have already configured. Business Value: Traditional a",
+    "product": "Microsoft 365 Copilot",
+    "status": "Release",
+    "title_ja": "Microsoft 365 Copilot リリースノート（2026年12月1日）",
+    "summary_ja": "Microsoft 365 Copilotの2026年12月1日更新では、基本プランへのPlanner Agentチャットの追加や、サードパーティサービスに対するフェデレーテッドCopilotコネクタの書き込み・更新・削除アクションのサポートが導入されました。さらに、Copilot CoworkでのCustomer Serviceプラグインの提供や、Sales agentにおける商談調査の対話型サポート、Dynamics 365 Contact Center向けの自然言語プレイブックによる会話オーケストレーション機能が追加されています。",
+    "changes": [
+      "Microsoft 365 Copilot Planner: 基本プランに自然言語でのQ&A、スマートなタスク検出、プラン内でのタスク管理が可能なPlanner Agentチャットを追加",
+      "フェデレーテッドCopilotコネクタ: Copilot Chat内から直接サードパーティサービス上のコンテンツの作成、更新、削除アクションをサポート（ユーザーによる確認と管理者による制御が必要）",
+      "Copilot Cowork: 管理者が有効化することで、ケースの優先順位付け、緊急度確認、返草案作成などを支援するCustomer Serviceプラグインを提供",
+      "Sales agent: 商談調査に関する対話型の質問をサポートし、Salesワークフロー内で直接アクション指向のインサイトを提供",
+      "Dynamics 365 Contact Center: 自然言語プレイブックを活用した動的な優先度エスカレーション、複数条件によるオーバーフロー処理、担当者割り当て、ブルズアイルーティングなどの会話オーケストレーション機能を導入"
+    ],
+    "target_user": [
+      "エンドユーザー",
+      "管理者",
+      "カスタマーサービス担当者",
+      "営業担当者"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-02T17:14:17Z",
+    "source_id": "m365-release-notes",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-02T17:14:14Z"
   },
   {
     "id": "m365-roadmap-24e18a9c806e456efef6",
@@ -13961,335 +14322,60 @@
     "translation_attempted_at": "2026-09-29T10:23:55Z"
   },
   {
-    "id": "github-changelog-683bb7efdaa1276c0c6b",
-    "source": "GitHub Changelog",
-    "source_url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
-    "published_at": "2026-12-01T22:10:45Z",
-    "title_original": "Targeted organization model rules are closing down",
-    "excerpt_original": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down appeared first on The GitHub Blog .",
-    "product": "GitHub Copilot",
-    "status": "unknown",
-    "title_ja": "",
-    "summary_ja": "",
-    "changes": [],
-    "target_user": [],
-    "importance": "low",
-    "translated": false,
-    "processed_at": null,
-    "source_id": "github-changelog",
-    "family": "github"
-  },
-  {
-    "id": "github-copilot-cli-465908270",
+    "id": "github-copilot-cli-466299480",
     "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-4",
-    "published_at": "2026-12-02T06:38:43Z",
-    "title_original": "GitHub Copilot CLI v1.0.119-4",
-    "excerpt_original": "**Added** - Enable the Change session directory tool in Settings to let the agent move the session's tools to another existing directory mid-session without reloading project configuration. **Fixed** - Plugin updates report which plugins changed and which are already up to date, without reinstalling unchanged plugins. - Prevent request failures when Auto selects a model that isn't listed in the current session and requires a different API endpoint. - Prevent an editor shortcut pressed with /restart from opening an external editor over the restarted CLI. - Press Up to recall, newest first, prompts you submitted with Enter and canceled with Ctrl+C before they were sent. - Press Esc to close /settings after saving without waiting for MCP servers to reconnect. /mcp shows which servers are restarting. - The concise transcript shows tool calls as awaiting approval instead of making them look like they are already running. - Managed plugins from local directories no longer show redundant installation notices during update checks.",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119",
+    "published_at": "2026-12-02T12:49:47Z",
+    "title_original": "GitHub Copilot CLI v1.0.119",
+    "excerpt_original": "2026-12-02 - Enable the Change session directory tool in Settings to let the agent move the session's tools to another existing directory mid-session without reloading project configuration. - Automatically resume saved local Copilot CLI sessions when a terminal that supports the Program Resume Protocol (OSC 7577) restarts. - Plugin updates report which plugins changed and which are already up to date, without reinstalling unchanged plugins. - Prevent request failures when Auto selects a model that isn't listed in the current session and requires a different API endpoint. - Prevent an editor shortcut pressed with /restart from opening an external editor over the restarted CLI. - Press Up to recall, newest first, prompts you submitted with Enter and canceled with Ctrl+C before they were sent. - Press Esc to close /settings after saving without waiting for MCP servers to reconnect. /mcp shows which servers are restarting. - The concise transcript shows tool calls as awaiting approval instead of making them look like they are already running. - Managed plugins from local directories no longer show redundant installation notices during update checks. - Shell commands that start with `cd` into the working directory and then read `~-`, `$_` or the previous directory now see the values that `cd` sets, instead of the terminal's previous directory. - Recover an unsent prompt instead of silently losing it when /clear or /reset closes the session while a prompt hook is running. - Show sub-agent and tool calls interrupted with Ctrl+C as cancelled, not failed, in the concise transcript. - Keep prompts and replies on their own rows after a prompt fails with an unavailable model or is blocked by a prompt hook. - In offline mode, --model, /clear and /new work with a model that a custom provider lists itself instead of failing to start a session. - Workspace MCP servers and tools load reliably after you accept the folder trust prompt during /cd. - Signing in to an MCP server in another Microsoft Entra tenant asks which account to use when your default work account belongs to a different tenant, instead of reporting success with a token the server then rejects. - Show sub-agent and tool calls interrupted with Ctrl+C as cancelled, not failed, in the concise transcript. - Keep prompts and replies on their own rows after a prompt fails with an unavailable model or is blocked by a prompt hook. - Workspace MCP servers and tools load reliably after you accept the folder trust prompt during /cd. - On Windows, pnpm 12 installs and uv tool commands work in the sandbox, and dotnet builds start without waiting for the MSBuild server to time out. - Copilot CLI automatically resumes a session waiting on a background agent when that agent fails, without requiring another prompt. - Honor nested preferences in settings.json when keys use snake_case or UPPER_CASE, such as show_branch under footer. - Install MCP servers that require credentials even when COPILOT_HOME is set to a relative path. - In Mission Control sessions, Assisted Permissions now takes your answers to Copilot's questions into account when reviewing later actions. - In ACP mode, Copilot CLI reports the current session mode before sending control updates when a session starts or resumes. - Copilot Fusion keeps the plan or proposal you responded to in context when reviewing or revising its answer. - Prevent duplicate messages in resumed sessions after the disk fills up while saving. - ACP-compatible editors show the correct mode when you start or resume a Copilot CLI session. - Prevent edits and patches from corrupting unchanged characters in edited lines of non-UTF-8 files. - `/move` keeps uncommitted changes and the repository reachable when `GIT_DIR` or a `.git` file reaches the Git directory through symbolic links inside the work tree. - The /settings list editor explains why it rejects an invalid change and continues to save later valid edits. - Returning with `/cd` from a folder trusted for this session to a saved trusted folder now usually reloads MCP servers once; before, the first reload often left out that folder's own servers and a second reload followed. - Restore active /every and /after schedules set before the first message when you resume a session with session sync off. - Installing an MCP server from the registry again no longer overwrites the saved credentials of an earlier installation you renamed in `/mcp`. - Changing one setting in /ide no longer undoes an IDE setting that another CLI session saved, or that was edited by hand, while the session was open. - Files selected with the @ picker now attach to prompts and resolve in shell mode even when their paths start with @. - Retry creating a custom agent with the same name after a disk write failure without deleting an incomplete file by hand. - Saving or resetting a hook in the Repo or Repo (local) tab of /settings preserves changes made to other hooks while the dialog was open. - Failed debug log exports no longer leave partial files at new paths. On Linux and macOS, they preserve existing archives when the disk is too full for the replacement. - `/move` no longer widens the Unix permissions of the files and directories it moves when it can list them and reapply the changes, so private files stay private. - `copilot -p --agent` can select custom agents provided by CLI extensions when extensions are enabled - `/move` no longer deletes the repository and your untracked files when the Git directory is stored inside the worktree. - Copilot CLI in ACP mode honors `--max-ai-credits` and stops sending model requests once the session reaches its AI credit limit. - Repository hooks run when you use /cd to switch from a folder trusted for the current session only to one you've already saved as trusted or choose to save as trusted. - Say when a permission prompt or agent question is waiting behind an open dialog like /tasks, instead of waiting with no sign on screen. - `/move` preserves in-progress Git merges, single-commit cherry-picks and reverts, and squash merges in the new worktree. - `/mcp search` keeps showing results instead of blanking the terminal when a registry entry has an invalid display name or star count. - In Vim mode, change commands such as c0 at the start of a line now enter Insert mode without deleting text. - Say when /clear or /reset drops a prompt that was still preparing, and put the prompt back in the input box if that is empty. - Restore the selected custom agent when resuming a session, even if repository customizations refresh during resume. - Use the administrator's pinned Fusion tier when the CLI starts on a saved model and switches it to Fusion. - Numbered lists in responses show the numbers the model wrote, so a list written as 1, 3, 6 no longer displays as 1, 2, 3. - Hooks from installed plugins and `--plugin-dir` plugins run again in a folder that is not trusted; folder trust still gates repository hooks - In Vim mode, when a click in a multiline prompt moves the caret, the next j or k uses the new column instead of the column from the previous vertical move. - After you trust a folder during `/cd`, the CLI shows any pending extension launch prompt instead of getting stuck on the folder trust prompt. - Plugin listings outside Git repositories return faster when no plugin marketplaces are configured and no marketplace plugins are installed. - Reduce background disk activity in idle Copilot CLI sessions that use indexed search. - Restore OpenTelemetry trace and metric exports from `copilot -p` to configured files and OTLP/HTTP collectors. - Keep the status message visible when you press Esc to close /settings while changes are still being applied. - Avoid repeating identical MCP policy warnings when /cd prompts for folder trust. - Repository indexing performs fewer background disk checks while waiting to retry and can finish deleting large index cache files on Windows and Linux. - Preserve the original prompt when shortening conversation history, even if a later message repeats it. - With content exclusion enabled on Linux and macOS, shell commands with paths starting with `//`, such as Perforce depot paths, are no longer blocked as UNC paths. - When no managed plugins are active, the CLI installs newly required organization plugins without waiting for unrelated MCP servers to start. - Prevent newly submitted prompts from appearing twice while the CLI loads conversation history. - Preserve draft review comments in /diff when Git cannot read a file's changes. - Assisted Permissions no longer auto-approves actions that match an explicit enterprise `permissions.ask` rule. These actions require human approval. - Assisted Permissions can skip confirmation for eligible local Git commits that contain only changes made by Copilot's file tools in the current session.",
     "product": "GitHub Copilot CLI",
-    "status": "Pre-release",
-    "title_ja": "GitHub Copilot CLI v1.0.119-4 の更新情報",
-    "summary_ja": "GitHub Copilot CLI v1.0.119-4がリリースされ、セッションディレクトリ変更ツールの追加やプラグイン更新処理の改善が行われました。また、自動選択モデルのAPIエンドポイントに関するリクエスト失敗の防止や、UI・操作性の不具合修正が含まれています。",
-    "changes": [
-      "設定に Change session directory ツールを追加し、エージェントがセッション中のツールを既存の別ディレクトリへ移動できるようにした",
-      "プラグインの更新時に変更があったプラグインと最新のプラグインをレポートし、変更のないプラグインの再インストールを回避するようにした",
-      "Auto が現在のセッションにリストされておらず異なる API エンドポイントを必要とするモデルを選択した際のリクエスト失敗を防止",
-      "/restart と同時にエディタのショートカットが押された場合に、再起動した CLI の上で外部エディタが開かないように修正",
-      "送信前に Enter で実行し Ctrl+C でキャンセルしたプロンプトを、上キーで新しい順に呼び出せるようにした"
-    ],
-    "target_user": [
-      "GitHub Copilot CLI users",
-      "Developers"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-02T07:27:04Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-02T07:27:02Z"
-  },
-  {
-    "id": "github-copilot-cli-465804211",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-3",
-    "published_at": "2026-12-02T04:12:29Z",
-    "title_original": "GitHub Copilot CLI v1.0.119-3",
-    "excerpt_original": "**Fixed** - Shell commands that start with `cd` into the working directory and then read `~-`, `$_` or the previous directory now see the values that `cd` sets, instead of the terminal's previous directory. - Recover an unsent prompt instead of silently losing it when /clear or /reset closes the session while a prompt hook is running. - Show sub-agent and tool calls interrupted with Ctrl+C as cancelled, not failed, in the concise transcript. - Keep prompts and replies on their own rows after a prompt fails with an unavailable model or is blocked by a prompt hook. - In offline mode, --model, /clear and /new work with a model that a custom provider lists itself instead of failing to start a session. - Workspace MCP servers and tools load reliably after you accept the folder trust prompt during /cd. - Signing in to an MCP server in another Microsoft Entra tenant asks which account to use when your default work account belongs to a different tenant, instead of reporting success with a token the server then rejects.",
-    "product": "GitHub Copilot CLI",
-    "status": "Preview",
-    "title_ja": "GitHub Copilot CLI v1.0.119-3 リリースノート",
-    "summary_ja": "GitHub Copilot CLI v1.0.119-3がリリースされ、シェルコマンドのディレクトリ移動に関する挙動や、セッション中断時の未送信プロンプトの回復、Ctrl+Cによる中断表示などの不具合が修正されました。また、オフラインモードでのカスタムプロバイダーの動作改善や、Workspace MCPサーバーの読み込み安定化、Microsoft Entraテナント間でのMCPサーバーサインイン時のアカウント選択機能の修正が含まれています。",
-    "changes": [
-      "cdコマンドに続くシェルコマンドが、ターミナルの前回のディレクトリではなくcdが設定した値を正しく参照するように修正しました。",
-      "/clearまたは/resetによるセッション終了時にプロンプトフックが実行中の場合、未送信のプロンプトを消失させずに回復するようにしました。",
-      "Ctrl+Cで中断されたサブエージェントおよびツール呼び出しについて、簡潔なトランスクリプト内で失敗ではなくキャンセルとして表示するようにしました。",
-      "モデルが利用不可またはプロンプトフックによりブロックされた場合、プロンプトと応答を別々の行に維持するようにしました。",
-      "オフラインモードにおいて、--model、/clear、/newがカスタムプロバイダーのリストするモデルで正常に動作するように修正しました。"
-    ],
-    "target_user": [
-      "GitHub Copilot CLI users"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-02T07:27:06Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-02T07:27:04Z"
-  },
-  {
-    "id": "github-copilot-cli-465702276",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-2",
-    "published_at": "2026-12-02T01:49:02Z",
-    "title_original": "GitHub Copilot CLI v1.0.119-2",
-    "excerpt_original": "**Fixed** - Show sub-agent and tool calls interrupted with Ctrl+C as cancelled, not failed, in the concise transcript. - Keep prompts and replies on their own rows after a prompt fails with an unavailable model or is blocked by a prompt hook. - Workspace MCP servers and tools load reliably after you accept the folder trust prompt during /cd.",
-    "product": "GitHub Copilot CLI",
-    "status": "Preview",
-    "title_ja": "GitHub Copilot CLI v1.0.119-2 リリース",
-    "summary_ja": "GitHub Copilot CLI v1.0.119-2では、いくつかのバグ修正が行われました。Ctrl+Cで中断されたサブエージェントやツール呼び出しの表示改善や、プロンプト失敗時のレイアウト維持、ワークスペースMCPサーバーとツールの読み込み安定化が含まれています。",
-    "changes": [
-      "Ctrl+Cで中断されたサブエージェントおよびツール呼び出しのトランスクリプト表示を「失敗」から「キャンセル」に変更",
-      "利用不可モデルやプロンプトフックによりプロンプトが失敗した際、プロンプトと応答をそれぞれ独立した行に維持するように修正",
-      "/cdコマンド中のフォルダー信頼プロンプトを承認した後に、ワークスペースMCPサーバーとツールが確実に読み込まれるように改善"
-    ],
-    "target_user": [
-      "Developers",
-      "GitHub Copilot CLI Users"
-    ],
-    "importance": "low",
-    "translated": true,
-    "processed_at": "2026-12-02T07:27:07Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-02T07:27:06Z"
-  },
-  {
-    "id": "github-copilot-cli-465610162",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-1",
-    "published_at": "2026-12-01T23:40:16Z",
-    "title_original": "GitHub Copilot CLI v1.0.119-1",
-    "excerpt_original": "**Fixed** - On Windows, pnpm 12 installs and uv tool commands work in the sandbox, and dotnet builds start without waiting for the MSBuild server to time out. - Copilot CLI automatically resumes a session waiting on a background agent when that agent fails, without requiring another prompt. - Honor nested preferences in settings.json when keys use snake_case or UPPER_CASE, such as show_branch under footer. - Install MCP servers that require credentials even when COPILOT_HOME is set to a relative path. - In Mission Control sessions, Assisted Permissions now takes your answers to Copilot's questions into account when reviewing later actions.",
-    "product": "GitHub Copilot CLI",
-    "status": "Pre-release",
-    "title_ja": "",
-    "summary_ja": "",
-    "changes": [],
-    "target_user": [],
-    "importance": "low",
-    "translated": false,
-    "processed_at": null,
-    "source_id": "github-copilot-cli",
-    "family": "github"
-  },
-  {
-    "id": "m365-release-notes-aaeb42f523b9093b9dbe",
-    "source": "Microsoft 365 Copilot Release Notes",
-    "source_url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-01-2026",
-    "published_at": "2026-12-01T00:00:00Z",
-    "title_original": "Microsoft 365 Copilot release notes — December 01, 2026",
-    "excerpt_original": "Updates released between November 17, 2026, and December 01, 2026. Microsoft 365 Copilot Planner: Planner Agent chat in Basic Plans [Windows, Web] Introducing built-in Planner Agent chat with natural language Q&A, smart task discovery, and in-plan task management. Details: What changed: Planner now includes an integrated Agent chat feature in basic plans, enabling users to interact using natural language queries. Previously, this feature was limited or unavailable in basic plans. Users can discover tasks intelligently and manage them directly within the Planner interface, improving task handling efficiency. Why: Adding Planner Agent chat to basic plans lowers the barrier for task management and enhances user productivity. Users can now: Ask questions about tasks using natural language Discover relevant tasks automatically Manage tasks without leaving the chat interface Try this: Open Planner and select a plan. Click the Agent chat icon to start a conversation. Ask questions like 'What tasks are due this week?' or 'Show my assigned tasks.' Why this matters: This update simplifies task management and improves user engagement by providing conversational access to Planner features. Business impact: Teams can coordinate and manage tasks more efficiently without switching between tools or interfaces. Personal impact: Users save time by quickly finding and updating tasks through natural language interactions. Federated Copilot connectors support write, update, and delete actions [Windows, Web] Federated Copilot connectors now enable Microsoft 365 Copilot to create, update, and delete content in third-party services directly within Copilot Chat, improving workflow continuity. Details: What changed: Previously, federated Copilot connectors (Microsoft Copilot Platform type) only allowed Microsoft 365 Copilot to read data from third-party services in real time. Now, these connectors support write, update, and delete actions, allowing users to complete tasks without leaving Copilot Chat. Copilot performs these actions using the user's own account and permissions on the third-party service. Each create, update, or delete action requires explicit user confirmation before execution. Administrators can review and disable connectors with read and write/delete capabilities in the Microsoft 365 admin center to enforce organizational policies. Why: This update removes workflow interruptions caused by switching between Copilot and third-party services. Users can now: Perform content creation, updates, and deletions directly within Copilot Chat. Maintain security by requiring explicit confirmation for each action. Allow admins to control connector permissions to meet compliance requirements. Try this: In Copilot Chat, initiate a task involving a supported third-party service. When prompted, review and confirm create, update, or delete actions before they run. Admins can open the Microsoft 365 admin center, navigate to connector settings, and disable any connectors that do not comply with policies. Why this matters: Allowing write, update, and delete actions within Copilot Chat streamlines workflows and maintains security by requiring user confirmation and admin oversight. Business impact: Teams can complete tasks involving third-party services faster without switching apps, while admins retain control over connector permissions to protect organizational data. Personal impact: Users save time by managing third-party content directly in Copilot Chat and reduce task friction with clear action confirmations. Use Copilot Cowork to orchestrate service work [Web] The Customer Service plugin in Copilot Cowork is available out of the box and helps representatives prioritize cases, review urgency, draft responses, and manage escalations after an administrator enables it. Details: What changed: Copilot Cowork now includes a Customer Service plugin that administrators can enable in Cowork settings for service representatives. The plugin surfaces high-attention cases, reviews severity against urgency signals, provides intake briefings with customer history and service-level agreement (SLA) context, and suggests likely causes and resolutions. It also matches knowledge articles, identifies content gaps, drafts customer email replies for review, and assembles information for escalations and handoffs. Human review checkpoints help support governance before changes are committed. Why: Service representatives often spend time gathering information across cases, histories, and knowledge sources. This change brings Customer Service skills into Copilot Cowork to reduce manual research and support consistent case handling. Try this: Open Copilot Cowork and review prioritized cases after the Customer Service plugin is enabled. Ask Copilot to summarize a case, including customer history and SLA details. Review and edit a generated customer reply before sending it. Why this matters: Representatives can access case insights and recommended actions in one place instead of manually collecting information from multiple sources. Business impact: Service teams can standardize triage, escalation, and case resolution workflows while maintaining human oversight for customer-facing actions. Personal impact: Representatives spend less time researching case history and more time resolving customer issues. Learn: Use Customer Service skills in Copilot Cowork Connect Dynamics 365 CX MCP Server - Service through Agent 365 Tooling Gateway Turning Copilot into a system of action with Dynamics 365 Sales and Service plug-ins in Copilot Cowork Chat with Sales agent about opportunity insights [Web] Sellers can ask questions about opportunity research in Sales agent and start with concise, action-oriented insights before requesting deeper analysis. Details: What changed: Sales agent now supports conversational questions about opportunity research directly within the sales workflow. Users can start with concise, action-focused guidance and then request additional analysis when more detail is needed. This approach provides opportunity insights in context rather than requiring users to search through separate research outputs. Why: Sales conversations and deal decisions often require different levels of detail at different stages. This update helps users get immediate guidance while retaining the ability to explore supporting analysis when necessary. Try this: Open Sales agent and ask a question about an opportunity. Review the action-oriented insight provided for the opportunity. Request deeper analysis when you need additional context or validation. Why this matters: Contextual access to opportunity research helps sellers make informed decisions without disrupting their workflow. Business impact: Sales teams can evaluate opportunities more efficiently and keep deal discussions focused on the most relevant information. Personal impact: Sellers spend less time searching for research and can access deeper insights only when needed. Dynamics 365 Contact Center: Unified routing - Orchestrate conversation distribution with natural language playbooks [Web] Conversation orchestration in Dynamics 365 Contact Center keeps every conversation actively managed throughout its lifecycle, from initiation through resolution. Instead of applying fixed rules at different stages of a conversation journey, conversation orchestration monitors each conversation as conditions evolve, like wait time increases, fast-filling queues, or service representatives going offline, and responds automatically with the right action. For example, administrators can define the intent using natural-language playbooks as follows: \"If a premium customer waits for more than three minutes and no senior agents are available, increase their priority and offer a callback.\" Conversation orchestration then handles how it's run in real time. You can configure playbooks per scenario through guided templates that keep instructions focused and reliable. Built-in validation catches conflicts before anything goes live, so that you confidently publish changes without needing to test every edge case manually. The key capabilities are as follows: Dynamic priority escalation : In traditional systems, conversation priority is typically set once, at entry, and never revisited. This means a customer who has been waiting for 10 minutes competes for the same expert as another customer who has just arrived, and a conversation that's transferred mid-journey resets to whatever the new queue's default priority is. Dynamic priority escalation fixes this by continuously re-evaluating priority as the conversation progresses. You define the conditions such as wait time thresholds, queue transfers, customer tier, or other context and conversation orchestration adjusts priority automatically throughout the conversation lifecycle. High-value or long-waiting customers move forward without anyone watching the queue manually. Overflow handling across multiple conditions : Conversation orchestration supports a broader set of business triggered overflow conditions, allowing organizations to respond intelligently as queue conditions change. Administrators can define actions when a queue is outside operating hours, when all representatives in a queue are signed out or unavailable, when queue wait time exceeds a defined threshold, or when the number of waiting conversations surpasses a specified limit. Depending on the situation, orchestration can automatically offer callbacks, route conversations to alternate queues, expand assignment eligibility, notify supervisors, or deliver contextual customer messages. This ensures customers are never left waiting without a defined path forward. Admins can also configure overflow handling for direct inward dial calls now, when reps are not available or don't accept the calls. Assign to a previously engaged or preferred representative : Customers often need to repeat information when they are connected to a new representative for every interaction. Conversation orchestration helps maintain continuity by reconnecting customers with previously engaged or preferred representatives whenever possible. Assignment decisions take into account historical interactions, queue membership alignment, representative availability, and workload capacity. For asynchronous conversations, organizations can choose to honor representative presence status and active conversation limits before reconnecting customers, ensuring returning conversations are assigned only when the preferred representative has capacity to engage. When the preferred or previously engaged representative is unavailable, conversations seamlessly fall back to the next best qualified representative. This reduces customer effort, improves resolution efficiency, and delivers a more personalized support experience. Bullseye routing : Finding the right representative often requires balancing expertise with response times. Bullseye routing enables organizations to gradually expand the pool of eligible representatives when a conversation isn't assigned within a defined timeframe. Administrators can define progressive routing rings that begin with the most qualified representatives and then expand to broader groups based on skills, proficiency levels, teams, or other business criteria. This approach maximizes the likelihood of connecting customers with the best-qualified representative while ensuring conversations don't wait indefinitely for a specific resource. These capabilities are the first in a broad and growing set of orchestration scenarios that conversation orchestration will support across the full conversation lifecycle, spanning overflow management, priority handling, assignment strategies, in-conversation messaging, and escalation. Each new capability builds on the same natural-language playbook foundation, so organizations can adopt new scenarios without rebuilding what they have already configured. Business Value: Traditional a",
-    "product": "Microsoft 365 Copilot",
     "status": "Release",
-    "title_ja": "",
-    "summary_ja": "",
-    "changes": [],
-    "target_user": [],
-    "importance": "low",
-    "translated": false,
-    "processed_at": null,
-    "source_id": "m365-release-notes",
-    "family": "microsoft365"
-  },
-  {
-    "id": "m365-roadmap-531acf816e3afeca23df",
-    "source": "Microsoft 365 Roadmap",
-    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582253",
-    "published_at": "2026-12-01T23:59:32Z",
-    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Export Copilot responses to Word, Excel, PowerPoint, and PDF",
-    "excerpt_original": "Users can now export their chat responses to more formats, including PowerPoint, Excel, and PDF documents. Exports are now model-generated, allowing content to be transformed seamlessly across formats, making content easier to edit, share, and use across Microsoft 365. GA date: December CY2026",
-    "product": "Microsoft 365 Copilot",
-    "status": "Roadmap",
-    "title_ja": "[提供予定・ロードマップ] Microsoft 365 Copilot：Copilot応答をWord、Excel、PowerPoint、PDFへエクスポート機能",
-    "summary_ja": "Microsoft 365 Copilotのチャット応答を、Word、Excel、PowerPoint、PDFなどの多様な形式へエクスポートできるようになりました。エクスポートはモデルによって生成されるため、形式間でコンテンツをスムーズに変換でき、編集や共有が容易になります。",
+    "title_ja": "GitHub Copilot CLI v1.0.119 のリリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.119がリリースされました。セッション管理、MCPサーバー連携、プラグイン更新、および各種コマンドの安定性と信頼性が向上しています。",
     "changes": [
-      "チャット応答をPowerPoint、Excel、PDFドキュメントへエクスポートする機能の追加",
-      "モデル生成による、形式間でのシームレスなコンテンツ変換対応"
+      "セッションのディレクトリ変更ツールをSettingsに追加し、プロジェクト設定を再読み込みせずにエージェントがセッションのツールを別ディレクトリに移動できるようにしました。",
+      "Program Resume Protocolをサポートするターミナルが再起動した際、保存されたローカルのCopilot CLIセッションを自動的に再開するようにしました。",
+      "プラグインの更新時に、変更されたプラグインと最新のプラグインをレポートし、変更のないプラグインの再インストールを回避するようにしました。",
+      "Autoモデルが現在のセッションにリストされておらず異なるAPIエンドポイントを必要とする場合の、リクエスト失敗を防止しました。"
     ],
     "target_user": [
-      "Microsoft 365 Copilot users"
+      "Developer"
     ],
     "importance": "medium",
     "translated": true,
-    "processed_at": "2026-12-02T07:27:08Z",
-    "content_type": "roadmap",
-    "source_id": "m365-roadmap",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-02T07:27:07Z"
+    "processed_at": "2026-12-02T17:14:11Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-02T17:14:10Z"
   },
   {
-    "id": "m365-roadmap-392d2fce92e6fe149876",
-    "source": "Microsoft 365 Roadmap",
-    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582069",
-    "published_at": "2026-12-01T23:59:32Z",
-    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Copilot Workspaces - Organize shared workspace content into sections",
-    "excerpt_original": "In Copilot Workspaces, you can now group files, pages, and other content into named sections such as Planning, Research, and Deliverables. Create and reorder sections, move content between them, and expand or collapse each section as needed. Everyone in the workspace sees the same organization. GA date: January CY2027",
-    "product": "Microsoft 365 Copilot",
-    "status": "Roadmap",
-    "title_ja": "[提供予定・ロードマップ] Microsoft 365 Copilot: Copilot Workspacesで共有コンテンツをセクションごとに整理可能に",
-    "summary_ja": "Copilot Workspacesにおいて、ファイルやページなどの共有コンテンツを「Planning」「Research」「Deliverables」などの名前付きセクションにグループ化できるようになりました。セクションの作成、並べ替え、コンテンツの移動、折りたたみや展開が可能であり、ワークスペース内の全員に同じ構成が共有されます。一般提供（GA）は2027年1月を予定しています。",
+    "id": "vscode-d181d065399fb08758be",
+    "source": "VS Code Release Notes",
+    "source_url": "https://code.visualstudio.com/updates/v1_149",
+    "published_at": "2026-12-02T17:14:06Z",
+    "date_basis": "first_seen",
+    "title_original": "Visual Studio Code 1.149 — Copilot / Chat / Agents",
+    "excerpt_original": "Agents\nAgents in Dev Containers\nSettings : chat.agentHost.devContainer.credentialForwarding.enabled Open in VS Code Open in VS Code Insiders , chat.agentHost.devContainer.discovery.enabled Open in VS Code Open in VS Code Insiders , chat.agentHost.devContainer.containerEngine Open in VS Code Open in VS Code Insiders\nThis release adds several improvements for running agent sessions in Dev Containers :\nUse your Git credentials ( chat.agentHost.devContainer.credentialForwarding.enabled Open in VS Code Open in VS Code Insiders ): Dev Container sessions automatically receive your Git configuration, credentials, and SSH and GPG agents, so agents can push, access private repositories, and sign commits without signing in again. Sessions with terminal sandboxing receive only your Git user name and email. Learn more about Git credentials in Dev Containers . Continue chats from Dev Container editor windows : Select Open in Agents Window from the Chat view's ... menu to continue the current chat instead of starting a new one. Enable the experimental chat.agentHost.devContainer.discovery.enabled Open in VS Code Open in VS Code Insiders setting to also list these chats in the Agents window. Learn more about continuing Dev Container chats . Run with WSL containers (Experimental) ( chat.agentHost.devContainer.containerEngine Open in VS Code Open in VS Code Insiders ): On Windows, Dev Containers in the Agents window can run with WSL containers ( wslc , in WSL 2.9.3 and later) instead of Docker. Set this setting to wslc , or to ask to choose when both are available. Without Docker, WSL containers are used automatically. Learn more about choosing a container engine .\nChange the base branch for Branch Changes\nThe Branch Changes changeset in the Agents window compares the session's work against the base branch recorded when the session started. That base isn't always the right one to review against.\nYou can now choose a different base branch for Branch Changes by opening the changeset dropdown in the Changes view , hovering over the Branch row, and selecting the pen icon.\n\nArrange sessions with the keyboard\nSetting : sessions.splitSizing Open in VS Code Open in VS Code Insiders\nWhen you have several sessions side by side in the Agents window, you can now arrange them with the keyboard. These are the same shortcuts you already use for editor groups. On macOS, use Cmd instead of Ctrl .\nCtrl+K , then an arrow key: swap the session with the one next to it. Ctrl+K , then Shift and an arrow key: move the session next to the other one, changing the layout. Ctrl+K , then = : make all sessions the same size. This also works for editor groups. Ctrl+K Ctrl+M : let one session take up all the space. Press it again to go back.\nYou can also drag a session by its title onto another one to swap them.\nTo keep all sessions the same size as you open and close them, set sessions.splitSizing Open in VS Code Open in VS Code Insiders to distribute .\n\nAdd pull request comments from the Agents window (Experimental)\nSettings : chat.experimental.agentsWindowPRComments Open in VS Code Open in VS Code Insiders , chat.experimental.agentsWindowEditorComments Open in VS Code Open in VS Code Insiders\nPreviously, you had to switch to GitHub to leave a review comment on a session's pull request. With chat.experimental.agentsWindowPRComments Open in VS Code Open in VS Code Insiders and chat.experimental.agentsWindowEditorComments Open in VS Code Open in VS Code Insiders enabled, you can comment on a line in the pull request diff in the Agents window and select Add PR Comment to post it to the pull request instead of sending it to the agent.\n\nSeparate test files in the Changes view\nSetting : sessions.changes.testFilePatterns Open in VS Code Open in VS Code Insiders\nWhen reviewing an agent's changes in the Agents window, test files are mixed alphabetically with implementation files in the Changes view and multi-file diff editor. You can now separate test files to simplify reviewing implementation changes.\nSelect Separate Test Files from the Toggle Details dropdown, the Files View submenu, or the Changes view title menu:\nMatching test files group into a collapsible Test Files section with a file count badge in list view, tree view, Floating Details, and modal diff sidebars. In multi-repository sessions, test files are grouped within each repository. The Changes multi-file diff editor reorders diffs to match, placing test diffs after source files.\nDefault patterns in sessions.changes.testFilePatterns Open in VS Code Open in VS Code Insiders cover common test conventions across TypeScript, JavaScript, Python, Go, Rust, C, C++, Ruby, C#, Java, Kotlin, PHP, Swift, and standard test folders. The setting uses the same glob-map format as files.exclude Open in VS Code Open in VS Code Insiders , so you can add project-specific patterns or set any default pattern to false in user or workspace settings. Learn more about separating test files and customizing patterns .\n\n\nChat\nModel router configuration editor (Experimental)\nSetting : chat.copilot.modelRouter.enabled Open in VS Code Open in VS Code Insiders\nSince we introduced model routers in 1.147, we've made them easier to find, create, and understand. With a model router , you describe which model you want for which kind of work, and the router picks the model for a chat from those routes.\nYour routers now have their own Routers tab in the model picker. You can pick one there, open its details to see its routes, or select New Router to add one without leaving the chat. Searching the model picker finds your routers along with your models. To start every new chat on a router, set chat.defaultModel Open in VS Code Open in VS Code Insiders to model-router: followed by the router's file name without .model-router.yaml , such as model-router:daily-driver .\nYou also no longer have to write a router as a YAML file. Run Chat: Manage Language Models from the Command Palette and select the new Model Routers tab to see and search all your routers and their routes. Select Add Router to create one in a form: give it a name and a description, and for each route choose a model, describe when to use it, and optionally add guidance for the agent. From the same list, you can turn on Route switching , which lets a chat move to another route when the work clearly changes, or refine a router with Edit with AI .\n\nAnd when you wonder why a router picked a route, you can now look. The routing line above a response says which route and model the router picked. Select it to open the router's decisions beside the chat: the routes that were offered, the score the decision model gave each one, what was sent along with your message, and how long the decision took.\nModel routers are still experimental, and your feedback shapes where they go next. Tell us which routes work for you and where a router picked the wrong one by filing an issue .\nDetect secrets with security review (Preview)\nSetting : chat.copilot.securityReview.secretDetection.enabled Open in VS Code Open in VS Code Insiders\nWhen running an agentic security review with /security-review in Copilot harness sessions, you can opt in to also detect credentials without a recognizable token format, such as passwords, using GitHub's purpose-built secret detection model. The setting applies to new and resumed sessions and requires preview features to be allowed by your organization. Learn more about secret scanning .\nThe scan is off by default and consumes AI credits under the Secret Protection AI Credit SKU.\nReal-time chat response statistics (Experimental)\nSettings : chat.responseStats Open in VS Code Open in VS Code Insiders , chat.responseStatsTokens Open in VS Code Open in VS Code Insiders\nWhen an agent works on a long task, it's hard to tell how long it has been running or whether it's still producing output.\nWhile a response runs, the progress indicator at the bottom of the response shows the working time and the output tokens after the progress message, for example Bribing the hamster · 47s · 879 tokens . The working time excludes the time spent waiting for your confirmation.\n\nUse these settings to change what the stats show:\nchat.responseStats Open in VS Code Open in VS Code Insiders : Show the stats after the progress message ( progressWithMessage , the default), in place of the progress message ( progress ), next to the chat title ( title ), or not at all ( off ). chat.responseStatsTokens Open in VS Code Open in VS Code Insiders : Show the output speed of the latest model call in tokens per second ( speed , the default in Stable), such as 62 tk/s , or the output tokens of the response so far ( count , the default in Insiders), as in the video. The speed appears only when the agent reports model call timing.\n",
+    "product": "GitHub Copilot in VS Code",
+    "status": "Release",
+    "title_ja": "Visual Studio Code 1.149 — Copilot / Chat / Agents",
+    "summary_ja": "Visual Studio Codeの最新リリースでは、Dev Containersでのエージェントセッション実行機能が大幅に改善され、Gitクレデンシャルの転送やWSLコンテナのサポートが追加されました。また、Agentsウィンドウにおけるセッションのキーボード操作、プルリクエストへのコメント追加、テストファイルの分離機能が導入されています。さらに、実験的なモデルルーター設定エディターや、セキュリティレビューでのシークレット検出機能、リアルタイムのチャット応答統計機能も追加されました。",
     "changes": [
-      "ファイルやページなどのコンテンツを名前付きセクションにグループ化",
-      "セクションの作成、並べ替え、コンテンツの移動、展開・折りたたみのサポート",
-      "ワークスペース参加者全員での共通の構成の共有"
+      "Dev Containersでのエージェントセッション実行におけるGitクレデンシャル自動転送やWSLコンテナ対応などの機能改善",
+      "Agentsウィンドウでのキーボードによるセッション配置や、プルリクエストへの直接コメント追加機能",
+      "Changesビューにおけるテストファイルの分離表示機能",
+      "モデルルーターの設定や管理を行うための新しい実験的エディターとルーティング判断の詳細表示",
+      "セキュリティレビューにおけるシークレット検出機能（Preview）と、チャット応答の統計情報をリアルタイム表示する機能"
     ],
     "target_user": [
-      "Copilot Workspaces ユーザー"
+      "Developer",
+      "GitHub Copilot User"
     ],
-    "importance": "medium",
+    "importance": "high",
     "translated": true,
-    "processed_at": "2026-12-02T07:27:09Z",
-    "content_type": "roadmap",
-    "source_id": "m365-roadmap",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-02T07:27:08Z"
-  },
-  {
-    "id": "m365-roadmap-f6b88b812d20fd14ae09",
-    "source": "Microsoft 365 Roadmap",
-    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582068",
-    "published_at": "2026-12-01T23:59:32Z",
-    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Copilot Workspaces - Add an existing Project as a reference",
-    "excerpt_original": "In Copilot Workspaces, you can now link an existing Project in Copilot from \"Add content\" just like you add files and other references. Copilot in the Workspace can use supported files from the project’s context and outputs to inform chat responses in the workspace, without copying those files. GA date: January CY2027",
-    "product": "Microsoft 365 Copilot",
-    "status": "Roadmap",
-    "title_ja": "[提供予定・ロードマップ] Microsoft 365 Copilot: Copilot Workspacesで既存プロジェクトを参考資料として追加可能に",
-    "summary_ja": "Copilot Workspacesにおいて、「コンテンツの追加」から既存のプロジェクトを他のファイルや参照と同様にリンクできるようになりました。ワークスペース内のCopilotは、ファイルを複製することなく、プロジェクトのコンテキストや出力からサポート対象のファイルを利用してチャット応答に反映させます。一般提供（GA）は2027年1月を予定しています。",
-    "changes": [
-      "「コンテンツの追加」機能を使用して、既存のプロジェクトをCopilot Workspacesにリンク可能になった",
-      "ファイルを複製することなく、プロジェクトのコンテキストや出力をワークスペース内のチャット応答に活用できるようになった"
-    ],
-    "target_user": [
-      "Microsoft 365 Copilot users",
-      "Copilot Workspaces users"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-02T07:27:11Z",
-    "content_type": "roadmap",
-    "source_id": "m365-roadmap",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-02T07:27:09Z"
-  },
-  {
-    "id": "m365-roadmap-db3aa1251ab4e36f2388",
-    "source": "Microsoft 365 Roadmap",
-    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582054",
-    "published_at": "2026-12-01T23:59:32Z",
-    "title_original": "[Roadmap] Microsoft Clipchamp: Create videos from PowerPoint with Copilot",
-    "excerpt_original": "We're introducing a new way to transform PowerPoint presentations into engaging, shareable videos using Copilot and Clipchamp. Users can create videos directly from PowerPoint, making it easier to repurpose existing presentations into compelling video content. GA date: December CY2026",
-    "product": "Microsoft Clipchamp",
-    "status": "Roadmap",
-    "title_ja": "[提供予定・ロードマップ] Microsoft Clipchamp: Copilotを使用したPowerPointからの動画作成機能",
-    "summary_ja": "CopilotとClipchampを連携させ、PowerPointプレゼンテーションから魅力的な動画を作成する新しい機能が追加されます。ユーザーはPowerPointから直接動画を作成できるようになり、既存のプレゼンテーションを効果的な動画コンテンツへ容易に再利用できるようになります。一般提供（GA）は2026年12月を予定しています。",
-    "changes": [
-      "CopilotとClipchampを使用してPowerPointプレゼンテーションを動画へ変換する機能の導入",
-      "PowerPointから直接動画を作成し、既存資料を動画コンテンツとして再利用することが可能",
-      "GA（一般提供）予定時期は2026年12月"
-    ],
-    "target_user": [
-      "Microsoft 365 ユーザー"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-02T07:27:12Z",
-    "content_type": "roadmap",
-    "source_id": "m365-roadmap",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-02T07:27:11Z"
-  },
-  {
-    "id": "m365-roadmap-412c9dc81e21dada729e",
-    "source": "Microsoft 365 Roadmap",
-    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=581785",
-    "published_at": "2026-12-01T23:59:32Z",
-    "title_original": "[Roadmap] Microsoft Power Platform governance and administration: Low-latency alerts and metrics in Monitor",
-    "excerpt_original": "What's changing: Monitor can now check alert rules on business-critical resources every hour instead of once a day. When admins create an alert rule, they can set the Data review period to 1 hour for a supported metric on a specific app, flow or agent. You can edit the Data review period on an alert rule once it has been set. The rule is checked against hourly data and can fire each hour that its threshold is crossed. Admins can also switch the metric chart to an hourly view to see what happened over the last 24 hours. For example, if the success rate of an approval flow drops during the morning peak, admins hear about it within hours instead of the next day. How this affects your organization: Metrics and products supported in the Power Platform admin center: Canvas and code apps: time to interactive, app open success rate, data request latency and data request success rate Model-driven apps: app open success rate Cloud flows: success rate Copilot Studio agents: agent session success rate Metrics and products supported in the Microsoft 365 admin center: Copilot Managed Runtime apps: time to interactive, app open success rate, data request latency, data request success rate and app session count Limits: Low-latency rules apply to one resource each, with one hourly rule per resource per metric. In each experience, every tenant has up to 10 hourly rules. Hourly rules that are turned off still count toward the limit. These alert rules are not real time. Rules are checked hourly once data is available. What you can do to prepare: Pick the few resources where finding a problem the same day matters most. To create a rule for Power Platform assets, open Monitor in the Power Platform admin center, select a resource and choose + New alert rule. Pick a metric marked with the clock icon and set the Data review period to 1 hour. To create a rule for Copilot Managed Runtime apps, go to the Microsoft 365 admin center, click on Apps in the left navigation, then all Apps. Select your desired app from the list, click on \"Monitor\" in the resource pane, and then + New alert rule. Pick a metric and set Data review period to 1 hour. Learn more: Power Platform: https://learn.microsoft.com/en-us/power-platform/admin/monitoring/alerts Copilot Managed Runtime apps: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/apps/visibility-monitoring?view=o365-worldwide GA date: March CY2027 Preview date: November CY2026",
-    "product": "Microsoft 365 Copilot",
-    "status": "Roadmap",
-    "title_ja": "[提供予定・ロードマップ] Microsoft Power Platform ガバナンスと管理: Monitorにおける低遅延のアラートとメトリック",
-    "summary_ja": "Microsoft Power PlatformのMonitor機能において、ビジネスに不可欠なリソースのアラート規則を1日1回から1時間に1回へ短縮して確認できるようになりました。管理者はサポートされているメトリックに対してデータレビュー期間を1時間に設定し、より迅速に問題の検知と対応が可能になります。本機能はPower Platform管理者センターおよびMicrosoft 365管理者センターの双方で利用可能です。",
-    "changes": [
-      "Monitor機能でビジネスに不可欠なリソースのアラート規則を1時間に1回チェックできるように変更",
-      "管理者はサポート対象のアプリ、フロー、またはエージェントの特定メトリックに対してデータレビュー期間を1時間に設定可能",
-      "メトリックチャートを時間単位の表示に切り替えて過去24時間の状況を確認可能",
-      "テナントあたり最大10個までの時間単位ルールを設定可能（無効なルールも上限に含まれる）"
-    ],
-    "target_user": [
-      "管理者"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-02T07:27:13Z",
-    "content_type": "roadmap",
-    "source_id": "m365-roadmap",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-02T07:27:12Z"
-  },
-  {
-    "id": "m365-roadmap-b874d85fb028b474265b",
-    "source": "Microsoft 365 Roadmap",
-    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=581784",
-    "published_at": "2026-12-01T23:59:32Z",
-    "title_original": "[Roadmap] Microsoft Power Platform governance and administration: Export Monitor metrics via API or PAC CLI",
-    "excerpt_original": "What's changing: Tenant admins can now export Monitor metrics out of the Power Platform admin center or the Microsoft admin center through a new Power Platform API endpoint or the Power Platform CLI (PAC CLI). The export returns daily metric totals for selected resources in OpenTelemetry (OTLP JSON) format. Admins can store the data in a location they manage and use it to: Keep history beyond Monitor's 30-day window Share insights with operations colleagues who don't have access to Monitor Combine Monitor data with other operational data in OpenTelemetry-compatible tools such as Datadog or Splunk How this affects your organization: Supported resources: Power Apps (canvas, model-driven and code apps), Power Automate (cloud and desktop flows) and Copilot Studio agents and Copilot Managed Runtime apps. What each request covers: one environment, resource type, and 1–10 resource IDs. Dates must be at least one day old and within the last 30 days. What isn't included: Exports contain daily totals only, with no hourly, real-time or current-day data. Logs, recommendation text and triggered-alert records aren't included. Who can export: Only tenant admins during the preview. Environment admins will be supported in a future release What admins manage: Exports don't schedule themselves or deliver data anywhere. Your organization controls storage, scheduling, ingestion, retention and access to exported copies. What you can do to prepare: Turn on tenant-level analytics in the Power Platform admin center so that Monitor metrics are available. Decide where exported data will be stored, who can access it and how long it's kept. List the resource IDs you want to export and set up a regular export schedule. GA date: February CY2027 Preview date: November CY2026",
-    "product": "Microsoft 365 Copilot",
-    "status": "Roadmap",
-    "title_ja": "[提供予定・ロードマップ] Microsoft Power Platform ガバナンスおよび管理: APIまたはPAC CLIを通じたMonitorメトリクスのエクスポート",
-    "summary_ja": "テナント管理者は、新規のPower Platform APIエンドポイントまたはPower Platform CLI（PAC CLI）を使用して、Power Platform管理センターやMicrosoft管理センターからMonitorメトリクスをエクスポートできるようになります。エクスポートされたデータはOpenTelemetry（OTLP JSON）形式の日次メトリクス合計として取得され、組織が管理する場所に保存可能です。これにより、30日間の保持期間を超えた履歴の保存や、他の運用データとの統合が可能になります。",
-    "changes": [
-      "テナント管理者は、APIまたはPAC CLI経由でMonitorメトリクスをOpenTelemetry（OTLP JSON）形式でエクスポート可能になります。",
-      "サポートされるリソースには、Power Apps、Power Automate、Copilot StudioエージェントおよびCopilot Managed Runtimeアプリが含まれます。",
-      "プレビュー期間中はテナント管理者のみがエクスポートを実行できます。",
-      "プレビュー提供は2026年11月、一般提供（GA）は2027年2月の予定です。"
-    ],
-    "target_user": [
-      "Tenant admins"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-02T07:27:14Z",
-    "content_type": "roadmap",
-    "source_id": "m365-roadmap",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-02T07:27:13Z"
-  },
-  {
-    "id": "m365-roadmap-76d5aabba6eb9e9aff00",
-    "source": "Microsoft 365 Roadmap",
-    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=580874",
-    "published_at": "2026-12-01T23:59:32Z",
-    "title_original": "[Roadmap] Microsoft Clipchamp: Copilot features and interface improvements for Clipchamp Player in web app",
-    "excerpt_original": "Enhancements to the Copilot experience in Clipchamp Player help deliver insights from your videos faster on the web. Ask questions, understand key information, and interact with video content through a familiar Microsoft 365 Copilot experience, all without leaving the player. GA date: December CY2026",
-    "product": "Microsoft 365 Copilot",
-    "status": "Roadmap",
-    "title_ja": "[提供予定・ロードマップ] Microsoft Clipchamp: WebアプリのClipchamp PlayerにおけるCopilot機能とインターフェイスの改善",
-    "summary_ja": "Microsoft ClipchampのWebアプリ内にあるClipchamp Playerにおいて、Microsoft 365 Copilotを活用した機能とインターフェイスの改善が提供されます。プレイヤー画面から離れることなく、動画に関する質問や主要情報の把握、動画コンテンツとの対話が可能になり、動画からのインサイト取得が迅速化されます。本機能は2026年12月に一般提供（GA）が予定されています。",
-    "changes": [
-      "Clipchamp Player（Webアプリ）におけるMicrosoft 365 Copilotエクスペリエンスの強化",
-      "プレイヤー画面を開いたまま動画に対する質問や主要情報の把握、コンテンツとの対話が可能に",
-      "動画からのインサイト抽出の迅速化"
-    ],
-    "target_user": [
-      "Microsoft 365ユーザー",
-      "Clipchamp利用者"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-02T07:27:16Z",
-    "content_type": "roadmap",
-    "source_id": "m365-roadmap",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-02T07:27:14Z"
+    "processed_at": "2026-12-02T17:14:10Z",
+    "source_id": "vscode",
+    "family": "github",
+    "translation_attempted_at": "2026-12-02T17:14:08Z"
   }
 ]

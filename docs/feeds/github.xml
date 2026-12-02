@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:27:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:14:17 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>Visual Studio Code 1.149 — Copilot / Chat / Agents</title>
+      <link>https://code.visualstudio.com/updates/v1_149</link>
+      <guid isPermaLink="false">vscode-d181d065399fb08758be</guid>
+      <pubDate>Wed, 02 Dec 2026 17:14:06 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot in VS Code&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Visual Studio Codeの最新リリースでは、Dev Containersでのエージェントセッション実行機能が大幅に改善され、Gitクレデンシャルの転送やWSLコンテナのサポートが追加されました。また、Agentsウィンドウにおけるセッションのキーボード操作、プルリクエストへのコメント追加、テストファイルの分離機能が導入されています。さらに、実験的なモデルルーター設定エディターや、セキュリティレビューでのシークレット検出機能、リアルタイムのチャット応答統計機能も追加されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Dev Containersでのエージェントセッション実行におけるGitクレデンシャル自動転送やWSLコンテナ対応などの機能改善&lt;/li&gt;&lt;li&gt;Agentsウィンドウでのキーボードによるセッション配置や、プルリクエストへの直接コメント追加機能&lt;/li&gt;&lt;li&gt;Changesビューにおけるテストファイルの分離表示機能&lt;/li&gt;&lt;li&gt;モデルルーターの設定や管理を行うための新しい実験的エディターとルーティング判断の詳細表示&lt;/li&gt;&lt;li&gt;セキュリティレビューにおけるシークレット検出機能（Preview）と、チャット応答の統計情報をリアルタイム表示する機能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://code.visualstudio.com/updates/v1_149"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot in VS Code</category>
+      <category>Release</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.119 のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.119</link>
+      <guid isPermaLink="false">github-copilot-cli-466299480</guid>
+      <pubDate>Wed, 02 Dec 2026 12:49:47 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.119がリリースされました。セッション管理、MCPサーバー連携、プラグイン更新、および各種コマンドの安定性と信頼性が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;セッションのディレクトリ変更ツールをSettingsに追加し、プロジェクト設定を再読み込みせずにエージェントがセッションのツールを別ディレクトリに移動できるようにしました。&lt;/li&gt;&lt;li&gt;Program Resume Protocolをサポートするターミナルが再起動した際、保存されたローカルのCopilot CLIセッションを自動的に再開するようにしました。&lt;/li&gt;&lt;li&gt;プラグインの更新時に、変更されたプラグインと最新のプラグインをレポートし、変更のないプラグインの再インストールを回避するようにしました。&lt;/li&gt;&lt;li&gt;Autoモデルが現在のセッションにリストされておらず異なるAPIエンドポイントを必要とする場合の、リクエスト失敗を防止しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.119"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.119-4 の更新情報</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.119-4</link>
@@ -39,24 +59,24 @@
       <category>low</category>
     </item>
     <item>
-      <title>GitHub Copilot CLI v1.0.119-1</title>
+      <title>GitHub Copilot CLI v1.0.119-1のアップデート</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.119-1</link>
       <guid isPermaLink="false">github-copilot-cli-465610162</guid>
       <pubDate>Tue, 01 Dec 2026 23:40:16 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;**Fixed** - On Windows, pnpm 12 installs and uv tool commands work in the sandbox, and dotnet builds start without waiting for the MSBuild server to time out. - Copilot CLI automatically resumes a session waiting on a background agent when that agent fails, without requiring another prompt. - Honor nested preferences in settings.json when keys use snake_case or UPPER_CASE, such as show_branch under footer. - Install MCP servers that require credentials even when COPILOT_HOME is set to a relative path. - In Mission Control sessions, Assisted Permissions now takes your answers to Copilot&amp;#x27;s questions into account when reviewing later actions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.119-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.119-1がリリースされ、Windows環境でのpnpmやuv、dotnetに関する不具合が修正されました。また、バックグラウンドエージェントの自動再開機能や、settings.jsonにおけるネストされた設定のサポートが改善されています。さらに、MCPサーバーのインストールやMission Controlセッションの権限管理に関する修正も含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Windows環境において、pnpm 12のインストールやuv toolコマンドがサンドボックス内で動作するように修正&lt;/li&gt;&lt;li&gt;dotnetビルドがMSBuildサーバーのタイムアウトを待たずに開始するように改善&lt;/li&gt;&lt;li&gt;バックグラウンドエージェントが失敗した際、追加のプロンプトなしでセッションが自動的に再開されるよう修正&lt;/li&gt;&lt;li&gt;settings.jsonでsnake_caseやUPPER_CASEを使用している場合に、ネストされた設定が正しく適用されるように修正&lt;/li&gt;&lt;li&gt;COPILOT_HOMEが相対パスに設定されている場合でも、認証情報を必要とするMCPサーバーのインストールが可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.119-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Pre-release</category>
-      <category>unclassified</category>
+      <category>medium</category>
     </item>
     <item>
-      <title>Targeted organization model rules are closing down</title>
+      <title>ターゲット組織モデルルールの終了</title>
       <link>https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/</link>
       <guid isPermaLink="false">github-changelog-683bb7efdaa1276c0c6b</guid>
       <pubDate>Tue, 01 Dec 2026 22:10:45 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down appeared first on The GitHub Blog .&lt;/p&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Copilot BusinessおよびCopilot Enterprise向けのターゲット組織モデルルールのプレビューが終了します。github.comおよびGHE.comにおけるCopilotのターゲットモデルルールのサポートは、1月12日に終了します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot BusinessおよびCopilot Enterpriseのターゲット組織モデルルールのプレビュー終了&lt;/li&gt;&lt;li&gt;github.comおよびGHE.comでのサポートが1月12日に終了&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>unclassified</category>
+      <category>Preview</category>
+      <category>high</category>
     </item>
     <item>
       <title>GitHub Copilot CLI v1.0.119-0 リリース</title>
@@ -1987,26 +2007,6 @@
       <category>GitHub Copilot CLI</category>
       <category>Pre-release</category>
       <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.93-3 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.93-3</link>
-      <guid isPermaLink="false">github-copilot-cli-405270988</guid>
-      <pubDate>Wed, 07 Oct 2026 01:12:27 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.93-3がリリースされました。MCPサーバーの設定変更がセッションの再起動なしにターン間で適用されるように改善されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;MCPサーバーの設定変更がセッションの再起動なしにターン間で適用されるように改善&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.93-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>Visual Studio Code 1.141 — Copilot / チャット / エージェントの更新情報</title>
-      <link>https://code.visualstudio.com/updates/v1_141</link>
-      <guid isPermaLink="false">vscode-3edcfec6dc5c735a0b84</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot in VS Code&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Visual Studio Code 1.141では、Copilotハネスやエージェントのセッション管理、UX、環境連携に関する多数の機能追加と改善が行われました。Agent Host Protocol (AHP)に基づく専用エージェントホストプロセスによる柔軟なセッション制御や、ストレージ管理機能が導入されています。また、サンドボックス機能によるセキュリティ向上や、外部Copilot・Codexチャットの継続利用が可能になりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot SDKを基盤とするCopilotハネスを追加し、複数ウィンドウでのエージェントセッション接続やバックグラウンドシェルの追跡に対応しました。&lt;/li&gt;&lt;li&gt;非アクティブなワークツリーのディスク容量を確認して削除できるストレージクリーンアップ機能を追加しました。&lt;/li&gt;&lt;li&gt;Agentsウィンドウでのグリッド状のセッション配置やコンパクトレイアウト密度の設定など、UXを改善しました。&lt;/li&gt;&lt;li&gt;Copilot CLIやChatGPTアプリなどの外部セッションの自動検出および、Codexチャットのアプリ間ハンドオフに対応しました。&lt;/li&gt;&lt;li&gt;エージェントのファイルおよびネットワークアクセスを制限するサンドボックス機能を導入しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://code.visualstudio.com/updates/v1_141"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot in VS Code</category>
-      <category>Release</category>
-      <category>high</category>
     </item>
   </channel>
 </rss>
