@@ -5,9 +5,49 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:14:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:25:53 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.120-2 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.120-2</link>
+      <guid isPermaLink="false">github-copilot-cli-467133107</guid>
+      <pubDate>Thu, 03 Dec 2026 01:38:47 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.120-2がリリースされ、MCPポリシー警告の重複防止や非インタラクティブなリモート実行時の警告出力などの修正が行われました。また、JSONLファイルのバージョン表記の許容や、Autopilot停止後のバックグラウンドコマンドの終了ステータス取得などが改善されています。さらに、クラシックなインタラクティブ・トランスクリプトに戻すオプションが削除され、常に簡潔なトランスクリプトが使用されるようになりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;プラグインの再読み込みと `/cd` によるディレクトリ変更が重なった際の、重複するMCPポリシー警告を防止。&lt;/li&gt;&lt;li&gt;`--remote` を使用した非インタラクティブ実行において、標準出力を変更せずに、リモート制御にインタラクティブセッションが必要である旨を標準エラー出力に警告。&lt;/li&gt;&lt;li&gt;`copilot sessions import` および `copilot memories import` が、バージョン1が `1.0` または `1e0` と記述されたJSONLファイルを受付可能に。&lt;/li&gt;&lt;li&gt;プラン変更に起因する認証エラーからの自動回復機能を追加し、再サインインなしでプロンプト送信や `/model` の利用を継続可能に。&lt;/li&gt;&lt;li&gt;クラシックなインタラクティブ・トランスクリプトへ切り替えるオプションを削除し、常に簡潔なトランスクリプトを使用するように変更。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.120-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.120-1 のリリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.120-1</link>
+      <guid isPermaLink="false">github-copilot-cli-467027658</guid>
+      <pubDate>Wed, 02 Dec 2026 23:22:53 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.120-1がリリースされ、新しいフラグの追加や複数のバグ修正が行われました。ローカルCLIセッションでのNode.jsモジュール事前読み込みや、ターミナルでのモデル非表示機能が追加されています。また、MCPサーバーの可用性維持やコマンド履歴のナビゲーション改善などの修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;信頼されたNode.jsモジュールをローカルCLIセッションの拡張機能起動前に読み込むための、繰り返し可能な `--extension-preload` フラグを追加しました。&lt;/li&gt;&lt;li&gt;ブラインド評価時にターミナルで選択中のモデルを非表示にするために、`--model` と共に `--blind` を使用できるようにしました。&lt;/li&gt;&lt;li&gt;GitHub APIのレート制限によりポリシーの更新ができない場合でも、最近のレジストリポリシーで許可されたMCPサーバーが利用可能な状態を維持するように修正しました。&lt;/li&gt;&lt;li&gt;Home、End、Ctrl+Aでカーソルを移動した後に編集を行わなかった場合でも、UpおよびDownキーでシェルコマンド履歴のナビゲーションを継続できるようにしました。&lt;/li&gt;&lt;li&gt;`copilot -p --silent` がエージェントの応答のみを出力し、その前にサブエージェントの返答が出力されないように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.120-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.120-0 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.120-0</link>
+      <guid isPermaLink="false">github-copilot-cli-466856325</guid>
+      <pubDate>Wed, 02 Dec 2026 20:34:39 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.120-0がリリースされました。ユーザーがインストールした拡張機能の承認機能の追加、設定画面の操作性向上、Windows環境やサンドボックス環境におけるpipコマンドの修正など、多数の不具合修正と動作改善が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ユーザーがインストールした拡張機能をすべてのリポジトリやフォルダ、または現在の場所の親フォルダ以下に対して一度に承認できるようになりました。&lt;/li&gt;&lt;li&gt;/settingsでEscキーを押した際、保留中の編集が完了してからダイアログが閉じるように改善されました。&lt;/li&gt;&lt;li&gt;Windowsにおいて、sandbox.allowDevToolAccessが有効な場合にサンドボックス化されたpipコマンドがマシン全体のpip.iniで設定されたパッケージインデックスを使用できるようになりました。&lt;/li&gt;&lt;li&gt;プロンプトの呼び出し後に編集せずにカーソルを移動した場合でも、Downキーで未送信の下書きに戻れるようになりました。&lt;/li&gt;&lt;li&gt;--remoteや--no-remoteなどのCLI起動フラグが復元されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.120-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>AI usage REST APIにおけるモデルごとのトークン内訳の提供開始</title>
+      <link>https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/</link>
+      <guid isPermaLink="false">github-changelog-c68267714e2f772bd2fb</guid>
+      <pubDate>Wed, 02 Dec 2026 18:22:05 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub REST APIのAI利用状況エンドポイントにおいて、AIクレジットの背後にあるモデルごとのトークン内訳を取得できるようになりました。対象のエンドポイントを利用することで、消費されたトークンのカウント情報を確認可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub REST APIのAIクレジット利用状況エンドポイントでモデルごとのトークン内訳の取得が可能になった&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>Visual Studio Code 1.149 — Copilot / Chat / Agents</title>
       <link>https://code.visualstudio.com/updates/v1_149</link>
@@ -1966,46 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotにおいて、漏洩したシークレットを検出するための専用モデルが導入されました。この新モデルにより、ソフトウェア開発のスタイルに関わらず、コンテキストを認識したシークレット保護が可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;コンテキストを認識したシークレット検出のための専用モデルの追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-07-purpose-built-model-for-leaked-secret-detection"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot</category>
       <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilotのローカルサンドボックス機能が一般提供（GA）開始</title>
-      <link>https://github.blog/changelog/2026-10-07-local-sandboxing-for-github-copilot-now-generally-available</link>
-      <guid isPermaLink="false">github-changelog-1e174328109aea325ae3</guid>
-      <pubDate>Wed, 07 Oct 2026 15:46:17 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilotのローカルサンドボックス機能が、GitHub Copilot CLI、GitHub Copilotアプリ、およびAgent Hostを使用するVS Codeセッションで一般提供（GA）開始されました。この機能により、開発者はセキュアな環境で作業を行えるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Copilot CLIでローカルサンドボックス機能が一般提供（GA）を開始&lt;/li&gt;&lt;li&gt;GitHub Copilotアプリでローカルサンドボックス機能が一般提供（GA）を開始&lt;/li&gt;&lt;li&gt;Agent Hostを使用するVS Codeセッションでローカルサンドボックス機能が一般提供（GA）を開始&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-07-local-sandboxing-for-github-copilot-now-generally-available"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>GA</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLIでのローカルモデルの検出</title>
-      <link>https://github.blog/changelog/2026-10-07-discover-local-models-in-github-copilot-cli</link>
-      <guid isPermaLink="false">github-changelog-8241d56116d90ff33b6b</guid>
-      <pubDate>Wed, 07 Oct 2026 15:46:13 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIに新機能が追加され、ワークフローを離れることなくローカルモデルの選択が容易になりました。CLIバージョン1.0.94-0以降では、実行中の環境からサポートされているモデルを検出するために「/model」コマンドを使用できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;CLIバージョン1.0.94-0以降で「/model」コマンドを使用してサポートされているローカルモデルの検出が可能になった&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-07-discover-local-models-in-github-copilot-cli"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.93 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.93</link>
-      <guid isPermaLink="false">github-copilot-cli-405830978</guid>
-      <pubDate>Wed, 07 Oct 2026 14:06:47 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.93がリリースされ、エンタープライズ権限の追加や安全性向上のためのコマンド実行制御、プラグインやサンドボックス機能の改善が行われました。また、GitHub.comコネクターの権限拡張の簡素化や、モデルピッカーにおける推奨モデルの更新などが含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ネットワークリクエストの管理ドメイン境界を強制するための企業向け権限 `permissions.limitTo` を追加&lt;/li&gt;&lt;li&gt;アクティブターン中の安全な `/user` コマンドの即時実行、およびダイアログを開かずに安全でないリモートコマンドを拒否する仕様に変更&lt;/li&gt;&lt;li&gt;プラグインの有効化を再読み込みした後もプラグインのスキルコマンドを利用可能に維持&lt;/li&gt;&lt;li&gt;サンドボックスのローカルネットワークホワイトリストにlocalhostおよびループバックホストを追加&lt;/li&gt;&lt;li&gt;GitHub.comコネクターユーザーがサインイン方法を切り替えることなく、その場でGitHub CLIの権限を拡張して接続を再試行できるように改善&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.93"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.93-4のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.93-4</link>
-      <guid isPermaLink="false">github-copilot-cli-405414304</guid>
-      <pubDate>Wed, 07 Oct 2026 05:34:55 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.93-4がリリースされ、すべてのユーザーがコマンドサンドボックス機能を利用できるようになりました。また、コマンド実行やプラグイン機能、サンドボックスのネットワーク許可リストに関する複数の不具合が修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;/sandboxコマンドおよび--sandboxフラグによるコマンドサンドboxingがすべてのユーザーで利用可能になりました。&lt;/li&gt;&lt;li&gt;アクティブターン中の安全な/userコマンドの即時実行、および安全でないリモートコマンドの拒否処理を改善しました。&lt;/li&gt;&lt;li&gt;中継ホストによってアドバタイズされたコマンドをキューに追加する機能を修正しました。&lt;/li&gt;&lt;li&gt;有効なプラグインを再読み込みした後もプラグインのスキルコマンドが利用可能な状態を維持するように修正しました。&lt;/li&gt;&lt;li&gt;サンドボックスのローカルネットワーク許可リストにlocalhostおよびループバックホストを追加しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.93-4"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
       <category>medium</category>
     </item>
   </channel>

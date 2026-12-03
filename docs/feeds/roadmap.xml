@@ -5,9 +5,39 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:27:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:25:53 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/roadmap.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] [ロードマップ] Microsoft Copilot (Microsoft 365): ターゲットグループの連絡先セグメントを自動生成</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582571</link>
+      <guid isPermaLink="false">m365-roadmap-3bec844204794c09d70e</guid>
+      <pubDate>Wed, 02 Dec 2026 23:58:27 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotのセグメンテーションスキルにより、ターゲットアカウントの主要な連絡先から静的なセグメントを直接作成できるようになります。確認済みの連絡先のみがCustomer Insights - Journeysの静的セグメントに追加され、作成したセグメントはジャーニーで使用可能です。プレビューは2027年2月に、一般提供（GA）は2027年6月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ターゲットアカウントから意思決定者の静的セグメントを直接作成する機能を追加&lt;/li&gt;&lt;li&gt;確認済みの連絡先のみをCustomer Insights - Journeysの静的セグメントに追加&lt;/li&gt;&lt;li&gt;CoworkまたはCustomer Insights Journeysのジャーニーで作成したセグメントを利用可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582571"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: アカウントごとの意思決定者グループの特定機能</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582570</link>
+      <guid isPermaLink="false">m365-roadmap-f5fe7b6487d65681454a</guid>
+      <pubDate>Wed, 02 Dec 2026 23:58:27 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 CopilotのCoworkにおける「Target Group」スキルにより、アウトリーチの目標とアカウントリストに基づいて、購買決定に関与する主要なステークホルダーや役割を提案することが可能になります。ユーザーは除外された連絡先の確認や役割の修正を行い、セグメント作成前にターゲットグループを検証できます。プレビュー版は2027年2月に提供開始され、GA（一般提供）は2027年6月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;CoworkのTarget Groupスキルによるターゲットグループの提案機能の追加&lt;/li&gt;&lt;li&gt;除外された連絡先の確認および役割の修正機能の追加&lt;/li&gt;&lt;li&gt;セグメント作成前のターゲットグループ検証機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582570"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): アカウント検索・推奨機能の追加</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582569</link>
+      <guid isPermaLink="false">m365-roadmap-c4f02d3b0a4b8affe7d0</guid>
+      <pubDate>Wed, 02 Dec 2026 23:58:27 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft CopilotのCoworkにおける「Account Context skill」により、アウトリーチの目的に応じた適切なアカウントをDynamics 365のデータから提案できるようになります。自然言語による説明に基づいてアカウントリストを作成し、オープンなサービス案件や商談があるアカウントを自動的に除外します。さらに、確認したアカウントをTarget Group skillに引き渡すことで、各アカウントの意思決定者を特定することが可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語によるアウトリーチの目的に基づき、Dynamics 365のデータから最適なアカウントリストを提案&lt;/li&gt;&lt;li&gt;オープンなサービス案件や商談があるアカウントを自動的に検出して除外&lt;/li&gt;&lt;li&gt;確認済みのアカウントをTarget Group skillに引き渡し、意思決定者を特定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582569"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] Microsoft 365 Copilot：Copilot応答をWord、Excel、PowerPoint、PDFへエクスポート機能</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=582253</link>
@@ -974,36 +1004,6 @@
       <guid isPermaLink="false">m365-roadmap-0b2bba8ca6b60c2fe536</guid>
       <pubDate>Mon, 19 Oct 2026 23:15:15 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Copilot Studioにおいて、Microsoft Purview Information Protection (MPIP)の機密性ラベルが付与されたファイルをM365チャネルにデプロイされたエージェントへアップロードできるようになります。これにより、ユーザーやエージェントのアカウント権限に基づいてコンテンツが処理され、ラベルによる保護がエンドツーエンドで適用されます。プレビューおよびGA（一般提供）は2026年10月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;MPIPの機密性ラベルで保護されたファイルのアップロードに対応&lt;/li&gt;&lt;li&gt;ユーザーおよびエージェントのアカウント権限に基づくコンテンツ処理の実現&lt;/li&gt;&lt;li&gt;エンドツーエンドでのラベル保護の強制&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=571305"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Work IQ: Human in the loop</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=570672</link>
-      <guid isPermaLink="false">m365-roadmap-3efa3fd3c5b324c416b3</guid>
-      <pubDate>Mon, 19 Oct 2026 23:15:15 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotにおいて、エージェントおよびエージェントのフローが処理を一時停止し、人間の入力や承認を得てから続行する機能が追加されます。プレビュー提供は2026年11月、一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;エージェントおよびエージェントフローが人間の入力や承認のために処理を一時停止する機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570672"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Work IQ：エージェントポリシーガバナンス</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=570652</link>
-      <guid isPermaLink="false">m365-roadmap-4b736d9c0090e72070b7</guid>
-      <pubDate>Mon, 19 Oct 2026 23:15:15 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot向けに、管理者向けのエージェントおよびその機能に対するポリシーベースの制御機能が提供されます。管理者は大規模な環境においてエージェントとその機能を統制することが可能です。プレビュー提供は2026年11月、一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;管理者向けのエージェントおよびその機能に対するポリシーベースの制御機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570652"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Work IQ: リアルタイム文字起こし機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=570651</link>
-      <guid isPermaLink="false">m365-roadmap-532a0c5501f72b181eaa</guid>
-      <pubDate>Mon, 19 Oct 2026 23:15:15 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot向けに、アプリケーションやエージェントがMicrosoft Teamsの会議の文字起こしにリアルタイムでアクセスし、支援や洞察を得られる機能が追加されます。プレビュー提供は2026年9月、一般提供（GA）は2026年11月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;アプリケーションやエージェントによるMicrosoft Teams会議のリアルタイム文字起こしへのアクセスが可能になります。&lt;/li&gt;&lt;li&gt;プレビュー提供開始予定：2026年9月&lt;/li&gt;&lt;li&gt;一般提供（GA）開始予定：2026年11月&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570651"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>

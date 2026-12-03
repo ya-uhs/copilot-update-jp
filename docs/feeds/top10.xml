@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:14:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:25:53 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -59,53 +59,53 @@
       <category>high</category>
     </item>
     <item>
-      <title>GitHub Copilot CLI v1.0.119 のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.119</link>
-      <guid isPermaLink="false">github-copilot-cli-466299480</guid>
-      <pubDate>Wed, 02 Dec 2026 12:49:47 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.119がリリースされました。セッション管理、MCPサーバー連携、プラグイン更新、および各種コマンドの安定性と信頼性が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;セッションのディレクトリ変更ツールをSettingsに追加し、プロジェクト設定を再読み込みせずにエージェントがセッションのツールを別ディレクトリに移動できるようにしました。&lt;/li&gt;&lt;li&gt;Program Resume Protocolをサポートするターミナルが再起動した際、保存されたローカルのCopilot CLIセッションを自動的に再開するようにしました。&lt;/li&gt;&lt;li&gt;プラグインの更新時に、変更されたプラグインと最新のプラグインをレポートし、変更のないプラグインの再インストールを回避するようにしました。&lt;/li&gt;&lt;li&gt;Autoモデルが現在のセッションにリストされておらず異なるAPIエンドポイントを必要とする場合の、リクエスト失敗を防止しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.119"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.119-4 の更新情報</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.119-4</link>
-      <guid isPermaLink="false">github-copilot-cli-465908270</guid>
-      <pubDate>Wed, 02 Dec 2026 06:38:43 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.119-4がリリースされ、セッションディレクトリ変更ツールの追加やプラグイン更新処理の改善が行われました。また、自動選択モデルのAPIエンドポイントに関するリクエスト失敗の防止や、UI・操作性の不具合修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;設定に Change session directory ツールを追加し、エージェントがセッション中のツールを既存の別ディレクトリへ移動できるようにした&lt;/li&gt;&lt;li&gt;プラグインの更新時に変更があったプラグインと最新のプラグインをレポートし、変更のないプラグインの再インストールを回避するようにした&lt;/li&gt;&lt;li&gt;Auto が現在のセッションにリストされておらず異なる API エンドポイントを必要とするモデルを選択した際のリクエスト失敗を防止&lt;/li&gt;&lt;li&gt;/restart と同時にエディタのショートカットが押された場合に、再起動した CLI の上で外部エディタが開かないように修正&lt;/li&gt;&lt;li&gt;送信前に Enter で実行し Ctrl+C でキャンセルしたプロンプトを、上キーで新しい順に呼び出せるようにした&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.119-4"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.119-3 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.119-3</link>
-      <guid isPermaLink="false">github-copilot-cli-465804211</guid>
-      <pubDate>Wed, 02 Dec 2026 04:12:29 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.119-3がリリースされ、シェルコマンドのディレクトリ移動に関する挙動や、セッション中断時の未送信プロンプトの回復、Ctrl+Cによる中断表示などの不具合が修正されました。また、オフラインモードでのカスタムプロバイダーの動作改善や、Workspace MCPサーバーの読み込み安定化、Microsoft Entraテナント間でのMCPサーバーサインイン時のアカウント選択機能の修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;cdコマンドに続くシェルコマンドが、ターミナルの前回のディレクトリではなくcdが設定した値を正しく参照するように修正しました。&lt;/li&gt;&lt;li&gt;/clearまたは/resetによるセッション終了時にプロンプトフックが実行中の場合、未送信のプロンプトを消失させずに回復するようにしました。&lt;/li&gt;&lt;li&gt;Ctrl+Cで中断されたサブエージェントおよびツール呼び出しについて、簡潔なトランスクリプト内で失敗ではなくキャンセルとして表示するようにしました。&lt;/li&gt;&lt;li&gt;モデルが利用不可またはプロンプトフックによりブロックされた場合、プロンプトと応答を別々の行に維持するようにしました。&lt;/li&gt;&lt;li&gt;オフラインモードにおいて、--model、/clear、/newがカスタムプロバイダーのリストするモデルで正常に動作するように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.119-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <title>GitHub Copilot CLI v1.0.120-2 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.120-2</link>
+      <guid isPermaLink="false">github-copilot-cli-467133107</guid>
+      <pubDate>Thu, 03 Dec 2026 01:38:47 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.120-2がリリースされ、MCPポリシー警告の重複防止や非インタラクティブなリモート実行時の警告出力などの修正が行われました。また、JSONLファイルのバージョン表記の許容や、Autopilot停止後のバックグラウンドコマンドの終了ステータス取得などが改善されています。さらに、クラシックなインタラクティブ・トランスクリプトに戻すオプションが削除され、常に簡潔なトランスクリプトが使用されるようになりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;プラグインの再読み込みと `/cd` によるディレクトリ変更が重なった際の、重複するMCPポリシー警告を防止。&lt;/li&gt;&lt;li&gt;`--remote` を使用した非インタラクティブ実行において、標準出力を変更せずに、リモート制御にインタラクティブセッションが必要である旨を標準エラー出力に警告。&lt;/li&gt;&lt;li&gt;`copilot sessions import` および `copilot memories import` が、バージョン1が `1.0` または `1e0` と記述されたJSONLファイルを受付可能に。&lt;/li&gt;&lt;li&gt;プラン変更に起因する認証エラーからの自動回復機能を追加し、再サインインなしでプロンプト送信や `/model` の利用を継続可能に。&lt;/li&gt;&lt;li&gt;クラシックなインタラクティブ・トランスクリプトへ切り替えるオプションを削除し、常に簡潔なトランスクリプトを使用するように変更。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.120-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
       <category>medium</category>
     </item>
     <item>
-      <title>[提供予定・ロードマップ] Microsoft 365 Copilot：Copilot応答をWord、Excel、PowerPoint、PDFへエクスポート機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582253</link>
-      <guid isPermaLink="false">m365-roadmap-531acf816e3afeca23df</guid>
-      <pubDate>Tue, 01 Dec 2026 23:59:32 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotのチャット応答を、Word、Excel、PowerPoint、PDFなどの多様な形式へエクスポートできるようになりました。エクスポートはモデルによって生成されるため、形式間でコンテンツをスムーズに変換でき、編集や共有が容易になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;チャット応答をPowerPoint、Excel、PDFドキュメントへエクスポートする機能の追加&lt;/li&gt;&lt;li&gt;モデル生成による、形式間でのシームレスなコンテンツ変換対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582253"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <title>[提供予定・ロードマップ] [ロードマップ] Microsoft Copilot (Microsoft 365): ターゲットグループの連絡先セグメントを自動生成</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582571</link>
+      <guid isPermaLink="false">m365-roadmap-3bec844204794c09d70e</guid>
+      <pubDate>Wed, 02 Dec 2026 23:58:27 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotのセグメンテーションスキルにより、ターゲットアカウントの主要な連絡先から静的なセグメントを直接作成できるようになります。確認済みの連絡先のみがCustomer Insights - Journeysの静的セグメントに追加され、作成したセグメントはジャーニーで使用可能です。プレビューは2027年2月に、一般提供（GA）は2027年6月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ターゲットアカウントから意思決定者の静的セグメントを直接作成する機能を追加&lt;/li&gt;&lt;li&gt;確認済みの連絡先のみをCustomer Insights - Journeysの静的セグメントに追加&lt;/li&gt;&lt;li&gt;CoworkまたはCustomer Insights Journeysのジャーニーで作成したセグメントを利用可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582571"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>
     </item>
     <item>
-      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: Copilot Workspacesで共有コンテンツをセクションごとに整理可能に</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582069</link>
-      <guid isPermaLink="false">m365-roadmap-392d2fce92e6fe149876</guid>
-      <pubDate>Tue, 01 Dec 2026 23:59:32 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Copilot Workspacesにおいて、ファイルやページなどの共有コンテンツを「Planning」「Research」「Deliverables」などの名前付きセクションにグループ化できるようになりました。セクションの作成、並べ替え、コンテンツの移動、折りたたみや展開が可能であり、ワークスペース内の全員に同じ構成が共有されます。一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ファイルやページなどのコンテンツを名前付きセクションにグループ化&lt;/li&gt;&lt;li&gt;セクションの作成、並べ替え、コンテンツの移動、展開・折りたたみのサポート&lt;/li&gt;&lt;li&gt;ワークスペース参加者全員での共通の構成の共有&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582069"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: アカウントごとの意思決定者グループの特定機能</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582570</link>
+      <guid isPermaLink="false">m365-roadmap-f5fe7b6487d65681454a</guid>
+      <pubDate>Wed, 02 Dec 2026 23:58:27 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 CopilotのCoworkにおける「Target Group」スキルにより、アウトリーチの目標とアカウントリストに基づいて、購買決定に関与する主要なステークホルダーや役割を提案することが可能になります。ユーザーは除外された連絡先の確認や役割の修正を行い、セグメント作成前にターゲットグループを検証できます。プレビュー版は2027年2月に提供開始され、GA（一般提供）は2027年6月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;CoworkのTarget Groupスキルによるターゲットグループの提案機能の追加&lt;/li&gt;&lt;li&gt;除外された連絡先の確認および役割の修正機能の追加&lt;/li&gt;&lt;li&gt;セグメント作成前のターゲットグループ検証機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582570"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): アカウント検索・推奨機能の追加</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582569</link>
+      <guid isPermaLink="false">m365-roadmap-c4f02d3b0a4b8affe7d0</guid>
+      <pubDate>Wed, 02 Dec 2026 23:58:27 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft CopilotのCoworkにおける「Account Context skill」により、アウトリーチの目的に応じた適切なアカウントをDynamics 365のデータから提案できるようになります。自然言語による説明に基づいてアカウントリストを作成し、オープンなサービス案件や商談があるアカウントを自動的に除外します。さらに、確認したアカウントをTarget Group skillに引き渡すことで、各アカウントの意思決定者を特定することが可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語によるアウトリーチの目的に基づき、Dynamics 365のデータから最適なアカウントリストを提案&lt;/li&gt;&lt;li&gt;オープンなサービス案件や商談があるアカウントを自動的に検出して除外&lt;/li&gt;&lt;li&gt;確認済みのアカウントをTarget Group skillに引き渡し、意思決定者を特定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582569"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.120-1 のリリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.120-1</link>
+      <guid isPermaLink="false">github-copilot-cli-467027658</guid>
+      <pubDate>Wed, 02 Dec 2026 23:22:53 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.120-1がリリースされ、新しいフラグの追加や複数のバグ修正が行われました。ローカルCLIセッションでのNode.jsモジュール事前読み込みや、ターミナルでのモデル非表示機能が追加されています。また、MCPサーバーの可用性維持やコマンド履歴のナビゲーション改善などの修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;信頼されたNode.jsモジュールをローカルCLIセッションの拡張機能起動前に読み込むための、繰り返し可能な `--extension-preload` フラグを追加しました。&lt;/li&gt;&lt;li&gt;ブラインド評価時にターミナルで選択中のモデルを非表示にするために、`--model` と共に `--blind` を使用できるようにしました。&lt;/li&gt;&lt;li&gt;GitHub APIのレート制限によりポリシーの更新ができない場合でも、最近のレジストリポリシーで許可されたMCPサーバーが利用可能な状態を維持するように修正しました。&lt;/li&gt;&lt;li&gt;Home、End、Ctrl+Aでカーソルを移動した後に編集を行わなかった場合でも、UpおよびDownキーでシェルコマンド履歴のナビゲーションを継続できるようにしました。&lt;/li&gt;&lt;li&gt;`copilot -p --silent` がエージェントの応答のみを出力し、その前にサブエージェントの返答が出力されないように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.120-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
       <category>medium</category>
     </item>
   </channel>
