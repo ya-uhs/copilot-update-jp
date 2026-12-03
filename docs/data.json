@@ -1,5 +1,199 @@
 [
   {
+    "id": "github-copilot-cli-467133107",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.120-2",
+    "published_at": "2026-12-03T01:38:47Z",
+    "title_original": "GitHub Copilot CLI v1.0.120-2",
+    "excerpt_original": "**Fixed** - Prevent duplicate MCP policy warnings when a plugin reload overlaps a directory change with `/cd`. - Non-interactive runs with --remote now warn on stderr that remote control requires an interactive session, without changing stdout. - `copilot sessions import` and `copilot memories import` accept JSONL files with version 1 written as `1.0` or `1e0`. - After you stop Autopilot, your next message includes the exit status of background commands that finish afterward, even if they produce no output. - Keep messages in order when you send a follow-up before the first prompt starts. Enter steers the first prompt's turn, and Ctrl+Q queues the follow-up behind it. - Keep the current /search match selected and update its position in the results when rows above it expand or collapse. - `copilot instruction list` now shows external instruction files that sessions load even when their `excludeAgent` string contains commas or surrounding whitespace. - Copilot CLI automatically recovers from authorization errors caused by a plan change, so you can keep sending prompts and using /model without signing in again. - On Windows, stopping a Codespaces tunnel no longer opens a console window when Copilot CLI is running without a console. **Removed** - Remove the option to switch back to the classic interactive transcript. The CLI now always uses the concise transcript, even if CONCISE_TRANSCRIPT is set to false.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.120-2 リリース",
+    "summary_ja": "GitHub Copilot CLIのバージョン1.0.120-2がリリースされ、MCPポリシー警告の重複防止や非インタラクティブなリモート実行時の警告出力などの修正が行われました。また、JSONLファイルのバージョン表記の許容や、Autopilot停止後のバックグラウンドコマンドの終了ステータス取得などが改善されています。さらに、クラシックなインタラクティブ・トランスクリプトに戻すオプションが削除され、常に簡潔なトランスクリプトが使用されるようになりました。",
+    "changes": [
+      "プラグインの再読み込みと `/cd` によるディレクトリ変更が重なった際の、重複するMCPポリシー警告を防止。",
+      "`--remote` を使用した非インタラクティブ実行において、標準出力を変更せずに、リモート制御にインタラクティブセッションが必要である旨を標準エラー出力に警告。",
+      "`copilot sessions import` および `copilot memories import` が、バージョン1が `1.0` または `1e0` と記述されたJSONLファイルを受付可能に。",
+      "プラン変更に起因する認証エラーからの自動回復機能を追加し、再サインインなしでプロンプト送信や `/model` の利用を継続可能に。",
+      "クラシックなインタラクティブ・トランスクリプトへ切り替えるオプションを削除し、常に簡潔なトランスクリプトを使用するように変更。"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI ユーザー",
+      "開発者"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-03T03:25:47Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-03T03:25:45Z"
+  },
+  {
+    "id": "m365-roadmap-3bec844204794c09d70e",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582571",
+    "published_at": "2026-12-02T23:58:27Z",
+    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Automatically generate a segment of your target groups contacts",
+    "excerpt_original": "Directly create a static segment of decision-makers for each account. The segmentation skill in Coworks enable you to easily create a segment of key contacts from your target accounts to start engaging them in your next journeys. Add confirmed contacts as members of a static Customer Insights - Journeys segment. Name the segment the way you defined it in your outreach brief. Stay in control: only the people you confirmed are added to the segment. Use the segment in a journey when you're ready in Cowork or in Customer Insights Journeys. GA date: June CY2027 Preview date: February CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] [ロードマップ] Microsoft Copilot (Microsoft 365): ターゲットグループの連絡先セグメントを自動生成",
+    "summary_ja": "Microsoft 365 Copilotのセグメンテーションスキルにより、ターゲットアカウントの主要な連絡先から静的なセグメントを直接作成できるようになります。確認済みの連絡先のみがCustomer Insights - Journeysの静的セグメントに追加され、作成したセグメントはジャーニーで使用可能です。プレビューは2027年2月に、一般提供（GA）は2027年6月に予定されています。",
+    "changes": [
+      "ターゲットアカウントから意思決定者の静的セグメントを直接作成する機能を追加",
+      "確認済みの連絡先のみをCustomer Insights - Journeysの静的セグメントに追加",
+      "CoworkまたはCustomer Insights Journeysのジャーニーで作成したセグメントを利用可能"
+    ],
+    "target_user": [
+      "Microsoft 365 Copilot ユーザー"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-03T03:25:48Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-03T03:25:47Z"
+  },
+  {
+    "id": "m365-roadmap-f5fe7b6487d65681454a",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582570",
+    "published_at": "2026-12-02T23:58:27Z",
+    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Identify the group of decision makers to engage in each account",
+    "excerpt_original": "Reach the right decision-makers across every account. The Target Group skill in Cowork uses your outreach goal and account list to suggest target groups, identifying key stakeholders and their roles in the buying decision. Share your outreach goal and receive suggested target group of contact for each account, based on their role and previous interactions. Check the list of contact that were excluded, such as inactive contacts, and correct any role. Validate the target group for this outreach before the segment is created. GA date: June CY2027 Preview date: February CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft 365 Copilot: アカウントごとの意思決定者グループの特定機能",
+    "summary_ja": "Microsoft 365 CopilotのCoworkにおける「Target Group」スキルにより、アウトリーチの目標とアカウントリストに基づいて、購買決定に関与する主要なステークホルダーや役割を提案することが可能になります。ユーザーは除外された連絡先の確認や役割の修正を行い、セグメント作成前にターゲットグループを検証できます。プレビュー版は2027年2月に提供開始され、GA（一般提供）は2027年6月に予定されています。",
+    "changes": [
+      "CoworkのTarget Groupスキルによるターゲットグループの提案機能の追加",
+      "除外された連絡先の確認および役割の修正機能の追加",
+      "セグメント作成前のターゲットグループ検証機能の追加"
+    ],
+    "target_user": [
+      "営業担当者",
+      "アカウントマネージャー"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-03T03:25:49Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-03T03:25:48Z"
+  },
+  {
+    "id": "m365-roadmap-c4f02d3b0a4b8affe7d0",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582569",
+    "published_at": "2026-12-02T23:58:27Z",
+    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Find the right accounts based on your outreach goal in Microsoft Copilot",
+    "excerpt_original": "Turn an outreach prompt into a reviewed account list. The Account Context skill in Cowork checks your Dynamics 365 Customer Insights, Sales and Customer Service data, to suggest the best accounts to engage for your outreach. Describe your outreach goal and the accounts you want to reach in plain language. Get a proposed account list from your Dynamics 365 Sales and Customer Service data. Automatically spot and exclude accounts with an open service case or open opportunity before you engage. Confirm your accounts and hand them to the Target Group skill to find the decision markers for each account. GA date: June CY2027 Preview date: February CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): アカウント検索・推奨機能の追加",
+    "summary_ja": "Microsoft CopilotのCoworkにおける「Account Context skill」により、アウトリーチの目的に応じた適切なアカウントをDynamics 365のデータから提案できるようになります。自然言語による説明に基づいてアカウントリストを作成し、オープンなサービス案件や商談があるアカウントを自動的に除外します。さらに、確認したアカウントをTarget Group skillに引き渡すことで、各アカウントの意思決定者を特定することが可能です。",
+    "changes": [
+      "自然言語によるアウトリーチの目的に基づき、Dynamics 365のデータから最適なアカウントリストを提案",
+      "オープンなサービス案件や商談があるアカウントを自動的に検出して除外",
+      "確認済みのアカウントをTarget Group skillに引き渡し、意思決定者を特定"
+    ],
+    "target_user": [
+      "営業担当者",
+      "カスタマーサービス担当者"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-03T03:25:50Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-03T03:25:49Z"
+  },
+  {
+    "id": "github-copilot-cli-467027658",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.120-1",
+    "published_at": "2026-12-02T23:22:53Z",
+    "title_original": "GitHub Copilot CLI v1.0.120-1",
+    "excerpt_original": "**Added** - Add the repeatable `--extension-preload` flag to load trusted Node.js modules before extensions start in local CLI sessions. - Use `--blind` with `--model` to hide the selected model in the terminal during blind evaluations. **Fixed** - MCP servers allowed by a recent registry policy stay available when GitHub API rate limits prevent the CLI from refreshing that policy. - Up and Down keep navigating shell command history after you move the cursor with Home, End, or Ctrl+A without editing the recalled command. - copilot -p --silent prints only the agent's response, no longer a sub-agent's reply ahead of it - Pressing Ctrl+C or sending SIGTERM while Copilot CLI creates its session, finds the last session for `--continue`, or resumes a session no longer reports a launch error with exit status 1. - Editing entries in /settings preserves other entries saved after the editor opened, such as plugins enabled in another session. - Prevent `copilot -p` from exiting before it delivers the final reply when a background agent finishes and the main agent resumes work.",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.120-1 のリリースノート",
+    "summary_ja": "GitHub Copilot CLI v1.0.120-1がリリースされ、新しいフラグの追加や複数のバグ修正が行われました。ローカルCLIセッションでのNode.jsモジュール事前読み込みや、ターミナルでのモデル非表示機能が追加されています。また、MCPサーバーの可用性維持やコマンド履歴のナビゲーション改善などの修正が含まれています。",
+    "changes": [
+      "信頼されたNode.jsモジュールをローカルCLIセッションの拡張機能起動前に読み込むための、繰り返し可能な `--extension-preload` フラグを追加しました。",
+      "ブラインド評価時にターミナルで選択中のモデルを非表示にするために、`--model` と共に `--blind` を使用できるようにしました。",
+      "GitHub APIのレート制限によりポリシーの更新ができない場合でも、最近のレジストリポリシーで許可されたMCPサーバーが利用可能な状態を維持するように修正しました。",
+      "Home、End、Ctrl+Aでカーソルを移動した後に編集を行わなかった場合でも、UpおよびDownキーでシェルコマンド履歴のナビゲーションを継続できるようにしました。",
+      "`copilot -p --silent` がエージェントの応答のみを出力し、その前にサブエージェントの返答が出力されないように修正しました。"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI users",
+      "Developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-03T03:25:51Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-03T03:25:50Z"
+  },
+  {
+    "id": "github-copilot-cli-466856325",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.120-0",
+    "published_at": "2026-12-02T20:34:39Z",
+    "title_original": "GitHub Copilot CLI v1.0.120-0",
+    "excerpt_original": "**Added** - Approve a user-installed extension once for all repositories and folders, or only for folders under the current location's parent. **Improved** - Pressing Esc in /settings waits for pending edits to finish before closing the dialog. **Fixed** - On Windows, sandboxed pip commands can use package indexes configured in the machine-wide pip.ini when sandbox.allowDevToolAccess is enabled. - Down can return to your unsent draft after you recall a prompt and move the cursor without editing it. - When continuing a session in prompt mode, an unavailable organization-managed Auto tier is reported directly instead of suggesting you sign in again. - Restore the --remote, --no-remote, --remote-export, and --no-remote-export CLI launch flags. - /settings shows why repository or local settings could not be read when viewing a setting or saving a hook, without exposing internal request details. - Preserve pasted text in drafts refined with /refine, even if you send another prompt while refinement is running. - MCP commands show why a configuration file is unreadable or invalid without wrapping the error in internal SDK details. - Running `copilot -p` now honors MCP sampling approvals saved for the current repository or directory. - Identify the selected session in screen reader mode in the Sessions tab, `/session`, `/resume`, and the `copilot --resume` picker. - Preserve empty environment variable values and empty list items when you confirm them in /config or /settings. - Edits in /statusline and /settings preserve other settings when settings.json contains alternate spellings of the same key. Ignored spellings no longer block saves. - Updating a plugin installed directly from a directory, repository, or URL keeps it disabled if you disabled it and reports it as up to date if nothing changed. - Prompts blocked by a hook stay visible with their warning, even if you send another prompt while the hook is running. - `/move` no longer makes private files and directories readable by other local users when the move fails partway through. - `/env` correctly reports that no custom instructions are loaded when you start Copilot CLI with `--no-custom-instructions`. - Plugin and MCP commands now identify which repository settings files could not be loaded and explain why. - `/limits predict` suggests a session AI-credit limit after Copilot Fusion High selects a model and replies, without needing to resume the session. - Quitting while a resumed session's first prompt waits for extensions to start no longer records the prompt as a failed execution - `copilot lsp list` reports the JSON syntax error and its line and column when your LSP configuration file cannot be parsed. - In non-interactive mode, ask the model once for a summary if it completes tool work but returns an empty final answer. - Prevent failed workspace MCP servers from being launched twice after you choose Yes at the folder trust prompt, so your first request no longer waits for a second attempt. - Expanded shell output in the concise transcript shows only the final progress update and keeps surrounding output visible. - Use Ctrl+X then M to switch models when the Discover shortcut is visible beside Jump to latest. - Saved copilot -p sessions record the device-managed context tier when the session starts on the managed model. - Autopilot with Assisted Permissions continues to review unrelated tool calls after automatically denying a call before it starts. - Switching between sessions no longer keeps old transcript copies in memory, which ran long-lived processes out of JavaScript heap.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.120-0 リリースノート",
+    "summary_ja": "GitHub Copilot CLI v1.0.120-0がリリースされました。ユーザーがインストールした拡張機能の承認機能の追加、設定画面の操作性向上、Windows環境やサンドボックス環境におけるpipコマンドの修正など、多数の不具合修正と動作改善が含まれています。",
+    "changes": [
+      "ユーザーがインストールした拡張機能をすべてのリポジトリやフォルダ、または現在の場所の親フォルダ以下に対して一度に承認できるようになりました。",
+      "/settingsでEscキーを押した際、保留中の編集が完了してからダイアログが閉じるように改善されました。",
+      "Windowsにおいて、sandbox.allowDevToolAccessが有効な場合にサンドボックス化されたpipコマンドがマシン全体のpip.iniで設定されたパッケージインデックスを使用できるようになりました。",
+      "プロンプトの呼び出し後に編集せずにカーソルを移動した場合でも、Downキーで未送信の下書きに戻れるようになりました。",
+      "--remoteや--no-remoteなどのCLI起動フラグが復元されました。"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-03T03:25:52Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-03T03:25:51Z"
+  },
+  {
+    "id": "github-changelog-c68267714e2f772bd2fb",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+    "published_at": "2026-12-02T18:22:05Z",
+    "title_original": "Per-model token breakdown in the AI usage REST API",
+    "excerpt_original": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: The post Per-model token breakdown in the AI usage REST API appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "AI usage REST APIにおけるモデルごとのトークン内訳の提供開始",
+    "summary_ja": "GitHub REST APIのAI利用状況エンドポイントにおいて、AIクレジットの背後にあるモデルごとのトークン内訳を取得できるようになりました。対象のエンドポイントを利用することで、消費されたトークンのカウント情報を確認可能です。",
+    "changes": [
+      "GitHub REST APIのAIクレジット利用状況エンドポイントでモデルごとのトークン内訳の取得が可能になった"
+    ],
+    "target_user": [
+      "API developers",
+      "Administrators"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-03T03:25:53Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-03T03:25:52Z"
+  },
+  {
     "id": "vscode-d181d065399fb08758be",
     "source": "VS Code Release Notes",
     "source_url": "https://code.visualstudio.com/updates/v1_149",
@@ -14377,199 +14571,5 @@
     "source_id": "m365-release-notes",
     "family": "microsoft365",
     "translation_attempted_at": "2026-09-29T10:23:55Z"
-  },
-  {
-    "id": "github-changelog-c68267714e2f772bd2fb",
-    "source": "GitHub Changelog",
-    "source_url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
-    "published_at": "2026-12-02T18:22:05Z",
-    "title_original": "Per-model token breakdown in the AI usage REST API",
-    "excerpt_original": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: The post Per-model token breakdown in the AI usage REST API appeared first on The GitHub Blog .",
-    "product": "GitHub Copilot",
-    "status": "unknown",
-    "title_ja": "AI usage REST APIにおけるモデルごとのトークン内訳の提供開始",
-    "summary_ja": "GitHub REST APIのAI利用状況エンドポイントにおいて、AIクレジットの背後にあるモデルごとのトークン内訳を取得できるようになりました。対象のエンドポイントを利用することで、消費されたトークンのカウント情報を確認可能です。",
-    "changes": [
-      "GitHub REST APIのAIクレジット利用状況エンドポイントでモデルごとのトークン内訳の取得が可能になった"
-    ],
-    "target_user": [
-      "API developers",
-      "Administrators"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-03T03:25:53Z",
-    "source_id": "github-changelog",
-    "family": "github",
-    "translation_attempted_at": "2026-12-03T03:25:52Z"
-  },
-  {
-    "id": "github-copilot-cli-467133107",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.120-2",
-    "published_at": "2026-12-03T01:38:47Z",
-    "title_original": "GitHub Copilot CLI v1.0.120-2",
-    "excerpt_original": "**Fixed** - Prevent duplicate MCP policy warnings when a plugin reload overlaps a directory change with `/cd`. - Non-interactive runs with --remote now warn on stderr that remote control requires an interactive session, without changing stdout. - `copilot sessions import` and `copilot memories import` accept JSONL files with version 1 written as `1.0` or `1e0`. - After you stop Autopilot, your next message includes the exit status of background commands that finish afterward, even if they produce no output. - Keep messages in order when you send a follow-up before the first prompt starts. Enter steers the first prompt's turn, and Ctrl+Q queues the follow-up behind it. - Keep the current /search match selected and update its position in the results when rows above it expand or collapse. - `copilot instruction list` now shows external instruction files that sessions load even when their `excludeAgent` string contains commas or surrounding whitespace. - Copilot CLI automatically recovers from authorization errors caused by a plan change, so you can keep sending prompts and using /model without signing in again. - On Windows, stopping a Codespaces tunnel no longer opens a console window when Copilot CLI is running without a console. **Removed** - Remove the option to switch back to the classic interactive transcript. The CLI now always uses the concise transcript, even if CONCISE_TRANSCRIPT is set to false.",
-    "product": "GitHub Copilot CLI",
-    "status": "Preview",
-    "title_ja": "GitHub Copilot CLI v1.0.120-2 リリース",
-    "summary_ja": "GitHub Copilot CLIのバージョン1.0.120-2がリリースされ、MCPポリシー警告の重複防止や非インタラクティブなリモート実行時の警告出力などの修正が行われました。また、JSONLファイルのバージョン表記の許容や、Autopilot停止後のバックグラウンドコマンドの終了ステータス取得などが改善されています。さらに、クラシックなインタラクティブ・トランスクリプトに戻すオプションが削除され、常に簡潔なトランスクリプトが使用されるようになりました。",
-    "changes": [
-      "プラグインの再読み込みと `/cd` によるディレクトリ変更が重なった際の、重複するMCPポリシー警告を防止。",
-      "`--remote` を使用した非インタラクティブ実行において、標準出力を変更せずに、リモート制御にインタラクティブセッションが必要である旨を標準エラー出力に警告。",
-      "`copilot sessions import` および `copilot memories import` が、バージョン1が `1.0` または `1e0` と記述されたJSONLファイルを受付可能に。",
-      "プラン変更に起因する認証エラーからの自動回復機能を追加し、再サインインなしでプロンプト送信や `/model` の利用を継続可能に。",
-      "クラシックなインタラクティブ・トランスクリプトへ切り替えるオプションを削除し、常に簡潔なトランスクリプトを使用するように変更。"
-    ],
-    "target_user": [
-      "GitHub Copilot CLI ユーザー",
-      "開発者"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-03T03:25:47Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-03T03:25:45Z"
-  },
-  {
-    "id": "github-copilot-cli-467027658",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.120-1",
-    "published_at": "2026-12-02T23:22:53Z",
-    "title_original": "GitHub Copilot CLI v1.0.120-1",
-    "excerpt_original": "**Added** - Add the repeatable `--extension-preload` flag to load trusted Node.js modules before extensions start in local CLI sessions. - Use `--blind` with `--model` to hide the selected model in the terminal during blind evaluations. **Fixed** - MCP servers allowed by a recent registry policy stay available when GitHub API rate limits prevent the CLI from refreshing that policy. - Up and Down keep navigating shell command history after you move the cursor with Home, End, or Ctrl+A without editing the recalled command. - copilot -p --silent prints only the agent's response, no longer a sub-agent's reply ahead of it - Pressing Ctrl+C or sending SIGTERM while Copilot CLI creates its session, finds the last session for `--continue`, or resumes a session no longer reports a launch error with exit status 1. - Editing entries in /settings preserves other entries saved after the editor opened, such as plugins enabled in another session. - Prevent `copilot -p` from exiting before it delivers the final reply when a background agent finishes and the main agent resumes work.",
-    "product": "GitHub Copilot CLI",
-    "status": "Pre-release",
-    "title_ja": "GitHub Copilot CLI v1.0.120-1 のリリースノート",
-    "summary_ja": "GitHub Copilot CLI v1.0.120-1がリリースされ、新しいフラグの追加や複数のバグ修正が行われました。ローカルCLIセッションでのNode.jsモジュール事前読み込みや、ターミナルでのモデル非表示機能が追加されています。また、MCPサーバーの可用性維持やコマンド履歴のナビゲーション改善などの修正が含まれています。",
-    "changes": [
-      "信頼されたNode.jsモジュールをローカルCLIセッションの拡張機能起動前に読み込むための、繰り返し可能な `--extension-preload` フラグを追加しました。",
-      "ブラインド評価時にターミナルで選択中のモデルを非表示にするために、`--model` と共に `--blind` を使用できるようにしました。",
-      "GitHub APIのレート制限によりポリシーの更新ができない場合でも、最近のレジストリポリシーで許可されたMCPサーバーが利用可能な状態を維持するように修正しました。",
-      "Home、End、Ctrl+Aでカーソルを移動した後に編集を行わなかった場合でも、UpおよびDownキーでシェルコマンド履歴のナビゲーションを継続できるようにしました。",
-      "`copilot -p --silent` がエージェントの応答のみを出力し、その前にサブエージェントの返答が出力されないように修正しました。"
-    ],
-    "target_user": [
-      "GitHub Copilot CLI users",
-      "Developers"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-03T03:25:51Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-03T03:25:50Z"
-  },
-  {
-    "id": "github-copilot-cli-466856325",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.120-0",
-    "published_at": "2026-12-02T20:34:39Z",
-    "title_original": "GitHub Copilot CLI v1.0.120-0",
-    "excerpt_original": "**Added** - Approve a user-installed extension once for all repositories and folders, or only for folders under the current location's parent. **Improved** - Pressing Esc in /settings waits for pending edits to finish before closing the dialog. **Fixed** - On Windows, sandboxed pip commands can use package indexes configured in the machine-wide pip.ini when sandbox.allowDevToolAccess is enabled. - Down can return to your unsent draft after you recall a prompt and move the cursor without editing it. - When continuing a session in prompt mode, an unavailable organization-managed Auto tier is reported directly instead of suggesting you sign in again. - Restore the --remote, --no-remote, --remote-export, and --no-remote-export CLI launch flags. - /settings shows why repository or local settings could not be read when viewing a setting or saving a hook, without exposing internal request details. - Preserve pasted text in drafts refined with /refine, even if you send another prompt while refinement is running. - MCP commands show why a configuration file is unreadable or invalid without wrapping the error in internal SDK details. - Running `copilot -p` now honors MCP sampling approvals saved for the current repository or directory. - Identify the selected session in screen reader mode in the Sessions tab, `/session`, `/resume`, and the `copilot --resume` picker. - Preserve empty environment variable values and empty list items when you confirm them in /config or /settings. - Edits in /statusline and /settings preserve other settings when settings.json contains alternate spellings of the same key. Ignored spellings no longer block saves. - Updating a plugin installed directly from a directory, repository, or URL keeps it disabled if you disabled it and reports it as up to date if nothing changed. - Prompts blocked by a hook stay visible with their warning, even if you send another prompt while the hook is running. - `/move` no longer makes private files and directories readable by other local users when the move fails partway through. - `/env` correctly reports that no custom instructions are loaded when you start Copilot CLI with `--no-custom-instructions`. - Plugin and MCP commands now identify which repository settings files could not be loaded and explain why. - `/limits predict` suggests a session AI-credit limit after Copilot Fusion High selects a model and replies, without needing to resume the session. - Quitting while a resumed session's first prompt waits for extensions to start no longer records the prompt as a failed execution - `copilot lsp list` reports the JSON syntax error and its line and column when your LSP configuration file cannot be parsed. - In non-interactive mode, ask the model once for a summary if it completes tool work but returns an empty final answer. - Prevent failed workspace MCP servers from being launched twice after you choose Yes at the folder trust prompt, so your first request no longer waits for a second attempt. - Expanded shell output in the concise transcript shows only the final progress update and keeps surrounding output visible. - Use Ctrl+X then M to switch models when the Discover shortcut is visible beside Jump to latest. - Saved copilot -p sessions record the device-managed context tier when the session starts on the managed model. - Autopilot with Assisted Permissions continues to review unrelated tool calls after automatically denying a call before it starts. - Switching between sessions no longer keeps old transcript copies in memory, which ran long-lived processes out of JavaScript heap.",
-    "product": "GitHub Copilot CLI",
-    "status": "Preview",
-    "title_ja": "GitHub Copilot CLI v1.0.120-0 リリースノート",
-    "summary_ja": "GitHub Copilot CLI v1.0.120-0がリリースされました。ユーザーがインストールした拡張機能の承認機能の追加、設定画面の操作性向上、Windows環境やサンドボックス環境におけるpipコマンドの修正など、多数の不具合修正と動作改善が含まれています。",
-    "changes": [
-      "ユーザーがインストールした拡張機能をすべてのリポジトリやフォルダ、または現在の場所の親フォルダ以下に対して一度に承認できるようになりました。",
-      "/settingsでEscキーを押した際、保留中の編集が完了してからダイアログが閉じるように改善されました。",
-      "Windowsにおいて、sandbox.allowDevToolAccessが有効な場合にサンドボックス化されたpipコマンドがマシン全体のpip.iniで設定されたパッケージインデックスを使用できるようになりました。",
-      "プロンプトの呼び出し後に編集せずにカーソルを移動した場合でも、Downキーで未送信の下書きに戻れるようになりました。",
-      "--remoteや--no-remoteなどのCLI起動フラグが復元されました。"
-    ],
-    "target_user": [
-      "Developer"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-03T03:25:52Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-03T03:25:51Z"
-  },
-  {
-    "id": "m365-roadmap-3bec844204794c09d70e",
-    "source": "Microsoft 365 Roadmap",
-    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582571",
-    "published_at": "2026-12-02T23:58:27Z",
-    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Automatically generate a segment of your target groups contacts",
-    "excerpt_original": "Directly create a static segment of decision-makers for each account. The segmentation skill in Coworks enable you to easily create a segment of key contacts from your target accounts to start engaging them in your next journeys. Add confirmed contacts as members of a static Customer Insights - Journeys segment. Name the segment the way you defined it in your outreach brief. Stay in control: only the people you confirmed are added to the segment. Use the segment in a journey when you're ready in Cowork or in Customer Insights Journeys. GA date: June CY2027 Preview date: February CY2027",
-    "product": "Microsoft 365 Copilot",
-    "status": "Roadmap",
-    "title_ja": "[提供予定・ロードマップ] [ロードマップ] Microsoft Copilot (Microsoft 365): ターゲットグループの連絡先セグメントを自動生成",
-    "summary_ja": "Microsoft 365 Copilotのセグメンテーションスキルにより、ターゲットアカウントの主要な連絡先から静的なセグメントを直接作成できるようになります。確認済みの連絡先のみがCustomer Insights - Journeysの静的セグメントに追加され、作成したセグメントはジャーニーで使用可能です。プレビューは2027年2月に、一般提供（GA）は2027年6月に予定されています。",
-    "changes": [
-      "ターゲットアカウントから意思決定者の静的セグメントを直接作成する機能を追加",
-      "確認済みの連絡先のみをCustomer Insights - Journeysの静的セグメントに追加",
-      "CoworkまたはCustomer Insights Journeysのジャーニーで作成したセグメントを利用可能"
-    ],
-    "target_user": [
-      "Microsoft 365 Copilot ユーザー"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-03T03:25:48Z",
-    "content_type": "roadmap",
-    "source_id": "m365-roadmap",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-03T03:25:47Z"
-  },
-  {
-    "id": "m365-roadmap-f5fe7b6487d65681454a",
-    "source": "Microsoft 365 Roadmap",
-    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582570",
-    "published_at": "2026-12-02T23:58:27Z",
-    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Identify the group of decision makers to engage in each account",
-    "excerpt_original": "Reach the right decision-makers across every account. The Target Group skill in Cowork uses your outreach goal and account list to suggest target groups, identifying key stakeholders and their roles in the buying decision. Share your outreach goal and receive suggested target group of contact for each account, based on their role and previous interactions. Check the list of contact that were excluded, such as inactive contacts, and correct any role. Validate the target group for this outreach before the segment is created. GA date: June CY2027 Preview date: February CY2027",
-    "product": "Microsoft 365 Copilot",
-    "status": "Roadmap",
-    "title_ja": "[提供予定・ロードマップ] Microsoft 365 Copilot: アカウントごとの意思決定者グループの特定機能",
-    "summary_ja": "Microsoft 365 CopilotのCoworkにおける「Target Group」スキルにより、アウトリーチの目標とアカウントリストに基づいて、購買決定に関与する主要なステークホルダーや役割を提案することが可能になります。ユーザーは除外された連絡先の確認や役割の修正を行い、セグメント作成前にターゲットグループを検証できます。プレビュー版は2027年2月に提供開始され、GA（一般提供）は2027年6月に予定されています。",
-    "changes": [
-      "CoworkのTarget Groupスキルによるターゲットグループの提案機能の追加",
-      "除外された連絡先の確認および役割の修正機能の追加",
-      "セグメント作成前のターゲットグループ検証機能の追加"
-    ],
-    "target_user": [
-      "営業担当者",
-      "アカウントマネージャー"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-03T03:25:49Z",
-    "content_type": "roadmap",
-    "source_id": "m365-roadmap",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-03T03:25:48Z"
-  },
-  {
-    "id": "m365-roadmap-c4f02d3b0a4b8affe7d0",
-    "source": "Microsoft 365 Roadmap",
-    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582569",
-    "published_at": "2026-12-02T23:58:27Z",
-    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Find the right accounts based on your outreach goal in Microsoft Copilot",
-    "excerpt_original": "Turn an outreach prompt into a reviewed account list. The Account Context skill in Cowork checks your Dynamics 365 Customer Insights, Sales and Customer Service data, to suggest the best accounts to engage for your outreach. Describe your outreach goal and the accounts you want to reach in plain language. Get a proposed account list from your Dynamics 365 Sales and Customer Service data. Automatically spot and exclude accounts with an open service case or open opportunity before you engage. Confirm your accounts and hand them to the Target Group skill to find the decision markers for each account. GA date: June CY2027 Preview date: February CY2027",
-    "product": "Microsoft 365 Copilot",
-    "status": "Roadmap",
-    "title_ja": "[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): アカウント検索・推奨機能の追加",
-    "summary_ja": "Microsoft CopilotのCoworkにおける「Account Context skill」により、アウトリーチの目的に応じた適切なアカウントをDynamics 365のデータから提案できるようになります。自然言語による説明に基づいてアカウントリストを作成し、オープンなサービス案件や商談があるアカウントを自動的に除外します。さらに、確認したアカウントをTarget Group skillに引き渡すことで、各アカウントの意思決定者を特定することが可能です。",
-    "changes": [
-      "自然言語によるアウトリーチの目的に基づき、Dynamics 365のデータから最適なアカウントリストを提案",
-      "オープンなサービス案件や商談があるアカウントを自動的に検出して除外",
-      "確認済みのアカウントをTarget Group skillに引き渡し、意思決定者を特定"
-    ],
-    "target_user": [
-      "営業担当者",
-      "カスタマーサービス担当者"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-03T03:25:50Z",
-    "content_type": "roadmap",
-    "source_id": "m365-roadmap",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-03T03:25:49Z"
   }
 ]
