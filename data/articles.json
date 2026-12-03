@@ -1,5 +1,91 @@
 [
   {
+    "id": "github-copilot-cli-468324410",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.121-0",
+    "published_at": "2026-12-03T20:45:06Z",
+    "title_original": "GitHub Copilot CLI v1.0.121-0",
+    "excerpt_original": "**Added** - Install marketplace plugins from HTTPS ZIP archives, with optional SHA-256 verification. **Improved** - `/settings` and `/config` share one dashboard across sessions. `/settings theme` and `/config theme` open the live-preview picker. - Expandable timeline rows show chevrons and support keyboard navigation. Press Ctrl+X, then R to switch between the focused timeline and the full chronological transcript. - Run /share and /export while a response is still generating - Image attachments retain more detail when the selected model supports higher resolutions. **Fixed** - Prevent unchanged marketplace plugins from reinstalling at every startup when their manifest and marketplace catalog list different versions. - Copilot CLI can continue responding to prompts and loading the model list after your Copilot plan changes, without requiring you to sign out and back in. - PDF attachments are estimated from their decoded size like the Copilot API's own estimate, so large or scanned PDFs no longer trigger premature conversation compaction - Keep progress updates and final answers separate in CLI sessions that use the Responses API. - Autopilot continues past the first turn when a task needs more work with Claude Haiku 5.5. - In Copilot Fusion sessions, expanded task details show the model the subagent actually runs on. - Save feedback and debug log bundles without long delays when a log contains a password value with a missing closing quote. - Keep Bash environment, mouse, and dynamic retrieval changes made in /settings when /restart follows a launch with the corresponding flags. - `copilot -p` reports background agent failures before exiting instead of leaving users waiting for a follow-up. - Keep live reasoning in the concise transcript to three lines without extra indentation or wrapping. - `/rewind` with Conversation + files restores existing files Copilot edited through directory symlinks created or retargeted in the rewound turns. - Show which MCP server made an approved sampling request and why it failed in the interactive CLI. - On Linux, sandboxed shell commands honor COPILOT_CHILD_OOM_SCORE_ADJ and its default, helping keep the CLI session alive when memory runs low. - Opening the /model picker in plan mode no longer switches models or shows duplicate model-change notices when the CLI starts with --model. - Keep attached images, files, and GitHub references in the first prompt sent with /new, /clear, or /worktree new. - On a clean working tree, /security-review checks committed branch changes when you scope the review to a file. - Prevent Copilot CLI from freezing or running out of memory while attached to a hosted session. - Saved MCP tool approvals no longer count as sampling approvals. The CLI asks before unapproved sampling and declines it in Autopilot. - Ctrl+C or SIGTERM while `copilot -p` is starting up exits with status 130 or 143, respectively, instead of exiting 1 with a \"Failed to load package index\" error. - Enter or replace an OAuth client secret and retry sign-in directly from the MCP authentication failure screen. - Show MCP servers that need sign-in under 'need sign-in' instead of 'still pending' in the CLI startup summary. - Hide /computer from slash command suggestions and /help in managed cloud sessions. - Copying Markdown lists from the CLI preserves nested indentation. - Skip repository settings that aren't regular files so Copilot CLI can start without hanging or running out of memory. - Show a usage error instead of crashing when a global option has an invalid value before a subcommand like `mcp`. - `copilot skill remove <name>` now deletes any project skill that `copilot skill list` shows, including skills in `.agents/skills`, `.claude/skills` and the current directory's own `.github/skills`, instead of failing with \"No custom, personal, or project skill found\" - A recurring schedule stops, and says why, when the conversation becomes too large to send, instead of firing into the same error every interval - Indexed search recovers from interrupted maintenance without excessive disk activity. New indexes reclaim unused disk space faster. - Keep the prompt editor responsive when pasting long prompts. - Prevent concurrent credential reads from causing false keychain errors when you sign in or out of Copilot CLI. - Prevent non-interactive CLI runs from exiting before follow-up responses from completed background tasks are displayed. - Open outgoing connection logs from /environments even while the main CLI log is busy, without losing connection records. - Autopilot with Assisted Permissions can retry an action blocked after repeated attempts if you ask for it in a later message. The retry still requires permission review. - Autopilot with Assisted Permissions can finish a task after denying an optional edit to a file with a long path, if review confirms the task is complete without the edit.",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.121-0 リリースノート",
+    "summary_ja": "GitHub Copilot CLI v1.0.121-0がリリースされました。HTTPS ZIPアーカイブからのマーケットプレイスプラグインのインストール機能の追加、設定やダッシュボードの改善、および多数のバグ修正と動作安定化が含まれています。",
+    "changes": [
+      "HTTPS ZIPアーカイブからのマーケットプレイスプラグインのインストール（オプションのSHA-256検証付き）に対応しました。",
+      "/settingsと/configでセッション間共通のダッシュボードを共有し、ライブプレビューピッカーに対応しました。",
+      "レスポンス生成中の/shareおよび/exportの実行や、高解像度モデルでの画像添付詳細の保持が可能になりました。",
+      "バージョン不一致によるマーケットプレイスプラグインの毎起動時の再インストール防止など、多数の不具合を修正しました。"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-03T21:19:41Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-03T21:19:36Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-8b6dba8ede44a6e549ff",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+    "published_at": "2026-12-03T20:05:47Z",
+    "title_original": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+    "excerpt_original": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "Public Preview",
+    "title_ja": "Azure DevOps、Trello、CypressなどのサービスをGitHub Copilotに接続可能に",
+    "summary_ja": "GitHub-verified MCPサーバーであるコネクタを使用して、新たに17のサービスをGitHub Copilotに接続できるようになりました。これにより、既存の30以上のサービスに加えて、さらに多くの外部ツールとの連携が可能になります。これらの新しいコネクタは現在パブリックプレビューとして提供されています。",
+    "changes": [
+      "新たに17のサービスをGitHub Copilotに接続可能になった",
+      "GitHub-verified MCPサーバーであるコネクタを利用して連携を実現",
+      "新しいコネクタはパブリックプレビューとして提供開始"
+    ],
+    "target_user": [
+      "GitHub Copilot users",
+      "developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-03T21:19:46Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-03T21:19:41Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-468132730",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.120",
+    "published_at": "2026-12-03T17:55:24Z",
+    "title_original": "GitHub Copilot CLI v1.0.120",
+    "excerpt_original": "2026-12-03 - Add the repeatable `--extension-preload` flag to load trusted Node.js modules before extensions start in local CLI sessions. - Use `--blind` with `--model` to hide the selected model in the terminal during blind evaluations. - Approve a user-installed extension once for all repositories and folders, or only for folders under the current location's parent. - Prevent duplicate MCP policy warnings when a plugin reload overlaps a directory change with `/cd`. - Non-interactive runs with --remote now warn on stderr that remote control requires an interactive session, without changing stdout. - `copilot sessions import` and `copilot memories import` accept JSONL files with version 1 written as `1.0` or `1e0`. - After you stop Autopilot, your next message includes the exit status of background commands that finish afterward, even if they produce no output. - Keep messages in order when you send a follow-up before the first prompt starts. Enter steers the first prompt's turn, and Ctrl+Q queues the follow-up behind it. - Keep the current /search match selected and update its position in the results when rows above it expand or collapse. - `copilot instruction list` now shows external instruction files that sessions load even when their `excludeAgent` string contains commas or surrounding whitespace. - Copilot CLI automatically recovers from authorization errors caused by a plan change, so you can keep sending prompts and using /model without signing in again. - On Windows, stopping a Codespaces tunnel no longer opens a console window when Copilot CLI is running without a console. - MCP servers allowed by a recent registry policy stay available when GitHub API rate limits prevent the CLI from refreshing that policy. - Up and Down keep navigating shell command history after you move the cursor with Home, End, or Ctrl+A without editing the recalled command. - copilot -p --silent prints only the agent's response, no longer a sub-agent's reply ahead of it - Pressing Ctrl+C or sending SIGTERM while Copilot CLI creates its session, finds the last session for `--continue`, or resumes a session no longer reports a launch error with exit status 1. - Editing entries in /settings preserves other entries saved after the editor opened, such as plugins enabled in another session. - Prevent `copilot -p` from exiting before it delivers the final reply when a background agent finishes and the main agent resumes work. - On Windows, sandboxed pip commands can use package indexes configured in the machine-wide pip.ini when sandbox.allowDevToolAccess is enabled. - Down can return to your unsent draft after you recall a prompt and move the cursor without editing it. - When continuing a session in prompt mode, an unavailable organization-managed Auto tier is reported directly instead of suggesting you sign in again. - Restore the --remote, --no-remote, --remote-export, and --no-remote-export CLI launch flags. - /settings shows why repository or local settings could not be read when viewing a setting or saving a hook, without exposing internal request details. - Preserve pasted text in drafts refined with /refine, even if you send another prompt while refinement is running. - MCP commands show why a configuration file is unreadable or invalid without wrapping the error in internal SDK details. - Running `copilot -p` now honors MCP sampling approvals saved for the current repository or directory. - Identify the selected session in screen reader mode in the Sessions tab, `/session`, `/resume`, and the `copilot --resume` picker. - Preserve empty environment variable values and empty list items when you confirm them in /config or /settings. - Edits in /statusline and /settings preserve other settings when settings.json contains alternate spellings of the same key. Ignored spellings no longer block saves. - Updating a plugin installed directly from a directory, repository, or URL keeps it disabled if you disabled it and reports it as up to date if nothing changed. - Prompts blocked by a hook stay visible with their warning, even if you send another prompt while the hook is running. - `/move` no longer makes private files and directories readable by other local users when the move fails partway through. - `/env` correctly reports that no custom instructions are loaded when you start Copilot CLI with `--no-custom-instructions`. - Plugin and MCP commands now identify which repository settings files could not be loaded and explain why. - `/limits predict` suggests a session AI-credit limit after Copilot Fusion High selects a model and replies, without needing to resume the session. - Quitting while a resumed session's first prompt waits for extensions to start no longer records the prompt as a failed execution - `copilot lsp list` reports the JSON syntax error and its line and column when your LSP configuration file cannot be parsed. - In non-interactive mode, ask the model once for a summary if it completes tool work but returns an empty final answer. - Prevent failed workspace MCP servers from being launched twice after you choose Yes at the folder trust prompt, so your first request no longer waits for a second attempt. - Expanded shell output in the concise transcript shows only the final progress update and keeps surrounding output visible. - Use Ctrl+X then M to switch models when the Discover shortcut is visible beside Jump to latest. - Saved copilot -p sessions record the device-managed context tier when the session starts on the managed model. - Autopilot with Assisted Permissions continues to review unrelated tool calls after automatically denying a call before it starts. - Switching between sessions no longer keeps old transcript copies in memory, which ran long-lived processes out of JavaScript heap. - Pressing Esc in /settings waits for pending edits to finish before closing the dialog. - Remove the option to switch back to the classic interactive transcript. The CLI now always uses the concise transcript, even if CONCISE_TRANSCRIPT is set to false.",
+    "product": "GitHub Copilot CLI",
+    "status": "Release",
+    "title_ja": "GitHub Copilot CLI v1.0.120のアップデート",
+    "summary_ja": "GitHub Copilot CLI v1.0.120がリリースされました。今回のアップデートでは、拡張機能の事前読み込み用フラグの追加、モデル評価時のターミナル表示の非表示化、インポート機能の改善、および各種バグ修正と安定性の向上のための多数の変更が含まれています。",
+    "changes": [
+      "ローカルCLIセッションで拡張機能の起動前に信頼されたNode.jsモジュールを読み込むための `--extension-preload` フラグを追加しました。",
+      "ブラインド評価時にターミナルで選択中のモデルを隠す `--blind` と `--model` の併用をサポートしました。",
+      "バージョン1として `1.0` または `1e0` で記述されたJSONLファイルを `copilot sessions import` および `copilot memories import` で受け入れるようにしました。",
+      "古典的なインタラクティブ・トランスクリプトに戻すオプションを削除し、常に簡潔なトランスクリプトを使用するように変更しました。",
+      "古いトランスクリプトのコピーがメモリ内に残り続ける問題を修正し、JavaScriptヒープの枯渇を防ぎました。"
+    ],
+    "target_user": [
+      "Developers",
+      "CLI Users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-03T21:19:48Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-03T21:19:46Z",
+    "llm_provider": "Gemini"
+  },
+  {
     "id": "github-copilot-cli-467133107",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.120-2",

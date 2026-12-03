@@ -5,9 +5,39 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:25:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:19:48 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.121-0 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.121-0</link>
+      <guid isPermaLink="false">github-copilot-cli-468324410</guid>
+      <pubDate>Thu, 03 Dec 2026 20:45:06 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.121-0がリリースされました。HTTPS ZIPアーカイブからのマーケットプレイスプラグインのインストール機能の追加、設定やダッシュボードの改善、および多数のバグ修正と動作安定化が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;HTTPS ZIPアーカイブからのマーケットプレイスプラグインのインストール（オプションのSHA-256検証付き）に対応しました。&lt;/li&gt;&lt;li&gt;/settingsと/configでセッション間共通のダッシュボードを共有し、ライブプレビューピッカーに対応しました。&lt;/li&gt;&lt;li&gt;レスポンス生成中の/shareおよび/exportの実行や、高解像度モデルでの画像添付詳細の保持が可能になりました。&lt;/li&gt;&lt;li&gt;バージョン不一致によるマーケットプレイスプラグインの毎起動時の再インストール防止など、多数の不具合を修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.121-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>Azure DevOps、Trello、CypressなどのサービスをGitHub Copilotに接続可能に</title>
+      <link>https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/</link>
+      <guid isPermaLink="false">github-changelog-8b6dba8ede44a6e549ff</guid>
+      <pubDate>Thu, 03 Dec 2026 20:05:47 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Public Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub-verified MCPサーバーであるコネクタを使用して、新たに17のサービスをGitHub Copilotに接続できるようになりました。これにより、既存の30以上のサービスに加えて、さらに多くの外部ツールとの連携が可能になります。これらの新しいコネクタは現在パブリックプレビューとして提供されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;新たに17のサービスをGitHub Copilotに接続可能になった&lt;/li&gt;&lt;li&gt;GitHub-verified MCPサーバーであるコネクタを利用して連携を実現&lt;/li&gt;&lt;li&gt;新しいコネクタはパブリックプレビューとして提供開始&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>Public Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.120のアップデート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.120</link>
+      <guid isPermaLink="false">github-copilot-cli-468132730</guid>
+      <pubDate>Thu, 03 Dec 2026 17:55:24 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.120がリリースされました。今回のアップデートでは、拡張機能の事前読み込み用フラグの追加、モデル評価時のターミナル表示の非表示化、インポート機能の改善、および各種バグ修正と安定性の向上のための多数の変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ローカルCLIセッションで拡張機能の起動前に信頼されたNode.jsモジュールを読み込むための `--extension-preload` フラグを追加しました。&lt;/li&gt;&lt;li&gt;ブラインド評価時にターミナルで選択中のモデルを隠す `--blind` と `--model` の併用をサポートしました。&lt;/li&gt;&lt;li&gt;バージョン1として `1.0` または `1e0` で記述されたJSONLファイルを `copilot sessions import` および `copilot memories import` で受け入れるようにしました。&lt;/li&gt;&lt;li&gt;古典的なインタラクティブ・トランスクリプトに戻すオプションを削除し、常に簡潔なトランスクリプトを使用するように変更しました。&lt;/li&gt;&lt;li&gt;古いトランスクリプトのコピーがメモリ内に残り続ける問題を修正し、JavaScriptヒープの枯渇を防ぎました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.120"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.120-2 リリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.120-2</link>
@@ -1977,36 +2007,6 @@
       <category>GitHub Copilot CLI</category>
       <category>Pre-release</category>
       <category>low</category>
-    </item>
-    <item>
-      <title>GitHub CopilotにおけるClaude Haiku 5.5の提供開始</title>
-      <link>https://github.blog/changelog/2026-10-07-claude-haiku-5-5-in-github-copilot</link>
-      <guid isPermaLink="false">github-changelog-d309be13e53a281a3c73</guid>
-      <pubDate>Wed, 07 Oct 2026 20:12:18 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Anthropicの軽量モデルであるClaude Haiku 5.5がGitHub Copilotで一般提供開始されました。本モデルは、サブエージェント、クイックエディット、ターミナルタスクなどの高速で大量の処理を実行する作業向けに設計されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub CopilotでClaude Haiku 5.5が一般提供（一般公開）されるようになりました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-07-claude-haiku-5-5-in-github-copilot"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>GA</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.94-0 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.94-0</link>
-      <guid isPermaLink="false">github-copilot-cli-406044330</guid>
-      <pubDate>Wed, 07 Oct 2026 18:28:17 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.94-0がリリースされました。管理設定により新しいCLIバージョンが要求された際、通常のプロンプトをブロックせずにアップデートガイダンスを表示する改善が含まれています。また、管理ポリシーによってAssisted Permissionsを無効化し、セッションをManual Approvalモードに維持できるようになりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;管理設定が新しいCLIバージョンを要求した際、通常のプロンプトをブロックせずにアップデートガイダンスを表示するよう改善&lt;/li&gt;&lt;li&gt;管理ポリシーによるAssisted Permissionsの無効化と、セッションのManual Approvalモード維持に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.94-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>漏洩シークレット検出用の専用モデルの提供</title>
-      <link>https://github.blog/changelog/2026-10-07-purpose-built-model-for-leaked-secret-detection</link>
-      <guid isPermaLink="false">github-changelog-d6b735286b3739eabb6b</guid>
-      <pubDate>Wed, 07 Oct 2026 16:13:56 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotにおいて、漏洩したシークレットを検出するための専用モデルが導入されました。この新モデルにより、ソフトウェア開発のスタイルに関わらず、コンテキストを認識したシークレット保護が可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;コンテキストを認識したシークレット検出のための専用モデルの追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-07-purpose-built-model-for-leaked-secret-detection"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>

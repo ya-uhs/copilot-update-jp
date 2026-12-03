@@ -5,9 +5,39 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:25:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:19:48 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.121-0 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.121-0</link>
+      <guid isPermaLink="false">github-copilot-cli-468324410</guid>
+      <pubDate>Thu, 03 Dec 2026 20:45:06 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.121-0がリリースされました。HTTPS ZIPアーカイブからのマーケットプレイスプラグインのインストール機能の追加、設定やダッシュボードの改善、および多数のバグ修正と動作安定化が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;HTTPS ZIPアーカイブからのマーケットプレイスプラグインのインストール（オプションのSHA-256検証付き）に対応しました。&lt;/li&gt;&lt;li&gt;/settingsと/configでセッション間共通のダッシュボードを共有し、ライブプレビューピッカーに対応しました。&lt;/li&gt;&lt;li&gt;レスポンス生成中の/shareおよび/exportの実行や、高解像度モデルでの画像添付詳細の保持が可能になりました。&lt;/li&gt;&lt;li&gt;バージョン不一致によるマーケットプレイスプラグインの毎起動時の再インストール防止など、多数の不具合を修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.121-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>Azure DevOps、Trello、CypressなどのサービスをGitHub Copilotに接続可能に</title>
+      <link>https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/</link>
+      <guid isPermaLink="false">github-changelog-8b6dba8ede44a6e549ff</guid>
+      <pubDate>Thu, 03 Dec 2026 20:05:47 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Public Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub-verified MCPサーバーであるコネクタを使用して、新たに17のサービスをGitHub Copilotに接続できるようになりました。これにより、既存の30以上のサービスに加えて、さらに多くの外部ツールとの連携が可能になります。これらの新しいコネクタは現在パブリックプレビューとして提供されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;新たに17のサービスをGitHub Copilotに接続可能になった&lt;/li&gt;&lt;li&gt;GitHub-verified MCPサーバーであるコネクタを利用して連携を実現&lt;/li&gt;&lt;li&gt;新しいコネクタはパブリックプレビューとして提供開始&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>Public Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.120のアップデート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.120</link>
+      <guid isPermaLink="false">github-copilot-cli-468132730</guid>
+      <pubDate>Thu, 03 Dec 2026 17:55:24 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.120がリリースされました。今回のアップデートでは、拡張機能の事前読み込み用フラグの追加、モデル評価時のターミナル表示の非表示化、インポート機能の改善、および各種バグ修正と安定性の向上のための多数の変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ローカルCLIセッションで拡張機能の起動前に信頼されたNode.jsモジュールを読み込むための `--extension-preload` フラグを追加しました。&lt;/li&gt;&lt;li&gt;ブラインド評価時にターミナルで選択中のモデルを隠す `--blind` と `--model` の併用をサポートしました。&lt;/li&gt;&lt;li&gt;バージョン1として `1.0` または `1e0` で記述されたJSONLファイルを `copilot sessions import` および `copilot memories import` で受け入れるようにしました。&lt;/li&gt;&lt;li&gt;古典的なインタラクティブ・トランスクリプトに戻すオプションを削除し、常に簡潔なトランスクリプトを使用するように変更しました。&lt;/li&gt;&lt;li&gt;古いトランスクリプトのコピーがメモリ内に残り続ける問題を修正し、JavaScriptヒープの枯渇を防ぎました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.120"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.120-2 リリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.120-2</link>
@@ -1976,36 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Public Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotは、組織にインストールされたGitHub Apps向けのサーバー間認証のサポートを開始しました。GitHub Copilot SDKを使用して構築されたサービスやエージェントは、リクエストの送信が可能になります。この機能は現在パブリックプレビューとして提供されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;組織にインストールされたGitHub Apps向けのサーバー間認証を追加&lt;/li&gt;&lt;li&gt;GitHub Copilot SDKを使用したサービスおよびエージェントからのリクエスト送信に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-27-github-copilot-supports-server-to-server-authentication"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot</category>
       <category>Public Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.105-0のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.105-0</link>
-      <guid isPermaLink="false">github-copilot-cli-425866102</guid>
-      <pubDate>Tue, 27 Oct 2026 18:59:58 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.105-0がリリースされました。長時間のコンテキストセッションにおいて、/modelからCopilot Fusion HighまたはMaxを選択できるようになる不具合修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;長時間のコンテキストセッションで、/modelからCopilot Fusion HighまたはMaxを選択できるよう修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.105-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>low</category>
-    </item>
-    <item>
-      <title>企業の競争優位性を維持するAI活用に関する新調査</title>
-      <link>https://www.microsoft.com/en-us/copilot/blog/2026/10/27/the-ai-advantage-your-company-can-keep/</link>
-      <guid isPermaLink="false">m365-blog-0ce88c2260a9e74da765</guid>
-      <pubDate>Tue, 27 Oct 2026 16:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot Blogにおいて、200社以上の企業を対象とした新しい調査結果が発表されました。共有知識を活用してエージェントの協調動作を支援し、業務上の教訓を運用の優位性へ転換する方法について考察しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;200社以上の企業を対象とした共有知識とAIエージェントの協調に関する新しい調査の公開&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/en-us/copilot/blog/2026/10/27/the-ai-advantage-your-company-can-keep/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>unknown</category>
-      <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.104のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.104</link>
-      <guid isPermaLink="false">github-copilot-cli-424965462</guid>
-      <pubDate>Tue, 27 Oct 2026 02:15:11 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.104がリリースされました。マネージドモデル「fusion」のセッション開始動作の改善や、Autopilotセッションにおけるバックグラウンドタスクの待機処理の更新が含まれています。また、Auto設定のフォールバック動作の修正や、実験的モードを有効化しなくてもAssisted Permissionsが利用できるようになるなどの変更が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;マネージドモデル「fusion」がAutoでセッションを開始し、fusionTier設定を適用するように変更&lt;/li&gt;&lt;li&gt;インタラクティブおよびSDKのAutopilotセッションが、COPILOT_TASK_WAIT_TIMEOUT_SECONDSで停止せず、アタッチされたバックグラウンドタスクの待機を継続するように変更（-p --autopilotは引き続きタイムアウトを遵守）&lt;/li&gt;&lt;li&gt;保存されたAuto設定が利用できない場合、毎ターン失敗するのではなくデフォルト設定にフォールバックするように修正&lt;/li&gt;&lt;li&gt;実験的モードを有効にしなくてもAssisted Permissionsが利用可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.104"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
       <category>medium</category>
     </item>
   </channel>

@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:25:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:19:48 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -59,6 +59,36 @@
       <category>high</category>
     </item>
     <item>
+      <title>GitHub Copilot CLI v1.0.121-0 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.121-0</link>
+      <guid isPermaLink="false">github-copilot-cli-468324410</guid>
+      <pubDate>Thu, 03 Dec 2026 20:45:06 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.121-0がリリースされました。HTTPS ZIPアーカイブからのマーケットプレイスプラグインのインストール機能の追加、設定やダッシュボードの改善、および多数のバグ修正と動作安定化が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;HTTPS ZIPアーカイブからのマーケットプレイスプラグインのインストール（オプションのSHA-256検証付き）に対応しました。&lt;/li&gt;&lt;li&gt;/settingsと/configでセッション間共通のダッシュボードを共有し、ライブプレビューピッカーに対応しました。&lt;/li&gt;&lt;li&gt;レスポンス生成中の/shareおよび/exportの実行や、高解像度モデルでの画像添付詳細の保持が可能になりました。&lt;/li&gt;&lt;li&gt;バージョン不一致によるマーケットプレイスプラグインの毎起動時の再インストール防止など、多数の不具合を修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.121-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>Azure DevOps、Trello、CypressなどのサービスをGitHub Copilotに接続可能に</title>
+      <link>https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/</link>
+      <guid isPermaLink="false">github-changelog-8b6dba8ede44a6e549ff</guid>
+      <pubDate>Thu, 03 Dec 2026 20:05:47 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Public Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub-verified MCPサーバーであるコネクタを使用して、新たに17のサービスをGitHub Copilotに接続できるようになりました。これにより、既存の30以上のサービスに加えて、さらに多くの外部ツールとの連携が可能になります。これらの新しいコネクタは現在パブリックプレビューとして提供されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;新たに17のサービスをGitHub Copilotに接続可能になった&lt;/li&gt;&lt;li&gt;GitHub-verified MCPサーバーであるコネクタを利用して連携を実現&lt;/li&gt;&lt;li&gt;新しいコネクタはパブリックプレビューとして提供開始&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>Public Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.120のアップデート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.120</link>
+      <guid isPermaLink="false">github-copilot-cli-468132730</guid>
+      <pubDate>Thu, 03 Dec 2026 17:55:24 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.120がリリースされました。今回のアップデートでは、拡張機能の事前読み込み用フラグの追加、モデル評価時のターミナル表示の非表示化、インポート機能の改善、および各種バグ修正と安定性の向上のための多数の変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ローカルCLIセッションで拡張機能の起動前に信頼されたNode.jsモジュールを読み込むための `--extension-preload` フラグを追加しました。&lt;/li&gt;&lt;li&gt;ブラインド評価時にターミナルで選択中のモデルを隠す `--blind` と `--model` の併用をサポートしました。&lt;/li&gt;&lt;li&gt;バージョン1として `1.0` または `1e0` で記述されたJSONLファイルを `copilot sessions import` および `copilot memories import` で受け入れるようにしました。&lt;/li&gt;&lt;li&gt;古典的なインタラクティブ・トランスクリプトに戻すオプションを削除し、常に簡潔なトランスクリプトを使用するように変更しました。&lt;/li&gt;&lt;li&gt;古いトランスクリプトのコピーがメモリ内に残り続ける問題を修正し、JavaScriptヒープの枯渇を防ぎました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.120"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>medium</category>
+    </item>
+    <item>
       <title>GitHub Copilot CLI v1.0.120-2 リリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.120-2</link>
       <guid isPermaLink="false">github-copilot-cli-467133107</guid>
@@ -76,36 +106,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotのセグメンテーションスキルにより、ターゲットアカウントの主要な連絡先から静的なセグメントを直接作成できるようになります。確認済みの連絡先のみがCustomer Insights - Journeysの静的セグメントに追加され、作成したセグメントはジャーニーで使用可能です。プレビューは2027年2月に、一般提供（GA）は2027年6月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ターゲットアカウントから意思決定者の静的セグメントを直接作成する機能を追加&lt;/li&gt;&lt;li&gt;確認済みの連絡先のみをCustomer Insights - Journeysの静的セグメントに追加&lt;/li&gt;&lt;li&gt;CoworkまたはCustomer Insights Journeysのジャーニーで作成したセグメントを利用可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582571"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: アカウントごとの意思決定者グループの特定機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582570</link>
-      <guid isPermaLink="false">m365-roadmap-f5fe7b6487d65681454a</guid>
-      <pubDate>Wed, 02 Dec 2026 23:58:27 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 CopilotのCoworkにおける「Target Group」スキルにより、アウトリーチの目標とアカウントリストに基づいて、購買決定に関与する主要なステークホルダーや役割を提案することが可能になります。ユーザーは除外された連絡先の確認や役割の修正を行い、セグメント作成前にターゲットグループを検証できます。プレビュー版は2027年2月に提供開始され、GA（一般提供）は2027年6月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;CoworkのTarget Groupスキルによるターゲットグループの提案機能の追加&lt;/li&gt;&lt;li&gt;除外された連絡先の確認および役割の修正機能の追加&lt;/li&gt;&lt;li&gt;セグメント作成前のターゲットグループ検証機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582570"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): アカウント検索・推奨機能の追加</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582569</link>
-      <guid isPermaLink="false">m365-roadmap-c4f02d3b0a4b8affe7d0</guid>
-      <pubDate>Wed, 02 Dec 2026 23:58:27 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft CopilotのCoworkにおける「Account Context skill」により、アウトリーチの目的に応じた適切なアカウントをDynamics 365のデータから提案できるようになります。自然言語による説明に基づいてアカウントリストを作成し、オープンなサービス案件や商談があるアカウントを自動的に除外します。さらに、確認したアカウントをTarget Group skillに引き渡すことで、各アカウントの意思決定者を特定することが可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語によるアウトリーチの目的に基づき、Dynamics 365のデータから最適なアカウントリストを提案&lt;/li&gt;&lt;li&gt;オープンなサービス案件や商談があるアカウントを自動的に検出して除外&lt;/li&gt;&lt;li&gt;確認済みのアカウントをTarget Group skillに引き渡し、意思決定者を特定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582569"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.120-1 のリリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.120-1</link>
-      <guid isPermaLink="false">github-copilot-cli-467027658</guid>
-      <pubDate>Wed, 02 Dec 2026 23:22:53 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.120-1がリリースされ、新しいフラグの追加や複数のバグ修正が行われました。ローカルCLIセッションでのNode.jsモジュール事前読み込みや、ターミナルでのモデル非表示機能が追加されています。また、MCPサーバーの可用性維持やコマンド履歴のナビゲーション改善などの修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;信頼されたNode.jsモジュールをローカルCLIセッションの拡張機能起動前に読み込むための、繰り返し可能な `--extension-preload` フラグを追加しました。&lt;/li&gt;&lt;li&gt;ブラインド評価時にターミナルで選択中のモデルを非表示にするために、`--model` と共に `--blind` を使用できるようにしました。&lt;/li&gt;&lt;li&gt;GitHub APIのレート制限によりポリシーの更新ができない場合でも、最近のレジストリポリシーで許可されたMCPサーバーが利用可能な状態を維持するように修正しました。&lt;/li&gt;&lt;li&gt;Home、End、Ctrl+Aでカーソルを移動した後に編集を行わなかった場合でも、UpおよびDownキーでシェルコマンド履歴のナビゲーションを継続できるようにしました。&lt;/li&gt;&lt;li&gt;`copilot -p --silent` がエージェントの応答のみを出力し、その前にサブエージェントの返答が出力されないように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.120-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
       <category>medium</category>
     </item>
   </channel>
