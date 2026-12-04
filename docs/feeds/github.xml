@@ -5,9 +5,49 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:19:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:58:06 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot のサーバー間認証が一般提供開始</title>
+      <link>https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/</link>
+      <guid isPermaLink="false">github-changelog-431581fed4798d0320c8</guid>
+      <pubDate>Fri, 04 Dec 2026 01:29:34 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot のサーバー間認証が一般提供（GA）となりました。この機能は 10 月にパブリックプレビューとして導入され、Copilot SDK を使用して構築されたサービスやエージェントが短期間有効なトークンで認証できるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;サーバー間認証が一般提供（GA）に移行&lt;/li&gt;&lt;li&gt;パブリックプレビューでの機能が本番利用可能に&lt;/li&gt;&lt;li&gt;Copilot SDK を利用したサービスやエージェントが短期トークンで認証可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>GA</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.121-2 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.121-2</link>
+      <guid isPermaLink="false">github-copilot-cli-468551303</guid>
+      <pubDate>Fri, 04 Dec 2026 01:08:22 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.121-2がリリースされました。Geminiなどのモデル使用時に大文字のフィールド型でフォローアップ質問が表示されない問題の修正や、レート制限リセット時刻のローカルタイムゾーン表示への変更が含まれています。また、バックグラウンドサブエージェントの維持やMCPサーバーの接続安定性に関する修正も行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Geminiなどのモデルが小文字ではなく大文字のフィールド型を使用した場合に発生していた、フォローアップ質問が表示されない問題を修正しました。&lt;/li&gt;&lt;li&gt;24時間以上先のレート制限リセット時刻を、UTCではなくローカルタイムゾーンで表示するように修正しました。&lt;/li&gt;&lt;li&gt;現在のセッションに停止すべき未完了の作業がない場合、/restart実行後もバックグラウンドのサブエージェントが利用可能な状態を維持するようにしました。&lt;/li&gt;&lt;li&gt;list-changeのサブスクリプション復元が拒否された場合でもMCPサーバーが接続状態を維持し、ツールが利用可能なままになるように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.121-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>Copilotコードレビュー：依存関係の脆弱性とライセンスコンプライアンススキャン</title>
+      <link>https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/</link>
+      <guid isPermaLink="false">github-changelog-9b5375f1d60129c6962f</guid>
+      <pubDate>Thu, 03 Dec 2026 23:47:58 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Public Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilotのコードレビュー機能において、依存関係の脆弱性とライセンスコンプライアンスのスキャンが利用可能になりました。これにより、プルリクエスト内でリスクのある依存関係を検出し、マージ前に修正できるようになります。現在、両方のスキャン機能はパブリックプレビュー段階にあります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;プルリクエスト追加時のリスクのある依存関係の検出&lt;/li&gt;&lt;li&gt;依存関係の脆弱性スキャンの追加&lt;/li&gt;&lt;li&gt;ライセンスコンプライアンススキャンの追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>Public Preview</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.121-1のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.121-1</link>
+      <guid isPermaLink="false">github-copilot-cli-468460105</guid>
+      <pubDate>Thu, 03 Dec 2026 22:56:45 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.121-1がリリースされ、新しいtransparentBackground設定の追加や複数の不具合修正が行われました。ターミナルの背景維持、サンドボックス起動失敗の即時報告、プラグインの自動更新などが含まれます。また、Git操作における承認ルールやセッション管理の改善も行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;/settingsに新しいtransparentBackground設定を追加し、GitHubテーマ使用時もターミナルの背景と透明度を維持できるようにしました。&lt;/li&gt;&lt;li&gt;パス承認機能において、サンドボックス起動の失敗を即時報告し、現在のセッションのサンドボックスポリシーを維持するように修正しました。&lt;/li&gt;&lt;li&gt;自動更新されるマーケットプレイスからのプラグインが、新しいフォルダを信頼して記憶することを選択した際に同じCLIセッション内で更新されるようにしました。&lt;/li&gt;&lt;li&gt;Copilot FusionセッションのMarkdownエクスポートおよびgistから、タイムスタンプのみを表示する空のセクションを削除しました。&lt;/li&gt;&lt;li&gt;元のセッションを閉じるかクリアして切り替えた後、無関係なセッションの入力ボックスを満たすのではなく、タイムラインに/refineの結果や復元されたドラフトを表示するようにしました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.121-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.121-0 リリースノート</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.121-0</link>
@@ -1966,46 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.94-5がリリースされました。MCP設定の初期化が中断された際、copilot mcp addコマンドが正常に復帰するよう修正が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;copilot mcp add command recovers cleanly after interrupted MCP config initialization&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.94-5"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
-      <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.94-4</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.94-4</link>
-      <guid isPermaLink="false">github-copilot-cli-406808519</guid>
-      <pubDate>Thu, 08 Oct 2026 12:33:49 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;MCP の有効化/無効化がサーバー検出前に、MCP サーバーを起動せずに動作するようになりました。また、Assisted permissions は不要な手動承認を求める代わりに、可視化されたシェルコードをパーミッションジャッジに送信します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;MCP の有効化/無効化がサーバー検出前に、MCP サーバーを起動せずに機能するよう改善された&lt;/li&gt;&lt;li&gt;Assisted permissions が可視シェルコードをパーミッションジャッジに送信し、不要な手動承認を省くよう変更された&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.94-4"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.94-3 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.94-3</link>
-      <guid isPermaLink="false">github-copilot-cli-406326076</guid>
-      <pubDate>Thu, 08 Oct 2026 01:50:48 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.94-3がリリースされました。モデル選択と--model補完にClaude Haiku 5.5が追加され、管理設定によって起動時のバイパス権限フラグが抑制された場合にポリシー警告が表示されるように修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;モデル選択および--model補完へのClaude Haiku 5.5の追加&lt;/li&gt;&lt;li&gt;管理設定により起動時のバイパス権限フラグが抑制された際のポリシー警告表示の修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.94-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.94-2のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.94-2</link>
-      <guid isPermaLink="false">github-copilot-cli-406253101</guid>
-      <pubDate>Wed, 07 Oct 2026 23:43:16 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.94-2がリリースされました。本バージョンには、各種の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;各種の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.94-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
-      <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.94-1 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.94-1</link>
-      <guid isPermaLink="false">github-copilot-cli-406180306</guid>
-      <pubDate>Wed, 07 Oct 2026 21:31:02 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.94-1がリリースされました。今回のアップデートには、バグ修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;分割ビューの再調整時に、セッションサイドバーの行をクリックした際のセッション切り替えの信頼性を向上&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.94-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
       <category>low</category>
     </item>
   </channel>

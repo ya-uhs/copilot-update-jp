@@ -5,9 +5,49 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:25:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:58:06 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/roadmap.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Outlook: 会議の招待からCopilotで事前準備が可能に</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582703</link>
+      <guid isPermaLink="false">m365-roadmap-fa7176089b134b9b6ef5</guid>
+      <pubDate>Fri, 04 Dec 2026 00:17:04 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Outlookの会議招待メールを開いた際に、メッセージの上部にCopilotカードが表示されるようになります。アクセス可能なメール、ドキュメント、チャットに基づいた3〜4個の重要ポイントからなる短い会議概要を取得できます。より詳細な情報は、チャットで会話を続けることで確認可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;会議招待メールの上部にCopilotカードを表示し、事前準備をサポート&lt;/li&gt;&lt;li&gt;関連するメール、ドキュメント、チャットに基づいた3〜4個の重要ポイントによる会議概要を提供&lt;/li&gt;&lt;li&gt;チャットによる詳細な情報の追加確認に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582703"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Dynamics 365 Contact Center：AIエージェントが無応答時のアクション</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582566</link>
+      <guid isPermaLink="false">m365-roadmap-12ba35ddddd579973f0f</guid>
+      <pubDate>Fri, 04 Dec 2026 00:17:04 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;AIエージェントの無応答時に会話が滞るのを防ぐため、タイムアウト規則を設定できるようになります。管理者が設定した時間を超えてAIエージェントが応答しない場合、顧客へメッセージを送信した上で、人間によるサポートへのルーティングや会話の終了といったアクションを実行可能です。Copilot StudioおよびカスタムAIエージェントをサポートし、ライブチャットおよび非同期メッセージングチャネルで利用できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;AIエージェントの無応答タイムアウト規則を管理者向けに設定可能&lt;/li&gt;&lt;li&gt;対象外の場合のアクションとして、対象キューへのルーティング、ワークストリームルーティングへの解放、または会話の終了を選択可能&lt;/li&gt;&lt;li&gt;顧客やサービス担当者へ任意の通知メッセージを送信する機能を追加&lt;/li&gt;&lt;li&gt;Copilot Service管理センターのタイムアウト規則配下に「AI agent non-response time」という新しいトリガーを追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582566"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Purview DLP：機密情報タイプ（SIT）に基づくCoworkグラウンディングの制限</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582559</link>
+      <guid isPermaLink="false">m365-roadmap-aa815dc0732bbc911015</guid>
+      <pubDate>Fri, 04 Dec 2026 00:17:04 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft Purviewのデータ損失防止（DLP）ポリシーにおいて、機密情報タイプ（SIT）を活用してMicrosoft Coworkのレスポンス生成（グラウンディング）を制限できるようになりました。管理者は、ラベル付けされていない場合でも一致するSITを含むファイルやメールの処理をブロックする条件とアクションを設定可能です。この機能はユーザーのファイルアクセス権や検索での発見可能性には影響を与えません。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot &amp;amp; Cowork DLPポリシーに「Content contains sensitive information types」条件を追加可能になりました&lt;/li&gt;&lt;li&gt;「Restrict Copilot from processing content」アクションを選択してCoworkによる機密データの処理を制限できます&lt;/li&gt;&lt;li&gt;既存の機密度ラベル条件との組み合わせが可能です&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582559"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): システムからのビジネスキル学習機能</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579976</link>
+      <guid isPermaLink="false">m365-roadmap-7100b95f0c8469f8d192</guid>
+      <pubDate>Fri, 04 Dec 2026 00:17:04 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;既存のワークフローやビジネスロジックから組織特有のビジネスキル提案を生成し、エージェントのスキル構築を効率化する機能です。Power AutomateのフローやDataverseのプラグインなどを分析して手順やルールを抽出し、管理者の承認を得てから有効化されます。プレビューは2026年11月、GAは2027年2月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;既存のシステム、ワークフロー、ビジネスロジックから組織に特化したビジネスキル提案を自動生成します。&lt;/li&gt;&lt;li&gt;Power Automateフロー、ビジネスプロセスフロー、Dataverseプラグインおよびスキーマを分析します。&lt;/li&gt;&lt;li&gt;管理者は提案内容をレビューおよび編集し、承認したもののみをアクティブ化できます。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579976"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] [ロードマップ] Microsoft Copilot (Microsoft 365): ターゲットグループの連絡先セグメントを自動生成</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=582571</link>
@@ -967,46 +1007,6 @@
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>high</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] マルチグレーダー比較機能の追加</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=577183</link>
-      <guid isPermaLink="false">m365-roadmap-e3817efbe88a9d4dd9b4</guid>
-      <pubDate>Tue, 20 Oct 2026 23:00:34 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft Power Platform&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Power Platformにおいて、同一の評価に対して複数のグレーダーの結果を比較できる「マルチグレーダー比較」機能が導入されます。これにより、複数のグレーダー間での合意点や相違点、全体的な評価傾向を確認できるようになります。2026年9月にプレビュー版が提供開始され、2026年10月に一般提供（GA）となる予定です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;グレーダーのサイドバイサイド比較、スコア比較、各グレーダーからの説明の確認、評価の一貫性分析が可能&lt;/li&gt;&lt;li&gt;比較スコアビュー、合否比較、グレーダーの説明、各評価を裏付ける証拠を含む結果エクスペリエンスを提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577183"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft Power Platform</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Viva EngageにおけるMicrosoft 365 Copilotエクスペリエンスの強化</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=576709</link>
-      <guid isPermaLink="false">m365-roadmap-b0a7f9f1e3d35a1c8088</guid>
-      <pubDate>Mon, 19 Oct 2026 23:15:15 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Engage MCPを搭載したMicrosoft 365 Copilotの強化により、Viva Engageでの会話の深掘りや洞察の抽出が可能になります。Work IQの統合やMicrosoft 365エコシステムとの連携が深化し、投稿に対するフィードバックの分析やPowerPointデッキの作成などがサポートされます。また、Microsoft 365エージェントへの直接アクセスも可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Engage MCPによる会話の深掘り、議論の統合、洞察の発見機能の追加&lt;/li&gt;&lt;li&gt;リーダーの投稿に対するフィードバックの分析やPowerPointデッキの作成機能&lt;/li&gt;&lt;li&gt;Work IQ統合によるMicrosoft 365全体での作業コンテキストの共有&lt;/li&gt;&lt;li&gt;Copilot in Engage内からのMicrosoft 365エージェントへの直接アクセスの実現&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=576709"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Copilot Studio: GitHub Copilot Harnessを利用したウェブブラウジングのためのComputer Use</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=576272</link>
-      <guid isPermaLink="false">m365-roadmap-7f98cd8fef7d46927a7a</guid>
-      <pubDate>Mon, 19 Oct 2026 23:15:15 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Copilot Studioエージェントが、GitHub Copilot Harnessを活用してウェブサイトの閲覧や操作を行えるネイティブ機能が追加されます。自然言語の指示に基づき、エージェントはウェブページの閲覧、情報抽出、ファイルのダウンロードを実行し、従来の知識ソースやAPI連携を超えたエンドツーエンドのワークフローを完了させることが可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Copilot Harnessを基盤としたウェブブラウジングとウェブサイト操作機能の有効化&lt;/li&gt;&lt;li&gt;自然言語指示によるウェブページのナビゲーション、情報抽出、ファイルダウンロード機能の提供&lt;/li&gt;&lt;li&gt;抽出した情報やファイルを利用したエンドツーエンドのワークフロー実行による対応範囲の拡大&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=576272"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Copilot Studio: Microsoft Purview Information Protection (MPIP)で保護された機密文書のサポート</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=571305</link>
-      <guid isPermaLink="false">m365-roadmap-0b2bba8ca6b60c2fe536</guid>
-      <pubDate>Mon, 19 Oct 2026 23:15:15 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Copilot Studioにおいて、Microsoft Purview Information Protection (MPIP)の機密性ラベルが付与されたファイルをM365チャネルにデプロイされたエージェントへアップロードできるようになります。これにより、ユーザーやエージェントのアカウント権限に基づいてコンテンツが処理され、ラベルによる保護がエンドツーエンドで適用されます。プレビューおよびGA（一般提供）は2026年10月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;MPIPの機密性ラベルで保護されたファイルのアップロードに対応&lt;/li&gt;&lt;li&gt;ユーザーおよびエージェントのアカウント権限に基づくコンテンツ処理の実現&lt;/li&gt;&lt;li&gt;エンドツーエンドでのラベル保護の強制&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=571305"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,234 @@
 [
   {
+    "id": "github-changelog-431581fed4798d0320c8",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+    "published_at": "2026-12-04T01:29:34Z",
+    "title_original": "GitHub Copilot server-to-server authentication is now generally available",
+    "excerpt_original": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "GA",
+    "title_ja": "GitHub Copilot のサーバー間認証が一般提供開始",
+    "summary_ja": "GitHub Copilot のサーバー間認証が一般提供（GA）となりました。この機能は 10 月にパブリックプレビューとして導入され、Copilot SDK を使用して構築されたサービスやエージェントが短期間有効なトークンで認証できるようになります。",
+    "changes": [
+      "サーバー間認証が一般提供（GA）に移行",
+      "パブリックプレビューでの機能が本番利用可能に",
+      "Copilot SDK を利用したサービスやエージェントが短期トークンで認証可能"
+    ],
+    "target_user": [
+      "Developers",
+      "Service owners",
+      "Enterprise customers"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-04T04:57:55Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-04T04:57:36Z",
+    "llm_provider": "Groq"
+  },
+  {
+    "id": "github-copilot-cli-468551303",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.121-2",
+    "published_at": "2026-12-04T01:08:22Z",
+    "title_original": "GitHub Copilot CLI v1.0.121-2",
+    "excerpt_original": "**Fixed** - Show follow-up questions that previously failed to appear when models such as Gemini used uppercase field types. - Show rate-limit reset times 24 hours or more away in your local time zone instead of UTC. - Keep background sub-agents available after /restart when no unfinished work in the current session needs to be stopped - MCP servers stay connected when list-change subscription recovery is refused, so tools remain available.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.121-2 リリースノート",
+    "summary_ja": "GitHub Copilot CLI v1.0.121-2がリリースされました。Geminiなどのモデル使用時に大文字のフィールド型でフォローアップ質問が表示されない問題の修正や、レート制限リセット時刻のローカルタイムゾーン表示への変更が含まれています。また、バックグラウンドサブエージェントの維持やMCPサーバーの接続安定性に関する修正も行われています。",
+    "changes": [
+      "Geminiなどのモデルが小文字ではなく大文字のフィールド型を使用した場合に発生していた、フォローアップ質問が表示されない問題を修正しました。",
+      "24時間以上先のレート制限リセット時刻を、UTCではなくローカルタイムゾーンで表示するように修正しました。",
+      "現在のセッションに停止すべき未完了の作業がない場合、/restart実行後もバックグラウンドのサブエージェントが利用可能な状態を維持するようにしました。",
+      "list-changeのサブスクリプション復元が拒否された場合でもMCPサーバーが接続状態を維持し、ツールが利用可能なままになるように修正しました。"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-04T04:57:56Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-04T04:57:55Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "m365-roadmap-fa7176089b134b9b6ef5",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582703",
+    "published_at": "2026-12-04T00:17:04Z",
+    "title_original": "[Roadmap] Outlook: Prepare with Copilot from a Meeting Invitation",
+    "excerpt_original": "Get ready for your meetings without leaving your inbox. When you open an email with a meeting invitation, you'll see a Copilot card at the top of the message. Tap it to get a short meeting brief of 3–4 key points based on related emails, documents and chats you can access. If you want more detail, you can continue the conversation in chat. More info: https://support.microsoft.com/en-us/outlook/prepare-for-your-meeting-with-copilot GA date: January CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Outlook: 会議の招待からCopilotで事前準備が可能に",
+    "summary_ja": "Outlookの会議招待メールを開いた際に、メッセージの上部にCopilotカードが表示されるようになります。アクセス可能なメール、ドキュメント、チャットに基づいた3〜4個の重要ポイントからなる短い会議概要を取得できます。より詳細な情報は、チャットで会話を続けることで確認可能です。",
+    "changes": [
+      "会議招待メールの上部にCopilotカードを表示し、事前準備をサポート",
+      "関連するメール、ドキュメント、チャットに基づいた3〜4個の重要ポイントによる会議概要を提供",
+      "チャットによる詳細な情報の追加確認に対応"
+    ],
+    "target_user": [
+      "Outlook users",
+      "Microsoft 365 Copilot users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-04T04:57:57Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-04T04:57:56Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "m365-roadmap-12ba35ddddd579973f0f",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582566",
+    "published_at": "2026-12-04T00:17:04Z",
+    "title_original": "[Roadmap] Dynamics 365 Contact Center: Contact Center actions on AI agent non-responsiveness",
+    "excerpt_original": "Conversation continuity for Digital Messaging – AI agent non-response timeout rules This feature keeps messaging conversations from stalling when an AI agent has a glitch or fails to respond. Admins set a timer for Contact Center to monitor responsiveness from an AI agent. If an AI agent fails to respond to the customer within the allocated time, Contact Center can send informational messages and then route the conversation to human support or end it. What it covers: Supports Copilot Studio and custom AI agents on live chat and asynchronous messaging channels. Configurable actions: Route to a target queue, release to workstream routing (with up to five context variables), or end the conversation. Each action can send an optional message to the customer, an informational message to the service representative, or both. Configuration: It's a new trigger, \"AI agent non-response time,\" under Timeout rules in Copilot Service admin center. GA date: October CY2026 Preview date: January CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Dynamics 365 Contact Center：AIエージェントが無応答時のアクション",
+    "summary_ja": "AIエージェントの無応答時に会話が滞るのを防ぐため、タイムアウト規則を設定できるようになります。管理者が設定した時間を超えてAIエージェントが応答しない場合、顧客へメッセージを送信した上で、人間によるサポートへのルーティングや会話の終了といったアクションを実行可能です。Copilot StudioおよびカスタムAIエージェントをサポートし、ライブチャットおよび非同期メッセージングチャネルで利用できます。",
+    "changes": [
+      "AIエージェントの無応答タイムアウト規則を管理者向けに設定可能",
+      "対象外の場合のアクションとして、対象キューへのルーティング、ワークストリームルーティングへの解放、または会話の終了を選択可能",
+      "顧客やサービス担当者へ任意の通知メッセージを送信する機能を追加",
+      "Copilot Service管理センターのタイムアウト規則配下に「AI agent non-response time」という新しいトリガーを追加"
+    ],
+    "target_user": [
+      "Administrators",
+      "Service Representatives"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-04T04:58:01Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-04T04:57:57Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "m365-roadmap-aa815dc0732bbc911015",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582559",
+    "published_at": "2026-12-04T00:17:04Z",
+    "title_original": "[Roadmap] Microsoft Purview: Data Loss Prevention - Restrict Cowork grounding on content with pre-classified sensitive info types",
+    "excerpt_original": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains sensitive information types\" condition to a Copilot & Cowork DLP policy and choose the \"Restrict Copilot from processing content\" action. Content that has already been classified with matching SITs is excluded from Cowork grounding, even when it is not labeled. This does not change the user's access to the content or its discoverability in search. The condition can be combined with existing sensitivity label conditions. GA date: January CY2027 Preview date: January CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft Purview DLP：機密情報タイプ（SIT）に基づくCoworkグラウンディングの制限",
+    "summary_ja": "Microsoft Purviewのデータ損失防止（DLP）ポリシーにおいて、機密情報タイプ（SIT）を活用してMicrosoft Coworkのレスポンス生成（グラウンディング）を制限できるようになりました。管理者は、ラベル付けされていない場合でも一致するSITを含むファイルやメールの処理をブロックする条件とアクションを設定可能です。この機能はユーザーのファイルアクセス権や検索での発見可能性には影響を与えません。",
+    "changes": [
+      "Copilot & Cowork DLPポリシーに「Content contains sensitive information types」条件を追加可能になりました",
+      "「Restrict Copilot from processing content」アクションを選択してCoworkによる機密データの処理を制限できます",
+      "既存の機密度ラベル条件との組み合わせが可能です"
+    ],
+    "target_user": [
+      "Administrators"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-04T04:58:02Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-04T04:58:01Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "m365-roadmap-7100b95f0c8469f8d192",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=579976",
+    "published_at": "2026-12-04T00:17:04Z",
+    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Business Skill learning from your system",
+    "excerpt_original": "Turn the way your business works into the skills your agents use. Business Skill learning from your system transforms the expertise embedded in your existing workflows and business logic into ready-to-use business skill suggestions, tailored specifically to your organization—not generic templates. Instead of building every business skill from scratch, you can unlock the knowledge you’ve already invested in and put it to work for your agents. And you always stay in control: review each suggestion, refine it as needed, and decide when to activate it. No suggested skill becomes active without your approval. Learning analyses Power Automate flows, business process flows in your apps, Dataverse plug-ins, and Dataverse schema to uncover business procedures and rules. This helps organizations accelerate skill creation and ground agents in how their business actually works, rather than relying on generic knowledge alone. GA date: February CY2027 Preview date: November CY2026",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): システムからのビジネスキル学習機能",
+    "summary_ja": "既存のワークフローやビジネスロジックから組織特有のビジネスキル提案を生成し、エージェントのスキル構築を効率化する機能です。Power AutomateのフローやDataverseのプラグインなどを分析して手順やルールを抽出し、管理者の承認を得てから有効化されます。プレビューは2026年11月、GAは2027年2月に予定されています。",
+    "changes": [
+      "既存のシステム、ワークフロー、ビジネスロジックから組織に特化したビジネスキル提案を自動生成します。",
+      "Power Automateフロー、ビジネスプロセスフロー、Dataverseプラグインおよびスキーマを分析します。",
+      "管理者は提案内容をレビューおよび編集し、承認したもののみをアクティブ化できます。"
+    ],
+    "target_user": [
+      "管理者",
+      "組織のIT担当者"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-04T04:58:03Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-04T04:58:02Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-9b5375f1d60129c6962f",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+    "published_at": "2026-12-03T23:47:58Z",
+    "title_original": "Copilot code review: Dependency vulnerability and license compliance scans",
+    "excerpt_original": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "Public Preview",
+    "title_ja": "Copilotコードレビュー：依存関係の脆弱性とライセンスコンプライアンススキャン",
+    "summary_ja": "GitHub Copilotのコードレビュー機能において、依存関係の脆弱性とライセンスコンプライアンスのスキャンが利用可能になりました。これにより、プルリクエスト内でリスクのある依存関係を検出し、マージ前に修正できるようになります。現在、両方のスキャン機能はパブリックプレビュー段階にあります。",
+    "changes": [
+      "プルリクエスト追加時のリスクのある依存関係の検出",
+      "依存関係の脆弱性スキャンの追加",
+      "ライセンスコンプライアンススキャンの追加"
+    ],
+    "target_user": [
+      "developers"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-04T04:58:04Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-04T04:58:03Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-468460105",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.121-1",
+    "published_at": "2026-12-03T22:56:45Z",
+    "title_original": "GitHub Copilot CLI v1.0.121-1",
+    "excerpt_original": "**Added** - Use the new `transparentBackground` setting in `/settings` to keep your terminal's background and transparency while using the GitHub theme. **Fixed** - Path approval now reports sandbox startup failures immediately and keeps the current session's sandbox policy unchanged. - Plugins from auto-updating marketplaces update in the same CLI session when you choose to trust and remember a new folder. - Markdown exports and gists of Copilot Fusion sessions no longer include empty sections that show only a timestamp. - Show /refine results or recovered drafts in the timeline instead of filling an unrelated session's input box after you close the original session or clear it and switch away. - `/restart` restores sessions and MCP servers when `--additional-mcp-config` is supplied through shell process substitution (`@<(...)`). - Keep sessions visible while their host reconnects, and refresh the list as soon as the connection returns. - Keep recurring /every cron schedules on time after your Mac wakes from sleep - In plan mode, Assisted Permissions no longer treats a request to make changes, such as creating a Git branch, as approval to proceed. - Commands that create, modify, or delete Git branches or tags follow normal shell approval rules instead of being treated as read-only. - Autopilot with Assisted Permissions continues to review unrelated tool calls after automatically denying a subagent's tool call. - Restore colors and formatting in hook progress messages when CLI color output is enabled",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.121-1のリリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.121-1がリリースされ、新しいtransparentBackground設定の追加や複数の不具合修正が行われました。ターミナルの背景維持、サンドボックス起動失敗の即時報告、プラグインの自動更新などが含まれます。また、Git操作における承認ルールやセッション管理の改善も行われています。",
+    "changes": [
+      "/settingsに新しいtransparentBackground設定を追加し、GitHubテーマ使用時もターミナルの背景と透明度を維持できるようにしました。",
+      "パス承認機能において、サンドボックス起動の失敗を即時報告し、現在のセッションのサンドボックスポリシーを維持するように修正しました。",
+      "自動更新されるマーケットプレイスからのプラグインが、新しいフォルダを信頼して記憶することを選択した際に同じCLIセッション内で更新されるようにしました。",
+      "Copilot FusionセッションのMarkdownエクスポートおよびgistから、タイムスタンプのみを表示する空のセクションを削除しました。",
+      "元のセッションを閉じるかクリアして切り替えた後、無関係なセッションの入力ボックスを満たすのではなく、タイムラインに/refineの結果や復元されたドラフトを表示するようにしました。"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-04T04:58:06Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-04T04:58:04Z",
+    "llm_provider": "Gemini"
+  },
+  {
     "id": "github-copilot-cli-468324410",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.121-0",
