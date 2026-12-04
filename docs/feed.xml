@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 04:58:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:35:43 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.121 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.121</link>
+      <guid isPermaLink="false">github-copilot-cli-469476466</guid>
+      <pubDate>Fri, 04 Dec 2026 17:16:46 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.121では、ターミナルの背景透過設定やHTTPS ZIPアーカイブからのマーケットプレイスプラグインのインストールがサポートされました。また、モデルの挙動改善やMCPサーバー・サンドイッチ機能に関する多数の不具合修正と安定性の向上が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;/settingsの新しいtransparentBackground設定により、GitHubテーマ使用時にターミナルの背景と透過性を維持できるようになりました。&lt;/li&gt;&lt;li&gt;オプションのSHA-256検証付きで、HTTPSのZIPアーカイブからマーケットプレイスプラグインをインストールできるようになりました。&lt;/li&gt;&lt;li&gt;Geminiなどのモデルが大文字のフィールドタイプを使用した場合に、表示されなかったフォローアップ質問を表示するように修正しました。&lt;/li&gt;&lt;li&gt;24時間以上先のレート制限リセット時間をUTCではなくローカルタイムゾーンで表示するように改善しました。&lt;/li&gt;&lt;li&gt;計画モードにおいて、Gitブランチの作成などの変更要求を自動的に承認とみなさないようにアシステッドパーミッションの動作を修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.121"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot のサーバー間認証が一般提供開始</title>
       <link>https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/</link>
@@ -1997,16 +2007,6 @@
       <category>GitHub Copilot</category>
       <category>GA</category>
       <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilotでの画像生成および編集機能の追加</title>
-      <link>https://github.blog/changelog/2026-10-28-generate-and-edit-images-directly-in-copilot</link>
-      <guid isPermaLink="false">github-changelog-a8d5896b41e236f8c3b2</guid>
-      <pubDate>Wed, 28 Oct 2026 15:30:55 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotにおいて、自然言語を使用した画像の生成と編集ができるようになりました。画像生成を要求すると、選択された推論モデルが専用の画像生成ツールを呼び出します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Copilotで自然言語による画像の生成と編集が可能になりました&lt;/li&gt;&lt;li&gt;画像生成の要求時に、選択された推論モデルが専用の画像生成ツールを呼び出します&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-28-generate-and-edit-images-directly-in-copilot"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>

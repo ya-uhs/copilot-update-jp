@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 04:58:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:35:44 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -89,6 +89,16 @@
       <category>high</category>
     </item>
     <item>
+      <title>GitHub Copilot CLI v1.0.121 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.121</link>
+      <guid isPermaLink="false">github-copilot-cli-469476466</guid>
+      <pubDate>Fri, 04 Dec 2026 17:16:46 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.121では、ターミナルの背景透過設定やHTTPS ZIPアーカイブからのマーケットプレイスプラグインのインストールがサポートされました。また、モデルの挙動改善やMCPサーバー・サンドイッチ機能に関する多数の不具合修正と安定性の向上が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;/settingsの新しいtransparentBackground設定により、GitHubテーマ使用時にターミナルの背景と透過性を維持できるようになりました。&lt;/li&gt;&lt;li&gt;オプションのSHA-256検証付きで、HTTPSのZIPアーカイブからマーケットプレイスプラグインをインストールできるようになりました。&lt;/li&gt;&lt;li&gt;Geminiなどのモデルが大文字のフィールドタイプを使用した場合に、表示されなかったフォローアップ質問を表示するように修正しました。&lt;/li&gt;&lt;li&gt;24時間以上先のレート制限リセット時間をUTCではなくローカルタイムゾーンで表示するように改善しました。&lt;/li&gt;&lt;li&gt;計画モードにおいて、Gitブランチの作成などの変更要求を自動的に承認とみなさないようにアシステッドパーミッションの動作を修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.121"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>medium</category>
+    </item>
+    <item>
       <title>GitHub Copilot CLI v1.0.121-2 リリースノート</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.121-2</link>
       <guid isPermaLink="false">github-copilot-cli-468551303</guid>
@@ -96,16 +106,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.121-2がリリースされました。Geminiなどのモデル使用時に大文字のフィールド型でフォローアップ質問が表示されない問題の修正や、レート制限リセット時刻のローカルタイムゾーン表示への変更が含まれています。また、バックグラウンドサブエージェントの維持やMCPサーバーの接続安定性に関する修正も行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Geminiなどのモデルが小文字ではなく大文字のフィールド型を使用した場合に発生していた、フォローアップ質問が表示されない問題を修正しました。&lt;/li&gt;&lt;li&gt;24時間以上先のレート制限リセット時刻を、UTCではなくローカルタイムゾーンで表示するように修正しました。&lt;/li&gt;&lt;li&gt;現在のセッションに停止すべき未完了の作業がない場合、/restart実行後もバックグラウンドのサブエージェントが利用可能な状態を維持するようにしました。&lt;/li&gt;&lt;li&gt;list-changeのサブスクリプション復元が拒否された場合でもMCPサーバーが接続状態を維持し、ツールが利用可能なままになるように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.121-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Outlook: 会議の招待からCopilotで事前準備が可能に</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582703</link>
-      <guid isPermaLink="false">m365-roadmap-fa7176089b134b9b6ef5</guid>
-      <pubDate>Fri, 04 Dec 2026 00:17:04 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Outlookの会議招待メールを開いた際に、メッセージの上部にCopilotカードが表示されるようになります。アクセス可能なメール、ドキュメント、チャットに基づいた3〜4個の重要ポイントからなる短い会議概要を取得できます。より詳細な情報は、チャットで会話を続けることで確認可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;会議招待メールの上部にCopilotカードを表示し、事前準備をサポート&lt;/li&gt;&lt;li&gt;関連するメール、ドキュメント、チャットに基づいた3〜4個の重要ポイントによる会議概要を提供&lt;/li&gt;&lt;li&gt;チャットによる詳細な情報の追加確認に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582703"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
       <category>medium</category>
     </item>
   </channel>
