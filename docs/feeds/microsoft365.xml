@@ -5,9 +5,89 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 04:58:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:21:28 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/microsoft365.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Work IQ：SharePointツールの導入</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=570156</link>
+      <guid isPermaLink="false">m365-roadmap-3de0d3dfbc6b0f365e94</guid>
+      <pubDate>Fri, 04 Dec 2026 23:55:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;開発者が自身のアプリケーションに豊富な機能やカスタマイズされたエージェントアクションを組み込めるよう、SharePoint内のCopilotを支えるツールをWork IQに導入します。プレビュー版の提供は2026年10月、一般提供（GA）は2027年2月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;SharePoint内のCopilotを支えるツールをWork IQに導入&lt;/li&gt;&lt;li&gt;開発者がアプリケーションに機能やエージェントアクションを組み込むことが可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570156"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Dynamics 365 Human Resources: Copilotによるエージェント型ケース管理</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581898</link>
+      <guid isPermaLink="false">m365-roadmap-67274a7e5cbbec953322</guid>
+      <pubDate>Fri, 04 Dec 2026 23:19:49 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Human ResourcesにCopilotを活用したエージェント型のケース管理機能が追加されます。従業員は休暇や福利厚生などの人事関連の問い合わせや依頼を自主的に作成・追跡できるようになります。また、人事チームは構造化されたワークフローを通じて、リクエストの調査、管理、解決を効率的に行うことが可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;従業員によるHR関連の問い合わせやリクエストの作成（ケース作成）&lt;/li&gt;&lt;li&gt;リクエストの性質に応じたケースの分類（ケース分類）&lt;/li&gt;&lt;li&gt;提出済みケースのステータスと進捗の確認（ケース追跡）&lt;/li&gt;&lt;li&gt;ケースの更新や解決に関する通知機能（ケース通知）&lt;/li&gt;&lt;li&gt;構造化されたワークフローを通じたHRチームによるリクエストの調査・管理・解決（統合HRケース管理）&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581898"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: 生成UIによるリッチで視覚的な応答</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581864</link>
+      <guid isPermaLink="false">m365-roadmap-560071abbbd7ad3b8549</guid>
+      <pubDate>Fri, 04 Dec 2026 23:19:37 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotに、生成UIを活用したリッチで視覚的かつインタラクティブな応答機能が追加されます。この機能により、情報の探索や意思決定、アクションの実行がより容易になります。一般提供（GA）は2026年12月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;情報の探索や意思決定、アクションを支援する生成UIによる視覚的およびインタラクティブな応答の提供&lt;/li&gt;&lt;li&gt;一般提供（GA）の開始時期を2026年12月に予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581864"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Ink Canvasの導入：ペン、タッチ、Copilotによるアイデアの記録と展開</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=571190</link>
+      <guid isPermaLink="false">m365-roadmap-db027556082ac6dc4f65</guid>
+      <pubDate>Fri, 04 Dec 2026 23:15:54 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365にInk Canvas機能が導入され、ペン、タッチ、およびCopilotを活用したアイデアの記録と発展が可能になります。一般提供（GA）の時期は2027年4暦年を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ペンとタッチ操作によるInk Canvas機能の追加&lt;/li&gt;&lt;li&gt;Copilotを活用したアイデア作成・発展機能の統合&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=571190"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 CopilotのTeamsワークフローへの統合</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582104</link>
+      <guid isPermaLink="false">m365-roadmap-195fb691dc5f7c9fac4d</guid>
+      <pubDate>Fri, 04 Dec 2026 23:10:39 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 CopilotをTeamsワークフローに追加し、情報の要約やコンテンツ生成、データ変換に活用できるようになります。事前構築されたテンプレートの利用やカスタムワークフローの作成が可能で、必要に応じて人間のレビュー工程を含めることもできます。一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;TeamsワークフローでMicrosoft 365 Copilotを利用可能にする機能の追加&lt;/li&gt;&lt;li&gt;事前構築済みのテンプレートまたはカスタムワークフローによる情報の要約、コンテンツ生成、データ変換&lt;/li&gt;&lt;li&gt;人間によるレビュー手順を含める機能の実装&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582104"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Purview: Copilot Studio エージェント向け DLP</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582697</link>
+      <guid isPermaLink="false">m365-roadmap-d1384424ddc0a3470ac6</guid>
+      <pubDate>Fri, 04 Dec 2026 23:10:09 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;管理者は Microsoft Purview のデータ損失防止（DLP）を使用して、Microsoft Copilot Studio で作成されたエージェントとのやり取りにおける機密データを保護できるようになりました。DLP ポリシーを特定のエージェントに適用することで、ユーザーのプロンプト、エージェントの応答、およびサポートされているツール呼び出しや結果における機密情報をブロックできます。ポリシーの一致やアクションは DLP アラートおよびアクティビティ エクスプローラーに表示され、管理者はアクティビティを調査することが可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Agents ロケーション向けの DLP ポリシーを作成し、特定のエージェントを対象に指定可能&lt;/li&gt;&lt;li&gt;ユーザープロンプト、エージェントの応答、ツール呼び出しと結果における機密情報のブロック&lt;/li&gt;&lt;li&gt;DLP アラートおよびアクティビティ エクスプローラーでのポリシー一致とアクションの表示&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582697"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Teams: 電話参加者に対するCopilotの明示的な同意機能の追加</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582700</link>
+      <guid isPermaLink="false">m365-roadmap-e6c42f0da36295af8a93</guid>
+      <pubDate>Fri, 04 Dec 2026 23:09:31 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Teamsの会議や1対1の通話に電話（PSTN）で参加するユーザーは、Copilot利用時の音声の扱いを選択できるようになります。明示的な同意ポリシーは、録音や文字起こしと同様にCopilotもカバーし、一度の決定が3つすべてに適用されます。電話参加者は、プロンプトに対して「1」を押して同意して発言するか、「2」を押して拒否してミュートを維持します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;電話参加者（PSTN）向けの明示的な同意機能がCopilotにも適用されるように拡張&lt;/li&gt;&lt;li&gt;録音、文字起こし、Copilotに対して単一のポリシー決定が適用され、重複した確認を防止&lt;/li&gt;&lt;li&gt;プロンプト表示時に、電話参加者がキー入力（同意は1、拒否は2）で対応可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582700"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] 政府クラウドにおけるEdgeサイドバーおよび新規タブページのMicrosoft Copilotサポート</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582706</link>
+      <guid isPermaLink="false">m365-roadmap-82dd79eb015c92dd7b68</guid>
+      <pubDate>Fri, 04 Dec 2026 23:09:16 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotは、Edgeブラウザーのサイドバーおよび新規タブページにおいて、政府クラウド（GCC-M、GCC-H、DoD）のサポートを追加します。この機能一般提供（GA）は2027年1月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Edgeのサイドバーおよび新規タブページのCopilotで政府クラウド（GCC-M、GCC-H、DoD）のサポートを開始&lt;/li&gt;&lt;li&gt;一般提供（GA）の時期は2027年1月を予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582706"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] Outlook: 会議の招待からCopilotで事前準備が可能に</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=582703</link>
@@ -1924,86 +2004,6 @@
       <guid isPermaLink="false">m365-roadmap-2c4785c74daaf5fc205c</guid>
       <pubDate>Mon, 28 Sep 2026 22:58:08 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;WordおよびCoworkで利用可能なCopilotのリーガルプラグインは、法的文書の要約、ドラフト作成、レビュー、レッドライニングを支援します。Microsoft 365のワークコンテキストを活用し、サポートされているサードパーティの法的情報源と接続可能です。プレビューは2026年4月、一般提供（GA）は2026年10月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;法的文書の要約、ドラフト作成、レビュー、レッドライニングを行う専門的なスキルを提供&lt;/li&gt;&lt;li&gt;WordおよびCoworkで利用可能&lt;/li&gt;&lt;li&gt;Microsoft 365のワークコンテキストの利用およびサポートされるサードパーティ製法的情報源との接続に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=571884"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Purview: SharePoint および OneDrive の自動ラベル付けの上限を拡大</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=571309</link>
-      <guid isPermaLink="false">m365-roadmap-4cabaed563df0a400d5b</guid>
-      <pubDate>Mon, 28 Sep 2026 22:58:08 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Purviewの情報保護機能において、SharePointとOneDriveの自動ラベル付けの最大容量が、テナントあたり1日あたり10万ファイルから50万ファイルに引き上げられます。これにより、組織は保存データをより迅速に保護し、Microsoft 365 Copilotに向けたデータ準備を強化できます。一般提供（GA）は2026年11月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;SharePointおよびOneDriveの自動ラベル付けの最大容量を、テナントあたり1日あたり100,000ファイルから500,000ファイルに拡大&lt;/li&gt;&lt;li&gt;一般提供（GA）の時期は2026年11月を予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=571309"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] OneDrive: Copilot向けプロンプトギャラリー</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=571308</link>
-      <guid isPermaLink="false">m365-roadmap-f01e5f4b741edf121322</guid>
-      <pubDate>Mon, 28 Sep 2026 22:58:08 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;OneDriveに、Copilotの利用を容易にする新しいプロンプトギャラリーが追加されます。一般的なファイルタスク向けのすぐに使えるプロンプトを提供し、カテゴリ別の探索やプロンプトのカスタことが可能です。アクセス方法には、OneDrive右下のCopilotボタンやチャットペイン内の「+」ボタンが含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;一般的なファイルタスク向けにすぐに使えるプロンプトを提供するPrompt Galleryを追加&lt;/li&gt;&lt;li&gt;Create、Analyze、Find、Collaborateなどのカテゴリ別プロンプトの探索機能を提供&lt;/li&gt;&lt;li&gt;OneDrive右下のCopilotボタンやチャットペインの「+」ボタンからプロンプトギャラリーへアクセス可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=571308"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Clipchamp：Copilotによる動画作成機能のアップデート</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=570963</link>
-      <guid isPermaLink="false">m365-roadmap-dc9076781a1b0632b11a</guid>
-      <pubDate>Mon, 28 Sep 2026 22:58:08 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Clipchampの動画ハブに、Copilotを活用したエージェント型動画作成機能が追加されます。ユーザーは明示的な文書やWorkIQの暗黙的な知識に基づき、プロンプトから動画の生成、編集、推敲を行うことが可能です。チャット内での動画のプレビューや再生、および完成に向けた反復的な作業の継続がサポートされます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;プロンプトを基にした動画の生成、編集、推敲機能の追加&lt;/li&gt;&lt;li&gt;明示的な文書やWorkIQの知識に基づく動画作成のグラウンディング&lt;/li&gt;&lt;li&gt;チャット内での直接的な動画プレビューと再生機能&lt;/li&gt;&lt;li&gt;完成に向けた反復的な編集プロセスの継続機能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570963"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Power Platform ガバナンスおよび管理：Maker Guidelines</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=570967</link>
-      <guid isPermaLink="false">m365-roadmap-800b064ee1184a02ec91</guid>
-      <pubDate>Fri, 25 Sep 2026 22:37:50 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Maker guidelines機能により、組織はCopilot Studioのメーカーに対して作業フロー内で直接ガイダンスを提供できるようになります。管理者は、承認されたツール、モデル、コネクター、チャネルを説明し、ポリシーやサポートへの案内を表示することが可能です。このメッセージはCopilot Studio内のReviewペインに表示され、メーカーは作業を離れることなく組織の期待事項の把握やサポートへのアクセスが行えます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;管理者が環境内で承認されているツール、モデル、コネクター、チャネルを説明するガイダンスを提供可能に&lt;/li&gt;&lt;li&gt;ポリシー、リクエストプロセス、サポート連絡先への案内を表示&lt;/li&gt;&lt;li&gt;メッセージがエージェントのブロッカーや警告と並んでReviewペインに常時表示される機能を追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570967"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] PowerPoint: Copilot向けの非同期通知機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=570436</link>
-      <guid isPermaLink="false">m365-roadmap-d26feaae96a6a7247582</guid>
-      <pubDate>Fri, 25 Sep 2026 22:37:50 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;PowerPointでのCopilotの処理完了や確認事項について、ユーザーがアプリを離れたり、デバイスを切り替えたり、オフラインになったりした後でも通知を受け取れるようになる機能です。作業の終了や対応が必要なタイミングを確実にお知らせします。一般提供（GA）は2026年10月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;PowerPointでのCopilotの処理について非同期通知を有効化&lt;/li&gt;&lt;li&gt;アプリの終了、デバイスの切り替え、オフライン移行、作業終了後でも通知を受信可能&lt;/li&gt;&lt;li&gt;作業完了時や要対応時にユーザーへ通知を送信&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570436"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>新しいCopilotの導入：Home、Code、Autopilot機能の発表</title>
-      <link>https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/</link>
-      <guid isPermaLink="false">m365-blog-db5e9ebc132376747b28</guid>
-      <pubDate>Fri, 25 Sep 2026 12:07:25 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoftは、個人の能力や組織の成果を拡大するためにMicrosoft Copilotを刷新することを発表しました。今回の更新では、Home、Code、Autopilotといった新しい要素が導入されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft Copilotの刷新と機能拡張の発表&lt;/li&gt;&lt;li&gt;Home、Code、Autopilotの導入&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Field Service モバイルアプリにおける Microsoft Copilot</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=571663</link>
-      <guid isPermaLink="false">m365-roadmap-9d70e2f3ea9c62c1af37</guid>
-      <pubDate>Thu, 24 Sep 2026 22:58:55 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Field Service モバイルアプリに Microsoft Copilot が導入され、現場作業員向けに対話型AIチャット機能が提供されます。技術者は自然言語で Dynamics 365 Field Service のデータに関する質問を行い、アプリの操作画面や組織の Dataverse データに基づく文脈に沿った回答を得ることができます。標準機能による Dataverse のQ&amp;amp;Aに加え、組織はカスタムエクスペリエンスやエージェントを追加して機能を拡張することが可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;モバイルアプリへの conversational AI chat 機能の追加&lt;/li&gt;&lt;li&gt;Dataverse データに関する自然言語での質問と文脈に沿った回答の取得&lt;/li&gt;&lt;li&gt;カスタムエクスペリエンスやエージェントによる機能拡張への対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=571663"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] PowerPoint: ブランドキットにおけるスキル</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=569018</link>
-      <guid isPermaLink="false">m365-roadmap-6c34d5ae75aec7606c23</guid>
-      <pubDate>Wed, 23 Sep 2026 22:59:12 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;PowerPointのブランドキットにスキル（.mdファイル）をアップロードし、PPT Copilot内で使用できるようになります。この機能は2026年10月に一般提供（GA）が開始される予定です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ブランドキットへのスキル（.mdファイル）のアップロード機能の追加&lt;/li&gt;&lt;li&gt;PPT Copilot内でのスキル利用機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=569018"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>

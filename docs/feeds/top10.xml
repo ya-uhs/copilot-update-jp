@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 18:35:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:21:28 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: 生成UIによるリッチで視覚的な応答</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581864</link>
+      <guid isPermaLink="false">m365-roadmap-560071abbbd7ad3b8549</guid>
+      <pubDate>Fri, 04 Dec 2026 23:19:37 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotに、生成UIを活用したリッチで視覚的かつインタラクティブな応答機能が追加されます。この機能により、情報の探索や意思決定、アクションの実行がより容易になります。一般提供（GA）は2026年12月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;情報の探索や意思決定、アクションを支援する生成UIによる視覚的およびインタラクティブな応答の提供&lt;/li&gt;&lt;li&gt;一般提供（GA）の開始時期を2026年12月に予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581864"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Purview: Copilot Studio エージェント向け DLP</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582697</link>
+      <guid isPermaLink="false">m365-roadmap-d1384424ddc0a3470ac6</guid>
+      <pubDate>Fri, 04 Dec 2026 23:10:09 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;管理者は Microsoft Purview のデータ損失防止（DLP）を使用して、Microsoft Copilot Studio で作成されたエージェントとのやり取りにおける機密データを保護できるようになりました。DLP ポリシーを特定のエージェントに適用することで、ユーザーのプロンプト、エージェントの応答、およびサポートされているツール呼び出しや結果における機密情報をブロックできます。ポリシーの一致やアクションは DLP アラートおよびアクティビティ エクスプローラーに表示され、管理者はアクティビティを調査することが可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Agents ロケーション向けの DLP ポリシーを作成し、特定のエージェントを対象に指定可能&lt;/li&gt;&lt;li&gt;ユーザープロンプト、エージェントの応答、ツール呼び出しと結果における機密情報のブロック&lt;/li&gt;&lt;li&gt;DLP アラートおよびアクティビティ エクスプローラーでのポリシー一致とアクションの表示&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582697"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub Copilot のサーバー間認証が一般提供開始</title>
       <link>https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/</link>
@@ -87,26 +107,6 @@
       <category>GitHub Copilot</category>
       <category>unknown</category>
       <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.121 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.121</link>
-      <guid isPermaLink="false">github-copilot-cli-469476466</guid>
-      <pubDate>Fri, 04 Dec 2026 17:16:46 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.121では、ターミナルの背景透過設定やHTTPS ZIPアーカイブからのマーケットプレイスプラグインのインストールがサポートされました。また、モデルの挙動改善やMCPサーバー・サンドイッチ機能に関する多数の不具合修正と安定性の向上が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;/settingsの新しいtransparentBackground設定により、GitHubテーマ使用時にターミナルの背景と透過性を維持できるようになりました。&lt;/li&gt;&lt;li&gt;オプションのSHA-256検証付きで、HTTPSのZIPアーカイブからマーケットプレイスプラグインをインストールできるようになりました。&lt;/li&gt;&lt;li&gt;Geminiなどのモデルが大文字のフィールドタイプを使用した場合に、表示されなかったフォローアップ質問を表示するように修正しました。&lt;/li&gt;&lt;li&gt;24時間以上先のレート制限リセット時間をUTCではなくローカルタイムゾーンで表示するように改善しました。&lt;/li&gt;&lt;li&gt;計画モードにおいて、Gitブランチの作成などの変更要求を自動的に承認とみなさないようにアシステッドパーミッションの動作を修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.121"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.121-2 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.121-2</link>
-      <guid isPermaLink="false">github-copilot-cli-468551303</guid>
-      <pubDate>Fri, 04 Dec 2026 01:08:22 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.121-2がリリースされました。Geminiなどのモデル使用時に大文字のフィールド型でフォローアップ質問が表示されない問題の修正や、レート制限リセット時刻のローカルタイムゾーン表示への変更が含まれています。また、バックグラウンドサブエージェントの維持やMCPサーバーの接続安定性に関する修正も行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Geminiなどのモデルが小文字ではなく大文字のフィールド型を使用した場合に発生していた、フォローアップ質問が表示されない問題を修正しました。&lt;/li&gt;&lt;li&gt;24時間以上先のレート制限リセット時刻を、UTCではなくローカルタイムゾーンで表示するように修正しました。&lt;/li&gt;&lt;li&gt;現在のセッションに停止すべき未完了の作業がない場合、/restart実行後もバックグラウンドのサブエージェントが利用可能な状態を維持するようにしました。&lt;/li&gt;&lt;li&gt;list-changeのサブスクリプション復元が拒否された場合でもMCPサーバーが接続状態を維持し、ツールが利用可能なままになるように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.121-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>

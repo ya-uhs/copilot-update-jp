@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 04:58:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:21:28 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/important.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: 生成UIによるリッチで視覚的な応答</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581864</link>
+      <guid isPermaLink="false">m365-roadmap-560071abbbd7ad3b8549</guid>
+      <pubDate>Fri, 04 Dec 2026 23:19:37 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotに、生成UIを活用したリッチで視覚的かつインタラクティブな応答機能が追加されます。この機能により、情報の探索や意思決定、アクションの実行がより容易になります。一般提供（GA）は2026年12月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;情報の探索や意思決定、アクションを支援する生成UIによる視覚的およびインタラクティブな応答の提供&lt;/li&gt;&lt;li&gt;一般提供（GA）の開始時期を2026年12月に予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581864"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Purview: Copilot Studio エージェント向け DLP</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582697</link>
+      <guid isPermaLink="false">m365-roadmap-d1384424ddc0a3470ac6</guid>
+      <pubDate>Fri, 04 Dec 2026 23:10:09 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;管理者は Microsoft Purview のデータ損失防止（DLP）を使用して、Microsoft Copilot Studio で作成されたエージェントとのやり取りにおける機密データを保護できるようになりました。DLP ポリシーを特定のエージェントに適用することで、ユーザーのプロンプト、エージェントの応答、およびサポートされているツール呼び出しや結果における機密情報をブロックできます。ポリシーの一致やアクションは DLP アラートおよびアクティビティ エクスプローラーに表示され、管理者はアクティビティを調査することが可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Agents ロケーション向けの DLP ポリシーを作成し、特定のエージェントを対象に指定可能&lt;/li&gt;&lt;li&gt;ユーザープロンプト、エージェントの応答、ツール呼び出しと結果における機密情報のブロック&lt;/li&gt;&lt;li&gt;DLP アラートおよびアクティビティ エクスプローラーでのポリシー一致とアクションの表示&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582697"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub Copilot のサーバー間認証が一般提供開始</title>
       <link>https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/</link>
