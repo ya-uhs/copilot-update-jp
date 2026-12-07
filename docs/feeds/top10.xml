@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:21:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:29:35 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.123-0</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.123-0</link>
+      <guid isPermaLink="false">github-copilot-cli-472848152</guid>
+      <pubDate>Mon, 07 Dec 2026 20:29:22 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の v1.0.123-0 では、スキル情報がプロンプト予算を超えると警告し、`SKILL_CHAR_BUDGET` で上限を調整できるようになりました。また、/settings でプログラム的なツール呼び出しをオプトインでき、デフォルトは無効です。長時間実行セッションのメモリ使用量が削減され、ロード中やエラー時のメッセージ表示が改善されました。多数のバグ修正により、セッションの信頼性と操作性が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;スキルが予算超過した際に警告し、`SKILL_CHAR_BUDGET` で上限調整可能にした&lt;/li&gt;&lt;li&gt;/settings でプログラム的ツール呼び出しをオプトイン（デフォルトオフ）にした&lt;/li&gt;&lt;li&gt;長時間実行セッションのメモリ使用量を削減し、履歴はオンデマンドで保持&lt;/li&gt;&lt;li&gt;/subagents で補完モデル検索時にロード・エラーメッセージを表示し、Esc でキャンセル可能にした&lt;/li&gt;&lt;li&gt;自動 MCP リロード時に失敗サーバーを再試行しないよう修正し、手動リロードは従来通り再試行する&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.123-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>high</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] Microsoft 365 Copilot: 生成UIによるリッチで視覚的な応答</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=581864</link>
@@ -96,16 +106,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの2026年12月1日更新では、基本プランへのPlanner Agentチャットの追加や、サードパーティサービスに対するフェデレーテッドCopilotコネクタの書き込み・更新・削除アクションのサポートが導入されました。さらに、Copilot CoworkでのCustomer Serviceプラグインの提供や、Sales agentにおける商談調査の対話型サポート、Dynamics 365 Contact Center向けの自然言語プレイブックによる会話オーケストレーション機能が追加されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft 365 Copilot Planner: 基本プランに自然言語でのQ&amp;amp;A、スマートなタスク検出、プラン内でのタスク管理が可能なPlanner Agentチャットを追加&lt;/li&gt;&lt;li&gt;フェデレーテッドCopilotコネクタ: Copilot Chat内から直接サードパーティサービス上のコンテンツの作成、更新、削除アクションをサポート（ユーザーによる確認と管理者による制御が必要）&lt;/li&gt;&lt;li&gt;Copilot Cowork: 管理者が有効化することで、ケースの優先順位付け、緊急度確認、返草案作成などを支援するCustomer Serviceプラグインを提供&lt;/li&gt;&lt;li&gt;Sales agent: 商談調査に関する対話型の質問をサポートし、Salesワークフロー内で直接アクション指向のインサイトを提供&lt;/li&gt;&lt;li&gt;Dynamics 365 Contact Center: 自然言語プレイブックを活用した動的な優先度エスカレーション、複数条件によるオーバーフロー処理、担当者割り当て、ブルズアイルーティングなどの会話オーケストレーション機能を導入&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-01-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>Claude Opus 4.8 (fast) のサポート終了</title>
-      <link>https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026</link>
-      <guid isPermaLink="false">github-changelog-ca05aa11881f9341a83a</guid>
-      <pubDate>Mon, 30 Nov 2026 21:12:27 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilotは、すべての利用環境においてClaude Opus 4.8 (fast)の提供を2026年11月30日付で終了しました。対象となる機能には、Copilot Chat、インライン編集、質問モード、エージェントモード、およびコード補完が含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;全GitHub Copilot体験におけるClaude Opus 4.8 (fast)の提供終了&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
       <category>high</category>
     </item>
   </channel>
