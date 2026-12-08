@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:29:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:24:51 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -89,24 +89,24 @@
       <category>high</category>
     </item>
     <item>
-      <title>GitHub Copilot CLI v1.0.118-3</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.118-3</link>
-      <guid isPermaLink="false">github-copilot-cli-464170750</guid>
-      <pubDate>Tue, 01 Dec 2026 01:49:05 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の新バージョン 1.0.118-3 がプレビュー段階でリリースされました。デフォルトでツール呼び出しのトランスクリプトが1行にまとめられ、Ctrl+O で詳細表示に切り替えられます。環境変数 `COPILOT_ALLOW_PROCESS_SPAWN=0` を設定すると子プロセスの起動が抑制でき、SDK セッションで拡張機能の除外も可能になりました。多数のバグ修正とパフォーマンス改善が含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;デフォルトでツール呼び出しのトランスクリプトを簡潔に表示し、Ctrl+O で折りたたみ・展開を切り替えられるようにした&lt;/li&gt;&lt;li&gt;`COPILOT_ALLOW_PROCESS_SPAWN=0` を設定して子プロセス（シェルコマンドや Git など）の起動を防止できるオプションを追加&lt;/li&gt;&lt;li&gt;MCP サーバー起動時の警告をまとめて表示し、冗長な出力を削減した&lt;/li&gt;&lt;li&gt;PowerShell フックの実行速度を向上させ、タイムアウト発生リスクを低減した&lt;/li&gt;&lt;li&gt;ファイル編集時に改行コード（LF/CRLF）を保持し、差分が意図した変更のみになるよう修正した&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.118-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <title>GitHub Copilot CLI v1.0.123-2 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.123-2</link>
+      <guid isPermaLink="false">github-copilot-cli-473142536</guid>
+      <pubDate>Tue, 08 Dec 2026 02:13:12 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.123-2では、Windows環境でのサンドボックス作成時のリトライ機能の改善や、サンドボックス制限時の処理継続機能が追加されました。また、ブランチ切り替え時のフッター表示の修正や、ファイル検索、セッション管理、サブエージェントの動作に関する複数の不具合が修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;サポートされているWindowsホストにおいて、ITポリシーによりブロックされた場合に、より制限された権限でサンドボックス作成を再試行するよう改善&lt;/li&gt;&lt;li&gt;サンドボックスでコマンドが途中でブロックされた際、パスを追加することで既に実行済みのステップを再実行せずにCopilotを継続可能に&lt;/li&gt;&lt;li&gt;ブランチやリポジトリの切り替え時に、フッター前回のブランチのプルリクエスト番号やチェック数が点滅する問題を修正&lt;/li&gt;&lt;li&gt;LinuxおよびmacOSにおいて、ファイル名にリテラルバックスラッシュが含まれるファイルを検索・オープン可能に修正&lt;/li&gt;&lt;li&gt;サンドボックス化されたCLIセッションにおいて、grepやglobで拡張機能SDKファイルなどの検索が可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.123-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
-      <category>high</category>
+      <category>Preview</category>
+      <category>medium</category>
     </item>
     <item>
-      <title>Microsoft 365 Copilot リリースノート（2026年12月1日）</title>
-      <link>https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-01-2026</link>
-      <guid isPermaLink="false">m365-release-notes-aaeb42f523b9093b9dbe</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの2026年12月1日更新では、基本プランへのPlanner Agentチャットの追加や、サードパーティサービスに対するフェデレーテッドCopilotコネクタの書き込み・更新・削除アクションのサポートが導入されました。さらに、Copilot CoworkでのCustomer Serviceプラグインの提供や、Sales agentにおける商談調査の対話型サポート、Dynamics 365 Contact Center向けの自然言語プレイブックによる会話オーケストレーション機能が追加されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft 365 Copilot Planner: 基本プランに自然言語でのQ&amp;amp;A、スマートなタスク検出、プラン内でのタスク管理が可能なPlanner Agentチャットを追加&lt;/li&gt;&lt;li&gt;フェデレーテッドCopilotコネクタ: Copilot Chat内から直接サードパーティサービス上のコンテンツの作成、更新、削除アクションをサポート（ユーザーによる確認と管理者による制御が必要）&lt;/li&gt;&lt;li&gt;Copilot Cowork: 管理者が有効化することで、ケースの優先順位付け、緊急度確認、返草案作成などを支援するCustomer Serviceプラグインを提供&lt;/li&gt;&lt;li&gt;Sales agent: 商談調査に関する対話型の質問をサポートし、Salesワークフロー内で直接アクション指向のインサイトを提供&lt;/li&gt;&lt;li&gt;Dynamics 365 Contact Center: 自然言語プレイブックを活用した動的な優先度エスカレーション、複数条件によるオーバーフロー処理、担当者割り当て、ブルズアイルーティングなどの会話オーケストレーション機能を導入&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-01-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <title>[提供予定・ロードマップ] Microsoft Contact Center Intelligence: コンバセーショナルエージェントビルダー</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=575273</link>
+      <guid isPermaLink="false">m365-roadmap-117ec5335197a3ffdbb4</guid>
+      <pubDate>Tue, 08 Dec 2026 00:18:46 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Contact Center Intelligenceに、音声およびチャット全体でオムニチャネルのコンバセーショナルエージェントを作成・管理するためのエンドツーエンドの体験を提供する新機能が追加されます。メーカーはエージェントの作成、テスト、評価、展開、および監視を行うことができ、生成AIと構造化されたトピックやツールを組み合わせて顧客との会話を自動化できます。プレビュー提供は2026年10月、一般提供（GA）は2026年11月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;音声およびチャット全体でのオムニチャネルのコンバセーショナルエージェントの作成と管理機能の提供&lt;/li&gt;&lt;li&gt;Contact Center IntelligenceおよびMicrosoft Copilot Studioからアクセス可能な専用の会話型AI体験による、エージェントの作成・テスト・評価・展開・監視&lt;/li&gt;&lt;li&gt;生成AIと構造化されたトピック、指示、知識、ツール、アクションを組み合わせた顧客の会話自動化とタスク完了のサポート&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=575273"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
-      <category>Release</category>
-      <category>high</category>
+      <category>Roadmap</category>
+      <category>medium</category>
     </item>
   </channel>
 </rss>

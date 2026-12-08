@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:29:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:24:51 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.123-2 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.123-2</link>
+      <guid isPermaLink="false">github-copilot-cli-473142536</guid>
+      <pubDate>Tue, 08 Dec 2026 02:13:12 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.123-2では、Windows環境でのサンドボックス作成時のリトライ機能の改善や、サンドボックス制限時の処理継続機能が追加されました。また、ブランチ切り替え時のフッター表示の修正や、ファイル検索、セッション管理、サブエージェントの動作に関する複数の不具合が修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;サポートされているWindowsホストにおいて、ITポリシーによりブロックされた場合に、より制限された権限でサンドボックス作成を再試行するよう改善&lt;/li&gt;&lt;li&gt;サンドボックスでコマンドが途中でブロックされた際、パスを追加することで既に実行済みのステップを再実行せずにCopilotを継続可能に&lt;/li&gt;&lt;li&gt;ブランチやリポジトリの切り替え時に、フッター前回のブランチのプルリクエスト番号やチェック数が点滅する問題を修正&lt;/li&gt;&lt;li&gt;LinuxおよびmacOSにおいて、ファイル名にリテラルバックスラッシュが含まれるファイルを検索・オープン可能に修正&lt;/li&gt;&lt;li&gt;サンドボックス化されたCLIセッションにおいて、grepやglobで拡張機能SDKファイルなどの検索が可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.123-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.123-1 リリースノート</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.123-1</link>
@@ -1996,16 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;今週のアップデートにより、複数のアカウントや環境でCopilotが使いやすくなりました。エージェントがアクセスできる範囲や作業管理の制御が強化されています。さらに、GitHub CopilotにClaude Haikuが追加されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;複数アカウントおよび環境でのCopilotの利便性向上&lt;/li&gt;&lt;li&gt;エージェントのアクセス範囲と作業管理に関する制御の強化&lt;/li&gt;&lt;li&gt;GitHub CopilotにおけるClaude Haikuの導入&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-09-github-copilot-weekly-releases-october-5"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot</category>
       <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.96-0 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.96-0</link>
-      <guid isPermaLink="false">github-copilot-cli-408261843</guid>
-      <pubDate>Fri, 09 Oct 2026 19:22:22 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.96-0がリリースされ、Gitリポジトリ内の対話型セッションにおける入力プロンプト表示の高速化や、パーミッション決定のタイムライン表示の改善が行われました。また、サンドボックスアクセスや認証ソースの表示、一時的なモデル障害からの回復処理に関する複数の不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Gitリポジトリ内の対話型セッションで入力プロンプトに到達するまでの速度を改善&lt;/li&gt;&lt;li&gt;タイムラインにパーミッションの決定主体（ユーザー、Assisted Permissions、ポリシー、unattended fallback）を表示するように変更&lt;/li&gt;&lt;li&gt;/add-dirコマンドが現在のセッションに対して追加されたディレクトリへのサンドボックスアクセスを付与するように修正&lt;/li&gt;&lt;li&gt;/user listコマンドで各サインインアカウントの認証元を表示するように修正&lt;/li&gt;&lt;li&gt;一時的なモデル障害からの回復後に、再試行の進捗メッセージを表示するように修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.96-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
       <category>medium</category>
     </item>
   </channel>
