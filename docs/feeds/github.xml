@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:24:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:39:45 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.124-0</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-0</link>
+      <guid isPermaLink="false">github-copilot-cli-474306497</guid>
+      <pubDate>Tue, 08 Dec 2026 20:40:01 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の v1.0.124-0 では、OS 別のサンドボックスファイルシステム設定や Linux 向けの Computer Use 機能が追加されました。また、Fusion ティアの選択やモデルピッカーでの矢印キー操作が可能になり、拡張機能の自動起動や許可プロンプトの頻度低減などの改善が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OS 別にサンドボックスファイルシステムルールを設定できるようになった (sandbox.userPolicy.filesystem.platforms)。&lt;/li&gt;&lt;li&gt;Linux で Computer Use が利用可能となり、アクセシビリティ設定の有効化や XWayland 上でのアプリ起動、root での Chromium 起動がサポートされた。&lt;/li&gt;&lt;li&gt;`--fusion-tier` または `--auto-tier` オプションで Copilot Fusion ティアを選択できるようになった。&lt;/li&gt;&lt;li&gt;矢印キーで /model ピッカーを操作し、利用できない Auto/Fusion ティアとその理由を確認できるよう改善された。&lt;/li&gt;&lt;li&gt;アシスト許可 (Assisted Permissions) が routine な読み取り専用 MCP 呼び出しや Git コミット・プッシュ時の承認プロンプトを減らすよう最適化された。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.123 更新情報</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.123</link>
+      <guid isPermaLink="false">github-copilot-cli-474106850</guid>
+      <pubDate>Tue, 08 Dec 2026 17:43:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.123がリリースされました。スキル情報の予算超過に関する警告機能の追加や、プログラムによるツール呼び出しの設定オプション、および各種UIやパフォーマンスの改善が含まれています。また、ブランチ切り替え時のフッター表示の修正や、セッション管理・ツール実行における多数の不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;プロンプトの予算制限を超えたスキル情報について警告し、SKILL_CHAR_BUDGETへの案内を追加&lt;/li&gt;&lt;li&gt;/settingsからプログラムによるツール呼び出しの有効化が可能に（デフォルトは無効）&lt;/li&gt;&lt;li&gt;ブランチやリポジトリの切り替え時に、前回のプルリクエスト番号やチェック数がフッターで点滅しないように修正&lt;/li&gt;&lt;li&gt;新規セッションの作成時や名前なしの/rename実行時に、生成された有効なセッション名を維持&lt;/li&gt;&lt;li&gt;LinuxおよびmacOSにおいて、ファイル名にリテラルのバックスラッシュが含まれるファイルを検索・オープン可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.123"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.123-2 リリースノート</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.123-2</link>
@@ -1987,26 +2007,6 @@
       <category>GitHub Copilot CLI</category>
       <category>Pre-release</category>
       <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.96-1 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.96-1</link>
-      <guid isPermaLink="false">github-copilot-cli-408444590</guid>
-      <pubDate>Sat, 10 Oct 2026 00:12:22 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.96-1がリリースされました。インタラクティブなサンドボックス設定において環境シークレットの候補提示や保存前のマスキングホスト追加が可能になり、エンタープライズポリシーの解決中も起動時に/allow-allが維持されるように修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;インタラクティブなサンドボックス設定で環境シークレットの候補提示と保存前のマスキングホスト追加が可能になりました。&lt;/li&gt;&lt;li&gt;エンタープライズポリシーの解決中も、起動時に /allow-all が利用可能な状態を維持するように修正されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.96-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot 週次リリース (10月5日)</title>
-      <link>https://github.blog/changelog/2026-10-09-github-copilot-weekly-releases-october-5</link>
-      <guid isPermaLink="false">github-changelog-ec899f104655cd5da0d3</guid>
-      <pubDate>Fri, 09 Oct 2026 22:58:23 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;今週のアップデートにより、複数のアカウントや環境でCopilotが使いやすくなりました。エージェントがアクセスできる範囲や作業管理の制御が強化されています。さらに、GitHub CopilotにClaude Haikuが追加されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;複数アカウントおよび環境でのCopilotの利便性向上&lt;/li&gt;&lt;li&gt;エージェントのアクセス範囲と作業管理に関する制御の強化&lt;/li&gt;&lt;li&gt;GitHub CopilotにおけるClaude Haikuの導入&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-09-github-copilot-weekly-releases-october-5"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>

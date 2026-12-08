@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:24:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:39:44 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.124-0</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-0</link>
+      <guid isPermaLink="false">github-copilot-cli-474306497</guid>
+      <pubDate>Tue, 08 Dec 2026 20:40:01 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の v1.0.124-0 では、OS 別のサンドボックスファイルシステム設定や Linux 向けの Computer Use 機能が追加されました。また、Fusion ティアの選択やモデルピッカーでの矢印キー操作が可能になり、拡張機能の自動起動や許可プロンプトの頻度低減などの改善が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OS 別にサンドボックスファイルシステムルールを設定できるようになった (sandbox.userPolicy.filesystem.platforms)。&lt;/li&gt;&lt;li&gt;Linux で Computer Use が利用可能となり、アクセシビリティ設定の有効化や XWayland 上でのアプリ起動、root での Chromium 起動がサポートされた。&lt;/li&gt;&lt;li&gt;`--fusion-tier` または `--auto-tier` オプションで Copilot Fusion ティアを選択できるようになった。&lt;/li&gt;&lt;li&gt;矢印キーで /model ピッカーを操作し、利用できない Auto/Fusion ティアとその理由を確認できるよう改善された。&lt;/li&gt;&lt;li&gt;アシスト許可 (Assisted Permissions) が routine な読み取り専用 MCP 呼び出しや Git コミット・プッシュ時の承認プロンプトを減らすよう最適化された。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.123 更新情報</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.123</link>
+      <guid isPermaLink="false">github-copilot-cli-474106850</guid>
+      <pubDate>Tue, 08 Dec 2026 17:43:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.123がリリースされました。スキル情報の予算超過に関する警告機能の追加や、プログラムによるツール呼び出しの設定オプション、および各種UIやパフォーマンスの改善が含まれています。また、ブランチ切り替え時のフッター表示の修正や、セッション管理・ツール実行における多数の不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;プロンプトの予算制限を超えたスキル情報について警告し、SKILL_CHAR_BUDGETへの案内を追加&lt;/li&gt;&lt;li&gt;/settingsからプログラムによるツール呼び出しの有効化が可能に（デフォルトは無効）&lt;/li&gt;&lt;li&gt;ブランチやリポジトリの切り替え時に、前回のプルリクエスト番号やチェック数がフッターで点滅しないように修正&lt;/li&gt;&lt;li&gt;新規セッションの作成時や名前なしの/rename実行時に、生成された有効なセッション名を維持&lt;/li&gt;&lt;li&gt;LinuxおよびmacOSにおいて、ファイル名にリテラルのバックスラッシュが含まれるファイルを検索・オープン可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.123"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.123-2 リリースノート</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.123-2</link>
@@ -1986,26 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;米国政府向け環境の管理者向けに、Copilot Search、Copilot Connectors、Copilot Agentsの新しい利用状況レポートが提供されます。本機能により、組織レベルおよびユーザーレベルでの利用状況や導入状況の把握が可能になります。一般提供（GA）は2026年12月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GCC Moderate、GCC High、DoDの各環境で利用可能な新しいCopilot利用状況レポートの導入&lt;/li&gt;&lt;li&gt;Copilot Search、Copilot Connectors、Copilot Agentsの利用・導入状況に関する組織レベルおよびユーザーレベルのインサイト提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=573170"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.106-4 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.106-4</link>
-      <guid isPermaLink="false">github-copilot-cli-432059141</guid>
-      <pubDate>Mon, 02 Nov 2026 22:59:38 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.106-4がリリースされ、セッションピッカーの表示改善、@fileメンションの動作修正、カスタムエージェントの処理調整など、多くの不具合修正と機能改善が行われました。セキュリティやUI表示の向上、MCPサーバーやフック処理の安定化も含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;空のセッションがセッションピッカーに一瞬表示されて消える現象を修正&lt;/li&gt;&lt;li&gt;括弧やクォート等に含まれる@fileメンションが正しくファイルを添付し、シェルコマンド内で展開されるように修正&lt;/li&gt;&lt;li&gt;ビルトインエージェントと同名のカスタムエージェントが二重に提案される不挙動を修正&lt;/li&gt;&lt;li&gt;詳細ビューやメッセージ等における制御文字の表示処理をエスケープ処理やスペース置換に改善&lt;/li&gt;&lt;li&gt;/ideダイアログの折り返し表示位置を修正し、プレビューや設定画面の表示崩れを抑制&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.106-4"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.106-3</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.106-3</link>
-      <guid isPermaLink="false">github-copilot-cli-431916240</guid>
-      <pubDate>Mon, 02 Nov 2026 20:08:22 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.106-3がリリースされました。このバージョンでは、オプトイン式のセッション管理ツールやローカルセッション向けの@メンションが追加され、管理アカウントのポリシー更新警告の改善や多くの不具合修正が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;オプトイン式のセッション管理ツールと、オプトインしたローカルセッション向けの@メンションを追加&lt;/li&gt;&lt;li&gt;管理アカウントのポリシー更新警告にPolicy Helperの検出結果を含めるよう改善&lt;/li&gt;&lt;li&gt;匿名接続および初期チャレンジ向けに、有効な保存済みMCP OAuth認証情報を再利用するよう修正&lt;/li&gt;&lt;li&gt;カラーブラインドテーマにおいて、セッションサイドバーの未読セッションを青いドットではなくアスタリスクでマークするよう修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.106-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
       <category>medium</category>
     </item>
   </channel>

@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:29:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:39:45 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/important.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.124-0</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-0</link>
+      <guid isPermaLink="false">github-copilot-cli-474306497</guid>
+      <pubDate>Tue, 08 Dec 2026 20:40:01 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の v1.0.124-0 では、OS 別のサンドボックスファイルシステム設定や Linux 向けの Computer Use 機能が追加されました。また、Fusion ティアの選択やモデルピッカーでの矢印キー操作が可能になり、拡張機能の自動起動や許可プロンプトの頻度低減などの改善が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OS 別にサンドボックスファイルシステムルールを設定できるようになった (sandbox.userPolicy.filesystem.platforms)。&lt;/li&gt;&lt;li&gt;Linux で Computer Use が利用可能となり、アクセシビリティ設定の有効化や XWayland 上でのアプリ起動、root での Chromium 起動がサポートされた。&lt;/li&gt;&lt;li&gt;`--fusion-tier` または `--auto-tier` オプションで Copilot Fusion ティアを選択できるようになった。&lt;/li&gt;&lt;li&gt;矢印キーで /model ピッカーを操作し、利用できない Auto/Fusion ティアとその理由を確認できるよう改善された。&lt;/li&gt;&lt;li&gt;アシスト許可 (Assisted Permissions) が routine な読み取り専用 MCP 呼び出しや Git コミット・プッシュ時の承認プロンプトを減らすよう最適化された。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.123-0</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.123-0</link>
