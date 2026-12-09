@@ -1,5 +1,123 @@
 [
   {
+    "id": "github-copilot-cli-474710448",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-3",
+    "published_at": "2026-12-09T05:08:34Z",
+    "title_original": "GitHub Copilot CLI v1.0.124-3",
+    "excerpt_original": "**Improved** - Use `/sandbox` to view and edit filesystem rules for Windows, Linux, macOS, or all operating systems without changing rules for other targets **Fixed** - Keep chat input available when an approved project extension recovers without changes, instead of asking for approval again. - Warn when the selected model does not support the reasoning effort in settings.json, and show what the CLI uses instead. - A long-running session with enterprise managed settings no longer rejects the next prompt with \"Managed settings could not be confirmed.\" after a routine hourly policy refresh. - On Windows, plugin marketplace updates fail faster when a locked cache can't be replaced, without downloading a replacement they can't install.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.124-3 リリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.124-3がリリースされました。今回のアップデートでは、ファイルシステムルールの表示と編集に関する改善に加え、チャット入力の維持、モデル設定の警告表示、エンタープライズ管理設定におけるセッション維持、Windows環境でのプラグイン更新処理の修正が含まれています。",
+    "changes": [
+      "/sandboxコマンドを使用して、他のターゲットのルールを変更することなく、Windows、Linux、macOS、または全オペレーティングシステムのファイルシステムルールを表示および編集できるように改善しました。",
+      "承認されたプロジェクト拡張機能が変更なしで復元された際、再度承認を求めずチャット入力を維持するように修正しました。",
+      "選択したモデルがsettings.jsonの推論負荷（reasoning effort）をサポートしていない場合に警告を表示し、CLIが代わりに使用する内容を示すようにしました。",
+      "エンタープライズ管理設定を使用した長期セッションにおいて、定期的な1時間のポリシー更新後に次のプロンプトが拒否されないように修正しました。",
+      "Windowsにおいて、ロックされたキャッシュを置き換えられない場合にプラグインマーケットプレイスの更新が失敗する問題を、インストールの不可能な代替ファイルのダウンロードを行わずに早期に失敗するように修正しました。"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-09T06:24:07Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-09T06:24:05Z"
+  },
+  {
+    "id": "github-copilot-cli-474538649",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-2",
+    "published_at": "2026-12-09T01:04:52Z",
+    "title_original": "GitHub Copilot CLI v1.0.124-2",
+    "excerpt_original": "**Added** - Use voice dictation to answer free-text prompts when Copilot asks a question or requests more information. **Improved** - Show assistant notes directly in the concise timeline without expanding tool calls - Set `COPILOT_BLIND_MODEL_LABEL` to display a custom label instead of \"Model hidden\" when running Copilot CLI with `--blind`. **Fixed** - The `/model plan` picker shows the Enter shortcut when you can select Copilot Fusion, even if your saved Fusion tier is unavailable.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.124-2 リリースノート",
+    "summary_ja": "GitHub Copilot CLI v1.0.124-2がリリースされました。音声入力による自由記述プロンプトへの回答機能が追加され、タイムライン上でのアシスタントノートの表示やモデルラベルの設定に関する改善が行われました。また、モデル選択画面における不具合が修正されています。",
+    "changes": [
+      "音声入力を利用して、Copilotからの質問や詳細情報の要求に対する自由記述のプロンプトに応答できるようになりました。",
+      "ツール呼び出しを展開することなく、簡潔なタイムライン上にアシスタントノートを直接表示するように改善されました。",
+      "COPILOT_BLIND_MODEL_LABELを設定することで、--blindオプション実行時に「Model hidden」の代わりにカスタムラベルを表示できるようになりました。",
+      "/model planのピッカーにおいて、保存済みのFusionティアが利用できない場合でも、Copilot Fusionを選択可能な場合にEnterのショートカットを表示するように修正されました。"
+    ],
+    "target_user": [
+      "Developer",
+      "GitHub Copilot CLI User"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-09T06:24:09Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-09T06:24:07Z"
+  },
+  {
+    "id": "m365-roadmap-d8bc092daf03d2b31214",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=581796",
+    "published_at": "2026-12-09T00:12:07Z",
+    "title_original": "[Roadmap] Dynamics 365 Finance: Business Skills for Dynamics 365 Business Performance Planning",
+    "excerpt_original": "Business skills for Dynamics 365 Business Performance Planning let customer, partner and Copilot agents work directly with Business Performance Planning through Dataverse MCP. Users describe what they need in business terms, and the agent can call the right Business Performance Planning capabilities. They don't need to know cubes, dimensions or any skill names. Design planning models. Model owners and FP&A leads can describe a planning need, such as an annual OPEX budget by legal entity, department, account and month. The agent recommends a model structure, then builds and validates a draft. After the user approves, it publishes the model and loads dimensions from Dataverse. Users can also change drivers, dimensions and settings on published models. Adjust planning data. Planners can review planning data, make supported adjustments and add comments to explain changes, within their Business Performance Planning permissions. When a budget is ready, planners can write it back to Dynamics 365 Finance as draft budget register entries. Each change is shown to the user for review and approval before it is applied. Unsupported requests are declined. Prerequisites: Dataverse MCP connected to the Business Performance Planning environment. Users need Business Performance Planning privileges. GA date: May CY2027 Preview date: March CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Dynamics 365 Finance: Business Performance Planning向けビジネススキル",
+    "summary_ja": "Dynamics 365 Business Performance Planning向けビジネススキルにより、顧客、パートナー、およびCopilotエージェントがDataverse MCPを介してBusiness Performance Planningと直接連携できるようになります。ユーザーはビジネス用語で要求を記述し、エージェントが計画モデルの設計や計画データの調整などの適切な機能を呼び出すことが可能です。変更はユーザーの確認と承認を経て適用され、サポートされていない要求は拒否されます。",
+    "changes": [
+      "モデルオーナーやFP&Aリードがビジネス用語で計画要件を記述することで、エージェントがモデル構造を推奨し、ドラフトの構築と検証を行う",
+      "ユーザーの承認後にモデルが公開され、Dataverseからディメンションが読み込まれるほか、公開済みモデルのドライバー、ディメンション、設定の変更が可能",
+      "プランナーが権限の範囲内で計画データの確認、調整、コメントの追加を行い、準備ができたらDynamics 365 Financeへドラフトの予算仕訳帳エントリーとして書き戻す",
+      "Dataverse MCPをBusiness Performance Planning環境に接続し、対応する権限を持つユーザーが利用可能"
+    ],
+    "target_user": [
+      "Customer",
+      "Partner",
+      "Copilot agents",
+      "Model owners",
+      "FP&A leads",
+      "Planners"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-09T06:24:10Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-09T06:24:09Z"
+  },
+  {
+    "id": "github-copilot-cli-474450630",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-1",
+    "published_at": "2026-12-08T23:07:40Z",
+    "title_original": "GitHub Copilot CLI v1.0.124-1",
+    "excerpt_original": "**Added** - Set `voice.language` to tell voice dictation which language to expect instead of relying on automatic detection. **Improved** - View images up to 20 MiB instead of the previous 10 MiB limit **Fixed** - Fix search progress labels and /share exports that could name a folder Copilot did not search. - Show interleaved reasoning and commentary in the correct order in the live timeline, matching what you see after resuming the session. - The CLI transcript no longer shows finished background commands as still running once their exit status is reported, even after you resume a session. - `/chronicle reindex` no longer skips an entire session when a crash cut the last record of its transcript inside a multibyte character. - The collapsed Search summary counts only matching lines, not surrounding context or separators. - Copilot is less likely to guess what's in an image it couldn't read or process. - /resume no longer lists an unnamed session you closed without sending a message because it was started with --allow-url or --allow-all-urls, or logged a startup warning. - On Windows, Assisted Permissions avoids unnecessary approval prompts for eligible read-only commands when using Microsoft Store PowerShell or when PATH has an unused drive-relative entry.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.124-1 のリリースノート",
+    "summary_ja": "GitHub Copilot CLI v1.0.124-1がリリースされました。音声入力を最適化する `voice.language` の追加や、画像表示制限の20 MiBへの引き上げが行われています。また、検索進捗ラベルや `/share` エクスポート、ライブタイムラインの表示順序、背景コマンドの状態表示など、複数の不具合が修正されました。",
+    "changes": [
+      "音声入力で期待する言語を指定する `voice.language` 設定を追加",
+      "表示可能な画像のサイズ上限を最大 20 MiB に引き上げ（従来は 10 MiB）",
+      "検索の進捗ラベルおよび /share エクスポートの不具合を修正",
+      "ライブタイムラインにおける推論と解説の表示順序の修正",
+      "終了した背景コマンドが実行中として表示され続ける問題を修正"
+    ],
+    "target_user": [
+      "Developer",
+      "GitHub Copilot CLI User"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-09T06:24:12Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-09T06:24:10Z"
+  },
+  {
     "id": "github-copilot-cli-474306497",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-0",
@@ -15457,121 +15575,62 @@
     "translation_attempted_at": "2026-09-29T10:23:55Z"
   },
   {
-    "id": "github-copilot-cli-474710448",
+    "id": "github-copilot-cli-475395871",
     "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-3",
-    "published_at": "2026-12-09T05:08:34Z",
-    "title_original": "GitHub Copilot CLI v1.0.124-3",
-    "excerpt_original": "**Improved** - Use `/sandbox` to view and edit filesystem rules for Windows, Linux, macOS, or all operating systems without changing rules for other targets **Fixed** - Keep chat input available when an approved project extension recovers without changes, instead of asking for approval again. - Warn when the selected model does not support the reasoning effort in settings.json, and show what the CLI uses instead. - A long-running session with enterprise managed settings no longer rejects the next prompt with \"Managed settings could not be confirmed.\" after a routine hourly policy refresh. - On Windows, plugin marketplace updates fail faster when a locked cache can't be replaced, without downloading a replacement they can't install.",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124",
+    "published_at": "2026-12-09T15:24:44Z",
+    "title_original": "GitHub Copilot CLI v1.0.124",
+    "excerpt_original": "2026-12-09 - Use voice dictation to answer free-text prompts when Copilot asks a question or requests more information. - Set `voice.language` to tell voice dictation which language to expect instead of relying on automatic detection. - Set sandbox filesystem rules separately for Windows, Linux, and macOS using `sandbox.userPolicy.filesystem.platforms` in your CLI settings. - Set `oauthScopes` for remote MCP servers without specifying an `oauthClientId`. - Computer Use is available on Linux. It turns on the desktop's accessibility setting and leaves it on, starts apps on XWayland under Wayland, and as root starts Chromium browsers without their sandbox - Choose a Copilot Fusion tier when launching the CLI in ACP mode with `--fusion-tier` or `--auto-tier`. - Keep chat input available when an approved project extension recovers without changes, instead of asking for approval again. - Warn when the selected model does not support the reasoning effort in settings.json, and show what the CLI uses instead. - A long-running session with enterprise managed settings no longer rejects the next prompt with \"Managed settings could not be confirmed.\" after a routine hourly policy refresh. - On Windows, plugin marketplace updates fail faster when a locked cache can't be replaced, without downloading a replacement they can't install. - The `/model plan` picker shows the Enter shortcut when you can select Copilot Fusion, even if your saved Fusion tier is unavailable. - Fix search progress labels and /share exports that could name a folder Copilot did not search. - Show interleaved reasoning and commentary in the correct order in the live timeline, matching what you see after resuming the session. - The CLI transcript no longer shows finished background commands as still running once their exit status is reported, even after you resume a session. - `/chronicle reindex` no longer skips an entire session when a crash cut the last record of its transcript inside a multibyte character. - The collapsed Search summary counts only matching lines, not surrounding context or separators. - Copilot is less likely to guess what's in an image it couldn't read or process. - /resume no longer lists an unnamed session you closed without sending a message because it was started with --allow-url or --allow-all-urls, or logged a startup warning. - On Windows, Assisted Permissions avoids unnecessary approval prompts for eligible read-only commands when using Microsoft Store PowerShell or when PATH has an unused drive-relative entry. - Actions approved by Assisted Permissions run in background CLI sessions without waiting for you to switch back. - When you return to your session after previewing another in the Sessions sidebar, prompts no longer wait for the other session's MCP servers to reload. - Avoid repeating temporary warnings within a session, such as skill budget warnings when skills reload - When an agent is working, `/mcp auth` shows which server's sign-in is paused and when to retry instead of spinning indefinitely. - Resuming a session no longer shows a stale `/chronicle reindex` progress banner. - Copilot CLI starts in interactive and prompt modes even when it can't read your settings.json, leaving the file unchanged. - Preserve captured output such as grids and dot rows in pytest reports instead of mistaking it for test progress. - Preserve Yarn 4 workspace listings when Copilot chains `yarn workspaces list` and `yarn install` with `&&` in either order. - Subcommands such as `copilot version` and `copilot plugin list` no longer log a false \"Failed to inspect settings.json for unknown keys\" warning when settings.json has no unknown keys - Keep the selected /search match in view when navigating right after expanding a timeline row. - Preserve the next shell command you type when Copilot CLI exits because of an unknown option or argument, a missing option value, or a value that is not one of an option's choices. - Show the actual folders searched by grep and glob in the CLI timeline and raw transcript - Pressing Esc or Ctrl+C right after accepting a sandbox folder grant stops the turn without losing the grant in the current session. - Disabling the built-in GitHub MCP server with a differently cased name no longer causes a 15-second delay or a false failure message at startup or on MCP reload. - Copilot keeps output from passing Rust tests run with `--nocapture` or `--show-output` instead of mistaking it for Cargo build progress. - In /subagents, show shortcut hints only for actions available on the highlighted row. - `/chronicle reindex` shows the progress banner before the completion summary, even when reindexing finishes quickly. - Keep the functions and source lines where goroutines are blocked when condensing Go panic and deadlock output, and group only matching stacks from the same creation site. - Sandbox proxy authentication works when the username or password entered in /sandbox contains a percent sign. - Show a warning when a queued slash or shell command does not run because you switched to another session. - Show model refusals and content filter notices in `copilot -p` even after blank streamed output, and put notices on a separate line after cut-off replies. - On Linux, Copilot distinguishes folders blocked by the sandbox from missing folders when searching file names or contents. - Show quota reset times in the configured time zone on Unix when TZ starts with a colon or points to a time zone file. - Keep successful file reads and directory listings correctly labeled and counted in the raw transcript after their paths are deleted or replaced - When an MCP server withdraws a sampling request or disconnects while its approval is open, the approval now closes instead of staying on screen and running a model call nobody receives. - When the model API or proxy refuses a connection, the CLI retry notice identifies the refusal instead of reporting a server error. - Remote sessions can start when the requested repository is already checked out on the host. - /resume no longer lists an unnamed session you closed without sending a message after changing its mode, tool permissions or folder, or that ran a session-start hook. - The ci-status statusline item checks GitHub less often while nothing changes - every two minutes while checks run and every ten once they have finished - instead of every minute, so many open sessions use far less of your GitHub API rate limit. It still checks a minute after each turn, a branch switch or a change in the checks. - Resumed sessions include credits already used by background compaction, even if the session closed before applying its result - When /clear interrupts prompt preparation, explain that the session changed instead of incorrectly reporting a plugin policy change. - Assisted Permissions avoids unnecessary approval prompts for eligible Git commits and pushes chained with commands like `git --no-pager log -1`. - Assisted Permissions in Autopilot can keep reviewing unrelated tool requests after repeated automatic denials, even when no one sends a new message. - Autopilot with Assisted Permissions no longer stops when a background refresh blocks unapproved extensions from launching. - Assisted Permissions avoids unnecessary approval prompts for routine work with temporary session files and reviews access to sensitive session metadata. - Keep answer choices visible when Copilot asks a long question, and use Page Up and Page Down to read the rest. - Signing in again with /mcp auth now reconnects an MCP server that rejected your earlier sign-in, instead of retrying with the rejected token until you restart the CLI. - Use `/sandbox` to view and edit filesystem rules for Windows, Linux, macOS, or all operating systems without changing rules for other targets - Show assistant notes directly in the concise timeline without expanding tool calls - Set `COPILOT_BLIND_MODEL_LABEL` to display a custom label instead of \"Model hidden\" when running Copilot CLI with `--blind`. - View images up to 20 MiB instead of the previous 10 MiB limit - Use the arrow keys in the /model picker to see which Auto and Fusion tiers are unavailable and why. - Auto-launch built-in, trusted project, repository-enabled plugin, managed, and SDK-host extensions without a launch prompt - Assisted Permissions can ask for approval less often for routine read-only MCP calls and interactions within an app or browser page you've authorized.",
     "product": "GitHub Copilot CLI",
-    "status": "Preview",
-    "title_ja": "GitHub Copilot CLI v1.0.124-3 リリース",
-    "summary_ja": "GitHub Copilot CLI v1.0.124-3がリリースされました。今回のアップデートでは、ファイルシステムルールの表示と編集に関する改善に加え、チャット入力の維持、モデル設定の警告表示、エンタープライズ管理設定におけるセッション維持、Windows環境でのプラグイン更新処理の修正が含まれています。",
+    "status": "Release",
+    "title_ja": "GitHub Copilot CLI v1.0.124",
+    "summary_ja": "GitHub Copilot CLI v1.0.124 では、音声入力による自由形式プロンプトへの回答や、OS 別に設定できるサンドボックスのファイルシステムルール、Linux 向けの Computer Use 機能などが追加されました。また、Fusion ティアの選択オプションや、長時間実行セッションの設定確認エラーの改善など、安定性と操作性が向上しています。",
     "changes": [
-      "/sandboxコマンドを使用して、他のターゲットのルールを変更することなく、Windows、Linux、macOS、または全オペレーティングシステムのファイルシステムルールを表示および編集できるように改善しました。",
-      "承認されたプロジェクト拡張機能が変更なしで復元された際、再度承認を求めずチャット入力を維持するように修正しました。",
-      "選択したモデルがsettings.jsonの推論負荷（reasoning effort）をサポートしていない場合に警告を表示し、CLIが代わりに使用する内容を示すようにしました。",
-      "エンタープライズ管理設定を使用した長期セッションにおいて、定期的な1時間のポリシー更新後に次のプロンプトが拒否されないように修正しました。",
-      "Windowsにおいて、ロックされたキャッシュを置き換えられない場合にプラグインマーケットプレイスの更新が失敗する問題を、インストールの不可能な代替ファイルのダウンロードを行わずに早期に失敗するように修正しました。"
+      "音声入力（voice dictation）で自由テキストプロンプトに回答でき、`voice.language` で言語を指定可能になった。",
+      "`sandbox.userPolicy.filesystem.platforms` により Windows、Linux、macOS 向けにサンドボックスのファイルシステムルールを個別設定できるようになった。",
+      "Linux で Computer Use が利用可能となり、アクセシビリティ設定の有効化や XWayland 上でのアプリ起動、root 権限での Chromium 起動がサポートされた。",
+      "CLI 起動時に `--fusion-tier` または `--auto-tier` を指定して Copilot Fusion ティアを選択できるようになった。",
+      "長時間実行中のエンタープライズ管理設定セッションで、定期的なポリシー更新後にプロンプトが拒否される問題が修正された。"
     ],
     "target_user": [
-      "Developer"
+      "Developers",
+      "CLI users"
     ],
-    "importance": "medium",
+    "importance": "high",
     "translated": true,
-    "processed_at": "2026-12-09T06:24:07Z",
+    "processed_at": "2026-12-09T17:37:35Z",
     "source_id": "github-copilot-cli",
     "family": "github",
-    "translation_attempted_at": "2026-12-09T06:24:05Z"
+    "translation_attempted_at": "2026-12-09T17:37:25Z"
   },
   {
-    "id": "github-copilot-cli-474538649",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-2",
-    "published_at": "2026-12-09T01:04:52Z",
-    "title_original": "GitHub Copilot CLI v1.0.124-2",
-    "excerpt_original": "**Added** - Use voice dictation to answer free-text prompts when Copilot asks a question or requests more information. **Improved** - Show assistant notes directly in the concise timeline without expanding tool calls - Set `COPILOT_BLIND_MODEL_LABEL` to display a custom label instead of \"Model hidden\" when running Copilot CLI with `--blind`. **Fixed** - The `/model plan` picker shows the Enter shortcut when you can select Copilot Fusion, even if your saved Fusion tier is unavailable.",
-    "product": "GitHub Copilot CLI",
-    "status": "Preview",
-    "title_ja": "GitHub Copilot CLI v1.0.124-2 リリースノート",
-    "summary_ja": "GitHub Copilot CLI v1.0.124-2がリリースされました。音声入力による自由記述プロンプトへの回答機能が追加され、タイムライン上でのアシスタントノートの表示やモデルラベルの設定に関する改善が行われました。また、モデル選択画面における不具合が修正されています。",
+    "id": "vscode-f92a355738b90322a81e",
+    "source": "VS Code Release Notes",
+    "source_url": "https://code.visualstudio.com/updates/v1_150",
+    "published_at": "2026-12-09T17:37:20Z",
+    "date_basis": "first_seen",
+    "title_original": "Visual Studio Code 1.150 — Copilot / Chat / Agents",
+    "excerpt_original": "Agents\nMulti-root workspace support (Experimental)\nSetting : sessions.workspaces.enabled Open in VS Code Open in VS Code Insiders\nTasks often span more than one folder or repository. You can work across multiple local folders and Git repositories in a single Agents window session, either by adding folders on the fly to a session or by saving reusable workspaces.\nMulti-folder sessions. Add local folders before sending a prompt or during a running chat with Add Context > Folder , and remove added folders anytime except the default folder. This works without enabling any setting. Reusable workspaces. Create named .code-workspace workspaces with custom icons, colors, and a default folder from New > New Workspace , and group sessions by workspace in the Sessions list. Per-repository changes and worktrees. Filter, commit, and discard changes per Git repository in the Changes tab, or select New Worktree for All Folders to create a separate worktree for each Git repository in the session up front. Editor handoff. Move local multi-root workspaces between editor windows and the Agents window with Open in Agents and Open in Editor .\n\nMulti-root workspace sessions apply to local sessions on your computer, not remote hosts, Dev Containers, or Cloud sessions. Custom instructions such as AGENTS.md and .github/copilot-instructions.md load only from the default folder in the workspace.\nLearn more about working across multiple folders and workspaces in the Agents window .\nResume agent sessions after VS Code restarts\nSetting : chat.agentHost.resumeSessionsAfterRestart Open in VS Code Open in VS Code Insiders\nYou no longer have to wait for your agents to finish before you update VS Code. When VS Code restarts, for example because of an update, local Copilot harness sessions that were still active will continue automatically once VS Code is back.\nSessions that are waiting for your input, such as a tool confirmation or a question, don't continue on their own, so VS Code still warns you about them before it restarts.\nTo also continue sessions after you quit VS Code, set chat.agentHost.resumeSessionsAfterRestart Open in VS Code Open in VS Code Insiders to afterShutdown , or set it to off to turn off this behavior.\nUse your own model keys on remote agent hosts (Experimental)\nSetting : chat.agentHost.byokModels.directEndpoints.enabled Open in VS Code Open in VS Code Insiders\nPreviously, models you add with your own API key (BYOK) weren't available in remote agent host sessions . For local sessions, every request went through VS Code before it reached your provider.\nWith chat.agentHost.byokModels.directEndpoints.enabled Open in VS Code Open in VS Code Insiders , VS Code shares your BYOK provider groups with your local and remote agent hosts. The agent host then calls each provider's endpoint directly with the group's API key. Azure providers that use your Microsoft account instead of an API key also work.\nYour BYOK models appear in the model picker for sessions on remote agent hosts, such as hosts you connect to over SSH, a dev tunnel, or WSL. Agent hosts keep your keys in memory only. A remote host only receives models with public HTTPS endpoints that it can reach, so a model on your machine or local network, such as Ollama on localhost , is only available in local sessions.\nThis feature is still experimental. Give it a try, and let us know about any problems by filing an issue .\nModel routers on remote agent hosts (Experimental)\nSetting : chat.copilot.modelRouter.enabled Open in VS Code Open in VS Code Insiders\nPreviously, a session on a remote agent host only offered the model routers that are stored on the remote machine and not the ones on your computer.\nVS Code now shares the routers on your computer with the remote agent hosts it connects to directly, such as hosts you connect to over SSH, a dev tunnel, or WSL. Your routers appear on the Routers tab of the model picker in sessions on those hosts. From there, you can select New Router , or open a router's details and select Edit Router , to create or change a router without leaving the remote session.\nRouting happens on the remote host, so a route can only use the models that are available there. Anyone that connects to that host can read the router configuration you share on it. A computer shared as a GitHub environment doesn't receive your routers and offers the routers stored on that computer instead.\n\nAgent sessions\nContinue sessions on the web or on your phone (Experimental)\nSetting : chat.agentHost.openOnWebAndMobile.enabled Open in VS Code Open in VS Code Insiders\nKeep a code-change session moving when you step away from your development machine by checking the agent's progress or answering its questions. Scan a QR code to continue the session in GitHub Mobile, or open it in the Agents window in your browser.\nTo continue a session, select Continue on > Web or Mobile from its context menu or More Actions menu. You can also select Continue on Web or Continue on Mobile under the last response.\nThis works for cloud sessions, sessions on computers shared as GitHub environments, and local sessions. If needed, VS Code offers to share your computer as a GitHub environment. Sessions on computers shared through dev tunnels can continue on the web only.\n\nIdentify sessions that need follow-up (Preview)\nSetting : sessions.list.needsYou.enabled Open in VS Code Open in VS Code Insiders\nAgents sometimes end a turn with a plain-text question, such as \"Should I also update the tests?\", instead of using a question prompt. This can make a session look finished and go unnoticed even though it still needs your response.\nWith the setting enabled, a Copilot decision model checks the last message of finished sessions and flags those that need your response. The session shows the same icon as a session waiting for input in every sessions-list grouping, whether or not Inbox mode is enabled. In Inbox mode, flagged sessions also appear above other finished sessions.\n\nThe hover and screen reader label of the session explain why it is flagged. This feature sends session titles and the last agent message to the decision model with your Copilot account. Administrators can control it with the ChatSessionsDecisionModels policy.\nInbox priorities (Preview)\nSettings : sessions.list.inboxPriorities.enabled Open in VS Code Open in VS Code Insiders , sessions.list.inboxPrioritiesHint.enabled Open in VS Code Open in VS Code Insiders\nInbox mode groups your Agents Window sessions by what needs your attention. However, priorities differ from person to person, so Inbox can use a Copilot decision model to raise sessions that match your own priorities.\nWith sessions.list.inboxPriorities.enabled Open in VS Code Open in VS Code Insiders , you can describe your priorities in ~/.copilot/inbox.md : each heading is a priority, and the text below it describes the priority. Sessions that match a priority appear first in their Inbox section, whether they are in inbox, working, on hold, or acknowledged.\nRun Edit Inbox Priorities from the Inbox ... menu or the Command Palette to create the file with commented examples and open it.\n\nWhen sessions.list.inboxPrioritiesHint.enabled Open in VS Code Open in VS Code Insiders is on and you haven't written any priorities yet, inbox shows a hint with keyboard-accessible actions to edit your priorities or dismiss the hint.\n\nThe hover and screen reader label of a session name the matched priority. Matching a priority doesn't change a session's Inbox category. This feature sends session titles, the last agent message, and your priorities to the decision model with your Copilot account. Administrators can control it with the ChatSessionsDecisionModels policy.\nMark inbox sessions as high priority (Experimental)\nSetting : sessions.list.inboxHighPriority.enabled Open in VS Code Open in VS Code Insiders\nKeep an important session more noticeable as it moves between Inbox , Working , and Acknowledged , without pinning it or changing its status. Select Mark as High Priority from the context menu of one or more sessions. Flagged sessions appear first in their current section, and the usual sort order still applies within each priority tier.\nSelect the flag on a row, or press Enter or Space on it, to clear the priority of that session without opening it. Screen readers announce the high-priority state. This feature is available by default in Inbox mode, and you can turn it off with sessions.list.inboxHighPriority.enabled Open in VS Code Open in VS Code Insiders .\n\nInbox category tabs (Experimental)\nSetting : sessions.list.inboxTabs.enabled Open in VS Code Open in VS Code Insiders\nIf you prefer switching between inbox categories over expanding and collapsing them, enable sessions.list.inboxTabs.enabled Open in VS Code Open in VS Code Insiders to show Inbox , Working , On Hold , and Acknowledged as tabs above the sessions list. When the sidebar is too narrow for the labels, the tabs show the category icons instead. Use the kbst(Left) and kbst(Right) arrow keys to switch categories, and kbst(Tab) to move into the list. Pinned sessions, drafts, and archived sessions keep their own sections.\n\n\nAgent sandboxing\nRepair missing sandbox dependencies on Linux agent hosts\nWhen agent sandboxing is enabled on a Linux agent host (such as a remote Linux host, WSL, or local Linux machine), it requires system dependencies like Bubblewrap ( bwrap ) and slirp4netns . Previously, if any of these dependencies were missing, you had to leave chat to install or configure them.\nNow, the sandbox warning banner in chat includes a repair action. Selecting Repair checks what is missing on that host and walks you through fixing it:\nShows the missing packages and exact commands before running anything. Runs the installation in a terminal on the session's host, where you can enter your sudo password if prompted. Asks for a separate confirmation before changing any system security settings, such as unprivileged user namespaces. Re-checks the sandbox when installation finishes and offers to restart the agent host so the changes take effect.\n\nLearn more about installing sandbox dependencies .\nSandbox profiles for remote environments\nSandbox profiles let you save reusable sets of agent sandbox settings and assign different rules to each remote agent host. Sandbox profiles are now enabled by default.\nYou can create and manage sandbox profiles with Sandbox: Manage Sandbox Profiles and assign different rules to each remote agent host in Manage Remote Environments in the Agents window.\nChanges you make to a profile will sync to your remote hosts, and if a conflict occurs between your local copy and the host's copy, you can explicitly update the host with your local version by using the Sync button in Manage Remote Environments .\n",
+    "product": "GitHub Copilot in VS Code",
+    "status": "Release",
+    "title_ja": "Visual Studio Code 1.150 — Copilot / Chat / Agents",
+    "summary_ja": "Agentsウィンドウでのマルチルートワークスペースが実験的にサポートされ、フォルダーやリポジトリを跨いだ作業が可能になりました。VS Codeの再起動後にローカルおよびリモートエージェントセッションを自動で再開できる設定や、BYOKモデルをリモートホストで直接利用できる実験的機能が追加されました。また、Webやモバイルでセッションを継続できる機能や、Linuxエージェントホストのサンドボックス依存関係を自動修復する機能が提供されます。",
     "changes": [
-      "音声入力を利用して、Copilotからの質問や詳細情報の要求に対する自由記述のプロンプトに応答できるようになりました。",
-      "ツール呼び出しを展開することなく、簡潔なタイムライン上にアシスタントノートを直接表示するように改善されました。",
-      "COPILOT_BLIND_MODEL_LABELを設定することで、--blindオプション実行時に「Model hidden」の代わりにカスタムラベルを表示できるようになりました。",
-      "/model planのピッカーにおいて、保存済みのFusionティアが利用できない場合でも、Copilot Fusionを選択可能な場合にEnterのショートカットを表示するように修正されました。"
+      "マルチルートワークスペース（実験的）をAgentsウィンドウで利用でき、フォルダーやGitリポジトリを跨いだセッションが可能になった",
+      "VS Code再起動後にエージェントセッションを自動再開する設定（chat.agentHost.resumeSessionsAfterRestart）を追加",
+      "BYOK（自分のAPIキー）モデルをリモートエージェントホストで直接使用できる実験的機能を提供",
+      "Webまたはモバイル（GitHub Mobile）でエージェントセッションを継続できる機能を追加",
+      "Linuxエージェントホストのサンドボックス依存関係が欠如している場合に修復アクションを提示し、サンドボックスプロファイルをデフォルトで有効化"
     ],
     "target_user": [
-      "Developer",
-      "GitHub Copilot CLI User"
+      "Developers",
+      "VS Code users"
     ],
-    "importance": "medium",
+    "importance": "high",
     "translated": true,
-    "processed_at": "2026-12-09T06:24:09Z",
-    "source_id": "github-copilot-cli",
+    "processed_at": "2026-12-09T17:37:25Z",
+    "source_id": "vscode",
     "family": "github",
-    "translation_attempted_at": "2026-12-09T06:24:07Z"
-  },
-  {
-    "id": "github-copilot-cli-474450630",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-1",
-    "published_at": "2026-12-08T23:07:40Z",
-    "title_original": "GitHub Copilot CLI v1.0.124-1",
-    "excerpt_original": "**Added** - Set `voice.language` to tell voice dictation which language to expect instead of relying on automatic detection. **Improved** - View images up to 20 MiB instead of the previous 10 MiB limit **Fixed** - Fix search progress labels and /share exports that could name a folder Copilot did not search. - Show interleaved reasoning and commentary in the correct order in the live timeline, matching what you see after resuming the session. - The CLI transcript no longer shows finished background commands as still running once their exit status is reported, even after you resume a session. - `/chronicle reindex` no longer skips an entire session when a crash cut the last record of its transcript inside a multibyte character. - The collapsed Search summary counts only matching lines, not surrounding context or separators. - Copilot is less likely to guess what's in an image it couldn't read or process. - /resume no longer lists an unnamed session you closed without sending a message because it was started with --allow-url or --allow-all-urls, or logged a startup warning. - On Windows, Assisted Permissions avoids unnecessary approval prompts for eligible read-only commands when using Microsoft Store PowerShell or when PATH has an unused drive-relative entry.",
-    "product": "GitHub Copilot CLI",
-    "status": "Preview",
-    "title_ja": "GitHub Copilot CLI v1.0.124-1 のリリースノート",
-    "summary_ja": "GitHub Copilot CLI v1.0.124-1がリリースされました。音声入力を最適化する `voice.language` の追加や、画像表示制限の20 MiBへの引き上げが行われています。また、検索進捗ラベルや `/share` エクスポート、ライブタイムラインの表示順序、背景コマンドの状態表示など、複数の不具合が修正されました。",
-    "changes": [
-      "音声入力で期待する言語を指定する `voice.language` 設定を追加",
-      "表示可能な画像のサイズ上限を最大 20 MiB に引き上げ（従来は 10 MiB）",
-      "検索の進捗ラベルおよび /share エクスポートの不具合を修正",
-      "ライブタイムラインにおける推論と解説の表示順序の修正",
-      "終了した背景コマンドが実行中として表示され続ける問題を修正"
-    ],
-    "target_user": [
-      "Developer",
-      "GitHub Copilot CLI User"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-09T06:24:12Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-09T06:24:10Z"
-  },
-  {
-    "id": "m365-roadmap-d8bc092daf03d2b31214",
-    "source": "Microsoft 365 Roadmap",
-    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=581796",
-    "published_at": "2026-12-09T00:12:07Z",
-    "title_original": "[Roadmap] Dynamics 365 Finance: Business Skills for Dynamics 365 Business Performance Planning",
-    "excerpt_original": "Business skills for Dynamics 365 Business Performance Planning let customer, partner and Copilot agents work directly with Business Performance Planning through Dataverse MCP. Users describe what they need in business terms, and the agent can call the right Business Performance Planning capabilities. They don't need to know cubes, dimensions or any skill names. Design planning models. Model owners and FP&A leads can describe a planning need, such as an annual OPEX budget by legal entity, department, account and month. The agent recommends a model structure, then builds and validates a draft. After the user approves, it publishes the model and loads dimensions from Dataverse. Users can also change drivers, dimensions and settings on published models. Adjust planning data. Planners can review planning data, make supported adjustments and add comments to explain changes, within their Business Performance Planning permissions. When a budget is ready, planners can write it back to Dynamics 365 Finance as draft budget register entries. Each change is shown to the user for review and approval before it is applied. Unsupported requests are declined. Prerequisites: Dataverse MCP connected to the Business Performance Planning environment. Users need Business Performance Planning privileges. GA date: May CY2027 Preview date: March CY2027",
-    "product": "Microsoft 365 Copilot",
-    "status": "Roadmap",
-    "title_ja": "[提供予定・ロードマップ] Dynamics 365 Finance: Business Performance Planning向けビジネススキル",
-    "summary_ja": "Dynamics 365 Business Performance Planning向けビジネススキルにより、顧客、パートナー、およびCopilotエージェントがDataverse MCPを介してBusiness Performance Planningと直接連携できるようになります。ユーザーはビジネス用語で要求を記述し、エージェントが計画モデルの設計や計画データの調整などの適切な機能を呼び出すことが可能です。変更はユーザーの確認と承認を経て適用され、サポートされていない要求は拒否されます。",
-    "changes": [
-      "モデルオーナーやFP&Aリードがビジネス用語で計画要件を記述することで、エージェントがモデル構造を推奨し、ドラフトの構築と検証を行う",
-      "ユーザーの承認後にモデルが公開され、Dataverseからディメンションが読み込まれるほか、公開済みモデルのドライバー、ディメンション、設定の変更が可能",
-      "プランナーが権限の範囲内で計画データの確認、調整、コメントの追加を行い、準備ができたらDynamics 365 Financeへドラフトの予算仕訳帳エントリーとして書き戻す",
-      "Dataverse MCPをBusiness Performance Planning環境に接続し、対応する権限を持つユーザーが利用可能"
-    ],
-    "target_user": [
-      "Customer",
-      "Partner",
-      "Copilot agents",
-      "Model owners",
-      "FP&A leads",
-      "Planners"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-09T06:24:10Z",
-    "content_type": "roadmap",
-    "source_id": "m365-roadmap",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-09T06:24:09Z"
+    "translation_attempted_at": "2026-12-09T17:37:22Z"
   }
 ]

@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:24:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:37:36 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>Visual Studio Code 1.150 — Copilot / Chat / Agents</title>
+      <link>https://code.visualstudio.com/updates/v1_150</link>
+      <guid isPermaLink="false">vscode-f92a355738b90322a81e</guid>
+      <pubDate>Wed, 09 Dec 2026 17:37:20 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot in VS Code&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Agentsウィンドウでのマルチルートワークスペースが実験的にサポートされ、フォルダーやリポジトリを跨いだ作業が可能になりました。VS Codeの再起動後にローカルおよびリモートエージェントセッションを自動で再開できる設定や、BYOKモデルをリモートホストで直接利用できる実験的機能が追加されました。また、Webやモバイルでセッションを継続できる機能や、Linuxエージェントホストのサンドボックス依存関係を自動修復する機能が提供されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;マルチルートワークスペース（実験的）をAgentsウィンドウで利用でき、フォルダーやGitリポジトリを跨いだセッションが可能になった&lt;/li&gt;&lt;li&gt;VS Code再起動後にエージェントセッションを自動再開する設定（chat.agentHost.resumeSessionsAfterRestart）を追加&lt;/li&gt;&lt;li&gt;BYOK（自分のAPIキー）モデルをリモートエージェントホストで直接使用できる実験的機能を提供&lt;/li&gt;&lt;li&gt;Webまたはモバイル（GitHub Mobile）でエージェントセッションを継続できる機能を追加&lt;/li&gt;&lt;li&gt;Linuxエージェントホストのサンドボックス依存関係が欠如している場合に修復アクションを提示し、サンドボックスプロファイルをデフォルトで有効化&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://code.visualstudio.com/updates/v1_150"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot in VS Code</category>
+      <category>Release</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.124</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124</link>
+      <guid isPermaLink="false">github-copilot-cli-475395871</guid>
+      <pubDate>Wed, 09 Dec 2026 15:24:44 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.124 では、音声入力による自由形式プロンプトへの回答や、OS 別に設定できるサンドボックスのファイルシステムルール、Linux 向けの Computer Use 機能などが追加されました。また、Fusion ティアの選択オプションや、長時間実行セッションの設定確認エラーの改善など、安定性と操作性が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;音声入力（voice dictation）で自由テキストプロンプトに回答でき、`voice.language` で言語を指定可能になった。&lt;/li&gt;&lt;li&gt;`sandbox.userPolicy.filesystem.platforms` により Windows、Linux、macOS 向けにサンドボックスのファイルシステムルールを個別設定できるようになった。&lt;/li&gt;&lt;li&gt;Linux で Computer Use が利用可能となり、アクセシビリティ設定の有効化や XWayland 上でのアプリ起動、root 権限での Chromium 起動がサポートされた。&lt;/li&gt;&lt;li&gt;CLI 起動時に `--fusion-tier` または `--auto-tier` を指定して Copilot Fusion ティアを選択できるようになった。&lt;/li&gt;&lt;li&gt;長時間実行中のエンタープライズ管理設定セッションで、定期的なポリシー更新後にプロンプトが拒否される問題が修正された。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.124-3 リリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-3</link>
@@ -1987,26 +2007,6 @@
       <category>GitHub Copilot CLI</category>
       <category>Pre-release</category>
       <category>low</category>
-    </item>
-    <item>
-      <title>クライアントテレメトリーのユーザー属性付与と設定可能なキャプチャ</title>
-      <link>https://github.blog/changelog/2026-10-12-client-telemetry-user-attribution-and-configurable-capture</link>
-      <guid isPermaLink="false">github-changelog-9d90bbd97b85568370c7</guid>
-      <pubDate>Mon, 12 Oct 2026 22:38:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;エンタープライズ管理者は、管理設定のテレメトリー機能を使用して、プロンプトや応答、ツールコンテンツを収集せずにGitHub Copilotのアクティビティを特定のユーザーに紐づけることができるようになりました。telemetry.capture.identity設定により、新たなオプションが追加されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;管理設定内のテレメトリー機能による、ユーザーコンテンツを収集しないGitHub Copilotアクティビティのユーザー属性付与&lt;/li&gt;&lt;li&gt;telemetry.capture.identity設定の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-12-client-telemetry-user-attribution-and-configurable-capture"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.97-0 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.97-0</link>
-      <guid isPermaLink="false">github-copilot-cli-410983388</guid>
-      <pubDate>Mon, 12 Oct 2026 20:45:05 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.97-0がリリースされました。カスタムエージェント向けの宣言型フックの追加、サポートされている端末でのインライン画像表示のデフォルト有効化、AutopilotやMCPサーバー関連の不具合修正が行われています。また、設定ファイルの堅牢性向上やメモリ管理の改善も含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;カスタムエージェント向けのエージェントスコープの宣言型フックを追加&lt;/li&gt;&lt;li&gt;サポートされている端末でインライン画像をデフォルトで描画するように改善&lt;/li&gt;&lt;li&gt;無効なconfig.jsonエントリが存在する場合でも、起動時に設定がリセットされないように修正&lt;/li&gt;&lt;li&gt;長時間のセッションにおける緊急メモリ解放がクールダウンをバイパスできるように改善&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.97-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>
