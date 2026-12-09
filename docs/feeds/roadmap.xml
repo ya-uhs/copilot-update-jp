@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:24:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:24:12 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/roadmap.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Dynamics 365 Finance: Business Performance Planning向けビジネススキル</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581796</link>
+      <guid isPermaLink="false">m365-roadmap-d8bc092daf03d2b31214</guid>
+      <pubDate>Wed, 09 Dec 2026 00:12:07 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Business Performance Planning向けビジネススキルにより、顧客、パートナー、およびCopilotエージェントがDataverse MCPを介してBusiness Performance Planningと直接連携できるようになります。ユーザーはビジネス用語で要求を記述し、エージェントが計画モデルの設計や計画データの調整などの適切な機能を呼び出すことが可能です。変更はユーザーの確認と承認を経て適用され、サポートされていない要求は拒否されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;モデルオーナーやFP&amp;amp;Aリードがビジネス用語で計画要件を記述することで、エージェントがモデル構造を推奨し、ドラフトの構築と検証を行う&lt;/li&gt;&lt;li&gt;ユーザーの承認後にモデルが公開され、Dataverseからディメンションが読み込まれるほか、公開済みモデルのドライバー、ディメンション、設定の変更が可能&lt;/li&gt;&lt;li&gt;プランナーが権限の範囲内で計画データの確認、調整、コメントの追加を行い、準備ができたらDynamics 365 Financeへドラフトの予算仕訳帳エントリーとして書き戻す&lt;/li&gt;&lt;li&gt;Dataverse MCPをBusiness Performance Planning環境に接続し、対応する権限を持つユーザーが利用可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581796"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] Microsoft Contact Center Intelligence: コンバセーショナルエージェントビルダー</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=575273</link>
@@ -997,16 +1007,6 @@
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Contact Center: 統一ルーティング - 自然言語プレイブックによる会話配信のオーケストレーション</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=577788</link>
-      <guid isPermaLink="false">m365-roadmap-db854d362769689471df</guid>
-      <pubDate>Thu, 22 Oct 2026 23:45:24 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Dynamics 365 Contact Center&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Dynamics 365 Contact Centerの統一ルーティングに、AIを活用した会話オーケストレーション機能が追加されます。管理者は自然言語のプレイブックを用いて、動的な優先度エスカレーション、複数条件に対応するオーバーフロー処理、担当者への再接続、ブルズアイ・ルーティングなどのシナリオを設定できます。これにより、会話のライフサイクルを通じて条件の変化に応じた自動対応が可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;動的優先度エスカレーション: 待ち時間や顧客ランクなどの条件に応じて、会話の優先度をリアルタイムに再評価し自動調整します。&lt;/li&gt;&lt;li&gt;複数条件に基づくオーバーフロー処理: 営業時間外、担当者の不在、待ち時間や待機数の上限超過などの状況に応じて、コールバックの提供や代替キューへのルーティングを自動化します。&lt;/li&gt;&lt;li&gt;担当者の再接続・優先割り当て: 過去に対応した担当者や希望する担当者への再接続を優先し、対応不可の場合は最適な代替担当者へシームレスに引き継ぎます。&lt;/li&gt;&lt;li&gt;ブルズアイ・ルーティング: 一定時間が経過しても割り当てられない場合、スキルやチームの基準に基づいて担当者の範囲を段階的に拡大します。&lt;/li&gt;&lt;li&gt;自然言語プレイブックとビルトイン検証: ガイド付きテンプレートを用いてシナリオを設定でき、公開前に競合を検出する組み込み検証機能を備えています。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577788"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Dynamics 365 Contact Center</category>
-      <category>Roadmap</category>
-      <category>high</category>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,49 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:39:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:24:12 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.124-3 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-3</link>
+      <guid isPermaLink="false">github-copilot-cli-474710448</guid>
+      <pubDate>Wed, 09 Dec 2026 05:08:34 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.124-3がリリースされました。今回のアップデートでは、ファイルシステムルールの表示と編集に関する改善に加え、チャット入力の維持、モデル設定の警告表示、エンタープライズ管理設定におけるセッション維持、Windows環境でのプラグイン更新処理の修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;/sandboxコマンドを使用して、他のターゲットのルールを変更することなく、Windows、Linux、macOS、または全オペレーティングシステムのファイルシステムルールを表示および編集できるように改善しました。&lt;/li&gt;&lt;li&gt;承認されたプロジェクト拡張機能が変更なしで復元された際、再度承認を求めずチャット入力を維持するように修正しました。&lt;/li&gt;&lt;li&gt;選択したモデルがsettings.jsonの推論負荷（reasoning effort）をサポートしていない場合に警告を表示し、CLIが代わりに使用する内容を示すようにしました。&lt;/li&gt;&lt;li&gt;エンタープライズ管理設定を使用した長期セッションにおいて、定期的な1時間のポリシー更新後に次のプロンプトが拒否されないように修正しました。&lt;/li&gt;&lt;li&gt;Windowsにおいて、ロックされたキャッシュを置き換えられない場合にプラグインマーケットプレイスの更新が失敗する問題を、インストールの不可能な代替ファイルのダウンロードを行わずに早期に失敗するように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.124-2 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-2</link>
+      <guid isPermaLink="false">github-copilot-cli-474538649</guid>
+      <pubDate>Wed, 09 Dec 2026 01:04:52 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.124-2がリリースされました。音声入力による自由記述プロンプトへの回答機能が追加され、タイムライン上でのアシスタントノートの表示やモデルラベルの設定に関する改善が行われました。また、モデル選択画面における不具合が修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;音声入力を利用して、Copilotからの質問や詳細情報の要求に対する自由記述のプロンプトに応答できるようになりました。&lt;/li&gt;&lt;li&gt;ツール呼び出しを展開することなく、簡潔なタイムライン上にアシスタントノートを直接表示するように改善されました。&lt;/li&gt;&lt;li&gt;COPILOT_BLIND_MODEL_LABELを設定することで、--blindオプション実行時に「Model hidden」の代わりにカスタムラベルを表示できるようになりました。&lt;/li&gt;&lt;li&gt;/model planのピッカーにおいて、保存済みのFusionティアが利用できない場合でも、Copilot Fusionを選択可能な場合にEnterのショートカットを表示するように修正されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Dynamics 365 Finance: Business Performance Planning向けビジネススキル</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581796</link>
+      <guid isPermaLink="false">m365-roadmap-d8bc092daf03d2b31214</guid>
+      <pubDate>Wed, 09 Dec 2026 00:12:07 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Business Performance Planning向けビジネススキルにより、顧客、パートナー、およびCopilotエージェントがDataverse MCPを介してBusiness Performance Planningと直接連携できるようになります。ユーザーはビジネス用語で要求を記述し、エージェントが計画モデルの設計や計画データの調整などの適切な機能を呼び出すことが可能です。変更はユーザーの確認と承認を経て適用され、サポートされていない要求は拒否されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;モデルオーナーやFP&amp;amp;Aリードがビジネス用語で計画要件を記述することで、エージェントがモデル構造を推奨し、ドラフトの構築と検証を行う&lt;/li&gt;&lt;li&gt;ユーザーの承認後にモデルが公開され、Dataverseからディメンションが読み込まれるほか、公開済みモデルのドライバー、ディメンション、設定の変更が可能&lt;/li&gt;&lt;li&gt;プランナーが権限の範囲内で計画データの確認、調整、コメントの追加を行い、準備ができたらDynamics 365 Financeへドラフトの予算仕訳帳エントリーとして書き戻す&lt;/li&gt;&lt;li&gt;Dataverse MCPをBusiness Performance Planning環境に接続し、対応する権限を持つユーザーが利用可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581796"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.124-1 のリリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-1</link>
+      <guid isPermaLink="false">github-copilot-cli-474450630</guid>
+      <pubDate>Tue, 08 Dec 2026 23:07:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.124-1がリリースされました。音声入力を最適化する `voice.language` の追加や、画像表示制限の20 MiBへの引き上げが行われています。また、検索進捗ラベルや `/share` エクスポート、ライブタイムラインの表示順序、背景コマンドの状態表示など、複数の不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;音声入力で期待する言語を指定する `voice.language` 設定を追加&lt;/li&gt;&lt;li&gt;表示可能な画像のサイズ上限を最大 20 MiB に引き上げ（従来は 10 MiB）&lt;/li&gt;&lt;li&gt;検索の進捗ラベルおよび /share エクスポートの不具合を修正&lt;/li&gt;&lt;li&gt;ライブタイムラインにおける推論と解説の表示順序の修正&lt;/li&gt;&lt;li&gt;終了した背景コマンドが実行中として表示され続ける問題を修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.124-0</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-0</link>
@@ -1966,46 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.106-7がリリースされました。Kittyの直接配置を使用したインライン画像レンダリング、VS Codeでのセッションオープンを可能にする/codeコマンド、およびcopilot configでのFusionティア設定が追加されました。また、ブラウザプラグインの更新やClaudeトークン推定の精度向上、多数の不具合修正とセキュリティ向上のためのエスケープシーケンス処理の改善が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Rex端末でKittyの直接配置を使用したインライン画像のレンダリングを追加&lt;/li&gt;&lt;li&gt;現在のセッションをVS Codeで開く/codeコマンドを追加&lt;/li&gt;&lt;li&gt;copilot configにFusionティアの設定を追加&lt;/li&gt;&lt;li&gt;組み込みのbrowser-useプラグインを0.1.0に更新&lt;/li&gt;&lt;li&gt;Claudeのトークン推定を改善し、コンテキストの予算配分とトリミングの精度を向上&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.106-7"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Pre-release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot が JetBrains Air で利用可能になりました</title>
-      <link>https://github.blog/changelog/2026-11-03-github-copilot-is-now-available-in-jetbrains-air</link>
-      <guid isPermaLink="false">github-changelog-2b4786f99076579d8179</guid>
-      <pubDate>Tue, 03 Nov 2026 15:11:46 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot が JetBrains Air に統合され、コーディングタスクの委任、実行のガイド、結果のレビューが可能になりました。統合は Agent Client Protocol (ACP) を使用し、さまざまなタスクをサポートします。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;JetBrains Air で GitHub Copilot が利用可能になった&lt;/li&gt;&lt;li&gt;コーディングタスクの委任、実行ガイド、結果レビュー機能を提供&lt;/li&gt;&lt;li&gt;Agent Client Protocol (ACP) を使用した統合&lt;/li&gt;&lt;li&gt;複数のタスクをサポート&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-03-github-copilot-is-now-available-in-jetbrains-air"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.106-6 のアップデート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.106-6</link>
-      <guid isPermaLink="false">github-copilot-cli-432335526</guid>
-      <pubDate>Tue, 03 Nov 2026 06:11:05 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.106-6がリリースされ、/settingsによる統合ダッシュボードの表示や設定・ローカルリソースのグローバル検索機能が追加されました。また、MCPコンテンツの処理改善、ツール呼び出しエラーの表示拡張、および複数分野にわたる不具合の修正が行われています。さらに、新規セッションでの起動時ヒントの非表示化などの変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;/settingsコマンドで全ユーザー向け統合ダッシュボードを開く機能および設定とローカルリソースのグローバル検索を追加&lt;/li&gt;&lt;li&gt;ユーザー宛てのMCPコンテンツのモデルへの送信を停止し、インタラクティブCLIで画像を表示するよう改善&lt;/li&gt;&lt;li&gt;失敗したツール呼び出しのエントリを展開してタイムラインに完全なエラー出力を表示するように修正&lt;/li&gt;&lt;li&gt;SQLツールのクエリタイムアウト（60秒）の実装や、エスケープシーケンス対策など各種セキュリティ・表示の修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.106-6"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.106-5 の更新情報</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.106-5</link>
-      <guid isPermaLink="false">github-copilot-cli-432145689</guid>
-      <pubDate>Tue, 03 Nov 2026 01:13:23 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.106-5 がリリースされました。ACPモードでの co-authored-by 設定の不具合修正や、各種コマンド・MCP設定の挙動改善が含まれています。また、エラーハンドリングやセッション管理の安定性が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ACPモード（copilot --acp）において `includeCoAuthoredBy: false` が正しく適用されるように修正されました。&lt;/li&gt;&lt;li&gt;無効なHTTPヘวッder値を持つBYOKプロバイダーキーがモデルのエラーやセッションログに表示されないようになりました。&lt;/li&gt;&lt;li&gt;copilot mcp enable がリポジトリで無効化されているサーバーに対して明確なエラーメッセージで失敗するように改善されました。&lt;/li&gt;&lt;li&gt;skillDirectories および関連環境変数内の ~/ パスがホームディレクトリに正しく解決されるようになりました。&lt;/li&gt;&lt;li&gt;Geminiモデル使用時にリクエストが512関数の制限を超えた場合、ツールが検索の背後に自動的に遅延されるようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.106-5"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] 米国政府向けMicrosoft 365 Copilot：利用状況レポートの追加</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=573170</link>
-      <guid isPermaLink="false">m365-roadmap-f737a7acb18f9d8d9940</guid>
-      <pubDate>Tue, 03 Nov 2026 00:14:11 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;米国政府向け環境の管理者向けに、Copilot Search、Copilot Connectors、Copilot Agentsの新しい利用状況レポートが提供されます。本機能により、組織レベルおよびユーザーレベルでの利用状況や導入状況の把握が可能になります。一般提供（GA）は2026年12月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GCC Moderate、GCC High、DoDの各環境で利用可能な新しいCopilot利用状況レポートの導入&lt;/li&gt;&lt;li&gt;Copilot Search、Copilot Connectors、Copilot Agentsの利用・導入状況に関する組織レベルおよびユーザーレベルのインサイト提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=573170"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
       <category>medium</category>
     </item>
   </channel>

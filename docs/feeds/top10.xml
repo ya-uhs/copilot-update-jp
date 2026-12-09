@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:39:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:24:12 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -89,23 +89,23 @@
       <category>high</category>
     </item>
     <item>
-      <title>ターゲット組織モデルルールの終了</title>
-      <link>https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/</link>
-      <guid isPermaLink="false">github-changelog-683bb7efdaa1276c0c6b</guid>
-      <pubDate>Tue, 01 Dec 2026 22:10:45 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Copilot BusinessおよびCopilot Enterprise向けのターゲット組織モデルルールのプレビューが終了します。github.comおよびGHE.comにおけるCopilotのターゲットモデルルールのサポートは、1月12日に終了します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot BusinessおよびCopilot Enterpriseのターゲット組織モデルルールのプレビュー終了&lt;/li&gt;&lt;li&gt;github.comおよびGHE.comでのサポートが1月12日に終了&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
+      <title>GitHub Copilot CLI v1.0.124-3 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-3</link>
+      <guid isPermaLink="false">github-copilot-cli-474710448</guid>
+      <pubDate>Wed, 09 Dec 2026 05:08:34 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.124-3がリリースされました。今回のアップデートでは、ファイルシステムルールの表示と編集に関する改善に加え、チャット入力の維持、モデル設定の警告表示、エンタープライズ管理設定におけるセッション維持、Windows環境でのプラグイン更新処理の修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;/sandboxコマンドを使用して、他のターゲットのルールを変更することなく、Windows、Linux、macOS、または全オペレーティングシステムのファイルシステムルールを表示および編集できるように改善しました。&lt;/li&gt;&lt;li&gt;承認されたプロジェクト拡張機能が変更なしで復元された際、再度承認を求めずチャット入力を維持するように修正しました。&lt;/li&gt;&lt;li&gt;選択したモデルがsettings.jsonの推論負荷（reasoning effort）をサポートしていない場合に警告を表示し、CLIが代わりに使用する内容を示すようにしました。&lt;/li&gt;&lt;li&gt;エンタープライズ管理設定を使用した長期セッションにおいて、定期的な1時間のポリシー更新後に次のプロンプトが拒否されないように修正しました。&lt;/li&gt;&lt;li&gt;Windowsにおいて、ロックされたキャッシュを置き換えられない場合にプラグインマーケットプレイスの更新が失敗する問題を、インストールの不可能な代替ファイルのダウンロードを行わずに早期に失敗するように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
       <category>Preview</category>
-      <category>high</category>
+      <category>medium</category>
     </item>
     <item>
-      <title>GitHub Copilot CLI v1.0.123 更新情報</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.123</link>
-      <guid isPermaLink="false">github-copilot-cli-474106850</guid>
-      <pubDate>Tue, 08 Dec 2026 17:43:40 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.123がリリースされました。スキル情報の予算超過に関する警告機能の追加や、プログラムによるツール呼び出しの設定オプション、および各種UIやパフォーマンスの改善が含まれています。また、ブランチ切り替え時のフッター表示の修正や、セッション管理・ツール実行における多数の不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;プロンプトの予算制限を超えたスキル情報について警告し、SKILL_CHAR_BUDGETへの案内を追加&lt;/li&gt;&lt;li&gt;/settingsからプログラムによるツール呼び出しの有効化が可能に（デフォルトは無効）&lt;/li&gt;&lt;li&gt;ブランチやリポジトリの切り替え時に、前回のプルリクエスト番号やチェック数がフッターで点滅しないように修正&lt;/li&gt;&lt;li&gt;新規セッションの作成時や名前なしの/rename実行時に、生成された有効なセッション名を維持&lt;/li&gt;&lt;li&gt;LinuxおよびmacOSにおいて、ファイル名にリテラルのバックスラッシュが含まれるファイルを検索・オープン可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.123"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <title>GitHub Copilot CLI v1.0.124-2 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-2</link>
+      <guid isPermaLink="false">github-copilot-cli-474538649</guid>
+      <pubDate>Wed, 09 Dec 2026 01:04:52 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.124-2がリリースされました。音声入力による自由記述プロンプトへの回答機能が追加され、タイムライン上でのアシスタントノートの表示やモデルラベルの設定に関する改善が行われました。また、モデル選択画面における不具合が修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;音声入力を利用して、Copilotからの質問や詳細情報の要求に対する自由記述のプロンプトに応答できるようになりました。&lt;/li&gt;&lt;li&gt;ツール呼び出しを展開することなく、簡潔なタイムライン上にアシスタントノートを直接表示するように改善されました。&lt;/li&gt;&lt;li&gt;COPILOT_BLIND_MODEL_LABELを設定することで、--blindオプション実行時に「Model hidden」の代わりにカスタムラベルを表示できるようになりました。&lt;/li&gt;&lt;li&gt;/model planのピッカーにおいて、保存済みのFusionティアが利用できない場合でも、Copilot Fusionを選択可能な場合にEnterのショートカットを表示するように修正されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
-      <category>Release</category>
+      <category>Preview</category>
       <category>medium</category>
     </item>
   </channel>

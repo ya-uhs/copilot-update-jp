@@ -5,9 +5,39 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:39:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:24:12 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.124-3 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-3</link>
+      <guid isPermaLink="false">github-copilot-cli-474710448</guid>
+      <pubDate>Wed, 09 Dec 2026 05:08:34 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.124-3がリリースされました。今回のアップデートでは、ファイルシステムルールの表示と編集に関する改善に加え、チャット入力の維持、モデル設定の警告表示、エンタープライズ管理設定におけるセッション維持、Windows環境でのプラグイン更新処理の修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;/sandboxコマンドを使用して、他のターゲットのルールを変更することなく、Windows、Linux、macOS、または全オペレーティングシステムのファイルシステムルールを表示および編集できるように改善しました。&lt;/li&gt;&lt;li&gt;承認されたプロジェクト拡張機能が変更なしで復元された際、再度承認を求めずチャット入力を維持するように修正しました。&lt;/li&gt;&lt;li&gt;選択したモデルがsettings.jsonの推論負荷（reasoning effort）をサポートしていない場合に警告を表示し、CLIが代わりに使用する内容を示すようにしました。&lt;/li&gt;&lt;li&gt;エンタープライズ管理設定を使用した長期セッションにおいて、定期的な1時間のポリシー更新後に次のプロンプトが拒否されないように修正しました。&lt;/li&gt;&lt;li&gt;Windowsにおいて、ロックされたキャッシュを置き換えられない場合にプラグインマーケットプレイスの更新が失敗する問題を、インストールの不可能な代替ファイルのダウンロードを行わずに早期に失敗するように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.124-2 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-2</link>
+      <guid isPermaLink="false">github-copilot-cli-474538649</guid>
+      <pubDate>Wed, 09 Dec 2026 01:04:52 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.124-2がリリースされました。音声入力による自由記述プロンプトへの回答機能が追加され、タイムライン上でのアシスタントノートの表示やモデルラベルの設定に関する改善が行われました。また、モデル選択画面における不具合が修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;音声入力を利用して、Copilotからの質問や詳細情報の要求に対する自由記述のプロンプトに応答できるようになりました。&lt;/li&gt;&lt;li&gt;ツール呼び出しを展開することなく、簡潔なタイムライン上にアシスタントノートを直接表示するように改善されました。&lt;/li&gt;&lt;li&gt;COPILOT_BLIND_MODEL_LABELを設定することで、--blindオプション実行時に「Model hidden」の代わりにカスタムラベルを表示できるようになりました。&lt;/li&gt;&lt;li&gt;/model planのピッカーにおいて、保存済みのFusionティアが利用できない場合でも、Copilot Fusionを選択可能な場合にEnterのショートカットを表示するように修正されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.124-1 のリリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-1</link>
+      <guid isPermaLink="false">github-copilot-cli-474450630</guid>
+      <pubDate>Tue, 08 Dec 2026 23:07:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.124-1がリリースされました。音声入力を最適化する `voice.language` の追加や、画像表示制限の20 MiBへの引き上げが行われています。また、検索進捗ラベルや `/share` エクスポート、ライブタイムラインの表示順序、背景コマンドの状態表示など、複数の不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;音声入力で期待する言語を指定する `voice.language` 設定を追加&lt;/li&gt;&lt;li&gt;表示可能な画像のサイズ上限を最大 20 MiB に引き上げ（従来は 10 MiB）&lt;/li&gt;&lt;li&gt;検索の進捗ラベルおよび /share エクスポートの不具合を修正&lt;/li&gt;&lt;li&gt;ライブタイムラインにおける推論と解説の表示順序の修正&lt;/li&gt;&lt;li&gt;終了した背景コマンドが実行中として表示され続ける問題を修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.124-0</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-0</link>
@@ -1977,36 +2007,6 @@
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
       <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.96リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.96</link>
-      <guid isPermaLink="false">github-copilot-cli-410909545</guid>
-      <pubDate>Mon, 12 Oct 2026 18:52:01 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.96がリリースされ、インタラクティブサンドボックス設定やモデルIDの大文字小文字を区別しない処理などの機能改善と修正が行われました。企業ポリシー解決中の起動時における `/allow-all` の維持や、タイムラインでの権限決定元の表示など、利便性とセキュリティ機能が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;インタラクティブなサンドボックス設定で環境シークレットの候補提示とマスク対象ホストの追加が可能になりました。&lt;/li&gt;&lt;li&gt;/model および /config でのモデルIDが大文字小文字を区別しないようになり、正規化されたIDが保存されるようになりました。&lt;/li&gt;&lt;li&gt;企業ポリシーの解決中も起動時に `/allow-all` が利用可能な状態を維持します。&lt;/li&gt;&lt;li&gt;/add-dir コマンドにより、現在のセッションに限り追加したディレクトリへのサンドボックスアクセスが許可されます。&lt;/li&gt;&lt;li&gt;/user list コマンドで、サインインしている各アカウントの認証ソースが表示されるようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.96"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>JetBrains向けGitHub Copilotの新しいコントロールとチャットの改善</title>
-      <link>https://github.blog/changelog/2026-10-10-new-controls-and-chat-improvements-in-copilot-for-jetbrains</link>
-      <guid isPermaLink="false">github-changelog-a91405951b83e93930a5</guid>
-      <pubDate>Sat, 10 Oct 2026 18:53:39 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;JetBrains向けGitHub Copilotのアップデートにより、デフォルトモデルやMCPサーバーの管理機能が追加されました。また、診断プロセスの効率化、チャットのナビゲーション改善、アカウントコントロールの向上などが含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;デフォルトモデルとMCPサーバーに対するより細かな制御機能の追加&lt;/li&gt;&lt;li&gt;診断プロセスの改善による問題解決の容易化&lt;/li&gt;&lt;li&gt;チャットのナビゲーション機能の向上&lt;/li&gt;&lt;li&gt;アカウントコントロールの改善&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-10-new-controls-and-chat-improvements-in-copilot-for-jetbrains"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.96-2のアップデート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.96-2</link>
-      <guid isPermaLink="false">github-copilot-cli-408528301</guid>
-      <pubDate>Sat, 10 Oct 2026 02:13:47 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;/modelおよび/configコマンドにおけるモデルIDの大文字小文字を区別しないように修正しました。また、正規化されたcanonical IDを保存するよう変更されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Make model IDs in /model and /config model case-insensitive and save canonical IDs&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.96-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
-      <category>low</category>
     </item>
   </channel>
 </rss>

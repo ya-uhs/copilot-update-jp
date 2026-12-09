@@ -1,5 +1,127 @@
 [
   {
+    "id": "github-copilot-cli-474710448",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-3",
+    "published_at": "2026-12-09T05:08:34Z",
+    "title_original": "GitHub Copilot CLI v1.0.124-3",
+    "excerpt_original": "**Improved** - Use `/sandbox` to view and edit filesystem rules for Windows, Linux, macOS, or all operating systems without changing rules for other targets **Fixed** - Keep chat input available when an approved project extension recovers without changes, instead of asking for approval again. - Warn when the selected model does not support the reasoning effort in settings.json, and show what the CLI uses instead. - A long-running session with enterprise managed settings no longer rejects the next prompt with \"Managed settings could not be confirmed.\" after a routine hourly policy refresh. - On Windows, plugin marketplace updates fail faster when a locked cache can't be replaced, without downloading a replacement they can't install.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.124-3 リリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.124-3がリリースされました。今回のアップデートでは、ファイルシステムルールの表示と編集に関する改善に加え、チャット入力の維持、モデル設定の警告表示、エンタープライズ管理設定におけるセッション維持、Windows環境でのプラグイン更新処理の修正が含まれています。",
+    "changes": [
+      "/sandboxコマンドを使用して、他のターゲットのルールを変更することなく、Windows、Linux、macOS、または全オペレーティングシステムのファイルシステムルールを表示および編集できるように改善しました。",
+      "承認されたプロジェクト拡張機能が変更なしで復元された際、再度承認を求めずチャット入力を維持するように修正しました。",
+      "選択したモデルがsettings.jsonの推論負荷（reasoning effort）をサポートしていない場合に警告を表示し、CLIが代わりに使用する内容を示すようにしました。",
+      "エンタープライズ管理設定を使用した長期セッションにおいて、定期的な1時間のポリシー更新後に次のプロンプトが拒否されないように修正しました。",
+      "Windowsにおいて、ロックされたキャッシュを置き換えられない場合にプラグインマーケットプレイスの更新が失敗する問題を、インストールの不可能な代替ファイルのダウンロードを行わずに早期に失敗するように修正しました。"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-09T06:24:07Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-09T06:24:05Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-474538649",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-2",
+    "published_at": "2026-12-09T01:04:52Z",
+    "title_original": "GitHub Copilot CLI v1.0.124-2",
+    "excerpt_original": "**Added** - Use voice dictation to answer free-text prompts when Copilot asks a question or requests more information. **Improved** - Show assistant notes directly in the concise timeline without expanding tool calls - Set `COPILOT_BLIND_MODEL_LABEL` to display a custom label instead of \"Model hidden\" when running Copilot CLI with `--blind`. **Fixed** - The `/model plan` picker shows the Enter shortcut when you can select Copilot Fusion, even if your saved Fusion tier is unavailable.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.124-2 リリースノート",
+    "summary_ja": "GitHub Copilot CLI v1.0.124-2がリリースされました。音声入力による自由記述プロンプトへの回答機能が追加され、タイムライン上でのアシスタントノートの表示やモデルラベルの設定に関する改善が行われました。また、モデル選択画面における不具合が修正されています。",
+    "changes": [
+      "音声入力を利用して、Copilotからの質問や詳細情報の要求に対する自由記述のプロンプトに応答できるようになりました。",
+      "ツール呼び出しを展開することなく、簡潔なタイムライン上にアシスタントノートを直接表示するように改善されました。",
+      "COPILOT_BLIND_MODEL_LABELを設定することで、--blindオプション実行時に「Model hidden」の代わりにカスタムラベルを表示できるようになりました。",
+      "/model planのピッカーにおいて、保存済みのFusionティアが利用できない場合でも、Copilot Fusionを選択可能な場合にEnterのショートカットを表示するように修正されました。"
+    ],
+    "target_user": [
+      "Developer",
+      "GitHub Copilot CLI User"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-09T06:24:09Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-09T06:24:07Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "m365-roadmap-d8bc092daf03d2b31214",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=581796",
+    "published_at": "2026-12-09T00:12:07Z",
+    "title_original": "[Roadmap] Dynamics 365 Finance: Business Skills for Dynamics 365 Business Performance Planning",
+    "excerpt_original": "Business skills for Dynamics 365 Business Performance Planning let customer, partner and Copilot agents work directly with Business Performance Planning through Dataverse MCP. Users describe what they need in business terms, and the agent can call the right Business Performance Planning capabilities. They don't need to know cubes, dimensions or any skill names. Design planning models. Model owners and FP&A leads can describe a planning need, such as an annual OPEX budget by legal entity, department, account and month. The agent recommends a model structure, then builds and validates a draft. After the user approves, it publishes the model and loads dimensions from Dataverse. Users can also change drivers, dimensions and settings on published models. Adjust planning data. Planners can review planning data, make supported adjustments and add comments to explain changes, within their Business Performance Planning permissions. When a budget is ready, planners can write it back to Dynamics 365 Finance as draft budget register entries. Each change is shown to the user for review and approval before it is applied. Unsupported requests are declined. Prerequisites: Dataverse MCP connected to the Business Performance Planning environment. Users need Business Performance Planning privileges. GA date: May CY2027 Preview date: March CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Dynamics 365 Finance: Business Performance Planning向けビジネススキル",
+    "summary_ja": "Dynamics 365 Business Performance Planning向けビジネススキルにより、顧客、パートナー、およびCopilotエージェントがDataverse MCPを介してBusiness Performance Planningと直接連携できるようになります。ユーザーはビジネス用語で要求を記述し、エージェントが計画モデルの設計や計画データの調整などの適切な機能を呼び出すことが可能です。変更はユーザーの確認と承認を経て適用され、サポートされていない要求は拒否されます。",
+    "changes": [
+      "モデルオーナーやFP&Aリードがビジネス用語で計画要件を記述することで、エージェントがモデル構造を推奨し、ドラフトの構築と検証を行う",
+      "ユーザーの承認後にモデルが公開され、Dataverseからディメンションが読み込まれるほか、公開済みモデルのドライバー、ディメンション、設定の変更が可能",
+      "プランナーが権限の範囲内で計画データの確認、調整、コメントの追加を行い、準備ができたらDynamics 365 Financeへドラフトの予算仕訳帳エントリーとして書き戻す",
+      "Dataverse MCPをBusiness Performance Planning環境に接続し、対応する権限を持つユーザーが利用可能"
+    ],
+    "target_user": [
+      "Customer",
+      "Partner",
+      "Copilot agents",
+      "Model owners",
+      "FP&A leads",
+      "Planners"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-09T06:24:10Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-09T06:24:09Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-474450630",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-1",
+    "published_at": "2026-12-08T23:07:40Z",
+    "title_original": "GitHub Copilot CLI v1.0.124-1",
+    "excerpt_original": "**Added** - Set `voice.language` to tell voice dictation which language to expect instead of relying on automatic detection. **Improved** - View images up to 20 MiB instead of the previous 10 MiB limit **Fixed** - Fix search progress labels and /share exports that could name a folder Copilot did not search. - Show interleaved reasoning and commentary in the correct order in the live timeline, matching what you see after resuming the session. - The CLI transcript no longer shows finished background commands as still running once their exit status is reported, even after you resume a session. - `/chronicle reindex` no longer skips an entire session when a crash cut the last record of its transcript inside a multibyte character. - The collapsed Search summary counts only matching lines, not surrounding context or separators. - Copilot is less likely to guess what's in an image it couldn't read or process. - /resume no longer lists an unnamed session you closed without sending a message because it was started with --allow-url or --allow-all-urls, or logged a startup warning. - On Windows, Assisted Permissions avoids unnecessary approval prompts for eligible read-only commands when using Microsoft Store PowerShell or when PATH has an unused drive-relative entry.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.124-1 のリリースノート",
+    "summary_ja": "GitHub Copilot CLI v1.0.124-1がリリースされました。音声入力を最適化する `voice.language` の追加や、画像表示制限の20 MiBへの引き上げが行われています。また、検索進捗ラベルや `/share` エクスポート、ライブタイムラインの表示順序、背景コマンドの状態表示など、複数の不具合が修正されました。",
+    "changes": [
+      "音声入力で期待する言語を指定する `voice.language` 設定を追加",
+      "表示可能な画像のサイズ上限を最大 20 MiB に引き上げ（従来は 10 MiB）",
+      "検索の進捗ラベルおよび /share エクスポートの不具合を修正",
+      "ライブタイムラインにおける推論と解説の表示順序の修正",
+      "終了した背景コマンドが実行中として表示され続ける問題を修正"
+    ],
+    "target_user": [
+      "Developer",
+      "GitHub Copilot CLI User"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-09T06:24:12Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-09T06:24:10Z",
+    "llm_provider": "Gemini"
+  },
+  {
     "id": "github-copilot-cli-474306497",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-0",
