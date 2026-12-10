@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:29:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:09:09 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -99,11 +99,11 @@
       <category>high</category>
     </item>
     <item>
-      <title>GitHub Copilotのコードレビューにおける重要度フィルター</title>
-      <link>https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/</link>
-      <guid isPermaLink="false">github-changelog-9cb4ab39cac06e61a6d3</guid>
-      <pubDate>Wed, 09 Dec 2026 22:36:10 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotのコードレビューにおいて、プルリクエストに投稿されるコメントの重要度を選択できるようになりました。新しいリポジトリ設定を通じて、この機能を利用して表示するコメントのレベルを調整できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;リポジトリ設定により、GitHub Copilotのコードレビューが投稿するコメントの重要度を選択可能になった。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <title>GitHub CopilotアプリでのWord、Excel、PowerPointファイルへの対応</title>
+      <link>https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/</link>
+      <guid isPermaLink="false">github-changelog-3dd1ebe9b88c040e175c</guid>
+      <pubDate>Thu, 10 Dec 2026 06:51:01 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotアプリ内において、Word、Excel、PowerPointファイルの直接的な利用が可能になりました。コード以外の作業として、製品プランの作成やリリースプレゼンテーションの構築などをアプリから離れることなく行えるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Copilotアプリ内でWord、Excel、PowerPointファイルの操作が可能になりました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot</category>
       <category>unknown</category>
       <category>medium</category>

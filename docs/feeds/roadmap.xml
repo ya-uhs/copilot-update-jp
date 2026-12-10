@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:24:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:09:09 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/roadmap.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] SharePointのMicrosoft CopilotにおけるHTMLレポートのデフォルトデザイン適用</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583106</link>
+      <guid isPermaLink="false">m365-roadmap-595b9674c1feadc41afa</guid>
+      <pubDate>Thu, 10 Dec 2026 00:09:47 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;SharePointのMicrosoft CopilotでファイルやリストからHTMLレポートやダッシュボードを作成する際、自動的にビルトインのデザインスキルが適用されるようになりました。一貫性のあるプロフェッショナルな見た目のレポートが生成され、組織独自のカスタムデザインが指定されている場合はそちらが優先されます。管理者のアクションは不要で、GA（一般提供）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;HTMLレポートおよびダッシュボード作成時に、ビルトインのデザインスキルがデフォルトで自動適用されるよう変更&lt;/li&gt;&lt;li&gt;組織やサイト独自のデザインスキルや指示がある場合は、それが優先して使用される仕様を追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583106"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Edge: Skills Recorder</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582978</link>
+      <guid isPermaLink="false">m365-roadmap-fef714875fc435037a91</guid>
+      <pubDate>Thu, 10 Dec 2026 00:09:47 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Edgeでの操作を通じて、Microsoft 365 Copilot Coworkに繰り返し可能なブラウザーワークフローを学習させることができる機能です。Skills Recorderを使用することで、ユーザーの操作を再利用可能なパーソナルスキルとして記録、確認、保存し、後からCopilot Coworkに実行させることが可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft Edgeでの操作を記録して再利用可能なパーソナルスキルを作成する機能の追加&lt;/li&gt;&lt;li&gt;記録したスキルの確認、保存、およびCopilot Coworkによる後からの実行機能&lt;/li&gt;&lt;li&gt;プレビュー提供開始時期は2026年12月予定&lt;/li&gt;&lt;li&gt;一般提供（GA）開始時期は2027年3月予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582978"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] Dynamics 365 Finance: Business Performance Planning向けビジネススキル</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=581796</link>
@@ -984,26 +1004,6 @@
       <guid isPermaLink="false">m365-roadmap-d6797c14e8b68b5ab96f</guid>
       <pubDate>Thu, 22 Oct 2026 23:45:38 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Power Pages MCPサーバーは、AIクライアントと互換性のある安全で標準化されたインターフェイスを通じて、サイトのデータと操作を公開できるようにします。パブリックプレビューでは、カスタムコードを書くことなく、Web API層を介したCRUD操作を有効化し、AIチャットクライアントからの自然言語クエリによる安全なデータ操作が可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Power Pages MCPサーバーにより、サイトデータと操作をAIアシスタント向けの構造化されたツールとして公開可能&lt;/li&gt;&lt;li&gt;カスタムコードなしでWeb API層を介したCRUD操作をパブリックプレビューで有効化&lt;/li&gt;&lt;li&gt;サイト設定を通じてMCPサーバーのエンドポイントをプロビジョニングし、自然言語によるデータ操作を実現&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577813"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Contact Center: Service Operations Agentによる管理者体験の向上</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=577808</link>
-      <guid isPermaLink="false">m365-roadmap-7d171ca4c4c536b8f28e</guid>
-      <pubDate>Thu, 22 Oct 2026 23:45:32 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Copilot Service admin centerに導入されるService Operations Agentは、Dynamics 365 Contact Centerの設定プロセスを統合する会話型AIアシスタントです。管理者は会話形式のセットアップを通じて、チャネル、音声設定、Teams Phoneの拡張性、ナレッジソース、ルーティング規則などの構成を効率化できます。また、リアルタイムでの設定検証や診断情報の提示、推奨事項の解説機能により、導入の迅速化とエラー削減を支援します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;会話型セットアップとオーケストレーションによるチャネル、音声設定、Teams Phone拡張性、ナレッジソースの構成&lt;/li&gt;&lt;li&gt;route-to-queueルールやキュー・AIエージェントの割り当て戦略の迅速な設定&lt;/li&gt;&lt;li&gt;リアルタイムでの設定の生成と検証、診断情報および実用的なインサイトの提供&lt;/li&gt;&lt;li&gt;推奨事項やセットアップ選択肢に対する明確な解説の提示&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577808"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Field Service: Scheduling Operations Agentによるリソーススケジュールの最適化</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=577807</link>
-      <guid isPermaLink="false">m365-roadmap-b9c836844542cbbcdac2</guid>
-      <pubDate>Thu, 22 Oct 2026 23:45:32 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Field ServiceにScheduling Operations Agentが導入され、ディスパッチャーはCopilotに依頼して日々のスケジュール変更に応じた最適なスケジュール案を迅速に得ることができるようになります。Copilotは、スキルセットの一致、担当地域、顧客との約束時間などの要因を考慮し、技術者の稼働率最大化や優先度の高い作業などのビジネス目標に合わせてスケジュールを最適化します。本機能により、急なキャンセルや遅延などの状況変化に対する手動での調整作業が軽減され、ディスパッチャーの生産性が向上します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilotを利用して、状況の変化に応じた技術者のスケジュールを最適化する機能の追加&lt;/li&gt;&lt;li&gt;技術者の稼働率向上や作業指示の優先度などのビジネス目標に合わせたスケジュールの調整&lt;/li&gt;&lt;li&gt;スキルセット、担当地域、約束時間などの条件に基づいた既存の予約と未割り当て作業のインテリジェントな選定&lt;/li&gt;&lt;li&gt;Dynamics 365 Field Serviceアプリケーション内のCopilotサイドペインからのアクセスに対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577807"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>

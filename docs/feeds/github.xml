@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:29:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:09:09 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub CopilotアプリでのWord、Excel、PowerPointファイルへの対応</title>
+      <link>https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/</link>
+      <guid isPermaLink="false">github-changelog-3dd1ebe9b88c040e175c</guid>
+      <pubDate>Thu, 10 Dec 2026 06:51:01 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotアプリ内において、Word、Excel、PowerPointファイルの直接的な利用が可能になりました。コード以外の作業として、製品プランの作成やリリースプレゼンテーションの構築などをアプリから離れることなく行えるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Copilotアプリ内でWord、Excel、PowerPointファイルの操作が可能になりました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.125-1のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.125-1</link>
+      <guid isPermaLink="false">github-copilot-cli-476167936</guid>
+      <pubDate>Thu, 10 Dec 2026 04:22:22 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.125-1がリリースされ、ローカルまたはリモートのセッションを一覧表示する機能が追加されました。また、ファイルシステムルールの適用方法の改善や、各種不具合の修正が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;対話型CLIを開かずにセッションを一覧表示する `copilot sessions list` コマンドを追加し、スクリプト向けの `--json` 出力をサポート&lt;/li&gt;&lt;li&gt;/sandboxのユーザーレベルファイルシステムルールにおいて、ネイティブ絶対パス追加時のデフォルトのオペレーティングシステム選択を調整&lt;/li&gt;&lt;li&gt;Copilotの質問ダイアログでの回答入力フィールドに対するCtrl+V、Alt+V、Super+Vを用いた貼り付け処理を修正&lt;/li&gt;&lt;li&gt;ポリシーの更新に失敗しキャッシュされたポリシーがない場合でも、プロンプトモードで組織のCopilotポリシーを継続して強制&lt;/li&gt;&lt;li&gt;Windows AppLockerのパブリッシャー規則が、CLIに同梱されているripgrepを製品名とバージョンで一致させることが可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.125-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilotのコードレビューにおける重要度フィルター</title>
       <link>https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/</link>
@@ -1987,26 +2007,6 @@
       <category>GitHub Copilot</category>
       <category>GA</category>
       <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.97 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.97</link>
-      <guid isPermaLink="false">github-copilot-cli-411990782</guid>
-      <pubDate>Tue, 13 Oct 2026 18:37:05 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.97では、カスタムエージェント向けの宣言型フックの追加や、プラグインフェッチ時の認証トークン再試行機能の実装が行われました。また、TLSインターセプトプロキシを使用する環境でのストリーミング応答の改善、設定ファイルの耐障害性向上、および多数の不具合修正とパフォーマンス改善が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;カスタムエージェント向けにエージェントスコープの宣言型フックを追加&lt;/li&gt;&lt;li&gt;HTTPS認証失敗時に、リモートプラグインマーケットプレイスとプラグインフェッチがサインイン済みGitHubトークンで1回再試行するように変更&lt;/li&gt;&lt;li&gt;config.jsonの一部エントリが無効な場合でも、起動ごとのリセットを行わずに保存済み設定を保持&lt;/li&gt;&lt;li&gt;インライン画像が対応端末でデフォルト描画されるようになり、/settings inlineImages falseで無効化が可能に&lt;/li&gt;&lt;li&gt;長時間のセッションにおけるV8のメモリ不足クラッシュを防ぐため、緊急のメモリ解放がクールダウンをバイパス可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.97"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.97-3 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.97-3</link>
-      <guid isPermaLink="false">github-copilot-cli-411883031</guid>
-      <pubDate>Tue, 13 Oct 2026 16:25:48 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.97-3がリリースされました。リモートプラグインマーケットプレイスとプラグインの取得処理における認証リトライの改善、TLSインターセプティングプロキシ環境下でのストリーミング応答の修正、およびGitHub SCPリモートの絶対パスの解析修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;HTTPS認証失敗時に、サインイン済みのGitHubトークンを使用してリモートプラグインマーケットプレイスおよびプラグインの取得を1回リトライするよう修正しました。&lt;/li&gt;&lt;li&gt;TLSインターセプティングプロキシ環境下で close_notify が省略された場合にストリーミング応答が完了するように修正しました。&lt;/li&gt;&lt;li&gt;絶対パスを持つGitHub SCPリモートの解析を修正し、リポジトリのオーナー名と名前が正しく解決されるようにしました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.97-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>
