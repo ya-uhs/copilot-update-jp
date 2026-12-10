@@ -1,5 +1,61 @@
 [
   {
+    "id": "github-changelog-9cb4ab39cac06e61a6d3",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+    "published_at": "2026-12-09T22:36:10Z",
+    "title_original": "Severity filters for GitHub Copilot code review",
+    "excerpt_original": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "GitHub Copilotのコードレビューにおける重要度フィルター",
+    "summary_ja": "GitHub Copilotのコードレビューにおいて、プルリクエストに投稿されるコメントの重要度を選択できるようになりました。新しいリポジトリ設定を通じて、この機能を利用して表示するコメントのレベルを調整できます。",
+    "changes": [
+      "リポジトリ設定により、GitHub Copilotのコードレビューが投稿するコメントの重要度を選択可能になった。"
+    ],
+    "target_user": [
+      "Developers",
+      "Repository Administrators"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-10T00:29:29Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-10T00:29:28Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-475772100",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-0",
+    "published_at": "2026-12-09T20:22:30Z",
+    "title_original": "GitHub Copilot CLI v1.0.125-0",
+    "excerpt_original": "**Improved** - When you switch away from Copilot Fusion, the feedback question appears inline in the conversation. Keep typing without dismissing it. - `/sandbox policy` shows the operating system the sandbox runs on, configured filesystem rules by OS, and locked managed rules separately from the rules in effect. - Background task notifications have a 1-second batching limit by default. Set COPILOT_NOTIFICATION_BATCH_MAX_WAIT_SECONDS to customize the limit, even when connected. **Fixed** - On short terminals, sandbox bypass prompts show the command before the warning and make it clearer when you need to scroll before approving. - `copilot --help`, `copilot login --help` and `copilot update --help` now describe what `--continue` resumes, which flags are saved to your settings, where `--assisted-approval` works, when `--extension-sdk-path` applies, the plaintext token prompt, and that a channel argument is saved. - Warn in sessions, prompt mode and `copilot mcp list` when a plugin's MCP config is skipped as invalid, instead of its servers going missing with no message. - Local sessions stay under their original repository in `/chronicle search` after GitHub MCP tools access a different repository. - Stop retrying sooner when a model response repeatedly cuts off at about the same elapsed time, and explain why retries stopped - MCP registry search works in repositories hosted outside GitHub, including Azure DevOps. - Copilot Fusion avoids unnecessary rework after a task finishes successfully or pauses for your approval. - Long-running Autopilot sessions with Assisted Permissions continue through occasional denials while still stopping when denials happen too often. - Prevent unnecessary permission prompts when subagents read their own large tool outputs during code reviews and other delegated tasks. - Show servers from your organization's configured registry in `/mcp search` and the `/mcp` Online tab when the registry policy allows all servers.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.125-0",
+    "summary_ja": "Copilot Fusionから離れると、フィードバック質問が会話内にインラインで表示され、キャンセルせずに入力を続けられます。`/sandbox policy` コマンドでサンドボックスのOSやファイルシステムルールが確認でき、バックグラウンドタスクの通知はデフォルトで1秒ごとにバッチ化され、環境変数で調整可能です。また、`copilot --help` などのヘルプに各フラグの動作説明が追加され、MCPレジストリ検索が GitHub 以外のリポジトリ（Azure DevOps など）でも利用できるようになりました。",
+    "changes": [
+      "Copilot Fusionから離れた際にフィードバック質問が会話内にインライン表示されるよう改善",
+      "`/sandbox policy` がサンドボックスのOS情報とファイルシステムルールを個別に表示",
+      "バックグラウンドタスク通知はデフォルトで1秒のバッチ上限が設定され、COPILOT_NOTIFICATION_BATCH_MAX_WAIT_SECONDSで変更可能",
+      "`copilot --help`、`copilot login --help`、`copilot update --help` にフラグの詳細説明が追加",
+      "MCPレジストリ検索が GitHub 以外のリポジトリ（例: Azure DevOps）でも機能"
+    ],
+    "target_user": [
+      "Developers",
+      "GitHub Copilot CLI users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-10T00:29:33Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-10T00:29:29Z",
+    "llm_provider": "Groq"
+  },
+  {
     "id": "vscode-f92a355738b90322a81e",
     "source": "VS Code Release Notes",
     "source_url": "https://code.visualstudio.com/updates/v1_150",
@@ -324,6 +380,32 @@
     "source_id": "m365-roadmap",
     "family": "microsoft365",
     "translation_attempted_at": "2026-12-08T07:24:49Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-caf349bda88902567e31",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+    "published_at": "2026-12-07T23:47:58Z",
+    "title_original": "GitHub Copilot in Visual Studio — November update",
+    "excerpt_original": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update. The post GitHub Copilot in Visual Studio — November update appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "Release",
+    "title_ja": "GitHub Copilot in Visual Studio - 11月アップデート",
+    "summary_ja": "Visual Studio向けGitHub Copilotの11月アップデートがリリースされました。コンテキスト、権限、ツールに対するより詳細な制御により、GitHub Copilotをカスタマイズできるようになりました。",
+    "changes": [
+      "コンテキスト、権限、ツールの制御によるGitHub Copilotのカスタマイズ機能の追加"
+    ],
+    "target_user": [
+      "Visual Studio users",
+      "developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-10T00:29:34Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-10T00:29:33Z",
     "llm_provider": "Gemini"
   },
   {

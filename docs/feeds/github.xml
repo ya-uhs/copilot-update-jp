@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:37:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:29:34 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilotのコードレビューにおける重要度フィルター</title>
+      <link>https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/</link>
+      <guid isPermaLink="false">github-changelog-9cb4ab39cac06e61a6d3</guid>
+      <pubDate>Wed, 09 Dec 2026 22:36:10 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotのコードレビューにおいて、プルリクエストに投稿されるコメントの重要度を選択できるようになりました。新しいリポジトリ設定を通じて、この機能を利用して表示するコメントのレベルを調整できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;リポジトリ設定により、GitHub Copilotのコードレビューが投稿するコメントの重要度を選択可能になった。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.125-0</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.125-0</link>
+      <guid isPermaLink="false">github-copilot-cli-475772100</guid>
+      <pubDate>Wed, 09 Dec 2026 20:22:30 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Copilot Fusionから離れると、フィードバック質問が会話内にインラインで表示され、キャンセルせずに入力を続けられます。`/sandbox policy` コマンドでサンドボックスのOSやファイルシステムルールが確認でき、バックグラウンドタスクの通知はデフォルトで1秒ごとにバッチ化され、環境変数で調整可能です。また、`copilot --help` などのヘルプに各フラグの動作説明が追加され、MCPレジストリ検索が GitHub 以外のリポジトリ（Azure DevOps など）でも利用できるようになりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot Fusionから離れた際にフィードバック質問が会話内にインライン表示されるよう改善&lt;/li&gt;&lt;li&gt;`/sandbox policy` がサンドボックスのOS情報とファイルシステムルールを個別に表示&lt;/li&gt;&lt;li&gt;バックグラウンドタスク通知はデフォルトで1秒のバッチ上限が設定され、COPILOT_NOTIFICATION_BATCH_MAX_WAIT_SECONDSで変更可能&lt;/li&gt;&lt;li&gt;`copilot --help`、`copilot login --help`、`copilot update --help` にフラグの詳細説明が追加&lt;/li&gt;&lt;li&gt;MCPレジストリ検索が GitHub 以外のリポジトリ（例: Azure DevOps）でも機能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.125-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>Visual Studio Code 1.150 — Copilot / Chat / Agents</title>
       <link>https://code.visualstudio.com/updates/v1_150</link>
@@ -86,6 +106,16 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.123-2では、Windows環境でのサンドボックス作成時のリトライ機能の改善や、サンドボックス制限時の処理継続機能が追加されました。また、ブランチ切り替え時のフッター表示の修正や、ファイル検索、セッション管理、サブエージェントの動作に関する複数の不具合が修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;サポートされているWindowsホストにおいて、ITポリシーによりブロックされた場合に、より制限された権限でサンドボックス作成を再試行するよう改善&lt;/li&gt;&lt;li&gt;サンドボックスでコマンドが途中でブロックされた際、パスを追加することで既に実行済みのステップを再実行せずにCopilotを継続可能に&lt;/li&gt;&lt;li&gt;ブランチやリポジトリの切り替え時に、フッター前回のブランチのプルリクエスト番号やチェック数が点滅する問題を修正&lt;/li&gt;&lt;li&gt;LinuxおよびmacOSにおいて、ファイル名にリテラルバックスラッシュが含まれるファイルを検索・オープン可能に修正&lt;/li&gt;&lt;li&gt;サンドボックス化されたCLIセッションにおいて、grepやglobで拡張機能SDKファイルなどの検索が可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.123-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot in Visual Studio - 11月アップデート</title>
+      <link>https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/</link>
+      <guid isPermaLink="false">github-changelog-caf349bda88902567e31</guid>
+      <pubDate>Mon, 07 Dec 2026 23:47:58 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Visual Studio向けGitHub Copilotの11月アップデートがリリースされました。コンテキスト、権限、ツールに対するより詳細な制御により、GitHub Copilotをカスタマイズできるようになりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;コンテキスト、権限、ツールの制御によるGitHub Copilotのカスタマイズ機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>Release</category>
       <category>medium</category>
     </item>
     <item>
@@ -1977,36 +2007,6 @@
       <category>GitHub Copilot CLI</category>
       <category>Pre-release</category>
       <category>medium</category>
-    </item>
-    <item>
-      <title>エンタープライズ管理設定の強制に関するアップデート</title>
-      <link>https://github.blog/changelog/2026-10-13-enterprise-managed-settings-enforcement-updates</link>
-      <guid isPermaLink="false">github-changelog-cfe3062e249fdf7fbd68</guid>
-      <pubDate>Tue, 13 Oct 2026 15:20:10 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotのエンタープライズ管理者は、サポートされているクライアントに対し、キャッシュされたポリシーではなく、起動時に現在のサーバー管理設定を取得することを必須にできるようになりました。また、最小クライアントバージョンの要件も追加されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;サポートされているGitHub Copilotクライアントが起動時にキャッシュされたポリシーではなくサーバー管理設定を取得することを必須にする機能を追加&lt;/li&gt;&lt;li&gt;最小クライアントバージョンの要件を追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-13-enterprise-managed-settings-enforcement-updates"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.97-2 のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.97-2</link>
-      <guid isPermaLink="false">github-copilot-cli-411129595</guid>
-      <pubDate>Tue, 13 Oct 2026 01:09:14 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.97-2がリリースされました。今回のアップデートでは、リポジトリに100を超えるカスタムエージェントが定義されている場合や、エージェントファイルが深くネストされている場合でも、すべてのカスタムエージェントを検出できるように修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;リポジトリ内のカスタムエージェントの数が100を超える場合や、ファイルが深くネストされている場合でも、すべてのカスタムエージェントを正しく検出できるように修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.97-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.97-1 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.97-1</link>
-      <guid isPermaLink="false">github-copilot-cli-411059083</guid>
-      <pubDate>Mon, 12 Oct 2026 22:56:58 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.97-1がリリースされました。今回のアップデートでは、不具合の修正と変更が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;不具合の修正と変更の実施&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.97-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
-      <category>low</category>
     </item>
   </channel>
 </rss>

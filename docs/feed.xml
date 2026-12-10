@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:37:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:29:34 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilotのコードレビューにおける重要度フィルター</title>
+      <link>https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/</link>
+      <guid isPermaLink="false">github-changelog-9cb4ab39cac06e61a6d3</guid>
+      <pubDate>Wed, 09 Dec 2026 22:36:10 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotのコードレビューにおいて、プルリクエストに投稿されるコメントの重要度を選択できるようになりました。新しいリポジトリ設定を通じて、この機能を利用して表示するコメントのレベルを調整できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;リポジトリ設定により、GitHub Copilotのコードレビューが投稿するコメントの重要度を選択可能になった。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.125-0</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.125-0</link>
+      <guid isPermaLink="false">github-copilot-cli-475772100</guid>
+      <pubDate>Wed, 09 Dec 2026 20:22:30 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Copilot Fusionから離れると、フィードバック質問が会話内にインラインで表示され、キャンセルせずに入力を続けられます。`/sandbox policy` コマンドでサンドボックスのOSやファイルシステムルールが確認でき、バックグラウンドタスクの通知はデフォルトで1秒ごとにバッチ化され、環境変数で調整可能です。また、`copilot --help` などのヘルプに各フラグの動作説明が追加され、MCPレジストリ検索が GitHub 以外のリポジトリ（Azure DevOps など）でも利用できるようになりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot Fusionから離れた際にフィードバック質問が会話内にインライン表示されるよう改善&lt;/li&gt;&lt;li&gt;`/sandbox policy` がサンドボックスのOS情報とファイルシステムルールを個別に表示&lt;/li&gt;&lt;li&gt;バックグラウンドタスク通知はデフォルトで1秒のバッチ上限が設定され、COPILOT_NOTIFICATION_BATCH_MAX_WAIT_SECONDSで変更可能&lt;/li&gt;&lt;li&gt;`copilot --help`、`copilot login --help`、`copilot update --help` にフラグの詳細説明が追加&lt;/li&gt;&lt;li&gt;MCPレジストリ検索が GitHub 以外のリポジトリ（例: Azure DevOps）でも機能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.125-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>Visual Studio Code 1.150 — Copilot / Chat / Agents</title>
       <link>https://code.visualstudio.com/updates/v1_150</link>
@@ -116,6 +136,16 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;メイカーは、Agent Builderで構築された宣言型エージェントの作成および編集時に、Power AppsおよびDynamics 365のデータを知識データソースとして選択できるようになりました。プレビュー版の提供は2026年9月、一般提供（GA）は2026年11月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Agent Builderで作成・編集する宣言型エージェントの知識データソースとして、Power AppsおよびDynamics 365のデータを選択可能になりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=573289"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot in Visual Studio - 11月アップデート</title>
+      <link>https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/</link>
+      <guid isPermaLink="false">github-changelog-caf349bda88902567e31</guid>
+      <pubDate>Mon, 07 Dec 2026 23:47:58 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Visual Studio向けGitHub Copilotの11月アップデートがリリースされました。コンテキスト、権限、ツールに対するより詳細な制御により、GitHub Copilotをカスタマイズできるようになりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;コンテキスト、権限、ツールの制御によるGitHub Copilotのカスタマイズ機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>Release</category>
       <category>medium</category>
     </item>
     <item>
@@ -1976,36 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotのusage metrics APIが、BYOK（Bring Your Own Key）の利用状況を表示するようになりました。これにより、Copilotホステッドモデルの利用分と分離して確認できるようになります。レポートは2種類の利用状況を網羅しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot usage metrics APIでBYOKの利用状況の表示に対応&lt;/li&gt;&lt;li&gt;BYOK利用分とCopilotホステッドモデルの利用分の分離が可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-03-byok-and-enterprise-custom-models-in-the-copilot-usage-api"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot</category>
       <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Teams: モバイル版QueuesアプリにおけるCopilot</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=578859</link>
-      <guid isPermaLink="false">m365-roadmap-2e3c788e384ed95b141d</guid>
-      <pubDate>Wed, 04 Nov 2026 00:02:09 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;モバイル版Queuesアプリにおいて、エージェントやスーパーバイザーがCopilotを利用して顧客との会話を迅速に把握し、フォローアップできるようになります。共有された通話履歴から過去の通話に関する質問を行い、Copilotを通じて関連する情報やインサイトを引き出すことが可能です。これにより、通話全体の確認を行うことなく、迅速に状況を把握して次のステップへ移行できるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;モバイル版QueuesアプリでのCopilotの提供開始&lt;/li&gt;&lt;li&gt;共有通話履歴からの質問による関連情報やインサイトの抽出&lt;/li&gt;&lt;li&gt;通話を最初から確認せずに状況把握と次の対応を実施可能にする機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=578859"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Commerce: モダンなブラウザーデザイナーでのPOS画面レイアウト設計</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=577893</link>
-      <guid isPermaLink="false">m365-roadmap-472be8b64dc5d115afba</guid>
-      <pubDate>Wed, 04 Nov 2026 00:02:09 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Dynamics 365 Commerce&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Commerceの本部において、モダンなWebベースのデザイナーを使用してPOS画面レイアウトの作成とプレビューが可能になります。Reactベースの新しい体験とJSONベースのレイアウト基盤により、設定が簡素化され、デザインの反復作業が軽減されます。本機能には、ドラッグアンドドロップによる視覚的なオーサリング、ライブプレビュー、既存レイアウトの移行、再利用可能な設定、モダンな操作性が含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ReactベースのWeb体験とJSONベースのレイアウト基盤による、ビジュアルレイアウトおよびボタン・グリッドのオーサリング&lt;/li&gt;&lt;li&gt;店舗への配布を行わずにデザイン時のレイアウトや操作性を確認できるライブプレビュー機能&lt;/li&gt;&lt;li&gt;既存の画面レイアウトおよびボタン・グリッド設定を移行する機能&lt;/li&gt;&lt;li&gt;店舗固有の上書き設定によるレイアウトテンプレートの再利用&lt;/li&gt;&lt;li&gt;Fluent UIコントロールやインライン検証を活用したモダンな操作性&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577893"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Dynamics 365 Commerce</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Customer Insights - Journeys：マーケティングツール、スキル、およびプラグインが Copilot Cowork で利用可能に</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=577746</link>
-      <guid isPermaLink="false">m365-roadmap-211b73778649bfcb7d23</guid>
-      <pubDate>Wed, 04 Nov 2026 00:02:09 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Customer Insights プラグインが Copilot Cowork に導入され、顧客プロファイルの理解やブランドに準拠したコンテンツ作成、同意を考慮したアウトリーチが可能になります。ネイティブの Customer Insights スキルを活用することで、Dynamics 365 のビジネスロジックや権限を維持したまま、作業フロー内で直接データやアクションにアクセスできます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot Cowork で Dynamics 365 Customer Insights のコンテキスト、アクション、ガイド付きワークフローが利用可能になる&lt;/li&gt;&lt;li&gt;Customer Brief &amp;amp; Value Metrics、Email Content Advisor、Customer Outreach の各スキルが提供される&lt;/li&gt;&lt;li&gt;Dynamics 365 MCP サーバー経由で公開されたツールを呼び出し、統一された顧客プロファイルとジャーニーのコンテキストを取得する&lt;/li&gt;&lt;li&gt;管理者向けの管理機能が含まれ、ビジネスロジックやユーザー権限が各呼び出しで適用される&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577746"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
       <category>medium</category>
     </item>
   </channel>

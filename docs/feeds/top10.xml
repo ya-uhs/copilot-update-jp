@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:37:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:29:34 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -99,13 +99,13 @@
       <category>high</category>
     </item>
     <item>
-      <title>GitHub Copilot CLI v1.0.124-3 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-3</link>
-      <guid isPermaLink="false">github-copilot-cli-474710448</guid>
-      <pubDate>Wed, 09 Dec 2026 05:08:34 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.124-3がリリースされました。今回のアップデートでは、ファイルシステムルールの表示と編集に関する改善に加え、チャット入力の維持、モデル設定の警告表示、エンタープライズ管理設定におけるセッション維持、Windows環境でのプラグイン更新処理の修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;/sandboxコマンドを使用して、他のターゲットのルールを変更することなく、Windows、Linux、macOS、または全オペレーティングシステムのファイルシステムルールを表示および編集できるように改善しました。&lt;/li&gt;&lt;li&gt;承認されたプロジェクト拡張機能が変更なしで復元された際、再度承認を求めずチャット入力を維持するように修正しました。&lt;/li&gt;&lt;li&gt;選択したモデルがsettings.jsonの推論負荷（reasoning effort）をサポートしていない場合に警告を表示し、CLIが代わりに使用する内容を示すようにしました。&lt;/li&gt;&lt;li&gt;エンタープライズ管理設定を使用した長期セッションにおいて、定期的な1時間のポリシー更新後に次のプロンプトが拒否されないように修正しました。&lt;/li&gt;&lt;li&gt;Windowsにおいて、ロックされたキャッシュを置き換えられない場合にプラグインマーケットプレイスの更新が失敗する問題を、インストールの不可能な代替ファイルのダウンロードを行わずに早期に失敗するように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
+      <title>GitHub Copilotのコードレビューにおける重要度フィルター</title>
+      <link>https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/</link>
+      <guid isPermaLink="false">github-changelog-9cb4ab39cac06e61a6d3</guid>
+      <pubDate>Wed, 09 Dec 2026 22:36:10 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotのコードレビューにおいて、プルリクエストに投稿されるコメントの重要度を選択できるようになりました。新しいリポジトリ設定を通じて、この機能を利用して表示するコメントのレベルを調整できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;リポジトリ設定により、GitHub Copilotのコードレビューが投稿するコメントの重要度を選択可能になった。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
       <category>medium</category>
     </item>
   </channel>
