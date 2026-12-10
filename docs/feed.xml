@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:09:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:13:11 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Desktop 4.0: Copilot支援機能とアカウント別コミットの導入</title>
+      <link>https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/</link>
+      <guid isPermaLink="false">github-changelog-c1567a40c72c02e59c3d</guid>
+      <pubDate>Thu, 10 Dec 2026 17:56:49 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Desktop&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Desktop 4.0がリリースされ、2つの大きなコミット機能が追加されました。各アカウントに独自のコミットアイデンティティが設定できるようになり、GitHub Copilotが変更内容をグループ化して焦点を絞ったコミットを作成します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;各アカウントに独自のコミットアイデンティティを設定可能に&lt;/li&gt;&lt;li&gt;GitHub Copilotによる変更内容のグループ化とコミット支援機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Desktop</category>
+      <category>Release</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilotでの画像生成機能が一般提供（GA）へ移行</title>
+      <link>https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/</link>
+      <guid isPermaLink="false">github-changelog-4c32fcde887550876cb1</guid>
+      <pubDate>Thu, 10 Dec 2026 17:42:01 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotのチャット機能で画像生成機能が一般提供（GA）となりました。ユーザーはチャット内で必要な画像を説明することで、プロジェクトで使用できるファイルを取得できるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Copilotのチャットにおける画像生成機能が一般提供（GA）として利用可能に&lt;/li&gt;&lt;li&gt;チャット内で画像の内容を説明し、プロジェクトで使用可能なファイルを取得することが可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>GA</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub CopilotアプリでのWord、Excel、PowerPointファイルへの対応</title>
       <link>https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/</link>
@@ -1987,26 +2007,6 @@
       <category>Microsoft 365 Copilot</category>
       <category>unknown</category>
       <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Supply Chain Management: フェーズイン・フェーズアウト規則の作成機能の刷新</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=577884</link>
-      <guid isPermaLink="false">m365-roadmap-7cfccc6f6e6f95b7b590</guid>
-      <pubDate>Wed, 04 Nov 2026 23:59:50 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Dynamics 365 Supply Chain Management&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Supply Chain Managementにおいて、大量データの入力を効率化するためのフェーズイン・フェーズアウト規則作成機能が刷新されます。グループ単位でのテーブルおよびフィールドの事前選択、関連フィールドの自動入力、古い製品を指定しない新製品のフェーズイン、時系列から非表示にするためのディメンション削除がサポートされます。また、Copilotを使用した規則作成の可能性についても調査が予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;グループレベルでテーブルとフィールドを事前選択し、すべての規則に反映する機能の追加&lt;/li&gt;&lt;li&gt;規則にProduct IDなどのテーブルキーフィールドが含まれる場合、Product NameやProduct Groupなどの関連フィールドを自動入力する機能の追加&lt;/li&gt;&lt;li&gt;古い製品を指定せずに新しい製品をフェーズインする機能のサポート&lt;/li&gt;&lt;li&gt;時系列に表示されないようにディメンションまたはディメンションの組み合わせを削除する機能のサポート&lt;/li&gt;&lt;li&gt;Copilotを使用した規則作成の調査&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577884"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Dynamics 365 Supply Chain Management</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub CopilotがXcodeのコーディングアシスタントで利用可能に</title>
-      <link>https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant</link>
-      <guid isPermaLink="false">github-changelog-d53634b505a78ccb6c4a</guid>
-      <pubDate>Wed, 04 Nov 2026 19:10:40 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Public Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub CopilotがXcodeのビルトインのコーディングアシスタントで直接利用できるようになりました。この統合機能により、ネイティブなXcodeワークフロー内でCopilotを使用することが可能です。現在、本機能はパブリックプレビューとして提供されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;XcodeのビルトインコーディングアシスタントとGitHub Copilotが統合&lt;/li&gt;&lt;li&gt;ネイティブなXcodeワークフロー内でのCopilotの利用に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>Public Preview</category>
-      <category>high</category>
     </item>
   </channel>
 </rss>

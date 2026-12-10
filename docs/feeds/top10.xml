@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:09:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:13:11 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Desktop 4.0: Copilot支援機能とアカウント別コミットの導入</title>
+      <link>https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/</link>
+      <guid isPermaLink="false">github-changelog-c1567a40c72c02e59c3d</guid>
+      <pubDate>Thu, 10 Dec 2026 17:56:49 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Desktop&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Desktop 4.0がリリースされ、2つの大きなコミット機能が追加されました。各アカウントに独自のコミットアイデンティティが設定できるようになり、GitHub Copilotが変更内容をグループ化して焦点を絞ったコミットを作成します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;各アカウントに独自のコミットアイデンティティを設定可能に&lt;/li&gt;&lt;li&gt;GitHub Copilotによる変更内容のグループ化とコミット支援機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Desktop</category>
+      <category>Release</category>
+      <category>high</category>
+    </item>
     <item>
       <title>Visual Studio Code 1.150 — Copilot / Chat / Agents</title>
       <link>https://code.visualstudio.com/updates/v1_150</link>
@@ -97,16 +107,6 @@
       <category>GitHub Copilot</category>
       <category>Public Preview</category>
       <category>high</category>
-    </item>
-    <item>
-      <title>GitHub CopilotアプリでのWord、Excel、PowerPointファイルへの対応</title>
-      <link>https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/</link>
-      <guid isPermaLink="false">github-changelog-3dd1ebe9b88c040e175c</guid>
-      <pubDate>Thu, 10 Dec 2026 06:51:01 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotアプリ内において、Word、Excel、PowerPointファイルの直接的な利用が可能になりました。コード以外の作業として、製品プランの作成やリリースプレゼンテーションの構築などをアプリから離れることなく行えるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Copilotアプリ内でWord、Excel、PowerPointファイルの操作が可能になりました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>

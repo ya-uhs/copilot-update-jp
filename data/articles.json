@@ -1,5 +1,57 @@
 [
   {
+    "id": "github-changelog-c1567a40c72c02e59c3d",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+    "published_at": "2026-12-10T17:56:49Z",
+    "title_original": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+    "excerpt_original": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you. The post GitHub Desktop 4.0: Copilot-assisted and per-account commits appeared first on The GitHub Blog .",
+    "product": "GitHub Desktop",
+    "status": "Release",
+    "title_ja": "GitHub Desktop 4.0: Copilot支援機能とアカウント別コミットの導入",
+    "summary_ja": "GitHub Desktop 4.0がリリースされ、2つの大きなコミット機能が追加されました。各アカウントに独自のコミットアイデンティティが設定できるようになり、GitHub Copilotが変更内容をグループ化して焦点を絞ったコミットを作成します。",
+    "changes": [
+      "各アカウントに独自のコミットアイデンティティを設定可能に",
+      "GitHub Copilotによる変更内容のグループ化とコミット支援機能の追加"
+    ],
+    "target_user": [
+      "GitHub Desktop ユーザー"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-10T19:13:02Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-10T19:12:56Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-4c32fcde887550876cb1",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+    "published_at": "2026-12-10T17:42:01Z",
+    "title_original": "Image generation in GitHub Copilot is generally available",
+    "excerpt_original": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available. The post Image generation in GitHub Copilot is generally available appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "GA",
+    "title_ja": "GitHub Copilotでの画像生成機能が一般提供（GA）へ移行",
+    "summary_ja": "GitHub Copilotのチャット機能で画像生成機能が一般提供（GA）となりました。ユーザーはチャット内で必要な画像を説明することで、プロジェクトで使用できるファイルを取得できるようになります。",
+    "changes": [
+      "GitHub Copilotのチャットにおける画像生成機能が一般提供（GA）として利用可能に",
+      "チャット内で画像の内容を説明し、プロジェクトで使用可能なファイルを取得することが可能"
+    ],
+    "target_user": [
+      "GitHub Copilot users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-10T19:13:11Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-10T19:13:02Z",
+    "llm_provider": "Gemini"
+  },
+  {
     "id": "github-changelog-3dd1ebe9b88c040e175c",
     "source": "GitHub Changelog",
     "source_url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
