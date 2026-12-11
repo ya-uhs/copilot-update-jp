@@ -5,9 +5,49 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:09:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:58:49 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/microsoft365.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 CopilotによるDynamics 365 finance and operationsのERPデータ統合機能</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582070</link>
+      <guid isPermaLink="false">m365-roadmap-6b725466b37473151017</guid>
+      <pubDate>Fri, 11 Dec 2026 00:03:54 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot ChatがDynamics 365 finance and operationsに直接統合され、自然言語によるERPデータの操作や検索が可能になります。ERPデータとMicrosoft 365の職場情報を組み合わせることで、迅速な意思決定と業務の効率化を支援します。アシスタントは既存のセキュリティロールと環境境界を遵守し、管理者は標準的な環境ガバナンスでロールアウトとアクセスを制御できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Dynamics 365 finance and operationsのサイドペインにMicrosoft 365 Copilot Chatを直接埋め込み&lt;/li&gt;&lt;li&gt;自然言語による質問を通じたERPデータの検索、ページ遷移、フィルタ適用、主要なインサイトの要約&lt;/li&gt;&lt;li&gt;メール、会議、ドキュメント、Teamsの会話などの職場情報とERPインテリジェンスの結合&lt;/li&gt;&lt;li&gt;残高の取得、仕訳伝票の要約、異常値のハイライト、ドキュメントチェーンの追跡、承認ブロックの特定によるワークフローの迅速化&lt;/li&gt;&lt;li&gt;既存のセキュリティロールと組織的アクセス権限の遵守&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582070"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] [ロードマップ] Microsoft Copilot (Microsoft 365): SharePointにおけるAI機能</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583087</link>
+      <guid isPermaLink="false">m365-roadmap-f1c4d10b7bc7c574c587</guid>
+      <pubDate>Fri, 11 Dec 2026 00:03:07 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;SharePointにおけるAI機能により、ユーザーは自然言語での記述を通じて、ソリューションの構築やコンテンツの公開、情報の整理を行えるようになります。この機能は、サイト、ページ、リスト、ライブラリの作成や設定、利用を網羅する、複数ターンの共同作業エクスペリエンスを提供します。一般提供（GA）は2027年2月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語の記述を通じてSharePointのソリューション構築、コンテンツ公開、情報整理を開始できる機能の追加&lt;/li&gt;&lt;li&gt;サイト、ページ、リスト、ライブラリの作成、設定、利用を対象とした複数ターンの共同作業エクスペリエンスの提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583087"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): SharePointにおけるAI機能</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583086</link>
+      <guid isPermaLink="false">m365-roadmap-104277874a92fdbee7c5</guid>
+      <pubDate>Fri, 11 Dec 2026 00:03:07 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365のSharePointにAI機能が導入され、自然言語による指示を通じてサイト、ページ、リスト、ライブラリの作成や構成、管理が可能になります。この機能は複数ターンの協調的なエクスペリエンスを提供し、チームがビジネスの運用方法に合わせたソリューションを構築・公開・整理する手法を変革します。一般提供（GA）は2027年1月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語での記述により、サイト、ページ、リスト、ライブラリの作成や構成、利用が可能になる&lt;/li&gt;&lt;li&gt;複数ターンの協調的なエクスペリエンスを通じてソリューションの構築やコンテンツの公開、情報の整理を行える&lt;/li&gt;&lt;li&gt;一般提供（GA）の時期は2027年1月を予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583086"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot向けSalesforceプラグイン（Copilotforce）の提供</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583107</link>
+      <guid isPermaLink="false">m365-roadmap-8f72665ef16fd6d38027</guid>
+      <pubDate>Fri, 11 Dec 2026 00:02:46 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot向けに、Salesforceデータを統合するCopilotforceプラグインのパブリックプレビューが提供開始されました。対応するMicrosoft Copilotエクスペリエンス上で、リアルタイムのSalesforceデータを利用可能にします。一般提供（GA）の予定時期は2027年1月です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Salesforce in Microsoft Copilot（Copilotforce）がパブリックプレビューとして利用可能に&lt;/li&gt;&lt;li&gt;サポートされているMicrosoft CopilotエクスペリエンスにライブのSalesforceデータを統合&lt;/li&gt;&lt;li&gt;一般提供（GA）の時期を2027年1月に予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583107"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] SharePointのMicrosoft CopilotにおけるHTMLレポートのデフォルトデザイン適用</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=583106</link>
@@ -1967,46 +2007,6 @@
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Business Central: MCPサーバーを使用したデータクエリの実行</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=573312</link>
-      <guid isPermaLink="false">m365-roadmap-7434353c0fd8aa152955</guid>
-      <pubDate>Wed, 30 Sep 2026 23:31:03 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Business Centralにおいて、新しいMCPツールを使用してカスタムデータクエリを定義、検証、実行できるようになります。これにより、既存のAPIが存在しないデータに対してもMCPアプリケーションからクエリを実行することが可能になります。一般提供（GA）は2026年10月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;新しいMCPツールによるカスタムデータクエリの定義、検証、実行機能の追加&lt;/li&gt;&lt;li&gt;既存のAPIがないデータに対するMCPアプリケーションからのクエリ実行をサポート&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=573312"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Customer Service: Cowork、Code、Scout向けサービスツール、スキル、プラグインの提供開始</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=571678</link>
-      <guid isPermaLink="false">m365-roadmap-da170a9d4b06557cc036</guid>
-      <pubDate>Wed, 30 Sep 2026 23:31:03 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;更新されたServiceアプリケーションにより、Dynamics 365 Customer Serviceのコンテキスト、アクション、およびガイド付きワークフローがChat、Cowork、Code、ScoutなどのサポートされるCopilotエクスペリエンスに統合されます。カスタマーサービスチームは作業のフローの中でサービス情報の参照やサポートされているアクションの実行が可能になり、Dynamics 365への画面切り替えを削減できます。Dynamics 365 MCP上のServiceパッケージを通じて提供されるファーストパーティツールは、ビジネスロジックとユーザー権限に準拠します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Dynamics 365 Customer Serviceのコンテキスト、アクション、ガイド付きワークフローをChat、Cowork、Code、ScoutのCopilotエクスペリエンスに統合&lt;/li&gt;&lt;li&gt;Dynamics 365 MCP上のServiceパッケージによるファーストパーティツールの提供（ビジネスロジックとユーザー権限を遵守）&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=571678"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Copilot Studio: セルフラーニング機能の追加</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=570432</link>
-      <guid isPermaLink="false">m365-roadmap-7db51a094e0183264c20</guid>
-      <pubDate>Wed, 30 Sep 2026 23:31:03 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Copilot Studioのエージェント向けに、完了した実行結果から学習するセルフラーニング機能が追加されます。エージェントは繰り返し使用されるツールシーケンスをワークフローとして提案し、メーカーがそれを承認、テスト、公開することで品質向上とコスト管理を実現します。プレビュー版の提供は2026年9月、GA（一般提供）は2026年10月の予定です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;完了した実行の履歴から学習し、エージェントの改善を支援する機能を追加&lt;/li&gt;&lt;li&gt;繰り返し使用されるツールシーケンスを検出し、ワークフロー化の推奨を提示&lt;/li&gt;&lt;li&gt;メーカーが推奨事項の確認、構成、テスト、およびエージェントの改良版の公開を実施可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570432"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Copilot Studio：Copilot Studioエージェント向け永続ID</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=570430</link>
-      <guid isPermaLink="false">m365-roadmap-3a3710f4875709db9a40</guid>
-      <pubDate>Wed, 30 Sep 2026 23:31:03 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;メーカーはMicrosoft Copilot Studioのエージェントに独自のMicrosoft 365アカウントと永続IDを付与できるようになります。エージェントは専用のメールボックス、Teamsプレゼンス、Officeアクセスを持ち、管理者はファーストクラスのエンティティとしてアクセスやポリシーを統制可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;エージェントへの専用Microsoft 365アカウント（永続ID）の付与&lt;/li&gt;&lt;li&gt;専用メールボックス、Teamsプレゼンス、Officeアクセス機能の搭載&lt;/li&gt;&lt;li&gt;管理者の統制下でのチーム間における共同作業の実現&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570430"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>high</category>
     </item>
   </channel>
 </rss>

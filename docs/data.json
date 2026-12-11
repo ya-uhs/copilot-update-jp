@@ -1,5 +1,55 @@
 [
   {
+    "id": "github-changelog-c1567a40c72c02e59c3d",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+    "published_at": "2026-12-10T17:56:49Z",
+    "title_original": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+    "excerpt_original": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you. The post GitHub Desktop 4.0: Copilot-assisted and per-account commits appeared first on The GitHub Blog .",
+    "product": "GitHub Desktop",
+    "status": "Release",
+    "title_ja": "GitHub Desktop 4.0: Copilot支援機能とアカウント別コミットの導入",
+    "summary_ja": "GitHub Desktop 4.0がリリースされ、2つの大きなコミット機能が追加されました。各アカウントに独自のコミットアイデンティティが設定できるようになり、GitHub Copilotが変更内容をグループ化して焦点を絞ったコミットを作成します。",
+    "changes": [
+      "各アカウントに独自のコミットアイデンティティを設定可能に",
+      "GitHub Copilotによる変更内容のグループ化とコミット支援機能の追加"
+    ],
+    "target_user": [
+      "GitHub Desktop ユーザー"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-10T19:13:02Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-10T19:12:56Z"
+  },
+  {
+    "id": "github-changelog-4c32fcde887550876cb1",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+    "published_at": "2026-12-10T17:42:01Z",
+    "title_original": "Image generation in GitHub Copilot is generally available",
+    "excerpt_original": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available. The post Image generation in GitHub Copilot is generally available appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "GA",
+    "title_ja": "GitHub Copilotでの画像生成機能が一般提供（GA）へ移行",
+    "summary_ja": "GitHub Copilotのチャット機能で画像生成機能が一般提供（GA）となりました。ユーザーはチャット内で必要な画像を説明することで、プロジェクトで使用できるファイルを取得できるようになります。",
+    "changes": [
+      "GitHub Copilotのチャットにおける画像生成機能が一般提供（GA）として利用可能に",
+      "チャット内で画像の内容を説明し、プロジェクトで使用可能なファイルを取得することが可能"
+    ],
+    "target_user": [
+      "GitHub Copilot users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-10T19:13:11Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-10T19:13:02Z"
+  },
+  {
     "id": "github-changelog-3dd1ebe9b88c040e175c",
     "source": "GitHub Changelog",
     "source_url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
@@ -15821,53 +15871,198 @@
     "translation_attempted_at": "2026-09-29T10:23:55Z"
   },
   {
-    "id": "github-changelog-c1567a40c72c02e59c3d",
+    "id": "github-changelog-ca8597a0298efba16a40",
     "source": "GitHub Changelog",
-    "source_url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
-    "published_at": "2026-12-10T17:56:49Z",
-    "title_original": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-    "excerpt_original": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you. The post GitHub Desktop 4.0: Copilot-assisted and per-account commits appeared first on The GitHub Blog .",
-    "product": "GitHub Desktop",
-    "status": "Release",
-    "title_ja": "GitHub Desktop 4.0: Copilot支援機能とアカウント別コミットの導入",
-    "summary_ja": "GitHub Desktop 4.0がリリースされ、2つの大きなコミット機能が追加されました。各アカウントに独自のコミットアイデンティティが設定できるようになり、GitHub Copilotが変更内容をグループ化して焦点を絞ったコミットを作成します。",
-    "changes": [
-      "各アカウントに独自のコミットアイデンティティを設定可能に",
-      "GitHub Copilotによる変更内容のグループ化とコミット支援機能の追加"
-    ],
-    "target_user": [
-      "GitHub Desktop ユーザー"
-    ],
-    "importance": "high",
-    "translated": true,
-    "processed_at": "2026-12-10T19:13:02Z",
-    "source_id": "github-changelog",
-    "family": "github",
-    "translation_attempted_at": "2026-12-10T19:12:56Z"
-  },
-  {
-    "id": "github-changelog-4c32fcde887550876cb1",
-    "source": "GitHub Changelog",
-    "source_url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
-    "published_at": "2026-12-10T17:42:01Z",
-    "title_original": "Image generation in GitHub Copilot is generally available",
-    "excerpt_original": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available. The post Image generation in GitHub Copilot is generally available appeared first on The GitHub Blog .",
+    "source_url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+    "published_at": "2026-12-10T19:34:24Z",
+    "title_original": "Programmatic tool calling in GitHub Copilot",
+    "excerpt_original": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
     "product": "GitHub Copilot",
-    "status": "GA",
-    "title_ja": "GitHub Copilotでの画像生成機能が一般提供（GA）へ移行",
-    "summary_ja": "GitHub Copilotのチャット機能で画像生成機能が一般提供（GA）となりました。ユーザーはチャット内で必要な画像を説明することで、プロジェクトで使用できるファイルを取得できるようになります。",
+    "status": "Public Preview",
+    "title_ja": "GitHub Copilotにおけるプログラムによるツール呼び出し機能の提供",
+    "summary_ja": "GitHub Copilot CLI、GitHub Copilotアプリ、Visual Studio Code、およびCopilot SDKにおいて、プログラムによるツール呼び出し機能のオプトインが可能になりました。この機能は現在パブリックプレビューとして提供されています。",
     "changes": [
-      "GitHub Copilotのチャットにおける画像生成機能が一般提供（GA）として利用可能に",
-      "チャット内で画像の内容を説明し、プロジェクトで使用可能なファイルを取得することが可能"
+      "GitHub Copilot CLI、GitHub Copilotアプリ、Visual Studio Code、Copilot SDKでプログラムによるツール呼び出し機能のオプトインが可能に"
     ],
     "target_user": [
-      "GitHub Copilot users"
+      "developers"
     ],
     "importance": "medium",
     "translated": true,
-    "processed_at": "2026-12-10T19:13:11Z",
+    "processed_at": "2026-12-11T02:58:49Z",
     "source_id": "github-changelog",
     "family": "github",
-    "translation_attempted_at": "2026-12-10T19:13:02Z"
+    "translation_attempted_at": "2026-12-11T02:58:48Z"
+  },
+  {
+    "id": "github-copilot-cli-477516012",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-3",
+    "published_at": "2026-12-11T00:45:42Z",
+    "title_original": "GitHub Copilot CLI v1.0.125-3",
+    "excerpt_original": "**Added** - On macOS, sandbox settings let you allow Mach service lookups by prefix and global Mach service registration by name or prefix. - Press `i` on a Connector in `/config mcp` to view its documentation and upstream MCP endpoints when available. **Improved** - Authenticated remote clients can create sessions on Copilot CLI hosts by default. Existing opt-outs stay in effect. - HydraFusion and HydraFusion Max start follow-up turns faster by refreshing the model list in the background. - Enable authorized telemetry by default for GitHub App installation tokens. To opt out, use --disable-client-telemetry instead of COPILOT_INSTALLATION_TELEMETRY=false. - Assisted Permissions reports verified destination, commit SHA, fast-forward ancestry, and compound-command context for Git pushes, including fork remotes. - Tightened automatic read-only shell approval so Bash heredocs, `case` statements, line continuations, ANSI-C quoting, brace ranges, number-base substitutions, parameter-expansion operators, unresolved wildcard options on file utilities, and unsafe PowerShell argument method calls now go through permission review. **Fixed** - /delegate, and the issue, pull request and gist screens of a remote or attached session, now use the account that --auth-token-env selects. - On Windows, non-interactive Copilot commands use the account saved by `copilot login` when HOME differs from USERPROFILE. - On Windows, Copilot CLI picks up a replacement plaintext login without restarting when HOME and USERPROFILE point to different directories. - Reduce CPU usage in idle CLI sessions after opening the `@` file picker when builds or other tools update Git-ignored directories. - Keep remote MCP servers connected when a subscription's OAuth access token expires and can be refreshed. - Stalled MCP sign-in renewals for Microsoft Entra time out after 45 seconds instead of blocking later sign-in attempts for the same server. - MCP tool calls no longer hang indefinitely while waiting for a server to start, restart, or reauthorize. Stalled waits time out, and cancellation takes effect promptly. - /user switch lists only saved accounts and uses the selected account's saved credentials instead of an environment token. - A shell command moved to the background by a message you send mid-turn no longer tells the agent you moved it yourself and to stop. - Assisted Permissions no longer treats approval to list files outside allowed directories as permission to delete them. - Prevent MCP servers from repository plugins and project agents from accessing your stored MCP secrets. User-configured servers keep access.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.125-3 のリリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.125-3がリリースされました。macOSでのサンドボックス設定の追加や、リモートクライアントおよび認証に関する改善が含まれています。また、MCP（Model Context Protocol）やAssisted Permissions、シェル承認に関する多数の不具合修正が行われました。",
+    "changes": [
+      "macOSにおいて、プレフィックスによるMachサービス検索や、名前・プレフィックスによるグローバルMachサービス登録を許可するサンドボックス設定を追加しました。",
+      "認証済みリモートクライアントがデフォルトでCopilot CLIホスト上にセッションを作成できるようになりました。",
+      "Assisted Permissions機能において、Gitプッシュに関する詳細情報の報告や、シェルコマンドの自動読み取り専用承認の厳格化を行いました。",
+      "/delegate や各種画面での認証トークン処理の修正、およびWindows環境でのアカウント情報の適用に関する不具合を修正しました。",
+      "MCPサーバーの接続維持、タイムアウト処理、および認証情報の分離に関する複数の安定性改善と不具合修正を行いました。"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-11T02:58:42Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-11T02:58:37Z"
+  },
+  {
+    "id": "github-copilot-cli-477424791",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-2",
+    "published_at": "2026-12-10T22:48:31Z",
+    "title_original": "GitHub Copilot CLI v1.0.125-2",
+    "excerpt_original": "**Added** - On macOS, sandbox settings let you allow Mach service lookups by prefix and global Mach service registration by name or prefix. - Press `i` on a Connector in `/config mcp` to view its documentation and upstream MCP endpoints when available. **Improved** - Authenticated remote clients can create sessions on Copilot CLI hosts by default. Existing opt-outs stay in effect. - HydraFusion and HydraFusion Max start follow-up turns faster by refreshing the model list in the background. - Enable authorized telemetry by default for GitHub App installation tokens. To opt out, use --disable-client-telemetry instead of COPILOT_INSTALLATION_TELEMETRY=false. - Assisted Permissions reports verified destination, commit SHA, fast-forward ancestry, and compound-command context for Git pushes, including fork remotes. - Tightened automatic read-only shell approval so Bash heredocs, `case` statements, line continuations, ANSI-C quoting, brace ranges, number-base substitutions, parameter-expansion operators, unresolved wildcard options on file utilities, and unsafe PowerShell argument method calls now go through permission review. **Fixed** - /delegate, and the issue, pull request and gist screens of a remote or attached session, now use the account that --auth-token-env selects. - On Windows, non-interactive Copilot commands use the account saved by `copilot login` when HOME differs from USERPROFILE. - On Windows, Copilot CLI picks up a replacement plaintext login without restarting when HOME and USERPROFILE point to different directories. - Reduce CPU usage in idle CLI sessions after opening the `@` file picker when builds or other tools update Git-ignored directories. - Keep remote MCP servers connected when a subscription's OAuth access token expires and can be refreshed. - Stalled MCP sign-in renewals for Microsoft Entra time out after 45 seconds instead of blocking later sign-in attempts for the same server. - MCP tool calls no longer hang indefinitely while waiting for a server to start, restart, or reauthorize. Stalled waits time out, and cancellation takes effect promptly. - /user switch lists only saved accounts and uses the selected account's saved credentials instead of an environment token. - A shell command moved to the background by a message you send mid-turn no longer tells the agent you moved it yourself and to stop. - Assisted Permissions no longer treats approval to list files outside allowed directories as permission to delete them. - Prevent MCP servers from repository plugins and project agents from accessing your stored MCP secrets. User-configured servers keep access.",
+    "product": "GitHub Copilot CLI",
+    "status": "Release",
+    "title_ja": "GitHub Copilot CLI v1.0.125-2のリリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.125-2がリリースされ、macOSでのサンドボックス設定の追加や、認証・リモートクライアント関連の動作改善が行われました。また、HydraFusionモデルリストのバックグラウンド更新や、権限管理およびMCP（Model Context Protocol）接続の複数の不具合が修正されました。",
+    "changes": [
+      "macOSにおいて、プレフィックスによるMachサービスのlookup許可や、名前・プレフィックスによるグローバルMachサービスの登録を可能にするサンドボックス設定を追加しました。",
+      "認証済みリモートクライアントがデフォルトでCopilot CLIホスト上にセッションを作成できるようになりました。",
+      "HydraFusionおよびHydraFusion Maxにおいて、モデルリストをバックグラウンドで更新することでフォローアップターンをより高速に開始できるようになりました。",
+      "Bashのヒアドキュメントや複雑な構文、PowerShellの引数メソッド呼び出しなどに対する自動読み取り専用シェル承認のセキュリティを強化しました。",
+      "MCPツールの呼び出しやMicrosoft Entraのサインイン更新におけるタイムアウト処理を改善し、ハングアップを防ぐように修正しました。"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-11T02:58:48Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-11T02:58:47Z"
+  },
+  {
+    "id": "m365-roadmap-6b725466b37473151017",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582070",
+    "published_at": "2026-12-11T00:03:54Z",
+    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Empower ERP users with Microsoft 365 Copilot Chat, combining ERP and workplace intelligence for fast decisions",
+    "excerpt_original": "Microsoft 365 Copilot Chat is now embedded directly in Dynamics 365 finance and operations, giving users a conversational way to navigate, understand, and act on ERP data. Instead of searching through menus or drilling across multiple pages, users can ask questions in natural language – such as \"Why is this account balance high?\" or \"Show the latest status of this requisition.\" – and Copilot opens the right pages, applies filters, and summarizes key insights. This experience combines ERP intelligence from Dynamics 365 with workplace intelligence from Microsoft 365. Users can connect financial tasks with the broader business context from emails, meetings, documents, and Teams conversations, helping them resolve issues faster and make more informed decisions. Copilot also accelerates common Dynamics 365 finance and operations workflows by retrieving balances, summarizing vouchers, highlighting anomalies, tracing document chains, and identifying approval blockers – cutting manual clicks and speeding up investigations. Because the assistant respects security roles and organizational permissions, customers get accurate answers grounded in live ERP data. The experience lives in a side pane inside finance and operations and respects existing security roles and environment boundaries. Admins retain control over rollout and access using standard environment governance. Enablement and licensing details will be documented on Microsoft Learn at release. GA date: July CY2027 Preview date: December CY2026",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft 365 CopilotによるDynamics 365 finance and operationsのERPデータ統合機能",
+    "summary_ja": "Microsoft 365 Copilot ChatがDynamics 365 finance and operationsに直接統合され、自然言語によるERPデータの操作や検索が可能になります。ERPデータとMicrosoft 365の職場情報を組み合わせることで、迅速な意思決定と業務の効率化を支援します。アシスタントは既存のセキュリティロールと環境境界を遵守し、管理者は標準的な環境ガバナンスでロールアウトとアクセスを制御できます。",
+    "changes": [
+      "Dynamics 365 finance and operationsのサイドペインにMicrosoft 365 Copilot Chatを直接埋め込み",
+      "自然言語による質問を通じたERPデータの検索、ページ遷移、フィルタ適用、主要なインサイトの要約",
+      "メール、会議、ドキュメント、Teamsの会話などの職場情報とERPインテリジェンスの結合",
+      "残高の取得、仕訳伝票の要約、異常値のハイライト、ドキュメントチェーンの追跡、承認ブロックの特定によるワークフローの迅速化",
+      "既存のセキュリティロールと組織的アクセス権限の遵守"
+    ],
+    "target_user": [
+      "ERP users",
+      "Administrators"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-11T02:58:44Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-11T02:58:42Z"
+  },
+  {
+    "id": "m365-roadmap-f1c4d10b7bc7c574c587",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583087",
+    "published_at": "2026-12-11T00:03:07Z",
+    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): AI in SharePoint",
+    "excerpt_original": "AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi‑turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption. GA date: February CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] [ロードマップ] Microsoft Copilot (Microsoft 365): SharePointにおけるAI機能",
+    "summary_ja": "SharePointにおけるAI機能により、ユーザーは自然言語での記述を通じて、ソリューションの構築やコンテンツの公開、情報の整理を行えるようになります。この機能は、サイト、ページ、リスト、ライブラリの作成や設定、利用を網羅する、複数ターンの共同作業エクスペリエンスを提供します。一般提供（GA）は2027年2月に予定されています。",
+    "changes": [
+      "自然言語の記述を通じてSharePointのソリューション構築、コンテンツ公開、情報整理を開始できる機能の追加",
+      "サイト、ページ、リスト、ライブラリの作成、設定、利用を対象とした複数ターンの共同作業エクスペリエンスの提供"
+    ],
+    "target_user": [
+      "SharePoint users",
+      "content creators",
+      "solution builders"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-11T02:58:45Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-11T02:58:44Z"
+  },
+  {
+    "id": "m365-roadmap-104277874a92fdbee7c5",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583086",
+    "published_at": "2026-12-11T00:03:07Z",
+    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): AI in SharePoint",
+    "excerpt_original": "AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi‑turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption. GA date: January CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): SharePointにおけるAI機能",
+    "summary_ja": "Microsoft 365のSharePointにAI機能が導入され、自然言語による指示を通じてサイト、ページ、リスト、ライブラリの作成や構成、管理が可能になります。この機能は複数ターンの協調的なエクスペリエンスを提供し、チームがビジネスの運用方法に合わせたソリューションを構築・公開・整理する手法を変革します。一般提供（GA）は2027年1月に予定されています。",
+    "changes": [
+      "自然言語での記述により、サイト、ページ、リスト、ライブラリの作成や構成、利用が可能になる",
+      "複数ターンの協調的なエクスペリエンスを通じてソリューションの構築やコンテンツの公開、情報の整理を行える",
+      "一般提供（GA）の時期は2027年1月を予定"
+    ],
+    "target_user": [
+      "チーム",
+      "管理者",
+      "コンテンツ制作者"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-11T02:58:46Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-11T02:58:45Z"
+  },
+  {
+    "id": "m365-roadmap-8f72665ef16fd6d38027",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583107",
+    "published_at": "2026-12-11T00:02:46Z",
+    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Copilotforce - Salesforce Plugin launched in Microsoft 365 Copilot",
+    "excerpt_original": "Salesforce in Microsoft Copilot, also known as Copilotforce, is available in public preview. It brings live Salesforce data into supported Microsoft Copilot experiences. More info: https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector GA date: January CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft 365 Copilot向けSalesforceプラグイン（Copilotforce）の提供",
+    "summary_ja": "Microsoft 365 Copilot向けに、Salesforceデータを統合するCopilotforceプラグインのパブリックプレビューが提供開始されました。対応するMicrosoft Copilotエクスペリエンス上で、リアルタイムのSalesforceデータを利用可能にします。一般提供（GA）の予定時期は2027年1月です。",
+    "changes": [
+      "Salesforce in Microsoft Copilot（Copilotforce）がパブリックプレビューとして利用可能に",
+      "サポートされているMicrosoft CopilotエクスペリエンスにライブのSalesforceデータを統合",
+      "一般提供（GA）の時期を2027年1月に予定"
+    ],
+    "target_user": [
+      "管理者",
+      "エンドユーザー"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-11T02:58:47Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-11T02:58:46Z"
   }
 ]

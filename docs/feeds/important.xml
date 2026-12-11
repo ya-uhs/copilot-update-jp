@@ -5,9 +5,39 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:13:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:58:49 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/important.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 CopilotによるDynamics 365 finance and operationsのERPデータ統合機能</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582070</link>
+      <guid isPermaLink="false">m365-roadmap-6b725466b37473151017</guid>
+      <pubDate>Fri, 11 Dec 2026 00:03:54 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot ChatがDynamics 365 finance and operationsに直接統合され、自然言語によるERPデータの操作や検索が可能になります。ERPデータとMicrosoft 365の職場情報を組み合わせることで、迅速な意思決定と業務の効率化を支援します。アシスタントは既存のセキュリティロールと環境境界を遵守し、管理者は標準的な環境ガバナンスでロールアウトとアクセスを制御できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Dynamics 365 finance and operationsのサイドペインにMicrosoft 365 Copilot Chatを直接埋め込み&lt;/li&gt;&lt;li&gt;自然言語による質問を通じたERPデータの検索、ページ遷移、フィルタ適用、主要なインサイトの要約&lt;/li&gt;&lt;li&gt;メール、会議、ドキュメント、Teamsの会話などの職場情報とERPインテリジェンスの結合&lt;/li&gt;&lt;li&gt;残高の取得、仕訳伝票の要約、異常値のハイライト、ドキュメントチェーンの追跡、承認ブロックの特定によるワークフローの迅速化&lt;/li&gt;&lt;li&gt;既存のセキュリティロールと組織的アクセス権限の遵守&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582070"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] [ロードマップ] Microsoft Copilot (Microsoft 365): SharePointにおけるAI機能</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583087</link>
+      <guid isPermaLink="false">m365-roadmap-f1c4d10b7bc7c574c587</guid>
+      <pubDate>Fri, 11 Dec 2026 00:03:07 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;SharePointにおけるAI機能により、ユーザーは自然言語での記述を通じて、ソリューションの構築やコンテンツの公開、情報の整理を行えるようになります。この機能は、サイト、ページ、リスト、ライブラリの作成や設定、利用を網羅する、複数ターンの共同作業エクスペリエンスを提供します。一般提供（GA）は2027年2月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語の記述を通じてSharePointのソリューション構築、コンテンツ公開、情報整理を開始できる機能の追加&lt;/li&gt;&lt;li&gt;サイト、ページ、リスト、ライブラリの作成、設定、利用を対象とした複数ターンの共同作業エクスペリエンスの提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583087"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): SharePointにおけるAI機能</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583086</link>
+      <guid isPermaLink="false">m365-roadmap-104277874a92fdbee7c5</guid>
+      <pubDate>Fri, 11 Dec 2026 00:03:07 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365のSharePointにAI機能が導入され、自然言語による指示を通じてサイト、ページ、リスト、ライブラリの作成や構成、管理が可能になります。この機能は複数ターンの協調的なエクスペリエンスを提供し、チームがビジネスの運用方法に合わせたソリューションを構築・公開・整理する手法を変革します。一般提供（GA）は2027年1月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語での記述により、サイト、ページ、リスト、ライブラリの作成や構成、利用が可能になる&lt;/li&gt;&lt;li&gt;複数ターンの協調的なエクスペリエンスを通じてソリューションの構築やコンテンツの公開、情報の整理を行える&lt;/li&gt;&lt;li&gt;一般提供（GA）の時期は2027年1月を予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583086"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub Desktop 4.0: Copilot支援機能とアカウント別コミットの導入</title>
       <link>https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/</link>
@@ -974,36 +1004,6 @@
       <guid isPermaLink="false">m365-release-notes-29ae57f268a2d7a9bff6</guid>
       <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの2026年2月10日更新では、管理者向けにガイド付きOAuthを用いた迅速なコネクタ認証が導入されました。また、エージェント内でのAdaptive Cardの更新機能、Declarative AgentsにおけるURLベースのダイアログ、MiroやGitHub Serverなどの新しいCopilotコネクタが追加されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;管理者が簡易化されたガイド付きOAuthエクスペリエンスを使用して、コネクタ認証をより迅速に設定できるようになりました。&lt;/li&gt;&lt;li&gt;ユーザーはエージェント内のAdaptive Cardを更新して、最新の情報を表示できるようになりました。&lt;/li&gt;&lt;li&gt;Declarative AgentsでURLベースのダイアログが有効になり、ユーザーはCopilotを離れることなくリンクされた外部ページを開くことができるようになりました。&lt;/li&gt;&lt;li&gt;ServiceNow Tickets Copilotコネクタが、アクティブおよび非アクティブなチケットの両方を取り込むことで、チケットのステータスをより頻繁に更新できるようになりました。&lt;/li&gt;&lt;li&gt;MiroおよびGitHub Server用のCopilotコネクタが追加され、ビジュアルボードやソースコード管理情報をCopilotから直接クエリできるようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-10-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>Microsoft 365 Copilot リリースノート（2026年1月27日）</title>
-      <link>https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#january-27-2026</link>
-      <guid isPermaLink="false">m365-release-notes-8c96ac7ef59596aad978</guid>
-      <pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの最新アップデートにより、Copilot ChatへのGPT-5.2モデルの追加や、Microsoft Edgeでのアイコン表示管理が可能になりました。また、ServiceNow KBやAzure DevOpsコネクターのコメント・添付ファイルに対する高度な理解機能や、Microsoft Foundryエージェントの統合、マルチエージェントワークフローのサポートなどが導入されました。さらに、Copilotページを基にしたPowerPointプレゼンテーションの生成機能なども追加されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot ChatのモデルセレクターにGPT-5.2が追加され、迅速な応答や詳細な推論を選択可能になりました。&lt;/li&gt;&lt;li&gt;Microsoft EdgeツールバーでのCopilotアイコンの表示/非表示の管理および管理者によるポリシー設定に対応しました。&lt;/li&gt;&lt;li&gt;ServiceNow KBおよびAzure DevOpsコネクターのコメントや添付ファイルの内容をCopilotが理解できるようになりました。&lt;/li&gt;&lt;li&gt;Microsoft FoundryやAgent Builderで作成したエージェントの統合、Copilot Studioへの移行、AIによるアイコン生成機能が追加されました。&lt;/li&gt;&lt;li&gt;Copilotページの内容を基にしたPowerPointプレゼンテーションの生成機能が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#january-27-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>Microsoft 365 Copilot リリースノート（2026年1月13日）</title>
-      <link>https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#january-13-2026</link>
-      <guid isPermaLink="false">m365-release-notes-4ab49e00aff7a1b0daad</guid>
-      <pubDate>Tue, 13 Jan 2026 00:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの2025年12月23日から2026年1月13日までの更新情報です。AI免責事項のカスタマイズ機能や、Copilot生成コンテンツを管理する新しいライブラリビューが追加されました。また、GPT-5を活用したAgent Builderの機能強化や、Dropbox、Google Drive、Guru、ServiceNowなどの外部サービスとの連携機能が拡張されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;管理者がCopilot ChatのAI免責事項をカスタマイズし、カスタムURLや太字のメッセージを設定できる機能を追加&lt;/li&gt;&lt;li&gt;Microsoft 365 Copilotアプリに、生成された画像やページを管理できる一元的な「ライブラリ」ビューを追加&lt;/li&gt;&lt;li&gt;Agent Builderにおいて、GPT-5を基礎モデルとして使用し、高度な推論やマルチステップ処理を行う宣言型エージェントの構築が可能に&lt;/li&gt;&lt;li&gt;Dropbox、Google Drive、Guru、ServiceNowなどの外部サービスとのコネクタや連携機能を追加・拡張&lt;/li&gt;&lt;li&gt;Copilot Studio liteで作成したエージェントから、PowerPoint、Excel、Wordのドキュメント生成に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#january-13-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>Microsoft 365 Copilot 更新情報（2025年12月23日）</title>
-      <link>https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-23-2025</link>
-      <guid isPermaLink="false">m365-release-notes-f5e652adc501a3c236c6</guid>
-      <pubDate>Tue, 23 Dec 2025 00:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの各チャット体験において、デフォルトモデルとしてGPT-5が導入されました。これにより、タスクに応じて最適なモデルが自動ルーティングされ、より迅速で正確な応答が可能となります。また、Agent Builderにおけるファイルアップロードの上限が512 MBに引き上げられました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot ChatがデフォルトでGPT-5により駆動されるようになり、タスクごとに高速モデルや推測モデルへ自動ルーティングされるようになりました。&lt;/li&gt;&lt;li&gt;Agent Builderでのエージェント作成時にアップロードできるファイルサイズの上限が512 MBに拡張されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-23-2025"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Release</category>
       <category>high</category>
