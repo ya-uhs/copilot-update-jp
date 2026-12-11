@@ -1,5 +1,59 @@
 [
   {
+    "id": "github-copilot-cli-477713382",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-5",
+    "published_at": "2026-12-11T05:23:57Z",
+    "title_original": "GitHub Copilot CLI v1.0.125-5",
+    "excerpt_original": "**Fixed** - Prevent duplicate policy revocation warnings when switching GitHub accounts in the CLI.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.125-5",
+    "summary_ja": "GitHub Copilot CLIのバージョン1.0.125-5では、GitHubアカウントを切り替える際に表示されていた重複したポリシー取り消し警告が修正されました。この修正により、ユーザーは警告メッセージの冗長性なく操作できます。",
+    "changes": [
+      "GitHubアカウント切替時に重複するポリシー取り消し警告が表示されなくなりました。"
+    ],
+    "target_user": [
+      "Developers"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2026-12-11T11:22:57Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-11T11:22:54Z",
+    "llm_provider": "Groq"
+  },
+  {
+    "id": "github-copilot-cli-477618823",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-4",
+    "published_at": "2026-12-11T03:07:57Z",
+    "title_original": "GitHub Copilot CLI v1.0.125-4",
+    "excerpt_original": "**Added** - Let ACP clients send follow-up messages to Copilot during an active turn without cancelling or restarting it **Fixed** - Keep your session on the GitHub account you switched to while reauthorizing a connector in your browser. - Gemini sessions no longer fail with HTTP 400 errors when connected MCP tools use certain complex parameter schemas. - `/chronicle reindex` no longer duplicates later messages or overwrites earlier ones in session history after a conversation rewind. - Claude responses finish promptly once the model is done, even if the server keeps the stream open.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.125-4のアップデート",
+    "summary_ja": "GitHub Copilot CLI v1.0.125-4がリリースされました。今回のアップデートでは、ACPクライアントからのフォローアップメッセージ送信機能の追加や、ブラウザでのコネクター再認時のアカウント維持、GeminiセッションのHTTP 400エラー修正などが含まれています。また、会話巻き戻し後のセッション履歴の重複・上書き防止や、Claudeレスポンスの迅速な完了に関する修正も行われています。",
+    "changes": [
+      "ACPクライアントがアクティブターンをキャンセルまたは再起動せずに、Copilotへフォローアップメッセージを送信できるよう機能を追加",
+      "ブラウザでコネクターを再認可する際に、切り替えたGitHubアカウントのセッションを維持するよう修正",
+      "接続されたMCPツールが特定の複雑なパラメータスキーマを使用している場合でも、GeminiセッションがHTTP 400エラーで失敗しないよう修正",
+      "/chronicle reindex実行時、会話の巻き戻し後にセッション履歴の後続メッセージが重複したり、以前のメッセージが上書きされたりしないよう修正",
+      "サーバーがストリームを開いたままにした場合でも、モデルの処理が完了次第、Claudeのレスポンスが迅速に終了するように修正"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-11T11:22:58Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-11T11:22:57Z",
+    "llm_provider": "Gemini"
+  },
+  {
     "id": "github-copilot-cli-477516012",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-3",
