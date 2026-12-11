@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:22:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:26:57 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.126-0 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.126-0</link>
+      <guid isPermaLink="false">github-copilot-cli-478793121</guid>
+      <pubDate>Fri, 11 Dec 2026 20:22:32 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.126-0がリリースされました。このバージョンでは、サンドボックスのエラーメッセージの改善やセキュリティおよび環境分離の強化に加え、Windows環境でのPowerShellやPython仮想環境に関する複数の不具合修正が行われています。また、Copilot Fusionの効率化やアシステッド権限のプロンプト動作の改善も含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;サンドボックスのエラーメッセージで、未設定または空の変数の回復方法の説明を追加し、/sandboxコマンドでリテラル$のエスケープ方法を表示するように改善&lt;/li&gt;&lt;li&gt;すべてのプラットフォームでGH_CONFIG_DIRを常に隔離し、ホストのgh設定ファイルへの重複するアクセス権限を拒否するよう変更&lt;/li&gt;&lt;li&gt;Copilot Fusionが応答の修正時に以前のツール結果を使用するようになり、同じタスクに対する重複作業を回避&lt;/li&gt;&lt;li&gt;Windows上のPowerShellコマンドがConstrained Languageモードで正確な終了コードを報告するように修正&lt;/li&gt;&lt;li&gt;スクロールが必要な権限プロンプトにおいて、最後までスクロールするまで「Yes」が選択済みの回答として強調表示されないように修正し、マウスホイールでのスクロールに対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.126-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.125 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.125</link>
+      <guid isPermaLink="false">github-copilot-cli-478597617</guid>
+      <pubDate>Fri, 11 Dec 2026 17:38:52 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.125がリリースされました。ACPクライアントからのフォローアップメッセージ送信のサポート追加、MCPツールやサンドボックス設定の改善、および各種バグ修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ACPクライアントがアクティブなターン中に、キャンセルや再起動なしでCopilotへフォローアップメッセージを送信できるようになりました。&lt;/li&gt;&lt;li&gt;macOSのサンドボックス設定において、プレフィックスによるMachサービス検索や、名前またはプレフィックスによるグローバルMachサービス登録が許可できるようになりました。&lt;/li&gt;&lt;li&gt;対話型CLIを開かずにローカルまたはリモートのセッションを一覧表示する `copilot sessions list` が追加され、スクリプト用の `--json` 出力がサポートされました。&lt;/li&gt;&lt;li&gt;MCPツール呼び出しにおいて、サーバーの起動や再起動、再認証を無限に待機せず、タイムアウトやキャンセルが適切に処理されるようになりました。&lt;/li&gt;&lt;li&gt;認証済みリモートクライアントがデフォルトでCopilot CLIホスト上でセッションを作成できるようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.125"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.125-5</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.125-5</link>
@@ -1984,26 +2004,6 @@
       <guid isPermaLink="false">github-copilot-cli-414077014</guid>
       <pubDate>Thu, 15 Oct 2026 17:21:22 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.99-1がリリースされ、新しいフラグやプラグインのインストール機能が追加されました。Microsoft Entraによるログインやサンドボックス化されたgitの改善に加え、複数の不具合修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;--pオプションまたは標準入力からのパイプによる一回限りのプロンプトモードセッション用に、--trust-folderを追加&lt;/li&gt;&lt;li&gt;GitHubのインストールリンクから検証済みスキルやプラグインをインストールする機能を追加&lt;/li&gt;&lt;li&gt;Microsoft Entraでの/loginを改善し、キャッシュされたアカウントの選択や別のアカウントでの明示的なサインインが可能に&lt;/li&gt;&lt;li&gt;github.com上のサンドボックス化されたgitで、credentials.envVarsから設定済みのGITHUB_TOKENを使用可能に&lt;/li&gt;&lt;li&gt;HydraFusionの動作改善やマネージドアカウントポリシーの警告に関する修正を実施&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.99-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>コードスキャンアラート向けAgentic autofixが一般提供（GA）開始</title>
-      <link>https://github.blog/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability</link>
-      <guid isPermaLink="false">github-changelog-449b1014bc1499c1514c</guid>
-      <pubDate>Thu, 15 Oct 2026 13:49:20 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilotのコードスキャンアラート向けAgentic autofix機能が一般提供（GA）を開始しました。本機能は、開発者のようにコードベース全体を探索して関連ファイルを調査し、アラートの修正案を提案します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;コードスキャンアラート向けAgentic autofixが一般提供（GA）へ移行&lt;/li&gt;&lt;li&gt;開発者のようにコードベース全体を探索し関連ファイルを調査する機能を提供&lt;/li&gt;&lt;li&gt;アラートに対する修正案の提案機能を実現&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>GA</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.99-0 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.99-0</link>
-      <guid isPermaLink="false">github-copilot-cli-413313982</guid>
-      <pubDate>Thu, 15 Oct 2026 01:00:01 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.99-0がリリースされました。今回のアップデートでは、共有アクションメニューの追加やサンドボックス機能の改善、および複数のバグ修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;引数なしで /share を実行することで、現在のセッションを共有するためのフルスクリーンアクションメニューを表示する機能を追加しました。&lt;/li&gt;&lt;li&gt;/sandbox コマンドで、グローバルに有効化しなくても現在のセッションに対してサンドボックスを維持できるようになりました。&lt;/li&gt;&lt;li&gt;信頼されたリポジトリプラグインがチャットの実行前に自動的にインストールおよび更新されるように改善しました。&lt;/li&gt;&lt;li&gt;内蔵のブラウザプラグイン名を browser-use に変更し、アップグレード後も既存のブラウザプラグイン設定が機能するようにしました。&lt;/li&gt;&lt;li&gt;サンドボックスがデフォルトでローカルネットワークアクセスを許可し、コマンドがローカルホストおよびプライベートネットワークサービスに到達できるようにしました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.99-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
       <category>medium</category>
