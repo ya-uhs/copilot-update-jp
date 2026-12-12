@@ -5,9 +5,69 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:26:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:59:01 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.126-2 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.126-2</link>
+      <guid isPermaLink="false">github-copilot-cli-479049871</guid>
+      <pubDate>Sat, 12 Dec 2026 01:17:01 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.126-2がリリースされました。今回のアップデートには、設定の更新失敗時における自動ツール承認の維持や、長引数名を持つツール検索の再生時における会話圧縮の失敗修正、および添付ファイルに関する操作性の改善が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;必須の管理設定の更新がポリシー読み込み前に失敗した場合でも、--yoloが無効な状態での自動ツール承認を維持するように修正しました。&lt;/li&gt;&lt;li&gt;長い引数名を持つツール検索を再実行する際の会話圧縮の失敗を修正しました。&lt;/li&gt;&lt;li&gt;貼り付けられたファイルパスが添付ファイルになった直後にバックスペースキーを押すことで、添付ファイルを削除しパスをプレーンテキストとして復元できるようにしました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.126-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub CopilotにおけるGPT-6.3 Astraの提供開始</title>
+      <link>https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/</link>
+      <guid isPermaLink="false">github-changelog-352c1e2570d66ad26ea6</guid>
+      <pubDate>Sat, 12 Dec 2026 00:36:06 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;OpenAIの最新モデルであるGPT-6.3 Astraが、GitHub Copilotで一般提供（GA）開始されました。本モデルは、エージェント型コーディング、長時間実行されるタスク、およびターミナル作業向けに設計されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAIのGPT-6.3 AstraモデルがGitHub Copilotで利用可能に&lt;/li&gt;&lt;li&gt;エージェント型コーディング、長時間タスク、ターミナル作業に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>GA</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot の利用状況レポートの改善</title>
+      <link>https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/</link>
+      <guid isPermaLink="false">github-changelog-cd89d36208094247ace4</guid>
+      <pubDate>Sat, 12 Dec 2026 00:11:13 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot コードレビューがクラウドエージェントのアクティビティとしてカウントされていたバグが修正されました。また、コードレビューセッションのカウント方法が変更され、各レビューが1回としてカウントされるようになります。これにより、クラウドエージェントの使用量が減少して表示される場合があります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot コードレビューが Copilot クラウドエージェントのアクティビティとして誤ってカウントされていたバグを修正&lt;/li&gt;&lt;li&gt;コードレビューセッションのカウント方法を変更し、各レビューが1回のみカウントされるように改善&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Purview データ損失防止：CoworkプロンプトおよびWeb検索における機密ファイルの保護</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=580459</link>
+      <guid isPermaLink="false">m365-roadmap-1b70f9d2165e730e440a</guid>
+      <pubDate>Fri, 11 Dec 2026 23:02:19 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft Purviewのデータ損失防止（DLP）ポリシーがMicrosoft Coworkに適用され、プロンプト内でアップロード、参照、添付されたファイルの機密情報タイプ（SIT）が評価されるようになります。ポリシーに一致したファイルはモデル処理前にブロックされ、機密情報を含むファイルは外部Web検索から除外されます。既存のCopilot DLPポリシー設定が再利用され、一致状況は監査およびアクティビティエクスプローラーに記録されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft Coworkでアップロード、参照、添付されたファイルの機密情報タイプ（SIT）を評価&lt;/li&gt;&lt;li&gt;ポリシーに一致した場合、ファイル内容がモデルに到達する前に処理をブロック&lt;/li&gt;&lt;li&gt;機密情報を含むファイルを外部Web検索から除外&lt;/li&gt;&lt;li&gt;既存のMicrosoft PurviewでのCopilot DLPポリシー設定の再利用と、監査・アクティビティエクスプローラーへの一致記録&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=580459"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Work IQ：エンタープライズプロファイルの導入</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579901</link>
+      <guid isPermaLink="false">m365-roadmap-14f4671428da0f19a578</guid>
+      <pubDate>Fri, 11 Dec 2026 23:02:19 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Work IQにおいて、すべてのエンタープライズユーザーのMicrosoft 365プロファイルを読み取るための新しいパスが導入されます。これには /people/me、/people/byEmail、/people/byObjectId が含まれており、Work IQ MCPが完全なプロファイルを読み取ることで、より優れた応答と体験を提供します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Work IQに /people/me、/people/byEmail、/people/byObjectId の新しいパスを追加&lt;/li&gt;&lt;li&gt;Microsoft 365のエンタープライズプロファイルの読み取りに対応し、応答と体験を向上&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579901"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.126-1</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.126-1</link>
+      <guid isPermaLink="false">github-copilot-cli-478955910</guid>
+      <pubDate>Fri, 11 Dec 2026 22:58:04 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;このリリースは GitHub Copilot CLI の不具合修正を中心に行いました。リモート MCP サーバー追加時の接続失敗理由の表示や、スリープ復帰後のプロンプト遅延の軽減が含まれます。また、大規模マーケットプレイスからのプラグインインストール失敗や、Assisted Permissions の自動承認再開に関する問題も改善されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;リモート MCP サーバー追加 (/mcp add) 時にサーバー提供のエラーメッセージを表示&lt;/li&gt;&lt;li&gt;スリープ復帰や一時的なネットワーク切断後の次プロンプト遅延を削減&lt;/li&gt;&lt;li&gt;大規模マーケットプレイスからのプラグインインストールがタイムアウトせずに完了&lt;/li&gt;&lt;li&gt;Assisted Permissions が承認モデル復帰時に自動承認を再開できるように改善&lt;/li&gt;&lt;li&gt;Autopilot と Assisted Permissions が特定の自動拒否後に無関係なツール呼び出しをブロックしないよう修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.126-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.126-0 リリースノート</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.126-0</link>
@@ -1946,66 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.108がリリースされました。Windows環境でのディレクトリ権限付与設定の追加や、ローカルMCPサーバーの再起動処理の改善、各種コマンドのヘルプおよび動作の修正が行われました。また、SDKやファイル添付に関するエラーハンドリングの強化、UI表示の最適化も含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Windows向けに `sandbox.userPolicy.filesystem.enumeratePaths` 設定を追加&lt;/li&gt;&lt;li&gt;サンドボックス有効時に `/cd` 実行後ローカルMCPサーバーを再起動するよう変更&lt;/li&gt;&lt;li&gt;GrokモデルにおけるPDF添付ファイルのフォールバック処理を改善&lt;/li&gt;&lt;li&gt;Ctrl+Cによる `/compact` の中断に対応&lt;/li&gt;&lt;li&gt;サブコマンドやスキル名の大文字小文字の差異を無視してマッチするように改善&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.108"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.108-1 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.108-1</link>
-      <guid isPermaLink="false">github-copilot-cli-437269629</guid>
-      <pubDate>Sat, 07 Nov 2026 02:32:48 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.108-1がリリースされました。Grok 4.7およびGrok 4.6におけるPDF添付ファイルのフォールバック処理の修正や、サンドボックス有効時のローカルMCPサーバーの再起動処理の改善が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Grok 4.7およびGrok 4.6でのPDF添付ファイルが失敗する代わりにファイル参照へフォールバックするように修正&lt;/li&gt;&lt;li&gt;サンドボックス有効時に、/cdコマンド実行後に対象ディレクトリの拒否パスを正しく適用するためローカルMCPサーバーが再起動するように変更&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.108-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot コードレビュー：API管理とレビュー概要のアップデート</title>
-      <link>https://github.blog/changelog/2026-11-06-copilot-code-review-api-management-and-review-overview-updates</link>
-      <guid isPermaLink="false">github-changelog-cc9249299f5d778e839b</guid>
-      <pubDate>Sat, 07 Nov 2026 00:27:19 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotのコードレビュー設定をRESTおよびGraphQL APIを通じて管理できるようになりました。企業ポリシーから個別のリポジトリレベルまで幅広い設定が可能です。また、Copilotのレビュー概要コメントがよりコンパクトに改善されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;RESTおよびGraphQL APIを使用したCopilotコードレビュー設定の管理に対応&lt;/li&gt;&lt;li&gt;企業ポリシーレベルから個別リポジトリレベルまでの設定管理が可能&lt;/li&gt;&lt;li&gt;Copilotのレビュー概要コメントのコンパクト化&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-06-copilot-code-review-api-management-and-review-overview-updates"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.108-0 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.108-0</link>
-      <guid isPermaLink="false">github-copilot-cli-437207112</guid>
-      <pubDate>Sat, 07 Nov 2026 00:25:08 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.108-0では、ディレクトリ権限設定や新しいコマンドの追加が行われました。また、CLIの挙動に関するドキュメント回答機能の改善や、トランスクリプト表示の最適化が実施されています。さらに、MCPサーバーの挙動、エラーハンドリング、および各種コマンドの修正やヘルプの正確性向上など多数の不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Windows向けにsettings.jsonへsandbox.userPolicy.filesystem.enumeratePathsを追加し、ディレクトリ列挙権限の設定を可能にしました。&lt;/li&gt;&lt;li&gt;Autopilotモードにおいて、 Assisted Permissions利用時にプロンプトで停止せず別の方法を試行するように改善しました。&lt;/li&gt;&lt;li&gt;SDK経由で送信された無効なファイル添付や、モデルリストの再取得失敗時のエラーハンドリングなどの不具合を修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.108-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Work IQ：エグゼキュート（レシピ）</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=570866</link>
-      <guid isPermaLink="false">m365-roadmap-73c700e5343b33be7beb</guid>
-      <pubDate>Fri, 06 Nov 2026 23:04:41 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotにおいて、エージェントが再利用可能なWork IQレシピを実行し、サポートされているツールやアクションを連携させることが可能になります。プレビューは2026年10月に開始され、一般提供（GA）は2026年11月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;サポートされているツールとアクションを連携させる再利用可能なWork IQレシピの実行機能をエージェントに追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570866"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Teams: ファシリテーターのフォローアップ モード</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=566523</link>
-      <guid isPermaLink="false">m365-roadmap-89a5a0e2c078060f495b</guid>
-      <pubDate>Fri, 06 Nov 2026 23:04:41 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Teamsにおいて、Facilitatorとチャットする際に毎回タグ付けする必要がなくなり、自然な会話が可能になります。この機能はMicrosoft 365 Copilotに関連し、一般提供（GA）は2026年12月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Facilitatorとのチャット時に毎回タグ付けを行う必要がなくなり、自然な対話ができるようになる。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=566523"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>Copilot impact dashboardがチャットとVS Codeエージェントの利用状況を追加</title>
-      <link>https://github.blog/changelog/2026-11-06-copilot-impact-dashboard-adds-chat-and-vs-code-agent-usage</link>
-      <guid isPermaLink="false">github-changelog-a5fcc1255202f357d721</guid>
-      <pubDate>Fri, 06 Nov 2026 22:17:28 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotのimpact dashboardにあるAgent adoptionチャートに、Copilot ChatとVS Code Agentsウィンドウの利用状況が追加されました。これにより、合計9つのCopilotエクスペリエンスにわたるエンゲージメントを確認できるようになりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Agent adoptionチャートにCopilot Chatの利用状況を追加&lt;/li&gt;&lt;li&gt;Agent adoptionチャートにVS Code Agentsウィンドウの利用状況を追加&lt;/li&gt;&lt;li&gt;計9つのCopilotエクスペリエンス全体でのエンゲージメント測定に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-06-copilot-impact-dashboard-adds-chat-and-vs-code-agent-usage"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
       <category>medium</category>
     </item>
   </channel>

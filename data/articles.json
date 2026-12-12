@@ -1,5 +1,173 @@
 [
   {
+    "id": "github-copilot-cli-479049871",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-2",
+    "published_at": "2026-12-12T01:17:01Z",
+    "title_original": "GitHub Copilot CLI v1.0.126-2",
+    "excerpt_original": "**Fixed** - Keep automatic tool approval with --yolo disabled when a required managed settings refresh fails before any policy is loaded. - Fix conversation compaction failures when replaying tool searches with long argument names. - Press Backspace immediately after a pasted file path becomes an attachment to remove the attachment and restore the path as plain text.",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.126-2 リリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.126-2がリリースされました。今回のアップデートには、設定の更新失敗時における自動ツール承認の維持や、長引数名を持つツール検索の再生時における会話圧縮の失敗修正、および添付ファイルに関する操作性の改善が含まれています。",
+    "changes": [
+      "必須の管理設定の更新がポリシー読み込み前に失敗した場合でも、--yoloが無効な状態での自動ツール承認を維持するように修正しました。",
+      "長い引数名を持つツール検索を再実行する際の会話圧縮の失敗を修正しました。",
+      "貼り付けられたファイルパスが添付ファイルになった直後にバックスペースキーを押すことで、添付ファイルを削除しパスをプレーンテキストとして復元できるようにしました。"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-12T02:58:53Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-12T02:58:51Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-352c1e2570d66ad26ea6",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+    "published_at": "2026-12-12T00:36:06Z",
+    "title_original": "GPT-6.3 Astra in GitHub Copilot",
+    "excerpt_original": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "GA",
+    "title_ja": "GitHub CopilotにおけるGPT-6.3 Astraの提供開始",
+    "summary_ja": "OpenAIの最新モデルであるGPT-6.3 Astraが、GitHub Copilotで一般提供（GA）開始されました。本モデルは、エージェント型コーディング、長時間実行されるタスク、およびターミナル作業向けに設計されています。",
+    "changes": [
+      "OpenAIのGPT-6.3 AstraモデルがGitHub Copilotで利用可能に",
+      "エージェント型コーディング、長時間タスク、ターミナル作業に対応"
+    ],
+    "target_user": [
+      "Developers"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-12T02:58:53Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-12T02:58:53Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-cd89d36208094247ace4",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+    "published_at": "2026-12-12T00:11:13Z",
+    "title_original": "Improvements to GitHub Copilot usage reporting",
+    "excerpt_original": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "GitHub Copilot の利用状況レポートの改善",
+    "summary_ja": "GitHub Copilot コードレビューがクラウドエージェントのアクティビティとしてカウントされていたバグが修正されました。また、コードレビューセッションのカウント方法が変更され、各レビューが1回としてカウントされるようになります。これにより、クラウドエージェントの使用量が減少して表示される場合があります。",
+    "changes": [
+      "Copilot コードレビューが Copilot クラウドエージェントのアクティビティとして誤ってカウントされていたバグを修正",
+      "コードレビューセッションのカウント方法を変更し、各レビューが1回のみカウントされるように改善"
+    ],
+    "target_user": [
+      "GitHub Copilot ユーザー",
+      "管理者"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2026-12-12T02:58:55Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-12T02:58:53Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "m365-roadmap-1b70f9d2165e730e440a",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=580459",
+    "published_at": "2026-12-11T23:02:19Z",
+    "title_original": "[Roadmap] Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
+    "excerpt_original": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork will now evaluate files that users upload, reference, or attach in prompts for sensitive information types (SITs). When a file matches policy, Cowork blocks processing before the file content reaches the model, and files containing sensitive information are excluded from external web search. This applies to local uploads, OneDrive and SharePoint files, file links, and cloud attachments, and supports out-of-box and custom SITs. Existing Copilot DLP policy setup in Microsoft Purview is reused, and matches are recorded in audit and Activity Explorer. GA date: February CY2027 Preview date: January CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft Purview データ損失防止：CoworkプロンプトおよびWeb検索における機密ファイルの保護",
+    "summary_ja": "Microsoft Purviewのデータ損失防止（DLP）ポリシーがMicrosoft Coworkに適用され、プロンプト内でアップロード、参照、添付されたファイルの機密情報タイプ（SIT）が評価されるようになります。ポリシーに一致したファイルはモデル処理前にブロックされ、機密情報を含むファイルは外部Web検索から除外されます。既存のCopilot DLPポリシー設定が再利用され、一致状況は監査およびアクティビティエクスプローラーに記録されます。",
+    "changes": [
+      "Microsoft Coworkでアップロード、参照、添付されたファイルの機密情報タイプ（SIT）を評価",
+      "ポリシーに一致した場合、ファイル内容がモデルに到達する前に処理をブロック",
+      "機密情報を含むファイルを外部Web検索から除外",
+      "既存のMicrosoft PurviewでのCopilot DLPポリシー設定の再利用と、監査・アクティビティエクスプローラーへの一致記録"
+    ],
+    "target_user": [
+      "管理者",
+      "セキュリティ管理者"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-12T02:58:56Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-12T02:58:55Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "m365-roadmap-14f4671428da0f19a578",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=579901",
+    "published_at": "2026-12-11T23:02:19Z",
+    "title_original": "[Roadmap] Work IQ: Enterprise profiles in Work IQ",
+    "excerpt_original": "We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide enhanced responses and experiences. GA date: December CY2026",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Work IQ：エンタープライズプロファイルの導入",
+    "summary_ja": "Work IQにおいて、すべてのエンタープライズユーザーのMicrosoft 365プロファイルを読み取るための新しいパスが導入されます。これには /people/me、/people/byEmail、/people/byObjectId が含まれており、Work IQ MCPが完全なプロファイルを読み取ることで、より優れた応答と体験を提供します。",
+    "changes": [
+      "Work IQに /people/me、/people/byEmail、/people/byObjectId の新しいパスを追加",
+      "Microsoft 365のエンタープライズプロファイルの読み取りに対応し、応答と体験を向上"
+    ],
+    "target_user": [
+      "Enterprise users",
+      "Developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-12T02:58:57Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-12T02:58:56Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-478955910",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-1",
+    "published_at": "2026-12-11T22:58:04Z",
+    "title_original": "GitHub Copilot CLI v1.0.126-1",
+    "excerpt_original": "**Fixed** - Show server-provided explanations for connection failures when adding a remote MCP server with /mcp add. - Reduce delays on the next prompt after your computer wakes from sleep or briefly loses its network connection. - Installing or updating a plugin from a large marketplace no longer fails because the marketplace refresh stopped Git's checkout after 10 seconds without output; the checkout now gets the same 60 seconds as clone and fetch. - Assisted Permissions can resume automatic approvals when its approval models become available again, without restarting the CLI session. - Autopilot with Assisted Permissions no longer incorrectly blocks unrelated tool calls after certain automatic denials.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.126-1",
+    "summary_ja": "このリリースは GitHub Copilot CLI の不具合修正を中心に行いました。リモート MCP サーバー追加時の接続失敗理由の表示や、スリープ復帰後のプロンプト遅延の軽減が含まれます。また、大規模マーケットプレイスからのプラグインインストール失敗や、Assisted Permissions の自動承認再開に関する問題も改善されました。",
+    "changes": [
+      "リモート MCP サーバー追加 (/mcp add) 時にサーバー提供のエラーメッセージを表示",
+      "スリープ復帰や一時的なネットワーク切断後の次プロンプト遅延を削減",
+      "大規模マーケットプレイスからのプラグインインストールがタイムアウトせずに完了",
+      "Assisted Permissions が承認モデル復帰時に自動承認を再開できるように改善",
+      "Autopilot と Assisted Permissions が特定の自動拒否後に無関係なツール呼び出しをブロックしないよう修正"
+    ],
+    "target_user": [
+      "Developers",
+      "CLI users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-12T02:59:01Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-12T02:58:57Z",
+    "llm_provider": "Groq"
+  },
+  {
     "id": "github-copilot-cli-478793121",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-0",

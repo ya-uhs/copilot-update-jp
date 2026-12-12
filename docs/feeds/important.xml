@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 02:58:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:59:01 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/important.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub CopilotにおけるGPT-6.3 Astraの提供開始</title>
+      <link>https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/</link>
+      <guid isPermaLink="false">github-changelog-352c1e2570d66ad26ea6</guid>
+      <pubDate>Sat, 12 Dec 2026 00:36:06 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;OpenAIの最新モデルであるGPT-6.3 Astraが、GitHub Copilotで一般提供（GA）開始されました。本モデルは、エージェント型コーディング、長時間実行されるタスク、およびターミナル作業向けに設計されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAIのGPT-6.3 AstraモデルがGitHub Copilotで利用可能に&lt;/li&gt;&lt;li&gt;エージェント型コーディング、長時間タスク、ターミナル作業に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>GA</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Purview データ損失防止：CoworkプロンプトおよびWeb検索における機密ファイルの保護</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=580459</link>
+      <guid isPermaLink="false">m365-roadmap-1b70f9d2165e730e440a</guid>
+      <pubDate>Fri, 11 Dec 2026 23:02:19 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft Purviewのデータ損失防止（DLP）ポリシーがMicrosoft Coworkに適用され、プロンプト内でアップロード、参照、添付されたファイルの機密情報タイプ（SIT）が評価されるようになります。ポリシーに一致したファイルはモデル処理前にブロックされ、機密情報を含むファイルは外部Web検索から除外されます。既存のCopilot DLPポリシー設定が再利用され、一致状況は監査およびアクティビティエクスプローラーに記録されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft Coworkでアップロード、参照、添付されたファイルの機密情報タイプ（SIT）を評価&lt;/li&gt;&lt;li&gt;ポリシーに一致した場合、ファイル内容がモデルに到達する前に処理をブロック&lt;/li&gt;&lt;li&gt;機密情報を含むファイルを外部Web検索から除外&lt;/li&gt;&lt;li&gt;既存のMicrosoft PurviewでのCopilot DLPポリシー設定の再利用と、監査・アクティビティエクスプローラーへの一致記録&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=580459"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] Microsoft 365 CopilotによるDynamics 365 finance and operationsのERPデータ統合機能</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=582070</link>
@@ -984,26 +1004,6 @@
       <guid isPermaLink="false">m365-release-notes-aa686f49fbc6f9d24ced</guid>
       <pubDate>Tue, 10 Mar 2026 00:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの最新アップデートでは、E3およびE5ユーザー向けのAIスキル推論機能の拡張、チャット履歴のフィルタリング機能の刷新、コネクタ向け説明可能AIの導入が行われました。また、Microsoft EdgeでのPDF要約・アドレスバーからの直接質問機能や、Context IQによるTeamsチャンネルのプロンプト絞り込み機能が追加されました。さらに、ShortcutやAmazon S3との連携、Excelでの「Edit with Copilot」、PowerPointのDesigner Editorによる画像編集機能が導入されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft 365 E3およびE5ユーザー向けにAIによるスキル推論機能が拡張され、管理者がMicrosoft 365 admin centerで有効化できるようになりました。&lt;/li&gt;&lt;li&gt;チャット履歴のフィルタリング画面が刷新され、過去の会話の検索やフィルターの解除が容易になりました。&lt;/li&gt;&lt;li&gt;コネクタを使用した結果に対して、インラインおよびディープシテーションを表示する説明可能AI機能が導入されました。&lt;/li&gt;&lt;li&gt;Microsoft EdgeのPDFリーダーに要約と説明のアクションが追加され、アドレスバーから直接Copilotへ質問できるようになりました。&lt;/li&gt;&lt;li&gt;ShortcutやAmazon S3とのデータ接続、Excelの「Edit with Copilot」、PowerPointのDesigner Editorによる画像編集機能が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#march-10-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>Microsoft 365 Copilot リリースノート（2026年2月24日）</title>
-      <link>https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-24-2026</link>
-      <guid isPermaLink="false">m365-release-notes-36de63ab396d12f139ed</guid>
-      <pubDate>Tue, 24 Feb 2026 00:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの2026年2月24日の更新では、Monday.com、WordPress、Azure File Share、Veeva、Jira Data Centerとの新コネクタが追加されました。また、Copilot検索の動的フィルタリング、宣言型エージェントのGPT-5.1へのアップグレード、PowerPointでのオブジェクト解説機能などが導入されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Monday.com、WordPress、Azure File Share、Veeva、Jira Data Centerに対応するCopilot Connectorが追加され、外部データの取得や要約が可能になりました。&lt;/li&gt;&lt;li&gt;Copilot検索において、選択したデータソースに応じて関連フィルタが自動表示される動的フィルタリング機能が追加されました。&lt;/li&gt;&lt;li&gt;宣言型エージェントがGPT-5.1モデルにアップグレードされ、自動モデル選択機能やローカルファイルの埋め込み知識サポートが追加されました。&lt;/li&gt;&lt;li&gt;PowerPointでオブジェクトやスライドを選択して詳細な説明を得られる「Explain」機能が追加され、プレゼンテーションの長さ、トーン、スタイルの調整が可能になりました。&lt;/li&gt;&lt;li&gt;Viva InsightsのCopilot Studioエージェントレポートが拡張され、自動エージェントの採用状況、インパクト、時間・コスト削減のインサイトが提供されるようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-24-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>Microsoft 365 Copilot リリースノート（2026年2月10日）</title>
-      <link>https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-10-2026</link>
-      <guid isPermaLink="false">m365-release-notes-29ae57f268a2d7a9bff6</guid>
-      <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの2026年2月10日更新では、管理者向けにガイド付きOAuthを用いた迅速なコネクタ認証が導入されました。また、エージェント内でのAdaptive Cardの更新機能、Declarative AgentsにおけるURLベースのダイアログ、MiroやGitHub Serverなどの新しいCopilotコネクタが追加されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;管理者が簡易化されたガイド付きOAuthエクスペリエンスを使用して、コネクタ認証をより迅速に設定できるようになりました。&lt;/li&gt;&lt;li&gt;ユーザーはエージェント内のAdaptive Cardを更新して、最新の情報を表示できるようになりました。&lt;/li&gt;&lt;li&gt;Declarative AgentsでURLベースのダイアログが有効になり、ユーザーはCopilotを離れることなくリンクされた外部ページを開くことができるようになりました。&lt;/li&gt;&lt;li&gt;ServiceNow Tickets Copilotコネクタが、アクティブおよび非アクティブなチケットの両方を取り込むことで、チケットのステータスをより頻繁に更新できるようになりました。&lt;/li&gt;&lt;li&gt;MiroおよびGitHub Server用のCopilotコネクタが追加され、ビジュアルボードやソースコード管理情報をCopilotから直接クエリできるようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-10-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Release</category>
       <category>high</category>
