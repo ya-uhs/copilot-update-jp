@@ -16335,5 +16335,29 @@
     "source_id": "m365-release-notes",
     "family": "microsoft365",
     "translation_attempted_at": "2026-09-29T10:23:55Z"
+  },
+  {
+    "id": "github-changelog-a863b5f20c1067ec27c3",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+    "published_at": "2026-12-12T20:14:56Z",
+    "title_original": "Decision models in GitHub Copilot",
+    "excerpt_original": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "Public Preview",
+    "title_ja": "GitHub Copilotにおける決定モデル",
+    "summary_ja": "GitHub Copilotで決定モデルがパブリックプレビューとして利用可能になりました。この機能はCopilot SDKおよびすべてのクライアントでプログラムから使用できます。",
+    "changes": [
+      "Copilot SDKおよびすべてのクライアントにおいて、決定モデルがパブリックプレビューとしてプログラムによる利用が可能になりました。"
+    ],
+    "target_user": [
+      "developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-13T01:42:54Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-13T01:42:53Z"
   }
 ]

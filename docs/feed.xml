@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 02:59:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:42:54 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilotにおける決定モデル</title>
+      <link>https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/</link>
+      <guid isPermaLink="false">github-changelog-a863b5f20c1067ec27c3</guid>
+      <pubDate>Sat, 12 Dec 2026 20:14:56 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Public Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotで決定モデルがパブリックプレビューとして利用可能になりました。この機能はCopilot SDKおよびすべてのクライアントでプログラムから使用できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot SDKおよびすべてのクライアントにおいて、決定モデルがパブリックプレビューとしてプログラムによる利用が可能になりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>Public Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.126-2 リリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.126-2</link>
@@ -1996,16 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Anthropicの最新モデルであるClaude Fable 5.2が、GitHub Copilotで一般提供（GA）開始されました。ユーザーは、大規模なコードベースにおける複雑で多段階のコーディングタスクにこのモデルを利用できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Claude Fable 5.2モデルがGitHub Copilotに追加され、利用可能になりました。&lt;/li&gt;&lt;li&gt;大規模なコードベースにおける複雑な多段階コーディングタスクをサポートします。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-09-claude-fable-5-2-in-github-copilot"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot</category>
       <category>GA</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.108 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.108</link>
-      <guid isPermaLink="false">github-copilot-cli-439362662</guid>
-      <pubDate>Mon, 09 Nov 2026 16:20:30 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.108がリリースされました。Windows環境でのディレクトリ権限付与設定の追加や、ローカルMCPサーバーの再起動処理の改善、各種コマンドのヘルプおよび動作の修正が行われました。また、SDKやファイル添付に関するエラーハンドリングの強化、UI表示の最適化も含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Windows向けに `sandbox.userPolicy.filesystem.enumeratePaths` 設定を追加&lt;/li&gt;&lt;li&gt;サンドボックス有効時に `/cd` 実行後ローカルMCPサーバーを再起動するよう変更&lt;/li&gt;&lt;li&gt;GrokモデルにおけるPDF添付ファイルのフォールバック処理を改善&lt;/li&gt;&lt;li&gt;Ctrl+Cによる `/compact` の中断に対応&lt;/li&gt;&lt;li&gt;サブコマンドやスキル名の大文字小文字の差異を無視してマッチするように改善&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.108"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
       <category>medium</category>
     </item>
   </channel>
