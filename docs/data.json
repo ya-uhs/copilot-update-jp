@@ -1,5 +1,29 @@
 [
   {
+    "id": "github-changelog-a863b5f20c1067ec27c3",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+    "published_at": "2026-12-12T20:14:56Z",
+    "title_original": "Decision models in GitHub Copilot",
+    "excerpt_original": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "Public Preview",
+    "title_ja": "GitHub Copilotにおける決定モデル",
+    "summary_ja": "GitHub Copilotで決定モデルがパブリックプレビューとして利用可能になりました。この機能はCopilot SDKおよびすべてのクライアントでプログラムから使用できます。",
+    "changes": [
+      "Copilot SDKおよびすべてのクライアントにおいて、決定モデルがパブリックプレビューとしてプログラムによる利用が可能になりました。"
+    ],
+    "target_user": [
+      "developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-13T01:42:54Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-13T01:42:53Z"
+  },
+  {
     "id": "github-copilot-cli-479049871",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-2",
@@ -16337,27 +16361,31 @@
     "translation_attempted_at": "2026-09-29T10:23:55Z"
   },
   {
-    "id": "github-changelog-a863b5f20c1067ec27c3",
-    "source": "GitHub Changelog",
-    "source_url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-    "published_at": "2026-12-12T20:14:56Z",
-    "title_original": "Decision models in GitHub Copilot",
-    "excerpt_original": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
-    "product": "GitHub Copilot",
-    "status": "Public Preview",
-    "title_ja": "GitHub Copilotにおける決定モデル",
-    "summary_ja": "GitHub Copilotで決定モデルがパブリックプレビューとして利用可能になりました。この機能はCopilot SDKおよびすべてのクライアントでプログラムから使用できます。",
+    "id": "github-copilot-cli-480104111",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-3",
+    "published_at": "2026-12-13T05:00:03Z",
+    "title_original": "GitHub Copilot CLI v1.0.126-3",
+    "excerpt_original": "**Added** - Add GPT-6.3 Astra to the model picker for accounts with access. - Use the `reasoningSummary` setting to choose automatic, concise, detailed, or no reasoning summaries in Copilot CLI. **Improved** - Programmatic tool calls show syntax-highlighted JavaScript and a summary when available in permission prompts and expanded timeline entries. **Fixed** - On Windows, /sandbox rejects new Enumerate-only path overlaps at save time, names the covering folder, and keeps your edits open. Existing overlaps no longer block unrelated changes. - With sandboxing enabled, Copilot can now read text reference files bundled with active plugin skills. - Restore built-in Windows PowerShell 5.1 commands such as Get-Content and Set-Location when running in the CLI sandbox. - Switching back to your saved default model with /model now keeps its saved reasoning effort and context window, instead of resetting them to the model's defaults. - /resume opens a session whose last model was added by an extension, instead of failing with \"Previously registered provider model ... is no longer registered\"; the model works again once the extension adds it. - Signing in through the GitHub CLI no longer risks signing you out of gh when gh is slow to refresh its token. - Directories added with /add-dir stay allowed across /clear, /new, /resume, and /restart - Stalled MCP tool calls now time out instead of leaving Copilot CLI waiting indefinitely.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.126-3 のリリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.126-3がリリースされました。モデルピッカーへのGPT-6.3 Astraの追加や、reasoningSummary設定による推論サマリーの制御が可能になりました。また、プログラムによるツール呼び出しの表示改善や、Windows環境およびサンドイッチ機能に関する複数の不具合が修正されています。",
     "changes": [
-      "Copilot SDKおよびすべてのクライアントにおいて、決定モデルがパブリックプレビューとしてプログラムによる利用が可能になりました。"
+      "アクセス権を持つアカウントのモデルピッカーに GPT-6.3 Astra を追加",
+      "reasoningSummary 設定を追加し、Copilot CLI で自動、簡潔、詳細、または推論サマリーなしを選択可能に",
+      "プログラムによるツール呼び出しにおいて、構文ハイライトされた JavaScript とサマリーをパーミッションプロンプトや展開されたタイムラインエントリで表示するように改善",
+      "Windows環境での /sandbox のパス重複処理の改善や、サンドボックス有効時のテキスト参照ファイルの読み込みに対応",
+      "Windows PowerShell 5.1 の組み込みコマンドの復元、および /model 切り替え時の推論負荷とコンテキストウィンドウの維持に対応"
     ],
     "target_user": [
-      "developers"
+      "GitHub Copilot CLI users"
     ],
     "importance": "medium",
     "translated": true,
-    "processed_at": "2026-12-13T01:42:54Z",
-    "source_id": "github-changelog",
+    "processed_at": "2026-12-13T09:25:47Z",
+    "source_id": "github-copilot-cli",
     "family": "github",
-    "translation_attempted_at": "2026-12-13T01:42:53Z"
+    "translation_attempted_at": "2026-12-13T09:25:46Z"
   }
 ]

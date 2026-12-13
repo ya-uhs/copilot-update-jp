@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 01:42:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:25:48 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.126-3 のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.126-3</link>
+      <guid isPermaLink="false">github-copilot-cli-480104111</guid>
+      <pubDate>Sun, 13 Dec 2026 05:00:03 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.126-3がリリースされました。モデルピッカーへのGPT-6.3 Astraの追加や、reasoningSummary設定による推論サマリーの制御が可能になりました。また、プログラムによるツール呼び出しの表示改善や、Windows環境およびサンドイッチ機能に関する複数の不具合が修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;アクセス権を持つアカウントのモデルピッカーに GPT-6.3 Astra を追加&lt;/li&gt;&lt;li&gt;reasoningSummary 設定を追加し、Copilot CLI で自動、簡潔、詳細、または推論サマリーなしを選択可能に&lt;/li&gt;&lt;li&gt;プログラムによるツール呼び出しにおいて、構文ハイライトされた JavaScript とサマリーをパーミッションプロンプトや展開されたタイムラインエントリで表示するように改善&lt;/li&gt;&lt;li&gt;Windows環境での /sandbox のパス重複処理の改善や、サンドボックス有効時のテキスト参照ファイルの読み込みに対応&lt;/li&gt;&lt;li&gt;Windows PowerShell 5.1 の組み込みコマンドの復元、および /model 切り替え時の推論負荷とコンテキストウィンドウの維持に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.126-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilotにおける決定モデル</title>
       <link>https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/</link>
@@ -1997,16 +2007,6 @@
       <category>GitHub Copilot CLI</category>
       <category>Release</category>
       <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.100-0 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.100-0</link>
-      <guid isPermaLink="false">github-copilot-cli-415339872</guid>
-      <pubDate>Fri, 16 Oct 2026 20:10:08 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.100-0がリリースされました。マスクされたホストの変更時にサンドボックスプロキシ証明機関の更新を促す改善や、管理ポリシー変更時のプラグイン更新の修正が含まれています。また、MCPサーバーのハングアップによるセッションの停止や、Geminiのツール呼び出しおよびチャットに関する不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;マスクされたホストの変更時にサンドボックスプロキシ証明機関の更新を促すプロンプトを追加&lt;/li&gt;&lt;li&gt;既存のセッションにおけるマネージドプラグインの更新アクティベーション（管理ポリシー変更時）を修正&lt;/li&gt;&lt;li&gt;ツールの読み込み中にMCPサーバーがハングアップした際、セッションが数分間停止する問題を修正&lt;/li&gt;&lt;li&gt;配列パラメータがenum値を定義している場合にGeminiのツール呼び出しが失敗する問題を修正&lt;/li&gt;&lt;li&gt;以前のツール結果に読み取り可能なコンテンツが含まれていない場合にGeminiのチャットが失敗する問題を修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.100-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>
