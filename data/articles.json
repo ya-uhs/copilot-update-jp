@@ -1,5 +1,33 @@
 [
   {
+    "id": "github-copilot-cli-480841106",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-4",
+    "published_at": "2026-12-13T21:47:11Z",
+    "title_original": "GitHub Copilot CLI v1.0.126-4",
+    "excerpt_original": "**Improved** - Update Browser Use to 0.4.0 with faster script execution, more reliable navigation, and preserved browser authorization across updates **Fixed** - Copilot CLI in headless server mode reuses MCP OAuth sign-ins across processes that share the same COPILOT_HOME. - When you hit an account-wide request limit, Copilot CLI asks you to wait instead of offering to switch or automatically switching to Auto.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.126-4 リリースノート",
+    "summary_ja": "GitHub Copilot CLI v1.0.126-4がリリースされました。Browser Useのアップデートによりスクリプトの高速化やナビゲーションの信頼性向上が図られたほか、ヘッドレスサーバーモードでのOAuthサインインの再利用に関する不具合などが修正されています。",
+    "changes": [
+      "Browser Useをバージョン0.4.0にアップデートし、スクリプトの実行速度向上、ナビゲーションの信頼性向上、およびアップデートを跨いだブラウザ認証の維持を実現",
+      "ヘッドレスサーバーモードにおいて、同じ COPILOT_HOME を共有するプロセス間で MCP OAuth サインインを再利用するように修正",
+      "アカウント全体のリクエスト制限に達した際、自動切り替えの提案や自動切り替えを行うのではなく、待機するように要求するよう変更"
+    ],
+    "target_user": [
+      "Developer",
+      "CLI User"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-14T01:30:14Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-14T01:30:13Z",
+    "llm_provider": "Gemini"
+  },
+  {
     "id": "github-copilot-cli-480104111",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-3",

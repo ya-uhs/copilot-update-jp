@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:25:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:30:14 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.126-4 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.126-4</link>
+      <guid isPermaLink="false">github-copilot-cli-480841106</guid>
+      <pubDate>Sun, 13 Dec 2026 21:47:11 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.126-4がリリースされました。Browser Useのアップデートによりスクリプトの高速化やナビゲーションの信頼性向上が図られたほか、ヘッドレスサーバーモードでのOAuthサインインの再利用に関する不具合などが修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Browser Useをバージョン0.4.0にアップデートし、スクリプトの実行速度向上、ナビゲーションの信頼性向上、およびアップデートを跨いだブラウザ認証の維持を実現&lt;/li&gt;&lt;li&gt;ヘッドレスサーバーモードにおいて、同じ COPILOT_HOME を共有するプロセス間で MCP OAuth サインインを再利用するように修正&lt;/li&gt;&lt;li&gt;アカウント全体のリクエスト制限に達した際、自動切り替えの提案や自動切り替えを行うのではなく、待機するように要求するよう変更&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.126-4"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.126-3 のリリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.126-3</link>
@@ -1997,16 +2007,6 @@
       <category>GitHub Copilot CLI</category>
       <category>Release</category>
       <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.100-1 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.100-1</link>
-      <guid isPermaLink="false">github-copilot-cli-415437555</guid>
-      <pubDate>Fri, 16 Oct 2026 22:41:25 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.100-1がリリースされました。今回のアップデートでは、セッション関連コマンドで統合Sessionsブラウザーがデフォルトで使用されるようになり、アカウント検出数の上限設定やリトライ制御が改善されました。また、サンドイッチのホストルールにおけるプロキシ設定の不具合や、音声ディクテーション機能で言語マーカーが挿入される問題が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;/sessions、/session、および /resume コマンドで統合 Sessions ブラウザーをデフォルトで使用するように改善&lt;/li&gt;&lt;li&gt;セッションブラウジングにおけるアカウント検出を最大500レコードまでに制限し、自動更新タイミングの Retry-After ヒントを尊重するように変更&lt;/li&gt;&lt;li&gt;サンドボックスプロキシが未設定の場合に、サンドボックスのホストルールトラフィックが HTTPS_PROXY と HTTP_PROXY を正しく尊重するように修正&lt;/li&gt;&lt;li&gt;音声ディクテーションにおいて、トランスクリプトテキストに &amp;lt;en-US&amp;gt; などの言語マーカーが混入しないように修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.100-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>low</category>
     </item>
   </channel>
 </rss>
