@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:30:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:24:35 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.127-0 のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.127-0</link>
+      <guid isPermaLink="false">github-copilot-cli-482241807</guid>
+      <pubDate>Mon, 14 Dec 2026 20:19:30 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.127-0がリリースされ、タイムゾーン規則の更新や、手動パーミッションモードにおけるACPセッションの動作改善が行われました。また、部分的な行編集時のインデント維持、GPTモデルの推論負荷変更時のコンテキスト保持など、複数の不具合修正と機能改善が含まれています。AutopilotやAssisted Permissionsに関する処理の安定性も向上しました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;地域的なオフセット変更に対応するため、スケジュール実行および表示されるクォータリセット時間のタイムゾーン規則を更新&lt;/li&gt;&lt;li&gt;手動パーミッションモードにおいて、ルールによる承認がない場合やクライアント側でのオプトインがない場合に、読み取り専用シェルコマンドの実行前確認を行うよう変更（ファイル読み取りを除く）&lt;/li&gt;&lt;li&gt;Copilotが部分的な行を編集する際に、Windowsの改行コードを含む要求変更箇所以外のインデントと空白を保持&lt;/li&gt;&lt;li&gt;新しいGPTモデルで推論負荷を変更した際、対応している場合はキャッシュされた会話コンテキストを維持し、更新が拒否されても会話が中断しないように修正&lt;/li&gt;&lt;li&gt;説明付きの保留中の run_program 呼び出しが、Copilot CLI の再起動後に正しく再開するように修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.127-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.126 更新情報</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.126</link>
+      <guid isPermaLink="false">github-copilot-cli-481998454</guid>
+      <pubDate>Mon, 14 Dec 2026 17:03:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.126がリリースされました。GPT-6.3 Astraモデルの追加、reasoningSummary設定による推論サマリーの制御、ヘッドレスサーバーモードでのMCP OAuthサインインの再利用に対応しました。また、Windows環境におけるサンドボックスやPowerShellの挙動改善、MCPツール呼び出しのタイムアウト処理、アシステッドパーミッションの効率化など、多数の機能改善と不具合修正が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;アクセス権を持つアカウントのモデルピッカーにGPT-6.3 Astraを追加しました。&lt;/li&gt;&lt;li&gt;reasoningSummary設定により、Copilot CLIでの推論サマリーの挙動（自動、簡潔、詳細、なし）を選択可能になりました。&lt;/li&gt;&lt;li&gt;ヘッドレスサーバーモードにおいて、同じCOPILOT_HOMEを共有するプロセス間でMCP OAuthサインインを再利用するようにしました。&lt;/li&gt;&lt;li&gt;Windowsのサンドボックスにおいて、セーブ時の重複パス検出の改善や、ビルトインのWindows PowerShell 5.1コマンドの復元を行いました。&lt;/li&gt;&lt;li&gt;拡張機能によって追加されたモデルを指定して/resumeでセッションを開けるように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.126"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.126-4 リリースノート</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.126-4</link>
@@ -1986,26 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;2026年10月19日付けで、ほとんどのGitHub Copilotエクスペリエンスにおいて特定のモデルが非推奨となりました。対象には、Copilot Chat、インライン編集、質問およびエージェントモード、コード補完が含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;2026年10月19日付けで特定のGitHub Copilotモデルが非推奨化されました&lt;/li&gt;&lt;li&gt;対象機能にはCopilot Chat、インライン編集、質問・エージェントモード、コード補完が含まれます&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-19-github-copilot-models-deprecated-on-october-19-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot</category>
       <category>unknown</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.101-0 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.101-0</link>
-      <guid isPermaLink="false">github-copilot-cli-417762213</guid>
-      <pubDate>Mon, 19 Oct 2026 21:13:38 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.101-0がリリースされ、ダイナミックワークフローのサブエージェント向けネイティブ構造化出力の追加や、Assisted Permissions確認用の設定導入が行われました。また、認証エラーの修正やモデル切り替え時の不具合解消、MCP画像の保持などの各種バグ修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;サポートされているモデルでのダイナミックワークフローサブエージェント向けに、ネイティブ構造化出力を追加&lt;/li&gt;&lt;li&gt;Assisted Permissionsの確認判断をガイドする assistedApprovalInstructions 設定を追加&lt;/li&gt;&lt;li&gt;GPTモデルからGeminiへの切り替え時にカスタムツール呼び出しを含む過去のターンで失敗していた問題を修正&lt;/li&gt;&lt;li&gt;起動時にモデルが未選択の場合に最初のプロンプトが沈黙してフリーズせず、/modelでの選択を促してプロンプトを保持するように変更&lt;/li&gt;&lt;li&gt;Windowsシェルコマンドが復元されたセッションで確実に対象プロセスを開始し、孤立した子プロセスをクリーンアップするように修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.101-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.100 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.100</link>
-      <guid isPermaLink="false">github-copilot-cli-417622960</guid>
-      <pubDate>Mon, 19 Oct 2026 18:43:10 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.100では、クライアントテレメトリを無効化する新しいフラグや一時セッション向けの信頼フォルダ指定機能が追加されました。また、MCPサーバーの応答待ちやプロキシ設定、サンドボックス環境におけるネットワークと証明書の処理に関する多数の修正と改善が含まれています。さらに、プラグイン管理の信頼性向上や、Geminiモデルでのツール呼び出しのエラー修正など、安定性が強化されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;クライアントテレメトリのアップロードを停止する `--disable-client-telemetry` フラグを追加&lt;/li&gt;&lt;li&gt;-p またはパイプ入力で開始するプロンプトモードセッション向けに `--trust-folder` を追加&lt;/li&gt;&lt;li&gt;GitHubのインストールリンクから検証済みスキルやプラグインをインストール可能に&lt;/li&gt;&lt;li&gt;引数なしで `/share` を実行して現在のセッションを共有するフルスクリーンアクションメニューを表示&lt;/li&gt;&lt;li&gt;MCPサーバーがツール読み込み時にハングした場合にセッションが数分間停止する問題を修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.100"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
       <category>high</category>
     </item>
   </channel>

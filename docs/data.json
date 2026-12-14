@@ -16414,5 +16414,62 @@
     "source_id": "m365-release-notes",
     "family": "microsoft365",
     "translation_attempted_at": "2026-09-29T10:23:55Z"
+  },
+  {
+    "id": "github-copilot-cli-482241807",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.127-0",
+    "published_at": "2026-12-14T20:19:30Z",
+    "title_original": "GitHub Copilot CLI v1.0.127-0",
+    "excerpt_original": "**Improved** - Use updated time zone rules for scheduled runs and displayed quota reset times in regions where local offsets changed. **Fixed** - In manual permission mode, ACP sessions ask before running read-only shell commands (marked with `_meta[\"github.com/copilot\"].readOnly: true`) unless a rule approves them or the client opts in with `approveReadOnlyShellCommands: true`, without prompting on built-in file reads. - Preserve indentation and whitespace outside the requested changes when Copilot edits part of a line, including in files with Windows line endings - Changing reasoning effort on newer GPT models keeps cached conversation context when supported and no longer interrupts the conversation if the update is rejected. - Pending `run_program` calls with a description resume correctly after restarting Copilot CLI. - Approving a tool for the session or a location dismisses other pending permission prompts covered by that approval. - Autopilot no longer stalls on plugin launch prompts when Assisted permissions are enabled. - Non-interactive runs no longer fail just because the model returns an empty final response after successfully using tools. - On Windows, Assisted Permissions avoids unnecessary approval prompts for eligible PowerShell commands that use temporary files and folders. - Show why Assisted Permissions automatic reviews fail in the session timeline and in non-interactive prompt mode (`-p`). - When you sign in with Microsoft 365 Copilot, the /model picker no longer lists models disabled for selection.",
+    "product": "GitHub Copilot CLI",
+    "status": "Release",
+    "title_ja": "GitHub Copilot CLI v1.0.127-0 のリリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.127-0がリリースされ、タイムゾーン規則の更新や、手動パーミッションモードにおけるACPセッションの動作改善が行われました。また、部分的な行編集時のインデント維持、GPTモデルの推論負荷変更時のコンテキスト保持など、複数の不具合修正と機能改善が含まれています。AutopilotやAssisted Permissionsに関する処理の安定性も向上しました。",
+    "changes": [
+      "地域的なオフセット変更に対応するため、スケジュール実行および表示されるクォータリセット時間のタイムゾーン規則を更新",
+      "手動パーミッションモードにおいて、ルールによる承認がない場合やクライアント側でのオプトインがない場合に、読み取り専用シェルコマンドの実行前確認を行うよう変更（ファイル読み取りを除く）",
+      "Copilotが部分的な行を編集する際に、Windowsの改行コードを含む要求変更箇所以外のインデントと空白を保持",
+      "新しいGPTモデルで推論負荷を変更した際、対応している場合はキャッシュされた会話コンテキストを維持し、更新が拒否されても会話が中断しないように修正",
+      "説明付きの保留中の run_program 呼び出しが、Copilot CLI の再起動後に正しく再開するように修正"
+    ],
+    "target_user": [
+      "Developers",
+      "GitHub Copilot CLI Users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-14T20:24:33Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-14T20:24:26Z"
+  },
+  {
+    "id": "github-copilot-cli-481998454",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126",
+    "published_at": "2026-12-14T17:03:48Z",
+    "title_original": "GitHub Copilot CLI v1.0.126",
+    "excerpt_original": "2026-12-14 - Add GPT-6.3 Astra to the model picker for accounts with access. - Use the `reasoningSummary` setting to choose automatic, concise, detailed, or no reasoning summaries in Copilot CLI. - Copilot CLI in headless server mode reuses MCP OAuth sign-ins across processes that share the same COPILOT_HOME. - When you hit an account-wide request limit, Copilot CLI asks you to wait instead of offering to switch or automatically switching to Auto. - On Windows, /sandbox rejects new Enumerate-only path overlaps at save time, names the covering folder, and keeps your edits open. Existing overlaps no longer block unrelated changes. - With sandboxing enabled, Copilot can now read text reference files bundled with active plugin skills. - Restore built-in Windows PowerShell 5.1 commands such as Get-Content and Set-Location when running in the CLI sandbox. - Switching back to your saved default model with /model now keeps its saved reasoning effort and context window, instead of resetting them to the model's defaults. - /resume opens a session whose last model was added by an extension, instead of failing with \"Previously registered provider model ... is no longer registered\"; the model works again once the extension adds it. - Signing in through the GitHub CLI no longer risks signing you out of gh when gh is slow to refresh its token. - Directories added with /add-dir stay allowed across /clear, /new, /resume, and /restart - Stalled MCP tool calls now time out instead of leaving Copilot CLI waiting indefinitely. - Keep automatic tool approval with --yolo disabled when a required managed settings refresh fails before any policy is loaded. - Fix conversation compaction failures when replaying tool searches with long argument names. - Press Backspace immediately after a pasted file path becomes an attachment to remove the attachment and restore the path as plain text. - Show server-provided explanations for connection failures when adding a remote MCP server with /mcp add. - Reduce delays on the next prompt after your computer wakes from sleep or briefly loses its network connection. - Installing or updating a plugin from a large marketplace no longer fails because the marketplace refresh stopped Git's checkout after 10 seconds without output; the checkout now gets the same 60 seconds as clone and fetch. - Assisted Permissions can resume automatic approvals when its approval models become available again, without restarting the CLI session. - Autopilot with Assisted Permissions no longer incorrectly blocks unrelated tool calls after certain automatic denials. - Copilot Fusion uses earlier tool results when revising a response, helping it avoid repeating work such as starting a second worker for the same task. - PowerShell commands on Windows report accurate exit codes in Constrained Language mode and still run if a shell initialization script fails. - Copilot Fusion shows its fallback warning below the prompt it applies to, even when a model catalog warning appears during the turn. - Sandbox errors now identify when host rules block a destination based on its resolved IP address, instead of incorrectly reporting a network reachability restriction. - On Windows, sandboxed commands can run workspace Python virtual environments backed by trusted system-wide CPython installs, even when the base interpreter is not on PATH. - On macOS, local Git commands such as `git status` work in the sandbox even when Git and GitHub CLI authentication are disabled. - A permission prompt that must be scrolled to the end before approving no longer shows its Yes as the highlighted, selectable answer while Enter and 1 do nothing; it is drawn like the other unavailable answers until the end is reached. - The mouse wheel over a permission prompt that must be scrolled to the end before approving now scrolls its content, so approval can be unlocked without a Page Down key. - Prevent unresponsive MCP server sign-ins and token refreshes from leaving the CLI waiting indefinitely. - Keep highlighted text readable on light terminal backgrounds when a busy startup delays color detection. - Assisted Permissions asks for approval less often for eligible Git pushes alongside commands like `git ls-remote`, or when PowerShell merges error output into standard output. - Assisted Permissions can automatically approve safe file listings that use shell wildcards, reducing unnecessary approval prompts. - Update Browser Use to 0.4.0 with faster script execution, more reliable navigation, and preserved browser authorization across updates - Programmatic tool calls show syntax-highlighted JavaScript and a summary when available in permission prompts and expanded timeline entries. - Sandbox errors explain how to recover from unset or empty variables in denied paths, and /sandbox shows how to escape a literal $ as $$ when editing a denied path. - Sandboxed shells now always isolate `GH_CONFIG_DIR` on all platforms (fixing `gh --version` on Windows with `sandbox.auth.gh` off) and deny overlapping grants to existing host `gh` config files. Users who previously relied on a readable `GH_CONFIG_DIR` with `sandbox.auth.gh` off must enable `sandbox.auth.gh: true` for GitHub CLI authentication. On Windows hosts that cannot enforce `deniedPaths`, launching from `%USERPROFILE%` with an existing `%APPDATA%\\GitHub CLI` directory now fails closed; launch from a project directory or update Windows. - Log out of an unavailable saved account directly from `/user switch` without changing which other account is active.",
+    "product": "GitHub Copilot CLI",
+    "status": "Release",
+    "title_ja": "GitHub Copilot CLI v1.0.126 更新情報",
+    "summary_ja": "GitHub Copilot CLI v1.0.126がリリースされました。GPT-6.3 Astraモデルの追加、reasoningSummary設定による推論サマリーの制御、ヘッドレスサーバーモードでのMCP OAuthサインインの再利用に対応しました。また、Windows環境におけるサンドボックスやPowerShellの挙動改善、MCPツール呼び出しのタイムアウト処理、アシステッドパーミッションの効率化など、多数の機能改善と不具合修正が行われています。",
+    "changes": [
+      "アクセス権を持つアカウントのモデルピッカーにGPT-6.3 Astraを追加しました。",
+      "reasoningSummary設定により、Copilot CLIでの推論サマリーの挙動（自動、簡潔、詳細、なし）を選択可能になりました。",
+      "ヘッドレスサーバーモードにおいて、同じCOPILOT_HOMEを共有するプロセス間でMCP OAuthサインインを再利用するようにしました。",
+      "Windowsのサンドボックスにおいて、セーブ時の重複パス検出の改善や、ビルトインのWindows PowerShell 5.1コマンドの復元を行いました。",
+      "拡張機能によって追加されたモデルを指定して/resumeでセッションを開けるように修正しました。"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-14T20:24:35Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-14T20:24:33Z"
   }
 ]

@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 02:59:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:24:35 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.126 更新情報</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.126</link>
+      <guid isPermaLink="false">github-copilot-cli-481998454</guid>
+      <pubDate>Mon, 14 Dec 2026 17:03:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.126がリリースされました。GPT-6.3 Astraモデルの追加、reasoningSummary設定による推論サマリーの制御、ヘッドレスサーバーモードでのMCP OAuthサインインの再利用に対応しました。また、Windows環境におけるサンドボックスやPowerShellの挙動改善、MCPツール呼び出しのタイムアウト処理、アシステッドパーミッションの効率化など、多数の機能改善と不具合修正が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;アクセス権を持つアカウントのモデルピッカーにGPT-6.3 Astraを追加しました。&lt;/li&gt;&lt;li&gt;reasoningSummary設定により、Copilot CLIでの推論サマリーの挙動（自動、簡潔、詳細、なし）を選択可能になりました。&lt;/li&gt;&lt;li&gt;ヘッドレスサーバーモードにおいて、同じCOPILOT_HOMEを共有するプロセス間でMCP OAuthサインインを再利用するようにしました。&lt;/li&gt;&lt;li&gt;Windowsのサンドボックスにおいて、セーブ時の重複パス検出の改善や、ビルトインのWindows PowerShell 5.1コマンドの復元を行いました。&lt;/li&gt;&lt;li&gt;拡張機能によって追加されたモデルを指定して/resumeでセッションを開けるように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.126"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub CopilotにおけるGPT-6.3 Astraの提供開始</title>
       <link>https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/</link>
@@ -94,16 +104,6 @@
       <guid isPermaLink="false">github-copilot-cli-474306497</guid>
       <pubDate>Tue, 08 Dec 2026 20:40:01 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の v1.0.124-0 では、OS 別のサンドボックスファイルシステム設定や Linux 向けの Computer Use 機能が追加されました。また、Fusion ティアの選択やモデルピッカーでの矢印キー操作が可能になり、拡張機能の自動起動や許可プロンプトの頻度低減などの改善が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OS 別にサンドボックスファイルシステムルールを設定できるようになった (sandbox.userPolicy.filesystem.platforms)。&lt;/li&gt;&lt;li&gt;Linux で Computer Use が利用可能となり、アクセシビリティ設定の有効化や XWayland 上でのアプリ起動、root での Chromium 起動がサポートされた。&lt;/li&gt;&lt;li&gt;`--fusion-tier` または `--auto-tier` オプションで Copilot Fusion ティアを選択できるようになった。&lt;/li&gt;&lt;li&gt;矢印キーで /model ピッカーを操作し、利用できない Auto/Fusion ティアとその理由を確認できるよう改善された。&lt;/li&gt;&lt;li&gt;アシスト許可 (Assisted Permissions) が routine な読み取り専用 MCP 呼び出しや Git コミット・プッシュ時の承認プロンプトを減らすよう最適化された。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.123-0</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.123-0</link>
-      <guid isPermaLink="false">github-copilot-cli-472848152</guid>
-      <pubDate>Mon, 07 Dec 2026 20:29:22 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の v1.0.123-0 では、スキル情報がプロンプト予算を超えると警告し、`SKILL_CHAR_BUDGET` で上限を調整できるようになりました。また、/settings でプログラム的なツール呼び出しをオプトインでき、デフォルトは無効です。長時間実行セッションのメモリ使用量が削減され、ロード中やエラー時のメッセージ表示が改善されました。多数のバグ修正により、セッションの信頼性と操作性が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;スキルが予算超過した際に警告し、`SKILL_CHAR_BUDGET` で上限調整可能にした&lt;/li&gt;&lt;li&gt;/settings でプログラム的ツール呼び出しをオプトイン（デフォルトオフ）にした&lt;/li&gt;&lt;li&gt;長時間実行セッションのメモリ使用量を削減し、履歴はオンデマンドで保持&lt;/li&gt;&lt;li&gt;/subagents で補完モデル検索時にロード・エラーメッセージを表示し、Esc でキャンセル可能にした&lt;/li&gt;&lt;li&gt;自動 MCP リロード時に失敗サーバーを再試行しないよう修正し、手動リロードは従来通り再試行する&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.123-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
       <category>high</category>
