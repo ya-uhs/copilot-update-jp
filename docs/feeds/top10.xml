@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:24:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:14:07 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): SharePoint の AI</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583088</link>
+      <guid isPermaLink="false">m365-roadmap-74a477998a25e3d9d263</guid>
+      <pubDate>Tue, 15 Dec 2026 00:07:57 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;AI を活用した SharePoint は、チームがソリューションを構築し、コンテンツを公開し、情報を整理する方法を変えます。自然言語で意図を記述すると、業務に即したサイトやページ、リスト、ライブラリが自動的に生成されます。作成から設定、利用までのマルチターンの共同体験が提供されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語による意図入力でサイト・ページ・リスト・ライブラリを自動生成&lt;/li&gt;&lt;li&gt;マルチターンの共同作業フローで作成・構成・利用を支援&lt;/li&gt;&lt;li&gt;AI がソリューション構築・コンテンツ公開・情報整理を支援&lt;/li&gt;&lt;li&gt;2027 年 2 月に一般提供 (GA) が予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583088"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): Sales Agent から CRM レコードの作成・更新</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579900</link>
+      <guid isPermaLink="false">m365-roadmap-06e2a23c8b23be59cba7</guid>
+      <pubDate>Tue, 15 Dec 2026 00:07:57 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;販売担当者は Sales Agent 内で自然言語を用いて CRM のレコードを作成、更新、削除できるようになります。会話を離れることなくデータを管理でき、既存の CRM 権限を尊重します。レコード操作はデフォルトで無効化されており、管理者が環境ごとに有効化する必要があります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語リクエストで CRM レコードの作成、更新、削除が可能になる&lt;/li&gt;&lt;li&gt;Sales Agent から別アプリに切り替えることなく CRM データを管理&lt;/li&gt;&lt;li&gt;レコード操作は管理者が明示的に有効化する必要がある&lt;/li&gt;&lt;li&gt;操作は既存の CRM 権限に従う&lt;/li&gt;&lt;li&gt;パブリックプレビューは 2026 年 12 月中旬に予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579900"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.126 更新情報</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.126</link>
@@ -86,26 +106,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot in VS Code&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Agentsウィンドウでのマルチルートワークスペースが実験的にサポートされ、フォルダーやリポジトリを跨いだ作業が可能になりました。VS Codeの再起動後にローカルおよびリモートエージェントセッションを自動で再開できる設定や、BYOKモデルをリモートホストで直接利用できる実験的機能が追加されました。また、Webやモバイルでセッションを継続できる機能や、Linuxエージェントホストのサンドボックス依存関係を自動修復する機能が提供されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;マルチルートワークスペース（実験的）をAgentsウィンドウで利用でき、フォルダーやGitリポジトリを跨いだセッションが可能になった&lt;/li&gt;&lt;li&gt;VS Code再起動後にエージェントセッションを自動再開する設定（chat.agentHost.resumeSessionsAfterRestart）を追加&lt;/li&gt;&lt;li&gt;BYOK（自分のAPIキー）モデルをリモートエージェントホストで直接使用できる実験的機能を提供&lt;/li&gt;&lt;li&gt;Webまたはモバイル（GitHub Mobile）でエージェントセッションを継続できる機能を追加&lt;/li&gt;&lt;li&gt;Linuxエージェントホストのサンドボックス依存関係が欠如している場合に修復アクションを提示し、サンドボックスプロファイルをデフォルトで有効化&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://code.visualstudio.com/updates/v1_150"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot in VS Code</category>
       <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.124</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124</link>
-      <guid isPermaLink="false">github-copilot-cli-475395871</guid>
-      <pubDate>Wed, 09 Dec 2026 15:24:44 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.124 では、音声入力による自由形式プロンプトへの回答や、OS 別に設定できるサンドボックスのファイルシステムルール、Linux 向けの Computer Use 機能などが追加されました。また、Fusion ティアの選択オプションや、長時間実行セッションの設定確認エラーの改善など、安定性と操作性が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;音声入力（voice dictation）で自由テキストプロンプトに回答でき、`voice.language` で言語を指定可能になった。&lt;/li&gt;&lt;li&gt;`sandbox.userPolicy.filesystem.platforms` により Windows、Linux、macOS 向けにサンドボックスのファイルシステムルールを個別設定できるようになった。&lt;/li&gt;&lt;li&gt;Linux で Computer Use が利用可能となり、アクセシビリティ設定の有効化や XWayland 上でのアプリ起動、root 権限での Chromium 起動がサポートされた。&lt;/li&gt;&lt;li&gt;CLI 起動時に `--fusion-tier` または `--auto-tier` を指定して Copilot Fusion ティアを選択できるようになった。&lt;/li&gt;&lt;li&gt;長時間実行中のエンタープライズ管理設定セッションで、定期的なポリシー更新後にプロンプトが拒否される問題が修正された。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.124-0</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.124-0</link>
-      <guid isPermaLink="false">github-copilot-cli-474306497</guid>
-      <pubDate>Tue, 08 Dec 2026 20:40:01 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の v1.0.124-0 では、OS 別のサンドボックスファイルシステム設定や Linux 向けの Computer Use 機能が追加されました。また、Fusion ティアの選択やモデルピッカーでの矢印キー操作が可能になり、拡張機能の自動起動や許可プロンプトの頻度低減などの改善が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OS 別にサンドボックスファイルシステムルールを設定できるようになった (sandbox.userPolicy.filesystem.platforms)。&lt;/li&gt;&lt;li&gt;Linux で Computer Use が利用可能となり、アクセシビリティ設定の有効化や XWayland 上でのアプリ起動、root での Chromium 起動がサポートされた。&lt;/li&gt;&lt;li&gt;`--fusion-tier` または `--auto-tier` オプションで Copilot Fusion ティアを選択できるようになった。&lt;/li&gt;&lt;li&gt;矢印キーで /model ピッカーを操作し、利用できない Auto/Fusion ティアとその理由を確認できるよう改善された。&lt;/li&gt;&lt;li&gt;アシスト許可 (Assisted Permissions) が routine な読み取り専用 MCP 呼び出しや Git コミット・プッシュ時の承認プロンプトを減らすよう最適化された。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.124-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
       <category>high</category>
     </item>
   </channel>

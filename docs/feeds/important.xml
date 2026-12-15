@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:24:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:14:07 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/important.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): SharePoint の AI</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583088</link>
+      <guid isPermaLink="false">m365-roadmap-74a477998a25e3d9d263</guid>
+      <pubDate>Tue, 15 Dec 2026 00:07:57 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;AI を活用した SharePoint は、チームがソリューションを構築し、コンテンツを公開し、情報を整理する方法を変えます。自然言語で意図を記述すると、業務に即したサイトやページ、リスト、ライブラリが自動的に生成されます。作成から設定、利用までのマルチターンの共同体験が提供されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語による意図入力でサイト・ページ・リスト・ライブラリを自動生成&lt;/li&gt;&lt;li&gt;マルチターンの共同作業フローで作成・構成・利用を支援&lt;/li&gt;&lt;li&gt;AI がソリューション構築・コンテンツ公開・情報整理を支援&lt;/li&gt;&lt;li&gt;2027 年 2 月に一般提供 (GA) が予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583088"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): Sales Agent から CRM レコードの作成・更新</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579900</link>
+      <guid isPermaLink="false">m365-roadmap-06e2a23c8b23be59cba7</guid>
+      <pubDate>Tue, 15 Dec 2026 00:07:57 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;販売担当者は Sales Agent 内で自然言語を用いて CRM のレコードを作成、更新、削除できるようになります。会話を離れることなくデータを管理でき、既存の CRM 権限を尊重します。レコード操作はデフォルトで無効化されており、管理者が環境ごとに有効化する必要があります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語リクエストで CRM レコードの作成、更新、削除が可能になる&lt;/li&gt;&lt;li&gt;Sales Agent から別アプリに切り替えることなく CRM データを管理&lt;/li&gt;&lt;li&gt;レコード操作は管理者が明示的に有効化する必要がある&lt;/li&gt;&lt;li&gt;操作は既存の CRM 権限に従う&lt;/li&gt;&lt;li&gt;パブリックプレビューは 2026 年 12 月中旬に予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579900"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.126 更新情報</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.126</link>
@@ -984,26 +1004,6 @@
       <guid isPermaLink="false">m365-release-notes-dc86f94af5cc4fe57602</guid>
       <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot に複数の機能拡張が追加されました。Edge for Business では Copilot Chat を利用したページ要約のコンテキスト・ヌッジが提供され、Viva Glint の Copilot Highlights が多言語対応の AI 要約を生成します。また、Viva Insights の Power BI レポートが組織全体へ公開可能になり、Copilot Dashboard の Readiness ページが構成推奨を個別提示します。これらの変更は業務効率と意思決定の迅速化を支援します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Edge for Business に、Copilot Chat で開いているページを要約できるコンテキスト・ヌッジが追加されました。&lt;/li&gt;&lt;li&gt;Viva Glint の Copilot Highlights が、チームサマリーとエグゼクティブサマリー内で AI 生成の要約を提供し、多言語対応しました。&lt;/li&gt;&lt;li&gt;Viva Insights の Power BI レポートが、Copilot Dashboard の権限に関係なく組織内の任意のユーザーへ公開できるようになりました。&lt;/li&gt;&lt;li&gt;Copilot Dashboard の Readiness ページが、Copilot の構成設定に関するパーソナライズされた推奨事項を表示するよう改善されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#may-5-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>Microsoft 365 Copilot リリースノート — 2026年4月7日</title>
-      <link>https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#april-7-2026</link>
-      <guid isPermaLink="false">m365-release-notes-96af50a59f2536d2fc4d</guid>
-      <pubDate>Tue, 07 Apr 2026 00:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot に複数の機能拡張が加わり、Teams のチャット・チャンネル・会議での Copilot Chat 利用が可能になったほか、スケジュールされたプロンプトの編集や、エンタープライズ検索で見つかったファイルのコードインタープリタ分析、埋め込み画像の理解ができるようになりました。また、確認プロンプトが減少し、操作がスムーズになっています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot Chat が Teams のチャット、チャンネル、通話、会議で利用可能になり、モバイル対応は近日予定です。&lt;/li&gt;&lt;li&gt;スケジュールされた Copilot プロンプトの実行時刻を編集でき、再作成の手間が省けます。&lt;/li&gt;&lt;li&gt;コードインタープリタがエンタープライズ検索で見つかったファイルを直接分析できるようになりました。&lt;/li&gt;&lt;li&gt;Declarative Agents が Word、PowerPoint、PDF の埋め込み画像を解析し、回答に活用できるようになりました。&lt;/li&gt;&lt;li&gt;読み取りアクション時の確認プロンプトが減少し、作業の中断が少なくなりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#april-7-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>Microsoft 365 Copilot リリースノート（2026年3月24日）</title>
-      <link>https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#march-24-2026</link>
-      <guid isPermaLink="false">m365-release-notes-ba59ab0661fb92cd9c00</guid>
-      <pubDate>Tue, 24 Mar 2026 00:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの2026年3月10日から3月24日までの更新情報です。画像編集における新しい「Scatter」エフェクトの追加や、PDFリーダーでの要約・説明機能、カレンダーの代理検索機能が導入されました。また、Coda、Bitbucket、Zendesk、GitLab、Asana、Egnyte、Aha!、Smartsheetなどの外部サービスと連携する新しいCopilotコネクタが追加され、検索や情報の取得が可能になりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;画像エディターおよびCreateモジュールに、動的で分散した視覚スタイルを適用する「Scatter」エフェクトを追加&lt;/li&gt;&lt;li&gt;Microsoft EdgeのPDFリーダーに、文書を素早く理解するための「Summarize」および「Explain」アクションを追加&lt;/li&gt;&lt;li&gt;カレンダーのアクセス権を持つ代理人が、Copilot Chatで他のユーザーの会議を直接検索できる機能を追加&lt;/li&gt;&lt;li&gt;Coda、Bitbucket、Zendesk、GitLab（マージリクエストおよびイシュー）、Asana、Egnyte、Aha!、Smartsheetと連携するCopilotコネクタを追加し、外部ドキュメントやタスクのクエリ・検索に対応&lt;/li&gt;&lt;li&gt;Copilot Chatにおいて、ユーザーのプロンプトの意図に一致するインストール済みのエージェントを自動的に推奨する機能を追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#march-24-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Release</category>
       <category>high</category>

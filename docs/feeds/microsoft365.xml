@@ -5,9 +5,39 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 02:59:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:14:07 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/microsoft365.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): SharePoint の AI</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583088</link>
+      <guid isPermaLink="false">m365-roadmap-74a477998a25e3d9d263</guid>
+      <pubDate>Tue, 15 Dec 2026 00:07:57 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;AI を活用した SharePoint は、チームがソリューションを構築し、コンテンツを公開し、情報を整理する方法を変えます。自然言語で意図を記述すると、業務に即したサイトやページ、リスト、ライブラリが自動的に生成されます。作成から設定、利用までのマルチターンの共同体験が提供されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語による意図入力でサイト・ページ・リスト・ライブラリを自動生成&lt;/li&gt;&lt;li&gt;マルチターンの共同作業フローで作成・構成・利用を支援&lt;/li&gt;&lt;li&gt;AI がソリューション構築・コンテンツ公開・情報整理を支援&lt;/li&gt;&lt;li&gt;2027 年 2 月に一般提供 (GA) が予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583088"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] SharePointおよびOneDriveのMicrosoft CopilotにおけるAIモデルと推論労力の選択機能</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582729</link>
+      <guid isPermaLink="false">m365-roadmap-c6dbfdafe8260fd813d2</guid>
+      <pubDate>Tue, 15 Dec 2026 00:07:57 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;組織がCopilot Creditsを有効にしている場合、SharePointおよびOneDriveのMicrosoft Copilotで利用するAIモデルや、LightからMaxまでの推論労力を選択できるようになります。デフォルトの「Auto」はMicrosoft 365 Copilotに含まれており、特定のモデルを選択した場合はチャット内でCopilot Creditsが消費されます。管理者は組織内で利用可能なモデルプロバイダーを制御できます。一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;SharePointとOneDriveのCopilotで利用するAIモデルの選択が可能になる&lt;/li&gt;&lt;li&gt;推論労力をLightからMaxまで設定できるようになる&lt;/li&gt;&lt;li&gt;特定のモデル選択時にCopilot Creditsが消費され、管理者がプロバイダーを制御可能になる&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582729"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): Sales Agent から CRM レコードの作成・更新</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579900</link>
+      <guid isPermaLink="false">m365-roadmap-06e2a23c8b23be59cba7</guid>
+      <pubDate>Tue, 15 Dec 2026 00:07:57 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;販売担当者は Sales Agent 内で自然言語を用いて CRM のレコードを作成、更新、削除できるようになります。会話を離れることなくデータを管理でき、既存の CRM 権限を尊重します。レコード操作はデフォルトで無効化されており、管理者が環境ごとに有効化する必要があります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語リクエストで CRM レコードの作成、更新、削除が可能になる&lt;/li&gt;&lt;li&gt;Sales Agent から別アプリに切り替えることなく CRM データを管理&lt;/li&gt;&lt;li&gt;レコード操作は管理者が明示的に有効化する必要がある&lt;/li&gt;&lt;li&gt;操作は既存の CRM 権限に従う&lt;/li&gt;&lt;li&gt;パブリックプレビューは 2026 年 12 月中旬に予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579900"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] Microsoft Purview データ損失防止：CoworkプロンプトおよびWeb検索における機密ファイルの保護</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=580459</link>
@@ -1974,36 +2004,6 @@
       <guid isPermaLink="false">m365-roadmap-6bbf27c4decb77a7a241</guid>
       <pubDate>Wed, 30 Sep 2026 23:31:03 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Business CentralにおけるCopilotとエージェントのUI体験が更新されます。アバターのグループ化や新規タスク開始のための専用アクションにより、エージェントの管理が容易になります。この機能は2026年10月に一般提供（GA）される予定です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;アバターのグループ化によるエージェント管理の簡素化&lt;/li&gt;&lt;li&gt;新規タスクを開始するための専用アクションの追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=573372"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Business Central: Copilotとエージェント - エージェント権限の管理簡素化</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=573370</link>
-      <guid isPermaLink="false">m365-roadmap-24e65c0fd72ff374125e</guid>
-      <pubDate>Wed, 30 Sep 2026 23:31:03 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Business Centralにおいて、エージェントが追加の権限を要求した際に対象の権限を割り当てることができるようになります。この機能は、2026年10月に一般提供（GA）が予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;エージェントからの要求時に追加権限を割り当て可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=573370"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Business Central: エージェントが生成したコンテンツをページ上で直接レビュー可能に</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=573366</link>
-      <guid isPermaLink="false">m365-roadmap-fa63ca30e777c02cfafe</guid>
-      <pubDate>Wed, 30 Sep 2026 23:31:03 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Business Centralのユーザーは、エージェントが生成したコンテンツを専用の作業ウィンドウではなく、作業中のページ上で直接確認および承認できるようになります。提案内容はインラインで表示され、適用前に評価や修正を行うことが可能です。この機能は既存の自動入力UIパターンに基づいており、日常的なワークフローにスムーズに統合されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;エージェントが生成した説明文やテキスト案などの提案を、ページ上のインラインで直接確認・修正できる機能の追加&lt;/li&gt;&lt;li&gt;別のタスクペインに移動する必要性をなくし、ページコンテキスト内でレビュープロセスを完結させる改善&lt;/li&gt;&lt;li&gt;既存のBusiness Centralの自動入力UIパターンを活用したシームレスな導入とワークフロー維持&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=573366"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Business Central: リスト内のレコード作成者および変更者のアバター表示機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=573364</link>
-      <guid isPermaLink="false">m365-roadmap-61b0bd981f15fd360ed6</guid>
-      <pubDate>Wed, 30 Sep 2026 23:31:03 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;本機能により、Business Centralのリストページ上でレコードを作成または最後に変更したユーザーやエージェントの視覚的アバターが表示されるようになります。アバターにカーソルを合わせることで、完全な表示名と更新タイムスタンプを含むツールチップを確認でき、データの追跡性と共有作業の効率が向上します。表示されるアバターは、既存の識別モデルに基づき、名前付きのユーザー、システムユーザー、またはAIエージェントのいずれかとなります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Business Centralのリストページにレコード作成者・変更者のアバターを表示&lt;/li&gt;&lt;li&gt;アバター上のホバーでフル表示名と更新タイムスタンプを表示&lt;/li&gt;&lt;li&gt;既存の「Created By」および「Modified By」フィールドをより直感的に表示&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=573364"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>

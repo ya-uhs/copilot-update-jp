@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:24:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:14:07 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.127-2 のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.127-2</link>
+      <guid isPermaLink="false">github-copilot-cli-482533268</guid>
+      <pubDate>Tue, 15 Dec 2026 01:23:24 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.127-2 がリリースされました。GPTのホストされたツール検索によるコンテキスト使用量の過大な見積もり修正や、ホスト環境再起動時のプロジェクトID維持、サンドボックスシェルコマンドでのSourceLinkを利用した.NETビルドのサポートなどが含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GPTのホストされたツール検索がMCPツールを読み込んだ後の、過大なコンテキスト使用量の見積もりを修正&lt;/li&gt;&lt;li&gt;copilot --host-environment の再起動時に、接続されたクライアントによって追加されたプロジェクトが同じワークスペース内で同じIDで利用可能になるよう維持&lt;/li&gt;&lt;li&gt;グローバルなGit設定へのアクセスを必要とせず、サンドボックス化されたシェルコマンドでSourceLinkを使用した.NETビルドが動作するよう修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.127-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.127-1 のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.127-1</link>
+      <guid isPermaLink="false">github-copilot-cli-482434485</guid>
+      <pubDate>Mon, 14 Dec 2026 23:15:55 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.127-1 がリリースされました。サブエージェントの実行中に組織のMCPポリシーが正常に更新された際、キューに入ったプロンプトがスタックする問題が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;サブエージェント実行中の組織MCPポリシー更新時に、キュー内プロンプトがスタックする不具合を修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.127-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>low</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.127-0 のリリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.127-0</link>
@@ -1987,26 +2007,6 @@
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
       <category>medium</category>
-    </item>
-    <item>
-      <title>企業、組織、チーム向けCopilotモデルポリシーAPI</title>
-      <link>https://github.blog/changelog/2026-10-19-copilot-model-policy-api-for-enterprise-orgs-and-teams</link>
-      <guid isPermaLink="false">github-changelog-ed64890568349a4e14d9</guid>
-      <pubDate>Mon, 19 Oct 2026 21:32:18 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;REST APIを使用して、企業、企業チーム、企業アプリ、組織におけるGitHub Copilotのモデルポリシーを取得および更新できるようになりました。新しいGETおよびPATCHエンドポイントが利用可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;企業、組織、チーム向けのGitHub Copilotモデルポリシーを取得・更新するためのREST APIが追加された&lt;/li&gt;&lt;li&gt;ポリシーの操作を行うための新しいGETおよびPATCHエンドポイントが利用可能になった&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-19-copilot-model-policy-api-for-enterprise-orgs-and-teams"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilotモデルの提供終了（2026年10月19日）</title>
-      <link>https://github.blog/changelog/2026-10-19-github-copilot-models-deprecated-on-october-19-2026</link>
-      <guid isPermaLink="false">github-changelog-c4d5caa9ca539eec6c7f</guid>
-      <pubDate>Mon, 19 Oct 2026 21:27:10 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;2026年10月19日付けで、ほとんどのGitHub Copilotエクスペリエンスにおいて特定のモデルが非推奨となりました。対象には、Copilot Chat、インライン編集、質問およびエージェントモード、コード補完が含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;2026年10月19日付けで特定のGitHub Copilotモデルが非推奨化されました&lt;/li&gt;&lt;li&gt;対象機能にはCopilot Chat、インライン編集、質問・エージェントモード、コード補完が含まれます&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-19-github-copilot-models-deprecated-on-october-19-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>high</category>
     </item>
   </channel>
 </rss>
