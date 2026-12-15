@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:14:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:54:59 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>Visual Studio Code 1.151 — Copilot / Chat / Agents</title>
+      <link>https://code.visualstudio.com/updates/v1_151</link>
+      <guid isPermaLink="false">vscode-ed8dc978060340f63e22</guid>
+      <pubDate>Tue, 15 Dec 2026 15:54:49 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot in VS Code&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Environments が一般提供され、リモートデバイスからエージェントセッションを継続できるようになりました。自動化機能がプレビューとして追加され、クライアントが接続していなくてもスケジュールされたタスクをバックグラウンドで実行できます。Apple Silicon 上で Docker なしで Dev Container を実行できる実験的機能や、Copilot のプログラム的ツール呼び出し、画像生成が一般提供されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Environments が一般提供され、リモートエージェントセッションが可能に。&lt;/li&gt;&lt;li&gt;GitHub Environments 上での自動化と、クライアント未接続時のスケジュール自動化がバックグラウンドで実行できるプレビュー機能。&lt;/li&gt;&lt;li&gt;Apple Silicon Mac で Docker なしの Dev Container 実行を実験的にサポート。&lt;/li&gt;&lt;li&gt;Copilot のプログラム的ツール呼び出しがプレビューで提供され、ツール呼び出しを JavaScript でチェーン可能に。&lt;/li&gt;&lt;li&gt;Copilot の画像生成が一般提供され、プロトタイプや README 用の画像を直接生成できる。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://code.visualstudio.com/updates/v1_151"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot in VS Code</category>
+      <category>Release</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.127</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.127</link>
+      <guid isPermaLink="false">github-copilot-cli-483226613</guid>
+      <pubDate>Tue, 15 Dec 2026 12:56:05 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.127 では、コンテキスト使用量の過大推定が修正され、ホスト環境を再起動しても接続クライアントが追加したプロジェクトが同一ワークスペースで同じ ID のまま保持されます。.NET の SourceLink ビルドがサンドボックスシェルでグローバル Git 設定なしで動作し、読み取り専用シェルコマンドの実行時に手動許可モードで確認が求められるなど、編集時のインデントや空白保持も改善されました。プラグイン起動や非対話実行時のスタック、ツール使用後のプロンプト処理、Windows の PowerShell コマンド承認など、全体的な安定性とユーザー体験が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;コンテキスト使用量推定の過大計算を修正&lt;/li&gt;&lt;li&gt;`copilot --host-environment` 再起動後もプロジェクトが同一 ID で保持される&lt;/li&gt;&lt;li&gt;.NET SourceLink ビルドがサンドボックスシェルでグローバル Git 設定不要で動作&lt;/li&gt;&lt;li&gt;読み取り専用シェルコマンド実行時に手動許可モードでプロンプトが表示されるように変更&lt;/li&gt;&lt;li&gt;Windows の Assisted Permissions が一時ファイル使用の PowerShell コマンドに対する不要な承認プロンプトを回避&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.127"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.127-2 のリリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.127-2</link>
@@ -1984,26 +2004,6 @@
       <guid isPermaLink="false">github-copilot-cli-419089517</guid>
       <pubDate>Wed, 21 Oct 2026 02:47:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.102-0がリリースされました。今回のアップデートでは、サンドボックス化されたネットワークトラフィックにおけるプロキシ設定のサポート改善や、プラグインのソース対応、各種シェルの補完およびチャット送信時のブロック問題の修正が行われました。また、長時間のコマンド実行の安定性向上や、プロバイダー過負荷エラー発生時のリトライ機能の改善も含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;サンドボックス化されたネットワークトラフィックが、ホストのプロキシ設定継承時に NO_PROXY と ALL_PROXY を反映するように改善されました。&lt;/li&gt;&lt;li&gt;プラグインマーケットプレイスが git のサブディレクトリソースおよび長いプラグイン説明文を受け付けるように修正されました。&lt;/li&gt;&lt;li&gt;エイリアスに --effort などのオプションが含まれる場合に Fish シェルの補完が機能するように修正されました。&lt;/li&gt;&lt;li&gt;メッセージ送信時に組織のプラグイン準備によってチャットがブロックされないように修正されました。&lt;/li&gt;&lt;li&gt;長時間のサンドボックスコマンドが10秒を超えても安定して実行し続けるように修正されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.102-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.101 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.101</link>
-      <guid isPermaLink="false">github-copilot-cli-418747415</guid>
-      <pubDate>Tue, 20 Oct 2026 18:49:53 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.101がリリースされ、構造化出力の追加やサンドボックス・認証処理の改善が行われました。また、AIモデル切り替え時の不具合修正やMCP関連の安定性向上が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;サポートされているモデルにおいて、動的ワークフローサブエージェント向けのネイティブな構造化出力を追加しました。&lt;/li&gt;&lt;li&gt;assistedApprovalInstructions設定を追加し、アシステッドパーミッションの確認判断をガイドするようにしました。&lt;/li&gt;&lt;li&gt;OAuthハンドラーのないヘッドレスセッションおよびSDKセッションにおいて、保存されたトークンのサインインが必要な場合にMCP接続をスキップするようにしました。&lt;/li&gt;&lt;li&gt;Googleモデルにおいて、画像制限を超えるセッションでの不要なリクエスト書き換えを回避し、トークン消費を削減しました。&lt;/li&gt;&lt;li&gt;管理者管理モデルが利用可能な場合に、モデルピッカーでデフォルトとしてマークされるよう変更しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.101"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.101-1 のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.101-1</link>
-      <guid isPermaLink="false">github-copilot-cli-418533928</guid>
-      <pubDate>Tue, 20 Oct 2026 15:04:42 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.101-1がリリースされ、セッション再開時の応答性向上や、サンドボックス化されたMCPサーバーの起動処理が最適化されました。また、ディレクトリ操作に関するパーミッションの修正や、ヘッドレス・SDKセッションにおけるMCP接続の安定化など、複数の不具合が修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;セッション再開時のプレースホルダー環境設定待ちをなくし、会話をより早く表示するように改善&lt;/li&gt;&lt;li&gt;サンドボックス化されたMCPサーバーでのセッション開始時の不要な再起動を回避し、高速に応答するよう改善&lt;/li&gt;&lt;li&gt;/config および /settings で showReasoning の設定・解除ができるように許可&lt;/li&gt;&lt;li&gt;パーミッション承認プロンプトでエスカレーションの原因を説明し、リクエスト固有の診断コマンドを表示&lt;/li&gt;&lt;li&gt;ディレクトリを作成して移動するシェルコマンドが、早期に拒否されるのではなくパスの承認を要求するように修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.101-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
       <category>medium</category>

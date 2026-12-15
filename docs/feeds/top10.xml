@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:14:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:54:59 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>Visual Studio Code 1.151 — Copilot / Chat / Agents</title>
+      <link>https://code.visualstudio.com/updates/v1_151</link>
+      <guid isPermaLink="false">vscode-ed8dc978060340f63e22</guid>
+      <pubDate>Tue, 15 Dec 2026 15:54:49 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot in VS Code&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Environments が一般提供され、リモートデバイスからエージェントセッションを継続できるようになりました。自動化機能がプレビューとして追加され、クライアントが接続していなくてもスケジュールされたタスクをバックグラウンドで実行できます。Apple Silicon 上で Docker なしで Dev Container を実行できる実験的機能や、Copilot のプログラム的ツール呼び出し、画像生成が一般提供されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Environments が一般提供され、リモートエージェントセッションが可能に。&lt;/li&gt;&lt;li&gt;GitHub Environments 上での自動化と、クライアント未接続時のスケジュール自動化がバックグラウンドで実行できるプレビュー機能。&lt;/li&gt;&lt;li&gt;Apple Silicon Mac で Docker なしの Dev Container 実行を実験的にサポート。&lt;/li&gt;&lt;li&gt;Copilot のプログラム的ツール呼び出しがプレビューで提供され、ツール呼び出しを JavaScript でチェーン可能に。&lt;/li&gt;&lt;li&gt;Copilot の画像生成が一般提供され、プロトタイプや README 用の画像を直接生成できる。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://code.visualstudio.com/updates/v1_151"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot in VS Code</category>
+      <category>Release</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.127</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.127</link>
+      <guid isPermaLink="false">github-copilot-cli-483226613</guid>
+      <pubDate>Tue, 15 Dec 2026 12:56:05 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.127 では、コンテキスト使用量の過大推定が修正され、ホスト環境を再起動しても接続クライアントが追加したプロジェクトが同一ワークスペースで同じ ID のまま保持されます。.NET の SourceLink ビルドがサンドボックスシェルでグローバル Git 設定なしで動作し、読み取り専用シェルコマンドの実行時に手動許可モードで確認が求められるなど、編集時のインデントや空白保持も改善されました。プラグイン起動や非対話実行時のスタック、ツール使用後のプロンプト処理、Windows の PowerShell コマンド承認など、全体的な安定性とユーザー体験が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;コンテキスト使用量推定の過大計算を修正&lt;/li&gt;&lt;li&gt;`copilot --host-environment` 再起動後もプロジェクトが同一 ID で保持される&lt;/li&gt;&lt;li&gt;.NET SourceLink ビルドがサンドボックスシェルでグローバル Git 設定不要で動作&lt;/li&gt;&lt;li&gt;読み取り専用シェルコマンド実行時に手動許可モードでプロンプトが表示されるように変更&lt;/li&gt;&lt;li&gt;Windows の Assisted Permissions が一時ファイル使用の PowerShell コマンドに対する不要な承認プロンプトを回避&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.127"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>high</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): SharePoint の AI</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=583088</link>
@@ -86,26 +106,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365のSharePointにAI機能が導入され、自然言語による指示を通じてサイト、ページ、リスト、ライブラリの作成や構成、管理が可能になります。この機能は複数ターンの協調的なエクスペリエンスを提供し、チームがビジネスの運用方法に合わせたソリューションを構築・公開・整理する手法を変革します。一般提供（GA）は2027年1月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語での記述により、サイト、ページ、リスト、ライブラリの作成や構成、利用が可能になる&lt;/li&gt;&lt;li&gt;複数ターンの協調的なエクスペリエンスを通じてソリューションの構築やコンテンツの公開、情報の整理を行える&lt;/li&gt;&lt;li&gt;一般提供（GA）の時期は2027年1月を予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583086"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Desktop 4.0: Copilot支援機能とアカウント別コミットの導入</title>
-      <link>https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/</link>
-      <guid isPermaLink="false">github-changelog-c1567a40c72c02e59c3d</guid>
-      <pubDate>Thu, 10 Dec 2026 17:56:49 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Desktop&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Desktop 4.0がリリースされ、2つの大きなコミット機能が追加されました。各アカウントに独自のコミットアイデンティティが設定できるようになり、GitHub Copilotが変更内容をグループ化して焦点を絞ったコミットを作成します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;各アカウントに独自のコミットアイデンティティを設定可能に&lt;/li&gt;&lt;li&gt;GitHub Copilotによる変更内容のグループ化とコミット支援機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Desktop</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>Visual Studio Code 1.150 — Copilot / Chat / Agents</title>
-      <link>https://code.visualstudio.com/updates/v1_150</link>
-      <guid isPermaLink="false">vscode-f92a355738b90322a81e</guid>
-      <pubDate>Wed, 09 Dec 2026 17:37:20 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot in VS Code&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Agentsウィンドウでのマルチルートワークスペースが実験的にサポートされ、フォルダーやリポジトリを跨いだ作業が可能になりました。VS Codeの再起動後にローカルおよびリモートエージェントセッションを自動で再開できる設定や、BYOKモデルをリモートホストで直接利用できる実験的機能が追加されました。また、Webやモバイルでセッションを継続できる機能や、Linuxエージェントホストのサンドボックス依存関係を自動修復する機能が提供されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;マルチルートワークスペース（実験的）をAgentsウィンドウで利用でき、フォルダーやGitリポジトリを跨いだセッションが可能になった&lt;/li&gt;&lt;li&gt;VS Code再起動後にエージェントセッションを自動再開する設定（chat.agentHost.resumeSessionsAfterRestart）を追加&lt;/li&gt;&lt;li&gt;BYOK（自分のAPIキー）モデルをリモートエージェントホストで直接使用できる実験的機能を提供&lt;/li&gt;&lt;li&gt;Webまたはモバイル（GitHub Mobile）でエージェントセッションを継続できる機能を追加&lt;/li&gt;&lt;li&gt;Linuxエージェントホストのサンドボックス依存関係が欠如している場合に修復アクションを提示し、サンドボックスプロファイルをデフォルトで有効化&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://code.visualstudio.com/updates/v1_150"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot in VS Code</category>
-      <category>Release</category>
       <category>high</category>
     </item>
   </channel>

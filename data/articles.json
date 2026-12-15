@@ -1,5 +1,66 @@
 [
   {
+    "id": "vscode-ed8dc978060340f63e22",
+    "source": "VS Code Release Notes",
+    "source_url": "https://code.visualstudio.com/updates/v1_151",
+    "published_at": "2026-12-15T15:54:49Z",
+    "date_basis": "first_seen",
+    "title_original": "Visual Studio Code 1.151 — Copilot / Chat / Agents",
+    "excerpt_original": "Agent sessions\nGitHub Environments are generally available\nGitHub environments let you share your development machine so you can access it remotely and continue agent sessions from another device, such as with the GitHub Mobile app.\nThe sessions run on the host machine, so it must stay online for the remote agent sessions to continue.\nAutomations on GitHub environments (Preview)\nSetting : chat.automations.githubEnvironments.enabled Open in VS Code Open in VS Code Insiders\nWith automations , you can run recurring agent tasks. With GitHub environments, you can now manage automations that are configured and running on a host machine shared as a GitHub environment.\nStart by adding a host folder from the client in the new session view to manage automations for that folder. ( microsoft/vscode#353052 )\nEnable the setting on both computers to try it. It is off by default.\nRun scheduled automations with no connected clients (Preview)\nSetting : chat.automations.runInBackground Open in VS Code Open in VS Code Insiders\nPreviously, when a scheduled automation was set to run, you needed to keep a client connected for it to execute. In this update, you no longer need to keep a client connected for scheduled automations to run.\nWhen you enable this setting, a host is started with code agent host to handle scheduled automations in the background, even if no clients are connected. The host will continue running and executing scheduled tasks as long as the computer remains awake and operational.\nMark all quick chats as done\nQuick chats are handy for one-off questions, but they can pile up in the Chats section of the sessions list.\nYou can now clear them in one step: hover over the Chats header and select Mark All as Done , or right-click the header and select it from the context menu. You can undo the action or restore the chats later from Done . ( microsoft/vscode#324483 )\n\n\nAgents\nRun Dev Containers with Apple container (Experimental)\nSettings : chat.agentHost.devContainer.appleContainer.enabled Open in VS Code Open in VS Code Insiders , chat.agentHost.devContainer.containerEngine Open in VS Code Open in VS Code Insiders\nOn Apple silicon Macs running macOS 26 or later, Dev Containers in the Agents window can run with Apple container , Apple's container CLI. This means you don't need Docker on your machine.\nRun Agents: Install Apple Container to install it. Apple container doesn't support Docker Compose configurations or terminal sandboxing. Learn more about choosing a container engine .\nCustom agent handoffs in the Agent Host (Experimental)\nSetting : chat.agentHost.handoffs.enabled Open in VS Code Open in VS Code Insiders\nWith the Local harness, custom agent configurations could define handoffs that transfer conversations between agents, such as from a planner to an implementer.\nYou can now also define handoffs directly in Agent Host-based harnesses to control how conversations transfer between agents. In the custom agent configuration file, specify a handoff question and the available choices for what happens next.\nSelecting a handoff runs its follow-up prompt in the same chat. Enable the setting to try it. It is off by default.\n--- name : Planner description : Write implementation plans without editing files. --- Research the request and present an implementation plan. Do not edit files. When the plan is complete, call the `request_agent_handoff` tool with the question \"The plan is ready. How do you want to continue?\" and these choices: - Label: Start Implementation. Agent: Implementer. Prompt: Implement the plan above and run the relevant tests. Model: < optional model ID or exact name available in this chat > . - Label: Continue in Agent Mode. Agent: agent. Prompt: Implement the plan above.\nLearn more about handoffs in the custom agents .\nProgrammatic tool calling (Preview)\nSetting : chat.copilot.programmaticToolCalling.enabled Open in VS Code Open in VS Code Insiders\nInstead of returning to the model after every tool call, Copilot can now write a short JavaScript program that it runs with the run_program tool to chain dependent calls, loop over items, and filter large outputs. Only the final result goes back to the model, which means fewer round trips and less noise in your context.\nThe program runs locally in a restricted environment, and every tool call it makes still follows your normal permissions, hooks, and sandbox settings. The setting is off by default and applies to new and resumed sessions.\nLearn more in Programmatic tool calling for GitHub Copilot .\n\nChat\nImage generation in Copilot is generally available\nSettings : chat.copilot.imageGeneration.model Open in VS Code Open in VS Code Insiders , chat.copilot.imageGeneration.watermark Open in VS Code Open in VS Code Insiders\nWhen you need a mockup for a prototype or an illustration for a README, you don't have to switch to a separate tool and import the result. Image generation , introduced as a preview in VS Code 1.144 , is now generally available. Describe the image you need in a Copilot harness session to get a file you can use in your project.\nGenerate : The agent creates the image with GPT Image 2.5 Flare and previews it in the conversation, where you can save it or ask the agent to add it to your project. Refine : Ask for edits in the same conversation, or attach an existing image and describe the changes. Label : Turn on chat.copilot.imageGeneration.watermark Open in VS Code Open in VS Code Insiders to request a visible 'Made with AI' watermark on images you generate or edit.\n\nImage generation is available with Copilot Pro, Copilot Pro+, Copilot Business, and Copilot Enterprise. It's billed separately from your session's model and counts toward your AI credits. The default image model is GPT Image 2.5 Flare. To turn off image generation, set chat.copilot.imageGeneration.model Open in VS Code Open in VS Code Insiders to off .\nRead the GitHub announcement of image generation general availability . For billing details and information about how organization and enterprise owners can manage access, see image generation in GitHub Copilot .\n",
+    "product": "GitHub Copilot in VS Code",
+    "status": "Release",
+    "title_ja": "Visual Studio Code 1.151 — Copilot / Chat / Agents",
+    "summary_ja": "GitHub Environments が一般提供され、リモートデバイスからエージェントセッションを継続できるようになりました。自動化機能がプレビューとして追加され、クライアントが接続していなくてもスケジュールされたタスクをバックグラウンドで実行できます。Apple Silicon 上で Docker なしで Dev Container を実行できる実験的機能や、Copilot のプログラム的ツール呼び出し、画像生成が一般提供されました。",
+    "changes": [
+      "GitHub Environments が一般提供され、リモートエージェントセッションが可能に。",
+      "GitHub Environments 上での自動化と、クライアント未接続時のスケジュール自動化がバックグラウンドで実行できるプレビュー機能。",
+      "Apple Silicon Mac で Docker なしの Dev Container 実行を実験的にサポート。",
+      "Copilot のプログラム的ツール呼び出しがプレビューで提供され、ツール呼び出しを JavaScript でチェーン可能に。",
+      "Copilot の画像生成が一般提供され、プロトタイプや README 用の画像を直接生成できる。"
+    ],
+    "target_user": [
+      "Developers",
+      "VS Code users",
+      "GitHub Copilot users"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-15T15:54:54Z",
+    "source_id": "vscode",
+    "family": "github",
+    "translation_attempted_at": "2026-12-15T15:54:50Z",
+    "llm_provider": "Groq"
+  },
+  {
+    "id": "github-copilot-cli-483226613",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.127",
+    "published_at": "2026-12-15T12:56:05Z",
+    "title_original": "GitHub Copilot CLI v1.0.127",
+    "excerpt_original": "2026-12-15 - Fix inflated context usage estimates after GPT's hosted tool search loads MCP tools. - Restarting `copilot --host-environment` keeps projects added by connected clients available under the same IDs in the same workspace. - .NET builds with SourceLink work in sandboxed shell commands without requiring access to your global Git config. - Keep queued prompts from getting stuck when your organization's MCP policy refreshes successfully while a subagent is running. - In manual permission mode, ACP sessions ask before running read-only shell commands (marked with `_meta[\"github.com/copilot\"].readOnly: true`) unless a rule approves them or the client opts in with `approveReadOnlyShellCommands: true`, without prompting on built-in file reads. - Preserve indentation and whitespace outside the requested changes when Copilot edits part of a line, including in files with Windows line endings - Changing reasoning effort on newer GPT models keeps cached conversation context when supported and no longer interrupts the conversation if the update is rejected. - Pending `run_program` calls with a description resume correctly after restarting Copilot CLI. - Approving a tool for the session or a location dismisses other pending permission prompts covered by that approval. - Autopilot no longer stalls on plugin launch prompts when Assisted permissions are enabled. - Non-interactive runs no longer fail just because the model returns an empty final response after successfully using tools. - On Windows, Assisted Permissions avoids unnecessary approval prompts for eligible PowerShell commands that use temporary files and folders. - Show why Assisted Permissions automatic reviews fail in the session timeline and in non-interactive prompt mode (`-p`). - When you sign in with Microsoft 365 Copilot, the /model picker no longer lists models disabled for selection. - Use updated time zone rules for scheduled runs and displayed quota reset times in regions where local offsets changed.",
+    "product": "GitHub Copilot CLI",
+    "status": "Release",
+    "title_ja": "GitHub Copilot CLI v1.0.127",
+    "summary_ja": "GitHub Copilot CLI v1.0.127 では、コンテキスト使用量の過大推定が修正され、ホスト環境を再起動しても接続クライアントが追加したプロジェクトが同一ワークスペースで同じ ID のまま保持されます。.NET の SourceLink ビルドがサンドボックスシェルでグローバル Git 設定なしで動作し、読み取り専用シェルコマンドの実行時に手動許可モードで確認が求められるなど、編集時のインデントや空白保持も改善されました。プラグイン起動や非対話実行時のスタック、ツール使用後のプロンプト処理、Windows の PowerShell コマンド承認など、全体的な安定性とユーザー体験が向上しています。",
+    "changes": [
+      "コンテキスト使用量推定の過大計算を修正",
+      "`copilot --host-environment` 再起動後もプロジェクトが同一 ID で保持される",
+      ".NET SourceLink ビルドがサンドボックスシェルでグローバル Git 設定不要で動作",
+      "読み取り専用シェルコマンド実行時に手動許可モードでプロンプトが表示されるように変更",
+      "Windows の Assisted Permissions が一時ファイル使用の PowerShell コマンドに対する不要な承認プロンプトを回避"
+    ],
+    "target_user": [
+      "Developers"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-15T15:54:58Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-15T15:54:54Z",
+    "llm_provider": "Groq"
+  },
+  {
     "id": "github-copilot-cli-482533268",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.127-2",
