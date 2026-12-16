@@ -5,9 +5,79 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:37:37 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>オンデマンドシークレットスキャンがVS Code Chatに拡大</title>
+      <link>https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/</link>
+      <guid isPermaLink="false">github-changelog-a38f3b5d0480b2a3de44</guid>
+      <pubDate>Wed, 16 Dec 2026 02:12:13 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;オンデマンドシークレットスキャンがVS Code ChatのCopilot harnessセッションに拡張されました。これはCopilot CLI、Copilotアプリ、およびサポートされているCopilot SDKインテグレーションでの既存のサポートに加わるものです。本機能は引き続きオプトイン形式で利用可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;VS Code ChatのCopilot harnessセッションにおけるオンデマンドシークレットスキャンのサポートを追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.128-2 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.128-2</link>
+      <guid isPermaLink="false">github-copilot-cli-484140336</guid>
+      <pubDate>Wed, 16 Dec 2026 01:47:26 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.128-2がリリースされました。Agent Plugins 1.1のサポート追加、GPT-6.3 Astra使用時の音声ファイル添付機能の実装、デバイスポリシー適用時の挙動改善、およびランナーログレベルの変更が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Agent Plugins 1.1（ポータブルフック、スキル、MCPプロファイル、拡張機能）のサポートを追加&lt;/li&gt;&lt;li&gt;GPT-6.3 Astra使用時にWAV、MP3、M4A、WebM、Ogg形式の録音ファイルをプロンプトへ添付可能に&lt;/li&gt;&lt;li&gt;デバイスポリシー適用時に設定読み込み後Copilotが代替画面に入るよう改善&lt;/li&gt;&lt;li&gt;RUNNER_LOG_LEVELの各定数をRunnerLogLevel値に置き換え&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.128-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Agent 365: FinOps - エージェント価値メトリック</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583100</link>
+      <guid isPermaLink="false">m365-roadmap-5a83c12da83af5da1bcd</guid>
+      <pubDate>Wed, 16 Dec 2026 00:25:33 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 管理センターにおいて、管理者はエージェントのAI価値およびタスク完了率のメトリックを閲覧できるようになります。これらのメトリックはエージェントレジストリとエージェント詳細の新しい「コスト」タブに表示され、エージェントのコストと完了した作業を比較することが可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;管理センターのエージェントレジストリおよびエージェント詳細の「コスト」タブでAI価値とタスク完了率のメトリックを表示&lt;/li&gt;&lt;li&gt;エージェントのコストと完了した作業の比較が可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583100"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] SharePointのCopilotにおけるプロンプトギャラリー</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583101</link>
+      <guid isPermaLink="false">m365-roadmap-03d29f4adef6d89be66a</guid>
+      <pubDate>Wed, 16 Dec 2026 00:15:09 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 CopilotのSharePoint向けに、一般的なタスクに対応するすぐに使えるプロンプトを提供する「Prompt Gallery」が追加されます。ユーザーはサイト、ページ、リスト、ライブラリ全体でのCopilotの機能を素早く把握し、プロンプトを自身のニーズに合わせてカスタマイズできます。機能へのアクセスは、SharePoint右下のCopilotボタンまたはチャットペイン内の「+」ボタンから可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;SharePointのCopilotにPrompt Galleryが導入され、すぐに使えるプロンプトが提供される&lt;/li&gt;&lt;li&gt;「作成」「編集」「整理」「自動化」「検索」「分析」などのカテゴリ別プロンプトを探索可能&lt;/li&gt;&lt;li&gt;SharePoint画面右下のCopilotボタンまたはチャットペインの「+」ボタンからギャラリーを開くことが可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583101"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: Learning Agentのパーソナライゼーション機能のアップデート</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579904</link>
+      <guid isPermaLink="false">m365-roadmap-afbb3452653ea7440666</guid>
+      <pubDate>Wed, 16 Dec 2026 00:11:17 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Learning Agentが各ユーザーの学習体験をパーソナライズする機能が追加されます。Teams、チャット、メール、会議のトランスクリプト等のメモリを基に、エージェント内でパーソナライズされたホームページと学習体験を提供します。プレビュー版の提供は2026年11月、一般提供（GA）は2026年12月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Teams、チャット、メール、会議のトランスクリプトのメモリに基づいて学習をパーソナライズ&lt;/li&gt;&lt;li&gt;エージェント内でパーソナライズされたホームページと学習体験を提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579904"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Dataverse: Microsoft Entraエージェントのユーザーアカウントを用いたDataverseエージェントユーザーの作成</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581894</link>
+      <guid isPermaLink="false">m365-roadmap-a14519f42a3e23c6b305</guid>
+      <pubDate>Wed, 16 Dec 2026 00:03:35 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;組織は、エンタープライズ管理されたMicrosoft EntraエージェントIDを使用して、AIエージェントにDataverseデータへのアクセス権を安全に付与できるようになります。エージェントアプリケーションは、最小権限のセキュリティロールを持つDataverseエージェントアプリケーションユーザーとしてプロビジョニングされ、監査証跡を維持しながらセキュリティおよびコンプライアンスポリシーを適用できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft EntraエージェントIDを使用してDataverseエージェントアプリケーションユーザーを作成することが可能になります。&lt;/li&gt;&lt;li&gt;エージェントの能力に基づいた専用かつ最小権限のセキュリティロールを割り当てることができます。&lt;/li&gt;&lt;li&gt;エージェント駆動型のアクションの完全な監査機能と、データアクセスおよび変更のトレーサビリティを提供します。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581894"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Dynamics 365 Contact Center: 自然言語プレイブックによる会話配信のオーケストレーション</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582055</link>
+      <guid isPermaLink="false">m365-roadmap-787f284fd04d8b5c34e4</guid>
+      <pubDate>Wed, 16 Dec 2026 00:03:16 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Dynamics 365 Contact Center&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Contact Centerに、自然言語プレイブックを用いて会話のライフサイクル全体を管理する会話オーケストレーション機能が追加されます。管理者は条件の変化に応じて動的な優先順位のエスカレーションや多角的なオーバーフロー処理、担当者の割り当てなどを自動化できます。これにより、手動での監視を減らしつつ、顧客体験の向上と対応効率化を実現します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;動的な優先順位のエスカレーション: 待ち時間やキューの転送などの条件に基づき、会話の進行に応じて優先度を継続的に再評価して調整します。&lt;/li&gt;&lt;li&gt;複数の条件に基づくオーバーフロー処理: 営業時間外や待ち時間超過などの状況に応じて、コールバックの提供や代替キューへのルーティングなどを自動実行します。&lt;/li&gt;&lt;li&gt;以前に対応した担当者または希望する担当者への割り当て: 履歴や可用性を考慮して、可能な限り過去に対応した担当者へと再接続し、対応の継続性を維持します。&lt;/li&gt;&lt;li&gt;ブルズアイ・ルーティング: 一定時間内に割り当てが行われない場合、スキルや習熟度に基づいて適格な担当者の範囲を段階的に拡大します。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582055"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Dynamics 365 Contact Center</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.128-1 リリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.128-1</link>
@@ -156,6 +226,16 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;販売担当者は Sales Agent 内で自然言語を用いて CRM のレコードを作成、更新、削除できるようになります。会話を離れることなくデータを管理でき、既存の CRM 権限を尊重します。レコード操作はデフォルトで無効化されており、管理者が環境ごとに有効化する必要があります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語リクエストで CRM レコードの作成、更新、削除が可能になる&lt;/li&gt;&lt;li&gt;Sales Agent から別アプリに切り替えることなく CRM データを管理&lt;/li&gt;&lt;li&gt;レコード操作は管理者が明示的に有効化する必要がある&lt;/li&gt;&lt;li&gt;操作は既存の CRM 権限に従う&lt;/li&gt;&lt;li&gt;パブリックプレビューは 2026 年 12 月中旬に予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579900"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>Microsoft 365 Copilot リリースノート（2026年12月15日）</title>
+      <link>https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-15-2026</link>
+      <guid isPermaLink="false">m365-release-notes-0af22d02ec0991366ea1</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの2026年12月15日更新では、ServiceConnectorやチケットコネクターの既存接続編集機能が追加されました。また、プロフィールデータの品質レポート機能や、Project Managerエージェントの基本プラン向け自動ステータスレポート機能が導入されています。さらに、Researcherの出力フォーマットの拡充や、Microsoft Edgeの新しいCopilotタブページのアップグレード、Copilot CoworkへのSalesスキルの追加が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ServiceNowコネクターおよびServiceNow Ticketsコネクターにおいて、新規接続を作成することなく既存接続のURLやロールベースのパーミッションを編集できるようになりました。&lt;/li&gt;&lt;li&gt;Microsoft 365 Organizational Data Serviceに、組織内の人物プロファイル属性の品質や網羅性を可視化するデータ品質レポートが追加されました。&lt;/li&gt;&lt;li&gt;Project Managerエージェントによる自動ステータスレポート機能が基本プランのユーザーにも利用可能になりました。&lt;/li&gt;&lt;li&gt;Researcherエージェントにおいて、生成されたレポートをPowerPoint、PDF、インフォグラフィック、オーディオ概要としてエクスポートする新しい出力フォーマットが追加されました。&lt;/li&gt;&lt;li&gt;Microsoft EdgeのCopilot新しいタブページがアップグレードされ、検索、チャット、厳選された仕事用コンテンツが1つの検索ボックスに統合されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-15-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Release</category>
       <category>high</category>
     </item>
     <item>
@@ -1926,86 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;エンタープライズ管理者は、選択したGitHub Copilotのカスタマイズが、スタンドアロンのユーザー設定やプロジェクト設定ではなく、プラグインまたは管理された設定から提供されるように要求できるようになりました。この機能は、マーケットプレイスの制限などと組み合わせて使用されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;選択したGitHub Copilotのカスタマイズの取得元をプラグインまたは管理された設定に限定することが可能になりました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-16-control-where-github-copilot-customizations-come-from"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot</category>
       <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>VS Code が 2027 年 2 月に Local harness を廃止</title>
-      <link>https://github.blog/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027</link>
-      <guid isPermaLink="false">github-changelog-c04e20070f0fc9a3b030</guid>
-      <pubDate>Mon, 16 Nov 2026 19:22:56 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Visual Studio Code 1.146 では、エディタ内で GitHub Copilot エージェント セッションのモデル、コンテキスト、ツールを調整していた従来のソフトウェアである Local harness が非推奨となり、2027 年 2 月に廃止されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Local harness が非推奨になる&lt;/li&gt;&lt;li&gt;2027 年 2 月に廃止予定&lt;/li&gt;&lt;li&gt;Visual Studio Code 1.146 での変更が適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>仕事におけるAIの実際のコストに関する新しい調査の発表</title>
-      <link>https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/</link>
-      <guid isPermaLink="false">m365-blog-4b5cce1cd5642474ce15</guid>
-      <pubDate>Mon, 16 Nov 2026 16:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotブログにおいて、主要なエンタープライズ向けAIオプションの総コストを比較し、日常および高度なAI作業のコストに影響を与える要因を探る新しい調査が公開されました。この投稿では、職場でのAI導入にかかる実際の費用について考察しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;主要なエンタープライズAIオプションの総コストを比較する新しい調査の公開&lt;/li&gt;&lt;li&gt;日常および高度なAI作業のコストを形作る要因の検証&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>unknown</category>
-      <category>low</category>
-    </item>
-    <item>
-      <title>GitHub MobileのiPhone Duo対応</title>
-      <link>https://github.blog/changelog/2026-11-16-take-github-mobile-with-you-on-iphone-duo</link>
-      <guid isPermaLink="false">github-changelog-7fb1e28de2e6ac9d3d7c</guid>
-      <pubDate>Mon, 16 Nov 2026 14:30:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub MobileがiPhone Duoをサポートしました。展開時に適応するレイアウトと、Copilot、Pull Requests、Issues、Notificationsなどの主要な領域間を移動しやすくする縦型タブが搭載されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;iPhone Duoの展開時に適応するレイアウトに対応&lt;/li&gt;&lt;li&gt;CopilotやPull Requestsなどの主要領域に移動できる縦型タブを追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-16-take-github-mobile-with-you-on-iphone-duo"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.112</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.112</link>
-      <guid isPermaLink="false">github-copilot-cli-444861238</guid>
-      <pubDate>Fri, 13 Nov 2026 23:59:41 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の 1.0.112 版では、エラーメッセージの表示改善やプラグイン管理の不具合修正、コピー機能での書式保持など多数の UI/UX 向上が行われました。また、モデル切替や設定項目の表示が狭い端末でも正しく行われるようになり、macOS のサンドボックス制限に関するヘルプ情報も追加されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;/compact コマンドで失敗した際に、内部プレフィックスを除いたモデルプロバイダーのエラーメッセージが直接表示されるようになった&lt;/li&gt;&lt;li&gt;/plugin マネージャーがロードに失敗したリポジトリプラグインを有効として表示せず、外部マーケットプレイス外のソースでディレクトリが見つからない旨のメッセージも削除された&lt;/li&gt;&lt;li&gt;/copy コマンドで貼り付けた際に、Word、Outlook、Teams へ書式（段落、表、リスト、引用）を保持したまま貼り付けられるようになった&lt;/li&gt;&lt;li&gt;/settings のリスト項目が端末幅 20 列以下でも文字が省略されず全て表示されるよう改善された&lt;/li&gt;&lt;li&gt;/subagents のモデルピッカーが同一エージェントで再度開いた際に入力を受け付け、セッション切替後もプロンプトが保持されるようになった&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.112"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Business Central: Copilotおよびエージェント - 自動貼り付けによる迅速なフォーム入力</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579980</link>
-      <guid isPermaLink="false">m365-roadmap-18a7627fb08c32f71670</guid>
-      <pubDate>Fri, 13 Nov 2026 23:01:18 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Business Centralに、クリップボードの内容からAIで関連情報を識別し適切なフィールドへマッピングする自動貼り付け機能が追加されます。これにより、外部ソースからのデータ入力を効率化し、手動での入力作業を削減します。プレビュー版の提供は2026年12月、一般提供（GA）は2027年4月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;クリップボードにコピーされたテキストやHTMLからAIが関連情報を識別する機能の追加&lt;/li&gt;&lt;li&gt;コピーしたコンテンツから複数の関連フィールドを自動入力し、個別のコピー＆ペースト作業を削減&lt;/li&gt;&lt;li&gt;日常的なBusiness CentralのワークフローにおけるAI支援によるデータ入力の拡張&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579980"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilotの一部モデルの提供終了について</title>
-      <link>https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december</link>
-      <guid isPermaLink="false">github-changelog-862b82cce5532207ebbb</guid>
-      <pubDate>Fri, 13 Nov 2026 20:40:05 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHubは、2026年12月14日に、Copilot Chatやコード補完を含むすべてのGitHub Copilotエクスペリエンスにおいて、特定のモデルの提供を終了します。対象となるモデルや詳細なスケジュールについては、今後のアナウンスをご確認ください。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;2026年12月14日に一部のGitHub Copilotモデルのサポートを終了&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.112-0 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.112-0</link>
-      <guid isPermaLink="false">github-copilot-cli-444656797</guid>
-      <pubDate>Fri, 13 Nov 2026 19:37:45 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.112-0がリリースされました。macOS Ventura以降での起動改善や、モデルごとの推奨コンテキストウィンドウのデフォルト適用、コスト削減を提案する/chronicle機能の強化が行われています。また、プラグイン管理やサンドボックス接続、UI表示に関する多数の不具合修正と安定性向上が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;macOS Ventura 13.5以降でのベストエフォートな起動処理を改善しました。&lt;/li&gt;&lt;li&gt;明示的なコンテキスト選択を維持しつつ、各モデルの推奨コンテキストウィンドウをデフォルトで適用するようにしました。&lt;/li&gt;&lt;li&gt;/chronicle cost-tipsにCopilot Appセッションの包含、利用状況に基づく安価なモデルや推論設定の推奨、ローカル利用状況の早期報告機能を追加しました。&lt;/li&gt;&lt;li&gt;失敗した/compactで内部プレフィックスを除いたモデルプロバイダーのエラーメッセージを表示するように修正しました。&lt;/li&gt;&lt;li&gt;プラグインマネージャーやサンドボックス、/subagents、/settings、/envなどの表示・動作に関する複数の不具合を修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.112-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Sales agentにおける推奨リードおよび商談アクションの発見と実行機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579977</link>
-      <guid isPermaLink="false">m365-roadmap-73b70737ee63e02c13c6</guid>
-      <pubDate>Fri, 13 Nov 2026 19:37:39 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Sales agent内で優先順位付けされたリードや商談の推奨アクションを確認し、同一画面から実行できるようになります。初期リリースでは、Sales qualification agentによるリードへのアプローチアクションと、Sales opportunity agentによる商談リスクアクションが対象となります。推奨アクションはデフォルトで有効化されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Sales agent上で優先順位付けされたリードおよび商談の推奨アクションを一元的に確認可能&lt;/li&gt;&lt;li&gt;推奨アクションの詳細やビジネスコンテキストの確認、およびその場からのアクション実行に対応&lt;/li&gt;&lt;li&gt;初期リリースはSales qualification agentのリード向けアプローチとSales opportunity agentの商談リスクアクションを対象とし、デフォルトで有効化&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579977"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
       <category>medium</category>
     </item>
   </channel>

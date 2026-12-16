@@ -5,9 +5,59 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:14:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:37:37 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/microsoft365.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Agent 365: FinOps - エージェント価値メトリック</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583100</link>
+      <guid isPermaLink="false">m365-roadmap-5a83c12da83af5da1bcd</guid>
+      <pubDate>Wed, 16 Dec 2026 00:25:33 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 管理センターにおいて、管理者はエージェントのAI価値およびタスク完了率のメトリックを閲覧できるようになります。これらのメトリックはエージェントレジストリとエージェント詳細の新しい「コスト」タブに表示され、エージェントのコストと完了した作業を比較することが可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;管理センターのエージェントレジストリおよびエージェント詳細の「コスト」タブでAI価値とタスク完了率のメトリックを表示&lt;/li&gt;&lt;li&gt;エージェントのコストと完了した作業の比較が可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583100"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] SharePointのCopilotにおけるプロンプトギャラリー</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583101</link>
+      <guid isPermaLink="false">m365-roadmap-03d29f4adef6d89be66a</guid>
+      <pubDate>Wed, 16 Dec 2026 00:15:09 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 CopilotのSharePoint向けに、一般的なタスクに対応するすぐに使えるプロンプトを提供する「Prompt Gallery」が追加されます。ユーザーはサイト、ページ、リスト、ライブラリ全体でのCopilotの機能を素早く把握し、プロンプトを自身のニーズに合わせてカスタマイズできます。機能へのアクセスは、SharePoint右下のCopilotボタンまたはチャットペイン内の「+」ボタンから可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;SharePointのCopilotにPrompt Galleryが導入され、すぐに使えるプロンプトが提供される&lt;/li&gt;&lt;li&gt;「作成」「編集」「整理」「自動化」「検索」「分析」などのカテゴリ別プロンプトを探索可能&lt;/li&gt;&lt;li&gt;SharePoint画面右下のCopilotボタンまたはチャットペインの「+」ボタンからギャラリーを開くことが可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583101"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: Learning Agentのパーソナライゼーション機能のアップデート</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579904</link>
+      <guid isPermaLink="false">m365-roadmap-afbb3452653ea7440666</guid>
+      <pubDate>Wed, 16 Dec 2026 00:11:17 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Learning Agentが各ユーザーの学習体験をパーソナライズする機能が追加されます。Teams、チャット、メール、会議のトランスクリプト等のメモリを基に、エージェント内でパーソナライズされたホームページと学習体験を提供します。プレビュー版の提供は2026年11月、一般提供（GA）は2026年12月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Teams、チャット、メール、会議のトランスクリプトのメモリに基づいて学習をパーソナライズ&lt;/li&gt;&lt;li&gt;エージェント内でパーソナライズされたホームページと学習体験を提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579904"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Dataverse: Microsoft Entraエージェントのユーザーアカウントを用いたDataverseエージェントユーザーの作成</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=581894</link>
+      <guid isPermaLink="false">m365-roadmap-a14519f42a3e23c6b305</guid>
+      <pubDate>Wed, 16 Dec 2026 00:03:35 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;組織は、エンタープライズ管理されたMicrosoft EntraエージェントIDを使用して、AIエージェントにDataverseデータへのアクセス権を安全に付与できるようになります。エージェントアプリケーションは、最小権限のセキュリティロールを持つDataverseエージェントアプリケーションユーザーとしてプロビジョニングされ、監査証跡を維持しながらセキュリティおよびコンプライアンスポリシーを適用できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft EntraエージェントIDを使用してDataverseエージェントアプリケーションユーザーを作成することが可能になります。&lt;/li&gt;&lt;li&gt;エージェントの能力に基づいた専用かつ最小権限のセキュリティロールを割り当てることができます。&lt;/li&gt;&lt;li&gt;エージェント駆動型のアクションの完全な監査機能と、データアクセスおよび変更のトレーサビリティを提供します。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=581894"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Dynamics 365 Contact Center: 自然言語プレイブックによる会話配信のオーケストレーション</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582055</link>
+      <guid isPermaLink="false">m365-roadmap-787f284fd04d8b5c34e4</guid>
+      <pubDate>Wed, 16 Dec 2026 00:03:16 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Dynamics 365 Contact Center&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Contact Centerに、自然言語プレイブックを用いて会話のライフサイクル全体を管理する会話オーケストレーション機能が追加されます。管理者は条件の変化に応じて動的な優先順位のエスカレーションや多角的なオーバーフロー処理、担当者の割り当てなどを自動化できます。これにより、手動での監視を減らしつつ、顧客体験の向上と対応効率化を実現します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;動的な優先順位のエスカレーション: 待ち時間やキューの転送などの条件に基づき、会話の進行に応じて優先度を継続的に再評価して調整します。&lt;/li&gt;&lt;li&gt;複数の条件に基づくオーバーフロー処理: 営業時間外や待ち時間超過などの状況に応じて、コールバックの提供や代替キューへのルーティングなどを自動実行します。&lt;/li&gt;&lt;li&gt;以前に対応した担当者または希望する担当者への割り当て: 履歴や可用性を考慮して、可能な限り過去に対応した担当者へと再接続し、対応の継続性を維持します。&lt;/li&gt;&lt;li&gt;ブルズアイ・ルーティング: 一定時間内に割り当てが行われない場合、スキルや習熟度に基づいて適格な担当者の範囲を段階的に拡大します。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582055"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Dynamics 365 Contact Center</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): SharePoint の AI</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=583088</link>
@@ -36,6 +86,16 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;販売担当者は Sales Agent 内で自然言語を用いて CRM のレコードを作成、更新、削除できるようになります。会話を離れることなくデータを管理でき、既存の CRM 権限を尊重します。レコード操作はデフォルトで無効化されており、管理者が環境ごとに有効化する必要があります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語リクエストで CRM レコードの作成、更新、削除が可能になる&lt;/li&gt;&lt;li&gt;Sales Agent から別アプリに切り替えることなく CRM データを管理&lt;/li&gt;&lt;li&gt;レコード操作は管理者が明示的に有効化する必要がある&lt;/li&gt;&lt;li&gt;操作は既存の CRM 権限に従う&lt;/li&gt;&lt;li&gt;パブリックプレビューは 2026 年 12 月中旬に予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579900"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>Microsoft 365 Copilot リリースノート（2026年12月15日）</title>
+      <link>https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-15-2026</link>
+      <guid isPermaLink="false">m365-release-notes-0af22d02ec0991366ea1</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの2026年12月15日更新では、ServiceConnectorやチケットコネクターの既存接続編集機能が追加されました。また、プロフィールデータの品質レポート機能や、Project Managerエージェントの基本プラン向け自動ステータスレポート機能が導入されています。さらに、Researcherの出力フォーマットの拡充や、Microsoft Edgeの新しいCopilotタブページのアップグレード、Copilot CoworkへのSalesスキルの追加が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ServiceNowコネクターおよびServiceNow Ticketsコネクターにおいて、新規接続を作成することなく既存接続のURLやロールベースのパーミッションを編集できるようになりました。&lt;/li&gt;&lt;li&gt;Microsoft 365 Organizational Data Serviceに、組織内の人物プロファイル属性の品質や網羅性を可視化するデータ品質レポートが追加されました。&lt;/li&gt;&lt;li&gt;Project Managerエージェントによる自動ステータスレポート機能が基本プランのユーザーにも利用可能になりました。&lt;/li&gt;&lt;li&gt;Researcherエージェントにおいて、生成されたレポートをPowerPoint、PDF、インフォグラフィック、オーディオ概要としてエクスポートする新しい出力フォーマットが追加されました。&lt;/li&gt;&lt;li&gt;Microsoft EdgeのCopilot新しいタブページがアップグレードされ、検索、チャット、厳選された仕事用コンテンツが1つの検索ボックスに統合されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-15-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Release</category>
       <category>high</category>
     </item>
     <item>
@@ -1944,66 +2004,6 @@
       <guid isPermaLink="false">m365-roadmap-166e7b2b0073cc84817c</guid>
       <pubDate>Fri, 02 Oct 2026 22:01:21 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 CopilotがOutlookに統合され、WordやExcel、PowerPointと同様のエージェント機能を活用して、会話形式でメールの下書き作成や編集、フォーマット調整を行えるようになります。本機能はサイドパネル形式でユーザーと並行して動作します。一般提供（GA）の時期は2026年11月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;会話形式でのメールの下書き作成、推敲、フォーマット調整機能の追加&lt;/li&gt;&lt;li&gt;Word、Excel、PowerPointと共通のエージェント機能によるサポート&lt;/li&gt;&lt;li&gt;ユーザーの作業をサイドバイサイドで支援するUIの提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=573280"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft 365 CopilotのチャットにおけるモデルセレクターからのUBBモデルへのアクセス</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=571400</link>
-      <guid isPermaLink="false">m365-roadmap-c66e0d2622e439eb8bc5</guid>
-      <pubDate>Fri, 02 Oct 2026 22:01:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotのチャット内モデルセレクターから、従量制課金（UBB）を必要とするモデルにアクセスできるようになります。テナント管理者はユーザーがこれらのモデルを利用できるようにクレジットを割り当てる必要があり、ユーザーはクレジットを消費した場合に追加をリクエストできます。一般提供（GA）は2026年10月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;チャットのモデルセレクターからUBBモデルへのアクセスが可能になる&lt;/li&gt;&lt;li&gt;テナント管理者がユーザー向けにクレジットを割り当てる必要がある&lt;/li&gt;&lt;li&gt;割り当てられたクレジットを消費したユーザーは、管理者に追加クレジットをリクエストできる&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=571400"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] [ロードマップ] Microsoft Copilot (Microsoft 365): Sales AgentでのDataverse Business Skillsの利用</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=571394</link>
-      <guid isPermaLink="false">m365-roadmap-a81a766c91c6d87d8ff7</guid>
-      <pubDate>Fri, 02 Oct 2026 22:01:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 CopilotのSales Agentにおいて、Microsoft Dataverseに保存された自然言語の指示である「Business Skills」を利用できるようになります。これにより、組織固有のビジネスプロセスやポリシーに沿ったセールスワークフローの実行や、カスタマイズされた応答の取得が可能になります。管理者はDataverse上でBusiness Skillsを作成、管理し、アクセス権を制御することができます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Sales AgentがMicrosoft DataverseのBusiness Skills（自然言語による指示）をサポート&lt;/li&gt;&lt;li&gt;リード修飾、パイプラインレビュー、アカウントプランニングなどの一般的なセールスワークフローや組織固有の手法を表現可能&lt;/li&gt;&lt;li&gt;管理者がDataverse上でBusiness Skillsの作成、管理、アクセス制御を実施&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=571394"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Edge: 商用利用におけるMicrosoft 365 Copilotを活用したAI駆動型タスク完了機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=561040</link>
-      <guid isPermaLink="false">m365-roadmap-e72e04a3700e8a598642</guid>
-      <pubDate>Fri, 02 Oct 2026 22:01:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Commercial Journeysは、Microsoft EdgeのCopilot新規タブページ上で、AIを活用して未完了や新規、定期的なタスクを文脈に応じたカード形式で積極的に提示します。ユーザーは1クリックでガイド付きの実行フローを開始し、メールやドキュメントなどのすぐに使える成果物を生成して作業を効率化できます。この機能は、Microsoft 365 Copilot Premiumライセンスを持つEdgeユーザーを対象に提供されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot新タブページへの未完了・新規・定期タスクの文脈付きカード表示機能の追加&lt;/li&gt;&lt;li&gt;1クリックで成果物（メール、ドキュメント、プレゼンテーション等）を生成するガイド付き実行フローの提供&lt;/li&gt;&lt;li&gt;Microsoft 365 Copilot Premiumライセンス保有者向けのEdgeでの提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=561040"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Business Central: Payables Agentにおける発注書マッチングの改善</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=573380</link>
-      <guid isPermaLink="false">m365-roadmap-6ce5e8fccee822afdff3</guid>
-      <pubDate>Wed, 30 Sep 2026 23:31:03 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Business CentralのPayables Agentにおける発注書マッチング品質が向上し、金額や予定受入日を考慮した高精度な照合が可能になります。また、下書きの確定動作が既存の転記コントロールと整合され、受領に関する設定がベンダーレベルや発注書ラインレベルへと拡張されます。さらに、数量だけでなく金額に基づく情報提供型の下書き警告も追加されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;行金額（Line Amount）と予定受入日（Expected Receipt Date）を活用した、より精度の高いPOマッチングの実現&lt;/li&gt;&lt;li&gt;「Receipt on Invoice」設定の適用範囲拡大（ベンダーレベルおよびPOラインレベルでの上書きに対応）&lt;/li&gt;&lt;li&gt;未受領ラインによる下書き確定ブロックを回避し、既存の転記コントロールとの整合性を確保&lt;/li&gt;&lt;li&gt;数量および金額の不一致に基づく、情報提供型の下書き警告の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=573380"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Salesのツール、スキル、プラグインがCopilot Coworkで利用可能に</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=573373</link>
-      <guid isPermaLink="false">m365-roadmap-704d5c53269144075b06</guid>
-      <pubDate>Wed, 30 Sep 2026 23:31:03 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;更新されたSalesプラグインにより、Copilot Cowork内でDynamics 365 Salesのコンテキスト、アクション、ガイド付きワークフローが利用可能になりました。販売担当者は、アプリケーションを切り替えることなく、作業のフロー内で直接販売データの確認やサポートされているアクションの実行が行えます。これらの機能は、Salesアプリ向けの更新されたMOSパッケージを通じて展開され、管理者は一元的な管理が可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot CoworkでDynamics 365 Salesのコンテキスト、アクション、ガイド付きワークフローが利用可能になった&lt;/li&gt;&lt;li&gt;Dynamics 365 MCPサーバー経由で公開されたツールを呼び出し、販売データの取得やアクションの実行を実現&lt;/li&gt;&lt;li&gt;Salesアプリ向けの更新されたMOSパッケージを通じて展開され、管理者が管理可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=573373"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Business Central: Copilot とエージェント - エージェントUIエクスペリエンスの更新</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=573372</link>
-      <guid isPermaLink="false">m365-roadmap-6bbf27c4decb77a7a241</guid>
-      <pubDate>Wed, 30 Sep 2026 23:31:03 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Business CentralにおけるCopilotとエージェントのUI体験が更新されます。アバターのグループ化や新規タスク開始のための専用アクションにより、エージェントの管理が容易になります。この機能は2026年10月に一般提供（GA）される予定です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;アバターのグループ化によるエージェント管理の簡素化&lt;/li&gt;&lt;li&gt;新規タスクを開始するための専用アクションの追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=573372"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>

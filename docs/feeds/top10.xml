@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:37:37 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -69,6 +69,16 @@
       <category>high</category>
     </item>
     <item>
+      <title>Microsoft 365 Copilot リリースノート（2026年12月15日）</title>
+      <link>https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-15-2026</link>
+      <guid isPermaLink="false">m365-release-notes-0af22d02ec0991366ea1</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの2026年12月15日更新では、ServiceConnectorやチケットコネクターの既存接続編集機能が追加されました。また、プロフィールデータの品質レポート機能や、Project Managerエージェントの基本プラン向け自動ステータスレポート機能が導入されています。さらに、Researcherの出力フォーマットの拡充や、Microsoft Edgeの新しいCopilotタブページのアップグレード、Copilot CoworkへのSalesスキルの追加が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ServiceNowコネクターおよびServiceNow Ticketsコネクターにおいて、新規接続を作成することなく既存接続のURLやロールベースのパーミッションを編集できるようになりました。&lt;/li&gt;&lt;li&gt;Microsoft 365 Organizational Data Serviceに、組織内の人物プロファイル属性の品質や網羅性を可視化するデータ品質レポートが追加されました。&lt;/li&gt;&lt;li&gt;Project Managerエージェントによる自動ステータスレポート機能が基本プランのユーザーにも利用可能になりました。&lt;/li&gt;&lt;li&gt;Researcherエージェントにおいて、生成されたレポートをPowerPoint、PDF、インフォグラフィック、オーディオ概要としてエクスポートする新しい出力フォーマットが追加されました。&lt;/li&gt;&lt;li&gt;Microsoft EdgeのCopilot新しいタブページがアップグレードされ、検索、チャット、厳選された仕事用コンテンツが1つの検索ボックスに統合されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-15-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Release</category>
+      <category>high</category>
+    </item>
+    <item>
       <title>GitHub Copilot CLI v1.0.126 更新情報</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.126</link>
       <guid isPermaLink="false">github-copilot-cli-481998454</guid>
@@ -94,16 +104,6 @@
       <guid isPermaLink="false">m365-roadmap-1b70f9d2165e730e440a</guid>
       <pubDate>Fri, 11 Dec 2026 23:02:19 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft Purviewのデータ損失防止（DLP）ポリシーがMicrosoft Coworkに適用され、プロンプト内でアップロード、参照、添付されたファイルの機密情報タイプ（SIT）が評価されるようになります。ポリシーに一致したファイルはモデル処理前にブロックされ、機密情報を含むファイルは外部Web検索から除外されます。既存のCopilot DLPポリシー設定が再利用され、一致状況は監査およびアクティビティエクスプローラーに記録されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft Coworkでアップロード、参照、添付されたファイルの機密情報タイプ（SIT）を評価&lt;/li&gt;&lt;li&gt;ポリシーに一致した場合、ファイル内容がモデルに到達する前に処理をブロック&lt;/li&gt;&lt;li&gt;機密情報を含むファイルを外部Web検索から除外&lt;/li&gt;&lt;li&gt;既存のMicrosoft PurviewでのCopilot DLPポリシー設定の再利用と、監査・アクティビティエクスプローラーへの一致記録&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=580459"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft 365 CopilotによるDynamics 365 finance and operationsのERPデータ統合機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582070</link>
-      <guid isPermaLink="false">m365-roadmap-6b725466b37473151017</guid>
-      <pubDate>Fri, 11 Dec 2026 00:03:54 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot ChatがDynamics 365 finance and operationsに直接統合され、自然言語によるERPデータの操作や検索が可能になります。ERPデータとMicrosoft 365の職場情報を組み合わせることで、迅速な意思決定と業務の効率化を支援します。アシスタントは既存のセキュリティロールと環境境界を遵守し、管理者は標準的な環境ガバナンスでロールアウトとアクセスを制御できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Dynamics 365 finance and operationsのサイドペインにMicrosoft 365 Copilot Chatを直接埋め込み&lt;/li&gt;&lt;li&gt;自然言語による質問を通じたERPデータの検索、ページ遷移、フィルタ適用、主要なインサイトの要約&lt;/li&gt;&lt;li&gt;メール、会議、ドキュメント、Teamsの会話などの職場情報とERPインテリジェンスの結合&lt;/li&gt;&lt;li&gt;残高の取得、仕訳伝票の要約、異常値のハイライト、ドキュメントチェーンの追跡、承認ブロックの特定によるワークフローの迅速化&lt;/li&gt;&lt;li&gt;既存のセキュリティロールと組織的アクセス権限の遵守&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582070"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>high</category>

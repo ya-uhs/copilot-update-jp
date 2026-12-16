@@ -1,5 +1,113 @@
 [
   {
+    "id": "github-copilot-cli-484022136",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128-1",
+    "published_at": "2026-12-15T23:18:48Z",
+    "title_original": "GitHub Copilot CLI v1.0.128-1",
+    "excerpt_original": "**Fixed** - Switch to an available Copilot model when your current model is retired or disabled for your account. - Wait until active `!` shell commands finish before responding to background task completions. - Avoid a second approval prompt in Assisted Permissions when you approve an eligible shell command that accesses paths outside your workspace.",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.128-1 リリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.128-1がリリースされました。今回のアップデートでは、モデルが無効化または終了した際の自動切り替え機能の修正や、シェルコマンド完了時の処理の改善が行われています。また、アシスト付き権限における二重承認プロンプトの回避などの不具合修正が含まれています。",
+    "changes": [
+      "現在のモデルが終了または無効化された際、利用可能なCopilotモデルへ切り替えるように修正",
+      "バックグラウンドタスク完了に応答する前に、アクティブな「!」シェルコマンドの終了を待つように修正",
+      "ワークスペース外のパスにアクセスするシェルコマンドを承認した際、アシスト付き権限での2回目の承認プロンプトが表示されないように回避"
+    ],
+    "target_user": [
+      "Developer",
+      "GitHub Copilot CLI User"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:15Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:14Z"
+  },
+  {
+    "id": "github-changelog-dc51ba5fe899cd54984c",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+    "published_at": "2026-12-15T21:59:30Z",
+    "title_original": "GitHub Copilot models deprecated on December 14, 2026",
+    "excerpt_original": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "GitHub Copilotモデルの提供終了（2026年12月14日）",
+    "summary_ja": "2026年12月14日より、GitHub Copilot Chatやインライン編集、エージェントモード、コード補完など、大半のGitHub Copilot機能において特定のモデルが非推奨となります。対象にはClaude Haikuなどが含まれます。",
+    "changes": [
+      "2026年12月14日付けで特定のGitHub Copilotモデルが非推奨となります。",
+      "対象範囲はCopilot Chat、インライン編集、質問およびエージェントモード、コード補完などの大半のCopilot機能です。"
+    ],
+    "target_user": [
+      "GitHub Copilot users",
+      "developers"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:16Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:15Z"
+  },
+  {
+    "id": "github-changelog-c90111fea0167f288594",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+    "published_at": "2026-12-15T21:31:11Z",
+    "title_original": "Kimi K3.1 Pro is now available in GitHub Copilot",
+    "excerpt_original": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "GA",
+    "title_ja": "GitHub CopilotでKimi K3.1 Proが利用可能に",
+    "summary_ja": "Moonshot AIのオープンウェイトモデル「Kimi K3.1 Pro」がGitHub Copilotで一般提供（GA）開始されました。このモデルは、複数ステップのコーディングタスクに対応するように設計されています。",
+    "changes": [
+      "GitHub CopilotでKimi K3.1 Proが利用可能になった",
+      "複数ステップのコーディングタスク向けモデルが追加された"
+    ],
+    "target_user": [
+      "GitHub Copilot users",
+      "developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:17Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:16Z"
+  },
+  {
+    "id": "github-copilot-cli-483838548",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128-0",
+    "published_at": "2026-12-15T20:27:48Z",
+    "title_original": "GitHub Copilot CLI v1.0.128-0",
+    "excerpt_original": "**Added** - Let organizations configure new CLI sessions to prefer a user's saved model over the organization's default. **Improved** - PowerShell commands start faster on Windows. On PowerShell 7.6 and later, Copilot-launched shells no longer support debugger attachment through the default named pipe. - The /model picker shows when models are loading and lets you retry if they fail to load. - Improve pasting non-PNG images from the clipboard, including Windows bitmaps - Assisted shell approval prompts summarize what long or compound commands do before you decide whether to run them. - Assisted Permissions prompts less often for eligible read-only PowerShell commands and Git commands that use `git -C` to inspect workspace directories. **Fixed** - Copilot CLI can save and vote on memories even when a valid memory scope or vote direction matches a redacted value. - Prevent repeated automatic context compaction when it does not free up space, and skip compaction when switching models in sessions without enough conversation history. - Stop recurring schedules after eight consecutive access denials or invalid request bodies, with a warning that explains why - Remote CLI sessions follow the host's approval and plugin policies instead of applying policies from your local machine.",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.128-0のリリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.128-0がリリースされました。組織がユーザーの保存済みモデルをデフォルトよりも優先するようCLIセッションを設定できる機能が追加され、PowerShellでの起動速度や画像・クリップボードの貼り付け処理が改善されています。また、メモリ保存や自動コンテキスト圧縮、リモートセッションにおけるポリシー適用に関する不具合が修正されました。",
+    "changes": [
+      "組織設定で、新しいCLIセッションにて組織のデフォルトよりもユーザーの保存済みモデルを優先できるようになりました。",
+      "WindowsでのPowerShellコマンドの起動速度が向上し、モデルピッカーでのローディング表示と再試行機能が追加されました。",
+      "クリップボードからの非PNG画像（Windowsビットマップを含む）の貼り付け処理が改善されました。",
+      "長大または複合的なコマンドの実行前に内容を要約するアシスト付きシェル承認プロンプトが追加されました。",
+      "メモリの保存・投票機能や、自動コンテキスト圧縮、リモートCLIセッションのポリシー適用に関する不具合が修正されました。"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI users",
+      "Developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:24Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:17Z"
+  },
+  {
     "id": "vscode-ed8dc978060340f63e22",
     "source": "VS Code Release Notes",
     "source_url": "https://code.visualstudio.com/updates/v1_151",
@@ -29,6 +137,135 @@
     "source_id": "vscode",
     "family": "github",
     "translation_attempted_at": "2026-12-15T15:54:50Z"
+  },
+  {
+    "id": "github-changelog-dc19ae5c1f6c5151fdde",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+    "published_at": "2026-12-15T15:42:40Z",
+    "title_original": "GitHub Copilot now supports computer use in cloud sessions",
+    "excerpt_original": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "GitHub Copilot がクラウド セッションでのコンピュータ使用をサポート",
+    "summary_ja": "GitHub Copilot は、ローカル環境を構築せずに、クラウド上でアプリケーションの実行、テスト、デバッグを依頼できるようになりました。これにより、ユーザーはクラウドセッション内でコードを直接操作できます。",
+    "changes": [
+      "クラウドセッションでアプリケーションの実行、テスト、デバッグが可能になった",
+      "ローカル環境のセットアップが不要となった"
+    ],
+    "target_user": [
+      "Developers",
+      "Software engineers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:26Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:24Z"
+  },
+  {
+    "id": "github-changelog-d4f489df885427cb6a10",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+    "published_at": "2026-12-15T15:42:40Z",
+    "title_original": "Agent Merge in the cloud adds review fixes and easier rollout",
+    "excerpt_original": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and… The post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "Agent Merge（クラウド版）にレビュー修正機能と容易なロールアウトが追加",
+    "summary_ja": "GitHub CopilotのAgent Merge機能（クラウド版）が更新され、プルリクエストのブロック要因を自動修正する機能に加えて、レビュー修正やより簡単なロールアウトが可能になりました。これにより、プルリクエストのマージプロセスを迅速化します。",
+    "changes": [
+      "プルリクエストの自動修正機能によりマージを迅速化",
+      "レビュー修正機能と容易なロールアウトを追加"
+    ],
+    "target_user": [
+      "開発者",
+      "GitHub利用者"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:27Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:26Z"
+  },
+  {
+    "id": "github-changelog-1410664e048693da25bb",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+    "published_at": "2026-12-15T15:42:40Z",
+    "title_original": "Copilot Automations: easier sharing and new tools",
+    "excerpt_original": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches. The post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "Copilot Automations：共有の簡易化と新ツール",
+    "summary_ja": "GitHub Copilot Automationsにおいて、リポジトリ間での自動化設定のコピーやリンクによる共有が可能になりました。さらに、IssueやPull Requestの成果物との連携、およびブランチの切り替え機能が追加されています。",
+    "changes": [
+      "リポジトリ間での自動化設定のコピーとリンクによる共有機能の追加",
+      "IssueおよびPull Requestの成果物との連携機能の追加",
+      "ブランチの切り替え機能の追加"
+    ],
+    "target_user": [
+      "GitHub Copilot users",
+      "Developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:28Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:27Z"
+  },
+  {
+    "id": "github-changelog-2fbae71b311c5790a4f3",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+    "published_at": "2026-12-15T15:42:40Z",
+    "title_original": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+    "excerpt_original": "In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut… The post Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "GA",
+    "title_ja": "Copilotコードレビュー: Max、Adaptive、セキュリティスキャンが一般提供開始、新たな30%割引を提供",
+    "summary_ja": "GitHub Copilotのコードレビュー機能において、Adaptive review effort、Max review effort、Secret Protection AI Scanを含む5つの機能が一般提供（GA）開始となりました。また、自動化に関する新たな30%割引が導入されています。",
+    "changes": [
+      "Adaptive review effort、Max review effort、Secret Protection AI Scanを含む5つのCopilot Code Review機能が一般提供（GA）を開始",
+      "新しい30%割引（aut…）が適用開始"
+    ],
+    "target_user": [
+      "developers"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:29Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:28Z"
+  },
+  {
+    "id": "github-changelog-524514cc47a8e17a6440",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+    "published_at": "2026-12-15T15:42:40Z",
+    "title_original": "GitHub Noodles is in technical preview",
+    "excerpt_original": "GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together. The post GitHub Noodles is in technical preview appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "Preview",
+    "title_ja": "GitHub Noodlesがテクニカルプレビューとして提供開始",
+    "summary_ja": "GitHub Noodlesのテクニカルプレビューが開始されました。GitHubは、コミットやプルリクエスト、レビュー、チェックを通じて、コードの記録システムとしての役割を果たしてきました。これらのプリミティブにより、チームはソフトウェアに対する信頼を共有することが可能になります。",
+    "changes": [
+      "GitHub Noodlesのテクニカルプレビューが開始"
+    ],
+    "target_user": [
+      "開発者",
+      "エンジニアリングチーム"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:33Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:29Z"
   },
   {
     "id": "github-copilot-cli-483226613",
@@ -16671,240 +16908,225 @@
     "translation_attempted_at": "2026-09-29T10:23:55Z"
   },
   {
-    "id": "github-changelog-dc51ba5fe899cd54984c",
+    "id": "github-changelog-a38f3b5d0480b2a3de44",
     "source": "GitHub Changelog",
-    "source_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
-    "published_at": "2026-12-15T21:59:30Z",
-    "title_original": "GitHub Copilot models deprecated on December 14, 2026",
-    "excerpt_original": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog .",
+    "source_url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+    "published_at": "2026-12-16T02:12:13Z",
+    "title_original": "On-demand secret scanning expands to VS Code Chat",
+    "excerpt_original": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog .",
     "product": "GitHub Copilot",
     "status": "unknown",
-    "title_ja": "GitHub Copilotモデルの提供終了（2026年12月14日）",
-    "summary_ja": "2026年12月14日より、GitHub Copilot Chatやインライン編集、エージェントモード、コード補完など、大半のGitHub Copilot機能において特定のモデルが非推奨となります。対象にはClaude Haikuなどが含まれます。",
+    "title_ja": "オンデマンドシークレットスキャンがVS Code Chatに拡大",
+    "summary_ja": "オンデマンドシークレットスキャンがVS Code ChatのCopilot harnessセッションに拡張されました。これはCopilot CLI、Copilotアプリ、およびサポートされているCopilot SDKインテグレーションでの既存のサポートに加わるものです。本機能は引き続きオプトイン形式で利用可能です。",
     "changes": [
-      "2026年12月14日付けで特定のGitHub Copilotモデルが非推奨となります。",
-      "対象範囲はCopilot Chat、インライン編集、質問およびエージェントモード、コード補完などの大半のCopilot機能です。"
-    ],
-    "target_user": [
-      "GitHub Copilot users",
-      "developers"
-    ],
-    "importance": "high",
-    "translated": true,
-    "processed_at": "2026-12-16T00:00:16Z",
-    "source_id": "github-changelog",
-    "family": "github",
-    "translation_attempted_at": "2026-12-16T00:00:15Z"
-  },
-  {
-    "id": "github-changelog-c90111fea0167f288594",
-    "source": "GitHub Changelog",
-    "source_url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-    "published_at": "2026-12-15T21:31:11Z",
-    "title_original": "Kimi K3.1 Pro is now available in GitHub Copilot",
-    "excerpt_original": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog .",
-    "product": "GitHub Copilot",
-    "status": "GA",
-    "title_ja": "GitHub CopilotでKimi K3.1 Proが利用可能に",
-    "summary_ja": "Moonshot AIのオープンウェイトモデル「Kimi K3.1 Pro」がGitHub Copilotで一般提供（GA）開始されました。このモデルは、複数ステップのコーディングタスクに対応するように設計されています。",
-    "changes": [
-      "GitHub CopilotでKimi K3.1 Proが利用可能になった",
-      "複数ステップのコーディングタスク向けモデルが追加された"
-    ],
-    "target_user": [
-      "GitHub Copilot users",
-      "developers"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-16T00:00:17Z",
-    "source_id": "github-changelog",
-    "family": "github",
-    "translation_attempted_at": "2026-12-16T00:00:16Z"
-  },
-  {
-    "id": "github-changelog-dc19ae5c1f6c5151fdde",
-    "source": "GitHub Changelog",
-    "source_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
-    "published_at": "2026-12-15T15:42:40Z",
-    "title_original": "GitHub Copilot now supports computer use in cloud sessions",
-    "excerpt_original": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog .",
-    "product": "GitHub Copilot",
-    "status": "unknown",
-    "title_ja": "GitHub Copilot がクラウド セッションでのコンピュータ使用をサポート",
-    "summary_ja": "GitHub Copilot は、ローカル環境を構築せずに、クラウド上でアプリケーションの実行、テスト、デバッグを依頼できるようになりました。これにより、ユーザーはクラウドセッション内でコードを直接操作できます。",
-    "changes": [
-      "クラウドセッションでアプリケーションの実行、テスト、デバッグが可能になった",
-      "ローカル環境のセットアップが不要となった"
+      "VS Code ChatのCopilot harnessセッションにおけるオンデマンドシークレットスキャンのサポートを追加"
     ],
     "target_user": [
       "Developers",
-      "Software engineers"
+      "VS Code Users"
     ],
     "importance": "medium",
     "translated": true,
-    "processed_at": "2026-12-16T00:00:26Z",
+    "processed_at": "2026-12-16T04:37:20Z",
     "source_id": "github-changelog",
     "family": "github",
-    "translation_attempted_at": "2026-12-16T00:00:24Z"
+    "translation_attempted_at": "2026-12-16T04:37:18Z"
   },
   {
-    "id": "github-changelog-d4f489df885427cb6a10",
-    "source": "GitHub Changelog",
-    "source_url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
-    "published_at": "2026-12-15T15:42:40Z",
-    "title_original": "Agent Merge in the cloud adds review fixes and easier rollout",
-    "excerpt_original": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and… The post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub Blog .",
-    "product": "GitHub Copilot",
-    "status": "unknown",
-    "title_ja": "Agent Merge（クラウド版）にレビュー修正機能と容易なロールアウトが追加",
-    "summary_ja": "GitHub CopilotのAgent Merge機能（クラウド版）が更新され、プルリクエストのブロック要因を自動修正する機能に加えて、レビュー修正やより簡単なロールアウトが可能になりました。これにより、プルリクエストのマージプロセスを迅速化します。",
+    "id": "github-copilot-cli-484140336",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128-2",
+    "published_at": "2026-12-16T01:47:26Z",
+    "title_original": "GitHub Copilot CLI v1.0.128-2",
+    "excerpt_original": "**Added** - Add Agent Plugins 1.1 support, including portable hooks and skills, plus MCP profiles and extensions. - Attach WAV, MP3, M4A, WebM, and Ogg recordings to prompts when using GPT-6.3 Astra. **Improved** - With device policy, Copilot enters the alternate screen after settings load. Terminal hosts that wait for alternate-screen entry must also handle process exit. **Removed** - Replace RUNNER_LOG_LEVEL_NONE, RUNNER_LOG_LEVEL_ERROR, RUNNER_LOG_LEVEL_WARNING, RUNNER_LOG_LEVEL_INFO, and RUNNER_LOG_LEVEL_DEBUG with RunnerLogLevel values.",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.128-2 リリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.128-2がリリースされました。Agent Plugins 1.1のサポート追加、GPT-6.3 Astra使用時の音声ファイル添付機能の実装、デバイスポリシー適用時の挙動改善、およびランナーログレベルの変更が行われました。",
     "changes": [
-      "プルリクエストの自動修正機能によりマージを迅速化",
-      "レビュー修正機能と容易なロールアウトを追加"
-    ],
-    "target_user": [
-      "開発者",
-      "GitHub利用者"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-16T00:00:27Z",
-    "source_id": "github-changelog",
-    "family": "github",
-    "translation_attempted_at": "2026-12-16T00:00:26Z"
-  },
-  {
-    "id": "github-changelog-1410664e048693da25bb",
-    "source": "GitHub Changelog",
-    "source_url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
-    "published_at": "2026-12-15T15:42:40Z",
-    "title_original": "Copilot Automations: easier sharing and new tools",
-    "excerpt_original": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches. The post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog .",
-    "product": "GitHub Copilot",
-    "status": "unknown",
-    "title_ja": "Copilot Automations：共有の簡易化と新ツール",
-    "summary_ja": "GitHub Copilot Automationsにおいて、リポジトリ間での自動化設定のコピーやリンクによる共有が可能になりました。さらに、IssueやPull Requestの成果物との連携、およびブランチの切り替え機能が追加されています。",
-    "changes": [
-      "リポジトリ間での自動化設定のコピーとリンクによる共有機能の追加",
-      "IssueおよびPull Requestの成果物との連携機能の追加",
-      "ブランチの切り替え機能の追加"
-    ],
-    "target_user": [
-      "GitHub Copilot users",
-      "Developers"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-16T00:00:28Z",
-    "source_id": "github-changelog",
-    "family": "github",
-    "translation_attempted_at": "2026-12-16T00:00:27Z"
-  },
-  {
-    "id": "github-changelog-2fbae71b311c5790a4f3",
-    "source": "GitHub Changelog",
-    "source_url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
-    "published_at": "2026-12-15T15:42:40Z",
-    "title_original": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-    "excerpt_original": "In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut… The post Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount appeared first on The GitHub Blog .",
-    "product": "GitHub Copilot",
-    "status": "GA",
-    "title_ja": "Copilotコードレビュー: Max、Adaptive、セキュリティスキャンが一般提供開始、新たな30%割引を提供",
-    "summary_ja": "GitHub Copilotのコードレビュー機能において、Adaptive review effort、Max review effort、Secret Protection AI Scanを含む5つの機能が一般提供（GA）開始となりました。また、自動化に関する新たな30%割引が導入されています。",
-    "changes": [
-      "Adaptive review effort、Max review effort、Secret Protection AI Scanを含む5つのCopilot Code Review機能が一般提供（GA）を開始",
-      "新しい30%割引（aut…）が適用開始"
+      "Agent Plugins 1.1（ポータブルフック、スキル、MCPプロファイル、拡張機能）のサポートを追加",
+      "GPT-6.3 Astra使用時にWAV、MP3、M4A、WebM、Ogg形式の録音ファイルをプロンプトへ添付可能に",
+      "デバイスポリシー適用時に設定読み込み後Copilotが代替画面に入るよう改善",
+      "RUNNER_LOG_LEVELの各定数をRunnerLogLevel値に置き換え"
     ],
     "target_user": [
       "developers"
     ],
-    "importance": "high",
-    "translated": true,
-    "processed_at": "2026-12-16T00:00:29Z",
-    "source_id": "github-changelog",
-    "family": "github",
-    "translation_attempted_at": "2026-12-16T00:00:28Z"
-  },
-  {
-    "id": "github-changelog-524514cc47a8e17a6440",
-    "source": "GitHub Changelog",
-    "source_url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
-    "published_at": "2026-12-15T15:42:40Z",
-    "title_original": "GitHub Noodles is in technical preview",
-    "excerpt_original": "GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together. The post GitHub Noodles is in technical preview appeared first on The GitHub Blog .",
-    "product": "GitHub Copilot",
-    "status": "Preview",
-    "title_ja": "GitHub Noodlesがテクニカルプレビューとして提供開始",
-    "summary_ja": "GitHub Noodlesのテクニカルプレビューが開始されました。GitHubは、コミットやプルリクエスト、レビュー、チェックを通じて、コードの記録システムとしての役割を果たしてきました。これらのプリミティブにより、チームはソフトウェアに対する信頼を共有することが可能になります。",
-    "changes": [
-      "GitHub Noodlesのテクニカルプレビューが開始"
-    ],
-    "target_user": [
-      "開発者",
-      "エンジニアリングチーム"
-    ],
     "importance": "medium",
     "translated": true,
-    "processed_at": "2026-12-16T00:00:33Z",
-    "source_id": "github-changelog",
-    "family": "github",
-    "translation_attempted_at": "2026-12-16T00:00:29Z"
-  },
-  {
-    "id": "github-copilot-cli-484022136",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128-1",
-    "published_at": "2026-12-15T23:18:48Z",
-    "title_original": "GitHub Copilot CLI v1.0.128-1",
-    "excerpt_original": "**Fixed** - Switch to an available Copilot model when your current model is retired or disabled for your account. - Wait until active `!` shell commands finish before responding to background task completions. - Avoid a second approval prompt in Assisted Permissions when you approve an eligible shell command that accesses paths outside your workspace.",
-    "product": "GitHub Copilot CLI",
-    "status": "Pre-release",
-    "title_ja": "GitHub Copilot CLI v1.0.128-1 リリース",
-    "summary_ja": "GitHub Copilot CLI v1.0.128-1がリリースされました。今回のアップデートでは、モデルが無効化または終了した際の自動切り替え機能の修正や、シェルコマンド完了時の処理の改善が行われています。また、アシスト付き権限における二重承認プロンプトの回避などの不具合修正が含まれています。",
-    "changes": [
-      "現在のモデルが終了または無効化された際、利用可能なCopilotモデルへ切り替えるように修正",
-      "バックグラウンドタスク完了に応答する前に、アクティブな「!」シェルコマンドの終了を待つように修正",
-      "ワークスペース外のパスにアクセスするシェルコマンドを承認した際、アシスト付き権限での2回目の承認プロンプトが表示されないように回避"
-    ],
-    "target_user": [
-      "Developer",
-      "GitHub Copilot CLI User"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-16T00:00:15Z",
+    "processed_at": "2026-12-16T04:37:23Z",
     "source_id": "github-copilot-cli",
     "family": "github",
-    "translation_attempted_at": "2026-12-16T00:00:14Z"
+    "translation_attempted_at": "2026-12-16T04:37:20Z"
   },
   {
-    "id": "github-copilot-cli-483838548",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128-0",
-    "published_at": "2026-12-15T20:27:48Z",
-    "title_original": "GitHub Copilot CLI v1.0.128-0",
-    "excerpt_original": "**Added** - Let organizations configure new CLI sessions to prefer a user's saved model over the organization's default. **Improved** - PowerShell commands start faster on Windows. On PowerShell 7.6 and later, Copilot-launched shells no longer support debugger attachment through the default named pipe. - The /model picker shows when models are loading and lets you retry if they fail to load. - Improve pasting non-PNG images from the clipboard, including Windows bitmaps - Assisted shell approval prompts summarize what long or compound commands do before you decide whether to run them. - Assisted Permissions prompts less often for eligible read-only PowerShell commands and Git commands that use `git -C` to inspect workspace directories. **Fixed** - Copilot CLI can save and vote on memories even when a valid memory scope or vote direction matches a redacted value. - Prevent repeated automatic context compaction when it does not free up space, and skip compaction when switching models in sessions without enough conversation history. - Stop recurring schedules after eight consecutive access denials or invalid request bodies, with a warning that explains why - Remote CLI sessions follow the host's approval and plugin policies instead of applying policies from your local machine.",
-    "product": "GitHub Copilot CLI",
-    "status": "Pre-release",
-    "title_ja": "GitHub Copilot CLI v1.0.128-0のリリース",
-    "summary_ja": "GitHub Copilot CLI v1.0.128-0がリリースされました。組織がユーザーの保存済みモデルをデフォルトよりも優先するようCLIセッションを設定できる機能が追加され、PowerShellでの起動速度や画像・クリップボードの貼り付け処理が改善されています。また、メモリ保存や自動コンテキスト圧縮、リモートセッションにおけるポリシー適用に関する不具合が修正されました。",
+    "id": "m365-release-notes-0af22d02ec0991366ea1",
+    "source": "Microsoft 365 Copilot Release Notes",
+    "source_url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-15-2026",
+    "published_at": "2026-12-15T00:00:00Z",
+    "title_original": "Microsoft 365 Copilot release notes — December 15, 2026",
+    "excerpt_original": "Updates released between December 2, 2026, and December 15, 2026. Microsoft 365 admin center Edit capability for URL property for ServiceNow connectors [Web] Earlier admins had to create a new connection for ServiceNow connectors to use the URL customization feature; now they can edit existing connections and define default URLs. Details: What changed: Admins can now edit the URL property on existing ServiceNow connector connections and define default URLs. Previously, using URL customization required creating a new connection. This change reduces the need to recreate existing connector configurations while maintaining established connection settings. Why: Organizations often need to update URL settings after deployment. Allowing edits on existing connections reduces administrative effort and simplifies connector management. Try this: Open the Microsoft 365 admin center and locate your ServiceNow connector connection. Edit the existing connection and update the URL property as needed. Save the connection and define the default URLs for users. Why this matters: Administrators can update URL settings without rebuilding existing ServiceNow connector connections. Business impact: Teams spend less time recreating connector configurations when URL requirements change. Personal impact: Admins can make URL updates faster and avoid repeating connection setup steps. Edit capability for defining permissions in ServiceNow Tickets Connector [Web] Earlier admins created a new connection for using the roles-based permissions feature for ServiceNow Tickets connector. Now, they can easily edit existing connections to define the permissions based on roles for the selected tables for ingestion. Details: What changed: Admins can now edit existing ServiceNow Tickets Connector connections to define role-based permissions for selected tables used for ingestion. Previously, using role-based permissions required creating a new connection. This update simplifies permission management while helping maintain appropriate access controls for ingested ServiceNow ticket data. Why: Organizations need to adjust permissions as data access requirements change. Allowing edits to existing connections reduces administrative effort and supports consistent security management without recreating connections. Try this: Open the Microsoft 365 admin center and locate the existing ServiceNow Tickets Connector connection. Edit the connection and review role-based permissions for the selected tables. Save the updated configuration to apply the revised permissions. Why this matters: Admins can update access controls on existing connections without rebuilding connector configurations. Business impact: Teams can maintain connector permissions more efficiently and adapt access controls with less administrative overhead. Personal impact: Administrators spend less time recreating connections when permission requirements change. Data Quality Report for Microsoft 365 Profile Data [Web] The new report provides organizational data administrators, People Administrators, and AI Administrators with visibility into the completeness and quality of people attributes available in Microsoft 365. Administrators can use these insights to identify data gaps, improve attribute coverage, and help ensure users and AI-powered experiences have access to accurate organizational information. Key benefits: Monitor the health and completeness of people profile attributes across the organization. Identify missing or incomplete organizational data that may impact user and AI experiences. Improve discoverability and organizational understanding in People Card and Org Explorer. Help increase the effectiveness of Microsoft 365 Copilot and Microsoft 365 Cowork by improving the quality of underlying people data. This feature is available to Organizational Data Administrators, People Administrators, and AI Administrators through Microsoft 365 Organizational Data Service. Details: What changed: Microsoft 365 Organizational Data Service now includes a data quality report that provides visibility into the completeness and quality of people profile attributes across the organization. Previously, administrators had less centralized insight into attribute coverage and data gaps that can affect Microsoft 365 experiences. The report helps Organizational Data Administrators, People Administrators, and AI Administrators identify missing or incomplete organizational data. Better profile data quality supports more accurate information in People Card, Org Explorer, Microsoft 365 Copilot, and Microsoft 365 Cowork. Why: People data is used across Microsoft 365 experiences to help users discover colleagues, understand organizational structures, and access relevant information. This report helps administrators identify and address data quality issues so users and AI-powered experiences can rely on more complete organizational information. Try this: Open the Microsoft 365 admin center, navigate to Microsoft 365 Organizational Data Service. Select the Data Overview for Microsoft 365. Examine people profile attribute coverage to identify missing or incomplete data. Update organizational data sources to improve attribute completeness and accuracy. Why this matters: Accurate and complete people data improves organizational visibility and supports better outcomes across Microsoft 365 experiences. Business impact: Organizations can identify profile data gaps earlier and improve the quality of information used by employees and AI-powered tools. Personal impact: Users can more easily find colleagues and benefit from more accurate organizational information in daily Microsoft 365 workflows. Microsoft 365 Copilot PMA status report for basic plans [Web] PMA status report is a new feature in the Project Manager agent that automates the creation of status reports for your plans, streamlining how you generate, view, modify, and share summaries based on project progress, key milestones, and upcoming tasks; the feature is now available to basic plan users and includes improvements informed by feedback from the premium plan experience. Details: What changed: Project Manager agent now provides automated status reports for basic plans. Previously, this experience was available in premium plans; it is now surfaced for basic plan users. Users can generate, view, modify, and share reports that summarize plan progress, key milestones, and upcoming tasks. The released experience also includes improvements based on feedback from existing users. Why: Creating status updates manually can take significant time and may lead to inconsistent reporting. Automated report generation helps teams produce concise summaries that reflect current plan activity and upcoming work. Try this: Open a plan in Planner and generate a status report with Project Manager agent. Review the generated summary and update the report as needed. Share the status report with stakeholders to communicate progress and upcoming tasks. Why this matters: More users can create consistent project status updates directly from plan data without manual report preparation. Business impact: Teams using basic plans can standardize project reporting and improve visibility into progress, milestones, and upcoming work. Personal impact: You spend less time compiling project updates and more time acting on current plan information. Researcher Output Formats [Web] The Researcher Agent in Microsoft 365 Copilot empowers users to create rich, detailed reports on any topic they choose whether from work or web content. We are introducing new output formats in the Researcher Agent that will allow users to export and consume generated reports in their preferred formats. Users will be able to export their Researcher reports to PowerPoint, PDF, Infographic or an Audio Overview. We are also updating the UX for previously existing output formats- Word and Pages. Details: What changed: Researcher now supports exporting generated reports to PowerPoint, PDF, Infographic, and Audio Overview formats. Previously available Word and Pages outputs remain available and receive user experience updates. Users can choose the format that best fits how they share, present, or consume research results from work and web content. Why: People consume information in different ways depending on their audience and task. Adding more output formats reduces the need for manual conversion and helps users share research in a format that matches their workflow. Try this: Open Researcher in Microsoft 365 Copilot and generate a report on a topic. Select an export option and choose PowerPoint, PDF, Infographic, or Audio Overview. Review the updated Word and Pages export experience for document-based outputs. Why this matters: Users can move from research to sharing results more quickly by selecting the format that best suits their needs. Business impact: Teams can distribute research findings in presentation, document, visual, or audio formats without creating separate versions manually. Personal impact: Users spend less time reformatting reports and can consume information in the format they prefer. Microsoft Edge: Upgraded Copilot new tab page [Web] Search, chat, and explore the web from one search box with Copilot-suggested actions and curated work content to help your users get things done faster on the Copilot new tab page. Users will see upgraded Copilot new tab page functionality and features. Details: What changed: The Copilot new tab page in Microsoft Edge now integrates search, chat, and web exploration into a single search box. It offers Copilot-suggested actions and displays curated work content to streamline user tasks. Previously, these functions were separated, requiring multiple steps to access relevant information and tools. Why: This upgrade reduces the time and effort needed to switch between different tools and interfaces. Users can now: Access search, chat, and work content seamlessly from one location. Benefit from AI-driven suggestions that anticipate their needs. Try this: Open a new tab in Microsoft Edge to view the upgraded Copilot page. Use the single search box to enter queries or start a chat. Explore the curated work content presented on the page for quick access to relevant information. Why this matters: Combining search, chat, and curated content in one place helps users complete tasks more efficiently without switching contexts. Business impact: Teams experience improved productivity by reducing task switching and accessing relevant information faster within Microsoft Edge. Personal impact: Users save time and reduce friction by interacting with search, chat, and work content from a unified interface. Use Sales skills in Copilot Cowork [Web] The Dynamics 365 Sales plugin is installed by default in Copilot Cowork and helps sellers understand customer context, prioritize work, and identify recommended next actions. Details: What changed: Copilot Cowork now includes Dynamics 365 Sales skills through a plugin that is installed by default. Administrators control who can access Copilot Cowork, and users with access can use sales-focused skills without gathering information manually from multiple systems. The skills provide customer, opportunity, lead, account, activity, and pipeline context. Users can identify risks, engagement patterns, changes requiring attention, performance trends, and recommended next actions. Why: Sales teams often switch between customer relationship management (CRM), email, meetings, calendars, and collaboration tools to understand sales activity. This change brings relevant business context together within Copilot Cowork to support faster decisions. Try this: Open Copilot Cowork and ask for a summary of an opportunity or account. Review pipeline insights to identify risks and changes requiring attention. Request recommended next actions based on available sales context. Why this matters: Sellers can understand customer and pipeline status",
+    "product": "Microsoft 365 Copilot",
+    "status": "Release",
+    "title_ja": "Microsoft 365 Copilot リリースノート（2026年12月15日）",
+    "summary_ja": "Microsoft 365 Copilotの2026年12月15日更新では、ServiceConnectorやチケットコネクターの既存接続編集機能が追加されました。また、プロフィールデータの品質レポート機能や、Project Managerエージェントの基本プラン向け自動ステータスレポート機能が導入されています。さらに、Researcherの出力フォーマットの拡充や、Microsoft Edgeの新しいCopilotタブページのアップグレード、Copilot CoworkへのSalesスキルの追加が行われました。",
     "changes": [
-      "組織設定で、新しいCLIセッションにて組織のデフォルトよりもユーザーの保存済みモデルを優先できるようになりました。",
-      "WindowsでのPowerShellコマンドの起動速度が向上し、モデルピッカーでのローディング表示と再試行機能が追加されました。",
-      "クリップボードからの非PNG画像（Windowsビットマップを含む）の貼り付け処理が改善されました。",
-      "長大または複合的なコマンドの実行前に内容を要約するアシスト付きシェル承認プロンプトが追加されました。",
-      "メモリの保存・投票機能や、自動コンテキスト圧縮、リモートCLIセッションのポリシー適用に関する不具合が修正されました。"
+      "ServiceNowコネクターおよびServiceNow Ticketsコネクターにおいて、新規接続を作成することなく既存接続のURLやロールベースのパーミッションを編集できるようになりました。",
+      "Microsoft 365 Organizational Data Serviceに、組織内の人物プロファイル属性の品質や網羅性を可視化するデータ品質レポートが追加されました。",
+      "Project Managerエージェントによる自動ステータスレポート機能が基本プランのユーザーにも利用可能になりました。",
+      "Researcherエージェントにおいて、生成されたレポートをPowerPoint、PDF、インフォグラフィック、オーディオ概要としてエクスポートする新しい出力フォーマットが追加されました。",
+      "Microsoft EdgeのCopilot新しいタブページがアップグレードされ、検索、チャット、厳選された仕事用コンテンツが1つの検索ボックスに統合されました。"
     ],
     "target_user": [
-      "GitHub Copilot CLI users",
+      "Administrators",
+      "Organizational Data Administrators",
+      "People Administrators",
+      "AI Administrators",
+      "Basic plan users",
+      "Sellers",
+      "Users"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-16T04:37:37Z",
+    "source_id": "m365-release-notes",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-16T04:37:35Z"
+  },
+  {
+    "id": "m365-roadmap-5a83c12da83af5da1bcd",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583100",
+    "published_at": "2026-12-16T00:25:33Z",
+    "title_original": "[Roadmap] Microsoft Agent 365: FinOps - Agent value metrics",
+    "excerpt_original": "Admins can view AI value and task completion rate metrics for agents in the Microsoft 365 admin center. The metrics appear in the agent registry and in a new Cost tab in agent details, allowing admins to compare what an agent costs with the work it completes. GA date: April CY2027 Preview date: February CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft Agent 365: FinOps - エージェント価値メトリック",
+    "summary_ja": "Microsoft 365 管理センターにおいて、管理者はエージェントのAI価値およびタスク完了率のメトリックを閲覧できるようになります。これらのメトリックはエージェントレジストリとエージェント詳細の新しい「コスト」タブに表示され、エージェントのコストと完了した作業を比較することが可能です。",
+    "changes": [
+      "管理センターのエージェントレジストリおよびエージェント詳細の「コスト」タブでAI価値とタスク完了率のメトリックを表示",
+      "エージェントのコストと完了した作業の比較が可能に"
+    ],
+    "target_user": [
+      "Administrators"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T04:37:24Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-16T04:37:23Z"
+  },
+  {
+    "id": "m365-roadmap-03d29f4adef6d89be66a",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583101",
+    "published_at": "2026-12-16T00:15:09Z",
+    "title_original": "[Roadmap] SharePoint: Prompt Gallery in Copilot",
+    "excerpt_original": "The Prompt Gallery in Copilot in SharePoint offers ready-to-use prompts for common SharePoint tasks. It helps users get started quickly, discover what Copilot can do across sites, pages, lists, and libraries, and customize prompts to fit their needs. Users can open the Prompt Gallery from the Copilot button in the bottom-right corner of SharePoint or the + button in the Copilot chat pane, then explore prompts across categories such as Create, Edit, Organize, Automate, Find, and Analyze. GA date: January CY2026",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] SharePointのCopilotにおけるプロンプトギャラリー",
+    "summary_ja": "Microsoft 365 CopilotのSharePoint向けに、一般的なタスクに対応するすぐに使えるプロンプトを提供する「Prompt Gallery」が追加されます。ユーザーはサイト、ページ、リスト、ライブラリ全体でのCopilotの機能を素早く把握し、プロンプトを自身のニーズに合わせてカスタマイズできます。機能へのアクセスは、SharePoint右下のCopilotボタンまたはチャットペイン内の「+」ボタンから可能です。",
+    "changes": [
+      "SharePointのCopilotにPrompt Galleryが導入され、すぐに使えるプロンプトが提供される",
+      "「作成」「編集」「整理」「自動化」「検索」「分析」などのカテゴリ別プロンプトを探索可能",
+      "SharePoint画面右下のCopilotボタンまたはチャットペインの「+」ボタンからギャラリーを開くことが可能"
+    ],
+    "target_user": [
+      "SharePoint users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T04:37:30Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-16T04:37:24Z"
+  },
+  {
+    "id": "m365-roadmap-afbb3452653ea7440666",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=579904",
+    "published_at": "2026-12-16T00:11:17Z",
+    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Learning Agent personalization updates",
+    "excerpt_original": "Learning Agent now personalizes learning for each user. Based on the memory across Teams, chats, emails, meeting transcripts, it provides a personalized homepage and learning experience in the agent. GA date: December CY2026 Preview date: November CY2026",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft 365 Copilot: Learning Agentのパーソナライゼーション機能のアップデート",
+    "summary_ja": "Learning Agentが各ユーザーの学習体験をパーソナライズする機能が追加されます。Teams、チャット、メール、会議のトランスクリプト等のメモリを基に、エージェント内でパーソナライズされたホームページと学習体験を提供します。プレビュー版の提供は2026年11月、一般提供（GA）は2026年12月に予定されています。",
+    "changes": [
+      "Teams、チャット、メール、会議のトランスクリプトのメモリに基づいて学習をパーソナライズ",
+      "エージェント内でパーソナライズされたホームページと学習体験を提供"
+    ],
+    "target_user": [
+      "Microsoft 365 Copilot users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T04:37:31Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-16T04:37:30Z"
+  },
+  {
+    "id": "m365-roadmap-a14519f42a3e23c6b305",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=581894",
+    "published_at": "2026-12-16T00:03:35Z",
+    "title_original": "[Roadmap] Microsoft Dataverse: Create Dataverse agent users with Microsoft Entra agent 's user account",
+    "excerpt_original": "Organizations can securely deploy AI agents to access and interact with Dataverse data by using enterprise‑managed Microsoft Entra agent identities. This feature enables Entra agent applications to be provisioned as Dataverse agent application users with dedicated, least‑privileged security roles based on their intended capabilities. This feature ensures agents have only the access required to perform tasks autonomously or on behalf of users. By using identity‑based role assignment and full auditing of agent‑driven actions, organizations can enforce security and compliance policies across both human users and AI agents while maintaining traceability of data access and changes within Dataverse environments. More info: https://learn.microsoft.com/en-us/power-platform/admin/create-users#agent-users-preview GA date: March CY2027 Preview date: January CY2026",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft Dataverse: Microsoft Entraエージェントのユーザーアカウントを用いたDataverseエージェントユーザーの作成",
+    "summary_ja": "組織は、エンタープライズ管理されたMicrosoft EntraエージェントIDを使用して、AIエージェントにDataverseデータへのアクセス権を安全に付与できるようになります。エージェントアプリケーションは、最小権限のセキュリティロールを持つDataverseエージェントアプリケーションユーザーとしてプロビジョニングされ、監査証跡を維持しながらセキュリティおよびコンプライアンスポリシーを適用できます。",
+    "changes": [
+      "Microsoft EntraエージェントIDを使用してDataverseエージェントアプリケーションユーザーを作成することが可能になります。",
+      "エージェントの能力に基づいた専用かつ最小権限のセキュリティロールを割り当てることができます。",
+      "エージェント駆動型のアクションの完全な監査機能と、データアクセスおよび変更のトレーサビリティを提供します。"
+    ],
+    "target_user": [
+      "Administrators",
       "Developers"
     ],
     "importance": "medium",
     "translated": true,
-    "processed_at": "2026-12-16T00:00:24Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-16T00:00:17Z"
+    "processed_at": "2026-12-16T04:37:34Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-16T04:37:31Z"
+  },
+  {
+    "id": "m365-roadmap-787f284fd04d8b5c34e4",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582055",
+    "published_at": "2026-12-16T00:03:16Z",
+    "title_original": "[Roadmap] Dynamics 365 Contact Center: Orchestrate conversation distribution with natural language playbooks",
+    "excerpt_original": "Conversation orchestration in Dynamics 365 Contact Center keeps every conversation actively managed throughout its lifecycle, from initiation through resolution. Instead of applying fixed rules at different stages of a conversation journey, conversation orchestration monitors each conversation as conditions evolve, like wait time increases, fast-filling queues, or service representatives going offline, and responds automatically with the right action. For example, administrators can define the intent using natural-language playbooks as follows: \"If a premium customer waits for more than three minutes and no senior agents are available, increase their priority and offer a callback.\" Conversation orchestration then handles how it's run in real time. You can configure playbooks per scenario through guided templates that keep instructions focused and reliable. Built-in validation catches conflicts before anything goes live, so that you confidently publish changes without needing to test every edge case manually. The key capabilities are as follows: Dynamic priority escalation : In traditional systems, conversation priority is typically set once, at entry, and never revisited. This means a customer who has been waiting for 10 minutes competes for the same expert as another customer who has just arrived, and a conversation that’s transferred mid-journey resets to whatever the new queue's default priority is. Dynamic priority escalation fixes this by continuously re-evaluating priority as the conversation progresses. You define the conditions such as wait time thresholds, queue transfers, customer tier, or other context and conversation orchestration adjusts priority automatically throughout the conversation lifecycle. High-value or long-waiting customers move forward without anyone watching the queue manually. Overflow handling across multiple conditions : Conversation orchestration supports a broader set of business triggered overflow conditions, allowing organizations to respond intelligently as queue conditions change. Administrators can define actions when a queue is outside operating hours, when all representatives in a queue are signed out or unavailable, when queue wait time exceeds a defined threshold, or when the number of waiting conversations surpasses a specified limit. Depending on the situation, orchestration can automatically offer callbacks, route conversations to alternate queues, expand assignment eligibility, notify supervisors, or deliver contextual customer messages. This ensures customers are never left waiting without a defined path forward. Admins can also configure overflow handling for direct inward dial calls now, when reps are not available or don't accept the calls. Assign to a previously engaged or preferred representative : Customers often need to repeat information when they are connected to a new representative for every interaction. Conversation orchestration helps maintain continuity by reconnecting customers with previously engaged or preferred representatives whenever possible. Assignment decisions take into account historical interactions, queue membership alignment, representative availability, and workload capacity. For asynchronous conversations, organizations can choose to honor representative presence status and active conversation limits before reconnecting customers, ensuring returning conversations are assigned only when the preferred representative has capacity to engage. When the preferred or previously engaged representative is unavailable, conversations seamlessly fall back to the next best qualified representative. This reduces customer effort, improves resolution efficiency, and delivers a more personalized support experience. Bullseye routing : Finding the right representative often requires balancing expertise with response times. Bullseye routing enables organizations to gradually expand the pool of eligible representatives when a conversation isn't assigned within a defined timeframe. Administrators can define progressive routing rings that begin with the most qualified representatives and then expand to broader groups based on skills, proficiency levels, teams, or other business criteria. This approach maximizes the likelihood of connecting customers with the best-qualified representative while ensuring conversations don't wait indefinitely for a specific resource. These capabilities are the first in a broad and growing set of orchestration scenarios that conversation orchestration will support across the full conversation lifecycle, spanning overflow management, priority handling, assignment strategies, in-conversation messaging, and escalation. Each new capability builds on the same natural-language playbook foundation, so organizations can adopt new scenarios without rebuilding what they have already configured. More info: https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/configure-conversation-orchestration GA date: January CY2027",
+    "product": "Dynamics 365 Contact Center",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Dynamics 365 Contact Center: 自然言語プレイブックによる会話配信のオーケストレーション",
+    "summary_ja": "Dynamics 365 Contact Centerに、自然言語プレイブックを用いて会話のライフサイクル全体を管理する会話オーケストレーション機能が追加されます。管理者は条件の変化に応じて動的な優先順位のエスカレーションや多角的なオーバーフロー処理、担当者の割り当てなどを自動化できます。これにより、手動での監視を減らしつつ、顧客体験の向上と対応効率化を実現します。",
+    "changes": [
+      "動的な優先順位のエスカレーション: 待ち時間やキューの転送などの条件に基づき、会話の進行に応じて優先度を継続的に再評価して調整します。",
+      "複数の条件に基づくオーバーフロー処理: 営業時間外や待ち時間超過などの状況に応じて、コールバックの提供や代替キューへのルーティングなどを自動実行します。",
+      "以前に対応した担当者または希望する担当者への割り当て: 履歴や可用性を考慮して、可能な限り過去に対応した担当者へと再接続し、対応の継続性を維持します。",
+      "ブルズアイ・ルーティング: 一定時間内に割り当てが行われない場合、スキルや習熟度に基づいて適格な担当者の範囲を段階的に拡大します。"
+    ],
+    "target_user": [
+      "Administrator",
+      "Contact Center Manager"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T04:37:35Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-16T04:37:34Z"
   }
 ]

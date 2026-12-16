@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:37:37 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>オンデマンドシークレットスキャンがVS Code Chatに拡大</title>
+      <link>https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/</link>
+      <guid isPermaLink="false">github-changelog-a38f3b5d0480b2a3de44</guid>
+      <pubDate>Wed, 16 Dec 2026 02:12:13 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;オンデマンドシークレットスキャンがVS Code ChatのCopilot harnessセッションに拡張されました。これはCopilot CLI、Copilotアプリ、およびサポートされているCopilot SDKインテグレーションでの既存のサポートに加わるものです。本機能は引き続きオプトイン形式で利用可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;VS Code ChatのCopilot harnessセッションにおけるオンデマンドシークレットスキャンのサポートを追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.128-2 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.128-2</link>
+      <guid isPermaLink="false">github-copilot-cli-484140336</guid>
+      <pubDate>Wed, 16 Dec 2026 01:47:26 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.128-2がリリースされました。Agent Plugins 1.1のサポート追加、GPT-6.3 Astra使用時の音声ファイル添付機能の実装、デバイスポリシー適用時の挙動改善、およびランナーログレベルの変更が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Agent Plugins 1.1（ポータブルフック、スキル、MCPプロファイル、拡張機能）のサポートを追加&lt;/li&gt;&lt;li&gt;GPT-6.3 Astra使用時にWAV、MP3、M4A、WebM、Ogg形式の録音ファイルをプロンプトへ添付可能に&lt;/li&gt;&lt;li&gt;デバイスポリシー適用時に設定読み込み後Copilotが代替画面に入るよう改善&lt;/li&gt;&lt;li&gt;RUNNER_LOG_LEVELの各定数をRunnerLogLevel値に置き換え&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.128-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.128-1 リリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.128-1</link>
@@ -1987,26 +2007,6 @@
       <category>GitHub Copilot CLI</category>
       <category>Pre-release</category>
       <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.104-0 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.104-0</link>
-      <guid isPermaLink="false">github-copilot-cli-422196361</guid>
-      <pubDate>Fri, 23 Oct 2026 18:49:26 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.104-0がリリースされました。実験的モードを有効にしなくてもAssisted Permissionsを利用できるようになり、保存されたAuto設定が無効な場合にデフォルト設定へフォールバックする修正が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;実験的モードを有効にしなくてもAssisted Permissionsを利用可能に改善&lt;/li&gt;&lt;li&gt;保存されたAuto設定が利用できない場合、毎ターンの失敗を避けてデフォルト設定にフォールバックするよう修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.104-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot in Visual Studio 9月アップデート</title>
-      <link>https://github.blog/changelog/2026-10-22-github-copilot-in-visual-studio-september-update-2</link>
-      <guid isPermaLink="false">github-changelog-a45f5dfbc3465c866620</guid>
-      <pubDate>Fri, 23 Oct 2026 00:17:51 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;2026年9月のGitHub Copilot in Visual Studioのアップデートにより、チャット画面から直接プルリクエストの確認や、チームで信頼されているAIモデルの利用、脆弱なパッケージの即座の修正が可能になりました。開発作業における可視性と効率性が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;チャットを離れることなくプルリクエストを探索可能に&lt;/li&gt;&lt;li&gt;チームが信頼するAIモデルの利用に対応&lt;/li&gt;&lt;li&gt;Visual Studioが検知した脆弱なパッケージの即時修正機能を追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-22-github-copilot-in-visual-studio-september-update-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>
