@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:02:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:44:22 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub CopilotアプリにおけるMCP Appsの導入</title>
+      <link>https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/</link>
+      <guid isPermaLink="false">github-changelog-bc49ea63ef2e6feb7204</guid>
+      <pubDate>Wed, 16 Dec 2026 16:50:08 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Public Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotアプリ内で、インタラクティブなModel Context Protocol (MCP) Appsを利用できるようになりました。この機能は現在パブリックプレビューとして提供されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub CopilotアプリでインタラクティブなMCP Appsの利用が可能になりました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>Public Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.128</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.128</link>
@@ -1997,16 +2007,6 @@
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
       <category>low</category>
-    </item>
-    <item>
-      <title>2026年11月16日のGitHub Copilotモデルの非推奨化</title>
-      <link>https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026</link>
-      <guid isPermaLink="false">github-changelog-ff1caf51baeac277f598</guid>
-      <pubDate>Mon, 16 Nov 2026 20:25:20 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilotは、Copilot Chatやインライン編集、エージェントモード、コード補完などの大部分の機能において、特定のモデルを非推奨としました。この変更は2026年11月16日より適用されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;大半のGitHub Copilot機能において特定モデルが非推奨化された&lt;/li&gt;&lt;li&gt;影響を受ける機能にはCopilot Chat、インライン編集、askおよびagentモード、コード補完が含まれる&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>high</category>
     </item>
   </channel>
 </rss>
