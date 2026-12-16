@@ -17128,5 +17128,33 @@
     "source_id": "m365-release-notes",
     "family": "microsoft365",
     "translation_attempted_at": "2026-09-29T10:23:55Z"
+  },
+  {
+    "id": "github-copilot-cli-484814577",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128",
+    "published_at": "2026-12-16T13:07:11Z",
+    "title_original": "GitHub Copilot CLI v1.0.128",
+    "excerpt_original": "2026-12-16 - Add Agent Plugins 1.1 support, including portable hooks and skills, plus MCP profiles and extensions. - Attach WAV, MP3, M4A, WebM, and Ogg recordings to prompts when using GPT-6.3 Astra. - Let organizations configure new CLI sessions to prefer a user's saved model over the organization's default. - Switch to an available Copilot model when your current model is retired or disabled for your account. - Wait until active `!` shell commands finish before responding to background task completions. - Avoid a second approval prompt in Assisted Permissions when you approve an eligible shell command that accesses paths outside your workspace. - Copilot CLI can save and vote on memories even when a valid memory scope or vote direction matches a redacted value. - Prevent repeated automatic context compaction when it does not free up space, and skip compaction when switching models in sessions without enough conversation history. - Stop recurring schedules after eight consecutive access denials or invalid request bodies, with a warning that explains why - Remote CLI sessions follow the host's approval and plugin policies instead of applying policies from your local machine. - With device policy, Copilot enters the alternate screen after settings load. Terminal hosts that wait for alternate-screen entry must also handle process exit. - PowerShell commands start faster on Windows. On PowerShell 7.6 and later, Copilot-launched shells no longer support debugger attachment through the default named pipe. - The /model picker shows when models are loading and lets you retry if they fail to load. - Improve pasting non-PNG images from the clipboard, including Windows bitmaps - Assisted shell approval prompts summarize what long or compound commands do before you decide whether to run them. - Assisted Permissions prompts less often for eligible read-only PowerShell commands and Git commands that use `git -C` to inspect workspace directories. - Replace RUNNER_LOG_LEVEL_NONE, RUNNER_LOG_LEVEL_ERROR, RUNNER_LOG_LEVEL_WARNING, RUNNER_LOG_LEVEL_INFO, and RUNNER_LOG_LEVEL_DEBUG with RunnerLogLevel values.",
+    "product": "GitHub Copilot CLI",
+    "status": "Release",
+    "title_ja": "GitHub Copilot CLI v1.0.128",
+    "summary_ja": "このリリースでは Agent Plugins 1.1 のサポートや音声ファイルのプロンプト添付機能が追加され、組織単位でユーザーの保存モデルを優先できる設定が可能になりました。また、モデルが廃止された際の自動切替や、Assisted Permissions の承認プロンプト頻度の削減など、操作性と安全性が向上しています。",
+    "changes": [
+      "Agent Plugins 1.1 をサポートし、ポータブルフックとスキル、MCP プロファイルと拡張機能を利用可能にした。",
+      "GPT-6.3 Astra 使用時に WAV、MP3、M4A、WebM、Ogg の音声ファイルをプロンプトに添付できるようにした。",
+      "組織が CLI セッションでユーザーの保存済みモデルを組織デフォルトより優先する設定を行えるようにした。",
+      "現在のモデルが廃止または無効化された場合に利用可能な Copilot モデルへ自動切替える。",
+      "Assisted Permissions の承認プロンプト頻度を削減し、長いコマンドの概要を提示するようにした。"
+    ],
+    "target_user": [
+      "Developers"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-16T15:02:57Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T15:02:54Z"
   }
 ]

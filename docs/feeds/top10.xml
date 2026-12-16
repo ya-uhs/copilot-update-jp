@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:37:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:02:58 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.128</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.128</link>
+      <guid isPermaLink="false">github-copilot-cli-484814577</guid>
+      <pubDate>Wed, 16 Dec 2026 13:07:11 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;このリリースでは Agent Plugins 1.1 のサポートや音声ファイルのプロンプト添付機能が追加され、組織単位でユーザーの保存モデルを優先できる設定が可能になりました。また、モデルが廃止された際の自動切替や、Assisted Permissions の承認プロンプト頻度の削減など、操作性と安全性が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Agent Plugins 1.1 をサポートし、ポータブルフックとスキル、MCP プロファイルと拡張機能を利用可能にした。&lt;/li&gt;&lt;li&gt;GPT-6.3 Astra 使用時に WAV、MP3、M4A、WebM、Ogg の音声ファイルをプロンプトに添付できるようにした。&lt;/li&gt;&lt;li&gt;組織が CLI セッションでユーザーの保存済みモデルを組織デフォルトより優先する設定を行えるようにした。&lt;/li&gt;&lt;li&gt;現在のモデルが廃止または無効化された場合に利用可能な Copilot モデルへ自動切替える。&lt;/li&gt;&lt;li&gt;Assisted Permissions の承認プロンプト頻度を削減し、長いコマンドの概要を提示するようにした。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.128"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub Copilotモデルの提供終了（2026年12月14日）</title>
       <link>https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/</link>
@@ -96,16 +106,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;OpenAIの最新モデルであるGPT-6.3 Astraが、GitHub Copilotで一般提供（GA）開始されました。本モデルは、エージェント型コーディング、長時間実行されるタスク、およびターミナル作業向けに設計されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAIのGPT-6.3 AstraモデルがGitHub Copilotで利用可能に&lt;/li&gt;&lt;li&gt;エージェント型コーディング、長時間タスク、ターミナル作業に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot</category>
       <category>GA</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Purview データ損失防止：CoworkプロンプトおよびWeb検索における機密ファイルの保護</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=580459</link>
-      <guid isPermaLink="false">m365-roadmap-1b70f9d2165e730e440a</guid>
-      <pubDate>Fri, 11 Dec 2026 23:02:19 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft Purviewのデータ損失防止（DLP）ポリシーがMicrosoft Coworkに適用され、プロンプト内でアップロード、参照、添付されたファイルの機密情報タイプ（SIT）が評価されるようになります。ポリシーに一致したファイルはモデル処理前にブロックされ、機密情報を含むファイルは外部Web検索から除外されます。既存のCopilot DLPポリシー設定が再利用され、一致状況は監査およびアクティビティエクスプローラーに記録されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft Coworkでアップロード、参照、添付されたファイルの機密情報タイプ（SIT）を評価&lt;/li&gt;&lt;li&gt;ポリシーに一致した場合、ファイル内容がモデルに到達する前に処理をブロック&lt;/li&gt;&lt;li&gt;機密情報を含むファイルを外部Web検索から除外&lt;/li&gt;&lt;li&gt;既存のMicrosoft PurviewでのCopilot DLPポリシー設定の再利用と、監査・アクティビティエクスプローラーへの一致記録&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=580459"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
       <category>high</category>
     </item>
   </channel>

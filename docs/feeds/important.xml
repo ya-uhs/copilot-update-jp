@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:37:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:02:58 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/important.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.128</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.128</link>
+      <guid isPermaLink="false">github-copilot-cli-484814577</guid>
+      <pubDate>Wed, 16 Dec 2026 13:07:11 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;このリリースでは Agent Plugins 1.1 のサポートや音声ファイルのプロンプト添付機能が追加され、組織単位でユーザーの保存モデルを優先できる設定が可能になりました。また、モデルが廃止された際の自動切替や、Assisted Permissions の承認プロンプト頻度の削減など、操作性と安全性が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Agent Plugins 1.1 をサポートし、ポータブルフックとスキル、MCP プロファイルと拡張機能を利用可能にした。&lt;/li&gt;&lt;li&gt;GPT-6.3 Astra 使用時に WAV、MP3、M4A、WebM、Ogg の音声ファイルをプロンプトに添付できるようにした。&lt;/li&gt;&lt;li&gt;組織が CLI セッションでユーザーの保存済みモデルを組織デフォルトより優先する設定を行えるようにした。&lt;/li&gt;&lt;li&gt;現在のモデルが廃止または無効化された場合に利用可能な Copilot モデルへ自動切替える。&lt;/li&gt;&lt;li&gt;Assisted Permissions の承認プロンプト頻度を削減し、長いコマンドの概要を提示するようにした。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.128"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub Copilotモデルの提供終了（2026年12月14日）</title>
       <link>https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/</link>
@@ -994,16 +1004,6 @@
       <guid isPermaLink="false">m365-release-notes-dbdb0cf94353ec1b9114</guid>
       <pubDate>Wed, 15 Jul 2026 00:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの2026年7月15日更新では、Agent Builderで作成したエージェントの組織内ストアへの提出機能や、Copilot Prompt Galleryでの全社向けプロンプト公開機能が追加されました。また、Microsoft Edgeのデザイン刷新、Model Context Protocol（MCP）を用いたOfficeアプリでのエージェント利用、およびConfluenceやServiceNowにおける階層的アクセス権（ネストされた権限）のサポートが導入されています。さらに、管理センターのコネクタタブから連合型Copilotコネクタ（MCPベース）の展開と管理が可能になりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Agent Builderで作成したカスタムエージェントを、Microsoft 365 管理センターでの審査・承認を経てAgent Storeへ提出および公開可能になりました。&lt;/li&gt;&lt;li&gt;管理者がCopilot Prompt Galleryを通じて、企業向けのプロンプトコレクションをテナント内の全ユーザーに向けて公開できるようになりました。&lt;/li&gt;&lt;li&gt;Microsoft Edge（バージョン149）が、CopilotやBingと共通するデザイン言語（スペーシング、角丸、フォント、既定の色など）へと刷新されました。&lt;/li&gt;&lt;li&gt;Word、Excel、PowerPoint、Outlook、Catalystにおいて、Model Context Protocol（MCP）で構築されたエージェントの直接利用が可能になりました。&lt;/li&gt;&lt;li&gt;ConfluenceおよびServiceNowコネクタで階層的アクセス権（ネストされた権限）がサポートされ、親レベルの権限評価が行われるようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-15-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>Microsoft 365 Copilot リリースノート（2026年7月1日）</title>
-      <link>https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-01-2026</link>
-      <guid isPermaLink="false">m365-release-notes-121e6c489d6d40530f1c</guid>
-      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの2026年7月1日更新では、AI生成コンテンツへのウォーターマーク追加や、Windowsタスクバーでの長期実行エージェントタスクの表示機能が導入されました。また、Copilot NotebooksからのPowerPointおよびWord文書の直接作成やマインドマップ機能、生成ファイルへの機密ラベル自動継承などが追加されています。さらに、宣言型エージェントのプロンプト定期実行や部門情報に基づくCopilot検索、iOSでのアクションボタンやSiriによる迅速なアプリ起動が可能になりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;AI生成された動画および音声コンテンツに対して、組織のポリシー設定に基づいてウォーターマークを追加できるようになりました。&lt;/li&gt;&lt;li&gt;Windowsのタスクバーで、エージェント型ワークフローの長期実行タスクの状態アイコンや進捗インジケーターを確認できるようになりました。&lt;/li&gt;&lt;li&gt;アナリストやアイデアコーチなどの宣言型エージェントに対して、繰り返しのプロンプトをスケジュール設定できるようになりました。&lt;/li&gt;&lt;li&gt;Copilot Notebooksに収集したコンテンツから、PowerPointおよびWordの構造化された編集可能なドキュメントを直接生成できるようになりました。&lt;/li&gt;&lt;li&gt;Copilot NotebooksおよびOneNoteで、トピックやテーマを視覚的に整理するインタラクティブなマインドマップを利用できるようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-01-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Release</category>
       <category>high</category>
