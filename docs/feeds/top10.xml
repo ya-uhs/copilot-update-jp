@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:54:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:33 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilotモデルの提供終了（2026年12月14日）</title>
+      <link>https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/</link>
+      <guid isPermaLink="false">github-changelog-dc51ba5fe899cd54984c</guid>
+      <pubDate>Tue, 15 Dec 2026 21:59:30 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;2026年12月14日より、GitHub Copilot Chatやインライン編集、エージェントモード、コード補完など、大半のGitHub Copilot機能において特定のモデルが非推奨となります。対象にはClaude Haikuなどが含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;2026年12月14日付けで特定のGitHub Copilotモデルが非推奨となります。&lt;/li&gt;&lt;li&gt;対象範囲はCopilot Chat、インライン編集、質問およびエージェントモード、コード補完などの大半のCopilot機能です。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>high</category>
+    </item>
     <item>
       <title>Visual Studio Code 1.151 — Copilot / Chat / Agents</title>
       <link>https://code.visualstudio.com/updates/v1_151</link>
@@ -16,6 +26,16 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot in VS Code&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Environments が一般提供され、リモートデバイスからエージェントセッションを継続できるようになりました。自動化機能がプレビューとして追加され、クライアントが接続していなくてもスケジュールされたタスクをバックグラウンドで実行できます。Apple Silicon 上で Docker なしで Dev Container を実行できる実験的機能や、Copilot のプログラム的ツール呼び出し、画像生成が一般提供されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Environments が一般提供され、リモートエージェントセッションが可能に。&lt;/li&gt;&lt;li&gt;GitHub Environments 上での自動化と、クライアント未接続時のスケジュール自動化がバックグラウンドで実行できるプレビュー機能。&lt;/li&gt;&lt;li&gt;Apple Silicon Mac で Docker なしの Dev Container 実行を実験的にサポート。&lt;/li&gt;&lt;li&gt;Copilot のプログラム的ツール呼び出しがプレビューで提供され、ツール呼び出しを JavaScript でチェーン可能に。&lt;/li&gt;&lt;li&gt;Copilot の画像生成が一般提供され、プロトタイプや README 用の画像を直接生成できる。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://code.visualstudio.com/updates/v1_151"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot in VS Code</category>
       <category>Release</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>Copilotコードレビュー: Max、Adaptive、セキュリティスキャンが一般提供開始、新たな30%割引を提供</title>
+      <link>https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/</link>
+      <guid isPermaLink="false">github-changelog-2fbae71b311c5790a4f3</guid>
+      <pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilotのコードレビュー機能において、Adaptive review effort、Max review effort、Secret Protection AI Scanを含む5つの機能が一般提供（GA）開始となりました。また、自動化に関する新たな30%割引が導入されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Adaptive review effort、Max review effort、Secret Protection AI Scanを含む5つのCopilot Code Review機能が一般提供（GA）を開始&lt;/li&gt;&lt;li&gt;新しい30%割引（aut…）が適用開始&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>GA</category>
       <category>high</category>
     </item>
     <item>
@@ -84,26 +104,6 @@
       <guid isPermaLink="false">m365-roadmap-6b725466b37473151017</guid>
       <pubDate>Fri, 11 Dec 2026 00:03:54 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot ChatがDynamics 365 finance and operationsに直接統合され、自然言語によるERPデータの操作や検索が可能になります。ERPデータとMicrosoft 365の職場情報を組み合わせることで、迅速な意思決定と業務の効率化を支援します。アシスタントは既存のセキュリティロールと環境境界を遵守し、管理者は標準的な環境ガバナンスでロールアウトとアクセスを制御できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Dynamics 365 finance and operationsのサイドペインにMicrosoft 365 Copilot Chatを直接埋め込み&lt;/li&gt;&lt;li&gt;自然言語による質問を通じたERPデータの検索、ページ遷移、フィルタ適用、主要なインサイトの要約&lt;/li&gt;&lt;li&gt;メール、会議、ドキュメント、Teamsの会話などの職場情報とERPインテリジェンスの結合&lt;/li&gt;&lt;li&gt;残高の取得、仕訳伝票の要約、異常値のハイライト、ドキュメントチェーンの追跡、承認ブロックの特定によるワークフローの迅速化&lt;/li&gt;&lt;li&gt;既存のセキュリティロールと組織的アクセス権限の遵守&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582070"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] [ロードマップ] Microsoft Copilot (Microsoft 365): SharePointにおけるAI機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583087</link>
-      <guid isPermaLink="false">m365-roadmap-f1c4d10b7bc7c574c587</guid>
-      <pubDate>Fri, 11 Dec 2026 00:03:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;SharePointにおけるAI機能により、ユーザーは自然言語での記述を通じて、ソリューションの構築やコンテンツの公開、情報の整理を行えるようになります。この機能は、サイト、ページ、リスト、ライブラリの作成や設定、利用を網羅する、複数ターンの共同作業エクスペリエンスを提供します。一般提供（GA）は2027年2月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語の記述を通じてSharePointのソリューション構築、コンテンツ公開、情報整理を開始できる機能の追加&lt;/li&gt;&lt;li&gt;サイト、ページ、リスト、ライブラリの作成、設定、利用を対象とした複数ターンの共同作業エクスペリエンスの提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583087"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): SharePointにおけるAI機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583086</link>
-      <guid isPermaLink="false">m365-roadmap-104277874a92fdbee7c5</guid>
-      <pubDate>Fri, 11 Dec 2026 00:03:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365のSharePointにAI機能が導入され、自然言語による指示を通じてサイト、ページ、リスト、ライブラリの作成や構成、管理が可能になります。この機能は複数ターンの協調的なエクスペリエンスを提供し、チームがビジネスの運用方法に合わせたソリューションを構築・公開・整理する手法を変革します。一般提供（GA）は2027年1月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語での記述により、サイト、ページ、リスト、ライブラリの作成や構成、利用が可能になる&lt;/li&gt;&lt;li&gt;複数ターンの協調的なエクスペリエンスを通じてソリューションの構築やコンテンツの公開、情報の整理を行える&lt;/li&gt;&lt;li&gt;一般提供（GA）の時期は2027年1月を予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583086"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>high</category>

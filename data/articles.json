@@ -1,5 +1,117 @@
 [
   {
+    "id": "github-copilot-cli-484022136",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128-1",
+    "published_at": "2026-12-15T23:18:48Z",
+    "title_original": "GitHub Copilot CLI v1.0.128-1",
+    "excerpt_original": "**Fixed** - Switch to an available Copilot model when your current model is retired or disabled for your account. - Wait until active `!` shell commands finish before responding to background task completions. - Avoid a second approval prompt in Assisted Permissions when you approve an eligible shell command that accesses paths outside your workspace.",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.128-1 リリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.128-1がリリースされました。今回のアップデートでは、モデルが無効化または終了した際の自動切り替え機能の修正や、シェルコマンド完了時の処理の改善が行われています。また、アシスト付き権限における二重承認プロンプトの回避などの不具合修正が含まれています。",
+    "changes": [
+      "現在のモデルが終了または無効化された際、利用可能なCopilotモデルへ切り替えるように修正",
+      "バックグラウンドタスク完了に応答する前に、アクティブな「!」シェルコマンドの終了を待つように修正",
+      "ワークスペース外のパスにアクセスするシェルコマンドを承認した際、アシスト付き権限での2回目の承認プロンプトが表示されないように回避"
+    ],
+    "target_user": [
+      "Developer",
+      "GitHub Copilot CLI User"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:15Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:14Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-dc51ba5fe899cd54984c",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+    "published_at": "2026-12-15T21:59:30Z",
+    "title_original": "GitHub Copilot models deprecated on December 14, 2026",
+    "excerpt_original": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "GitHub Copilotモデルの提供終了（2026年12月14日）",
+    "summary_ja": "2026年12月14日より、GitHub Copilot Chatやインライン編集、エージェントモード、コード補完など、大半のGitHub Copilot機能において特定のモデルが非推奨となります。対象にはClaude Haikuなどが含まれます。",
+    "changes": [
+      "2026年12月14日付けで特定のGitHub Copilotモデルが非推奨となります。",
+      "対象範囲はCopilot Chat、インライン編集、質問およびエージェントモード、コード補完などの大半のCopilot機能です。"
+    ],
+    "target_user": [
+      "GitHub Copilot users",
+      "developers"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:16Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:15Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-c90111fea0167f288594",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+    "published_at": "2026-12-15T21:31:11Z",
+    "title_original": "Kimi K3.1 Pro is now available in GitHub Copilot",
+    "excerpt_original": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "GA",
+    "title_ja": "GitHub CopilotでKimi K3.1 Proが利用可能に",
+    "summary_ja": "Moonshot AIのオープンウェイトモデル「Kimi K3.1 Pro」がGitHub Copilotで一般提供（GA）開始されました。このモデルは、複数ステップのコーディングタスクに対応するように設計されています。",
+    "changes": [
+      "GitHub CopilotでKimi K3.1 Proが利用可能になった",
+      "複数ステップのコーディングタスク向けモデルが追加された"
+    ],
+    "target_user": [
+      "GitHub Copilot users",
+      "developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:17Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:16Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-483838548",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128-0",
+    "published_at": "2026-12-15T20:27:48Z",
+    "title_original": "GitHub Copilot CLI v1.0.128-0",
+    "excerpt_original": "**Added** - Let organizations configure new CLI sessions to prefer a user's saved model over the organization's default. **Improved** - PowerShell commands start faster on Windows. On PowerShell 7.6 and later, Copilot-launched shells no longer support debugger attachment through the default named pipe. - The /model picker shows when models are loading and lets you retry if they fail to load. - Improve pasting non-PNG images from the clipboard, including Windows bitmaps - Assisted shell approval prompts summarize what long or compound commands do before you decide whether to run them. - Assisted Permissions prompts less often for eligible read-only PowerShell commands and Git commands that use `git -C` to inspect workspace directories. **Fixed** - Copilot CLI can save and vote on memories even when a valid memory scope or vote direction matches a redacted value. - Prevent repeated automatic context compaction when it does not free up space, and skip compaction when switching models in sessions without enough conversation history. - Stop recurring schedules after eight consecutive access denials or invalid request bodies, with a warning that explains why - Remote CLI sessions follow the host's approval and plugin policies instead of applying policies from your local machine.",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.128-0のリリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.128-0がリリースされました。組織がユーザーの保存済みモデルをデフォルトよりも優先するようCLIセッションを設定できる機能が追加され、PowerShellでの起動速度や画像・クリップボードの貼り付け処理が改善されています。また、メモリ保存や自動コンテキスト圧縮、リモートセッションにおけるポリシー適用に関する不具合が修正されました。",
+    "changes": [
+      "組織設定で、新しいCLIセッションにて組織のデフォルトよりもユーザーの保存済みモデルを優先できるようになりました。",
+      "WindowsでのPowerShellコマンドの起動速度が向上し、モデルピッカーでのローディング表示と再試行機能が追加されました。",
+      "クリップボードからの非PNG画像（Windowsビットマップを含む）の貼り付け処理が改善されました。",
+      "長大または複合的なコマンドの実行前に内容を要約するアシスト付きシェル承認プロンプトが追加されました。",
+      "メモリの保存・投票機能や、自動コンテキスト圧縮、リモートCLIセッションのポリシー適用に関する不具合が修正されました。"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI users",
+      "Developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:24Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:17Z",
+    "llm_provider": "Gemini"
+  },
+  {
     "id": "vscode-ed8dc978060340f63e22",
     "source": "VS Code Release Notes",
     "source_url": "https://code.visualstudio.com/updates/v1_151",
@@ -30,6 +142,140 @@
     "family": "github",
     "translation_attempted_at": "2026-12-15T15:54:50Z",
     "llm_provider": "Groq"
+  },
+  {
+    "id": "github-changelog-dc19ae5c1f6c5151fdde",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+    "published_at": "2026-12-15T15:42:40Z",
+    "title_original": "GitHub Copilot now supports computer use in cloud sessions",
+    "excerpt_original": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "GitHub Copilot がクラウド セッションでのコンピュータ使用をサポート",
+    "summary_ja": "GitHub Copilot は、ローカル環境を構築せずに、クラウド上でアプリケーションの実行、テスト、デバッグを依頼できるようになりました。これにより、ユーザーはクラウドセッション内でコードを直接操作できます。",
+    "changes": [
+      "クラウドセッションでアプリケーションの実行、テスト、デバッグが可能になった",
+      "ローカル環境のセットアップが不要となった"
+    ],
+    "target_user": [
+      "Developers",
+      "Software engineers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:26Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:24Z",
+    "llm_provider": "Groq"
+  },
+  {
+    "id": "github-changelog-d4f489df885427cb6a10",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+    "published_at": "2026-12-15T15:42:40Z",
+    "title_original": "Agent Merge in the cloud adds review fixes and easier rollout",
+    "excerpt_original": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and… The post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "Agent Merge（クラウド版）にレビュー修正機能と容易なロールアウトが追加",
+    "summary_ja": "GitHub CopilotのAgent Merge機能（クラウド版）が更新され、プルリクエストのブロック要因を自動修正する機能に加えて、レビュー修正やより簡単なロールアウトが可能になりました。これにより、プルリクエストのマージプロセスを迅速化します。",
+    "changes": [
+      "プルリクエストの自動修正機能によりマージを迅速化",
+      "レビュー修正機能と容易なロールアウトを追加"
+    ],
+    "target_user": [
+      "開発者",
+      "GitHub利用者"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:27Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:26Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-1410664e048693da25bb",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+    "published_at": "2026-12-15T15:42:40Z",
+    "title_original": "Copilot Automations: easier sharing and new tools",
+    "excerpt_original": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches. The post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "Copilot Automations：共有の簡易化と新ツール",
+    "summary_ja": "GitHub Copilot Automationsにおいて、リポジトリ間での自動化設定のコピーやリンクによる共有が可能になりました。さらに、IssueやPull Requestの成果物との連携、およびブランチの切り替え機能が追加されています。",
+    "changes": [
+      "リポジトリ間での自動化設定のコピーとリンクによる共有機能の追加",
+      "IssueおよびPull Requestの成果物との連携機能の追加",
+      "ブランチの切り替え機能の追加"
+    ],
+    "target_user": [
+      "GitHub Copilot users",
+      "Developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:28Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:27Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-2fbae71b311c5790a4f3",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+    "published_at": "2026-12-15T15:42:40Z",
+    "title_original": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+    "excerpt_original": "In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut… The post Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "GA",
+    "title_ja": "Copilotコードレビュー: Max、Adaptive、セキュリティスキャンが一般提供開始、新たな30%割引を提供",
+    "summary_ja": "GitHub Copilotのコードレビュー機能において、Adaptive review effort、Max review effort、Secret Protection AI Scanを含む5つの機能が一般提供（GA）開始となりました。また、自動化に関する新たな30%割引が導入されています。",
+    "changes": [
+      "Adaptive review effort、Max review effort、Secret Protection AI Scanを含む5つのCopilot Code Review機能が一般提供（GA）を開始",
+      "新しい30%割引（aut…）が適用開始"
+    ],
+    "target_user": [
+      "developers"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:29Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:28Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-524514cc47a8e17a6440",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+    "published_at": "2026-12-15T15:42:40Z",
+    "title_original": "GitHub Noodles is in technical preview",
+    "excerpt_original": "GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together. The post GitHub Noodles is in technical preview appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "Preview",
+    "title_ja": "GitHub Noodlesがテクニカルプレビューとして提供開始",
+    "summary_ja": "GitHub Noodlesのテクニカルプレビューが開始されました。GitHubは、コミットやプルリクエスト、レビュー、チェックを通じて、コードの記録システムとしての役割を果たしてきました。これらのプリミティブにより、チームはソフトウェアに対する信頼を共有することが可能になります。",
+    "changes": [
+      "GitHub Noodlesのテクニカルプレビューが開始"
+    ],
+    "target_user": [
+      "開発者",
+      "エンジニアリングチーム"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-16T00:00:33Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-16T00:00:29Z",
+    "llm_provider": "Gemini"
   },
   {
     "id": "github-copilot-cli-483226613",

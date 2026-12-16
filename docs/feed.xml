@@ -5,9 +5,49 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:54:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:33 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.128-1 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.128-1</link>
+      <guid isPermaLink="false">github-copilot-cli-484022136</guid>
+      <pubDate>Tue, 15 Dec 2026 23:18:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.128-1がリリースされました。今回のアップデートでは、モデルが無効化または終了した際の自動切り替え機能の修正や、シェルコマンド完了時の処理の改善が行われています。また、アシスト付き権限における二重承認プロンプトの回避などの不具合修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;現在のモデルが終了または無効化された際、利用可能なCopilotモデルへ切り替えるように修正&lt;/li&gt;&lt;li&gt;バックグラウンドタスク完了に応答する前に、アクティブな「!」シェルコマンドの終了を待つように修正&lt;/li&gt;&lt;li&gt;ワークスペース外のパスにアクセスするシェルコマンドを承認した際、アシスト付き権限での2回目の承認プロンプトが表示されないように回避&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.128-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilotモデルの提供終了（2026年12月14日）</title>
+      <link>https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/</link>
+      <guid isPermaLink="false">github-changelog-dc51ba5fe899cd54984c</guid>
+      <pubDate>Tue, 15 Dec 2026 21:59:30 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;2026年12月14日より、GitHub Copilot Chatやインライン編集、エージェントモード、コード補完など、大半のGitHub Copilot機能において特定のモデルが非推奨となります。対象にはClaude Haikuなどが含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;2026年12月14日付けで特定のGitHub Copilotモデルが非推奨となります。&lt;/li&gt;&lt;li&gt;対象範囲はCopilot Chat、インライン編集、質問およびエージェントモード、コード補完などの大半のCopilot機能です。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub CopilotでKimi K3.1 Proが利用可能に</title>
+      <link>https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/</link>
+      <guid isPermaLink="false">github-changelog-c90111fea0167f288594</guid>
+      <pubDate>Tue, 15 Dec 2026 21:31:11 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Moonshot AIのオープンウェイトモデル「Kimi K3.1 Pro」がGitHub Copilotで一般提供（GA）開始されました。このモデルは、複数ステップのコーディングタスクに対応するように設計されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub CopilotでKimi K3.1 Proが利用可能になった&lt;/li&gt;&lt;li&gt;複数ステップのコーディングタスク向けモデルが追加された&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>GA</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.128-0のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.128-0</link>
+      <guid isPermaLink="false">github-copilot-cli-483838548</guid>
+      <pubDate>Tue, 15 Dec 2026 20:27:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.128-0がリリースされました。組織がユーザーの保存済みモデルをデフォルトよりも優先するようCLIセッションを設定できる機能が追加され、PowerShellでの起動速度や画像・クリップボードの貼り付け処理が改善されています。また、メモリ保存や自動コンテキスト圧縮、リモートセッションにおけるポリシー適用に関する不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;組織設定で、新しいCLIセッションにて組織のデフォルトよりもユーザーの保存済みモデルを優先できるようになりました。&lt;/li&gt;&lt;li&gt;WindowsでのPowerShellコマンドの起動速度が向上し、モデルピッカーでのローディング表示と再試行機能が追加されました。&lt;/li&gt;&lt;li&gt;クリップボードからの非PNG画像（Windowsビットマップを含む）の貼り付け処理が改善されました。&lt;/li&gt;&lt;li&gt;長大または複合的なコマンドの実行前に内容を要約するアシスト付きシェル承認プロンプトが追加されました。&lt;/li&gt;&lt;li&gt;メモリの保存・投票機能や、自動コンテキスト圧縮、リモートCLIセッションのポリシー適用に関する不具合が修正されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.128-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>Visual Studio Code 1.151 — Copilot / Chat / Agents</title>
       <link>https://code.visualstudio.com/updates/v1_151</link>
@@ -17,6 +57,56 @@
       <category>GitHub Copilot in VS Code</category>
       <category>Release</category>
       <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot がクラウド セッションでのコンピュータ使用をサポート</title>
+      <link>https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/</link>
+      <guid isPermaLink="false">github-changelog-dc19ae5c1f6c5151fdde</guid>
+      <pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot は、ローカル環境を構築せずに、クラウド上でアプリケーションの実行、テスト、デバッグを依頼できるようになりました。これにより、ユーザーはクラウドセッション内でコードを直接操作できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;クラウドセッションでアプリケーションの実行、テスト、デバッグが可能になった&lt;/li&gt;&lt;li&gt;ローカル環境のセットアップが不要となった&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>Agent Merge（クラウド版）にレビュー修正機能と容易なロールアウトが追加</title>
+      <link>https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/</link>
+      <guid isPermaLink="false">github-changelog-d4f489df885427cb6a10</guid>
+      <pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub CopilotのAgent Merge機能（クラウド版）が更新され、プルリクエストのブロック要因を自動修正する機能に加えて、レビュー修正やより簡単なロールアウトが可能になりました。これにより、プルリクエストのマージプロセスを迅速化します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;プルリクエストの自動修正機能によりマージを迅速化&lt;/li&gt;&lt;li&gt;レビュー修正機能と容易なロールアウトを追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>Copilot Automations：共有の簡易化と新ツール</title>
+      <link>https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/</link>
+      <guid isPermaLink="false">github-changelog-1410664e048693da25bb</guid>
+      <pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot Automationsにおいて、リポジトリ間での自動化設定のコピーやリンクによる共有が可能になりました。さらに、IssueやPull Requestの成果物との連携、およびブランチの切り替え機能が追加されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;リポジトリ間での自動化設定のコピーとリンクによる共有機能の追加&lt;/li&gt;&lt;li&gt;IssueおよびPull Requestの成果物との連携機能の追加&lt;/li&gt;&lt;li&gt;ブランチの切り替え機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>Copilotコードレビュー: Max、Adaptive、セキュリティスキャンが一般提供開始、新たな30%割引を提供</title>
+      <link>https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/</link>
+      <guid isPermaLink="false">github-changelog-2fbae71b311c5790a4f3</guid>
+      <pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilotのコードレビュー機能において、Adaptive review effort、Max review effort、Secret Protection AI Scanを含む5つの機能が一般提供（GA）開始となりました。また、自動化に関する新たな30%割引が導入されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Adaptive review effort、Max review effort、Secret Protection AI Scanを含む5つのCopilot Code Review機能が一般提供（GA）を開始&lt;/li&gt;&lt;li&gt;新しい30%割引（aut…）が適用開始&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>GA</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Noodlesがテクニカルプレビューとして提供開始</title>
+      <link>https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/</link>
+      <guid isPermaLink="false">github-changelog-524514cc47a8e17a6440</guid>
+      <pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Noodlesのテクニカルプレビューが開始されました。GitHubは、コミットやプルリクエスト、レビュー、チェックを通じて、コードの記録システムとしての役割を果たしてきました。これらのプリミティブにより、チームはソフトウェアに対する信頼を共有することが可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Noodlesのテクニカルプレビューが開始&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>Preview</category>
+      <category>medium</category>
     </item>
     <item>
       <title>GitHub Copilot CLI v1.0.127</title>
@@ -1917,96 +2007,6 @@
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub CopilotアプリにおけるGitHub Enterprise Serverのサポート</title>
-      <link>https://github.blog/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app</link>
-      <guid isPermaLink="false">github-changelog-a82a582d254d179cb311</guid>
-      <pubDate>Fri, 13 Nov 2026 18:27:13 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub CopilotアプリでGitHub Enterprise Server (GHES) が利用可能になりました。アカウントを追加することで、リモートリポジトリ、Issues、プルリクエストの操作が行えます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Enterprise Serverアカウントの追加に対応&lt;/li&gt;&lt;li&gt;リモートリポジトリ、Issues、プルリクエストの操作が可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub CopilotにおけるGemini 4 Hydrogenの一般提供開始</title>
-      <link>https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot</link>
-      <guid isPermaLink="false">github-changelog-dde13a6350f0c89d7a8f</guid>
-      <pubDate>Fri, 13 Nov 2026 18:23:48 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Googleの最新FlashモデルであるGemini 4 Hydrogenが、GitHub Copilotで一般提供（GA）開始されました。本モデルは、高速で効率的なエージェント型コーディング、ツール利用、およびマルチステップワークフロー向けに設計されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Gemini 4 HydrogenモデルがGitHub Copilotに追加された&lt;/li&gt;&lt;li&gt;高速かつ効率的なエージェント型コーディング、ツール利用、マルチステップワークフローに対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>GA</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.111</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.111</link>
-      <guid isPermaLink="false">github-copilot-cli-444274427</guid>
-      <pubDate>Fri, 13 Nov 2026 13:40:16 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.111 では、エンタープライズ管理シェルの権限ルールに正規表現サポートが追加され、--host-allow-session-creation オプションでリモートクライアントが一時的にセッションを作成できるようになりました。また、/usage のプレミアム使用率が最新の割合を表示するよう更新され、OAuth 再接続の重複が防止されました。さらに、端末幅が狭い環境向けに UI 表示やテーブルの整列が改善されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;エンタープライズ管理シェル（Shell、Bash、PowerShell）の権限ルールで正規表現が使用可能になった&lt;/li&gt;&lt;li&gt;--host-allow-session-creation フラグでリモートクライアントが設定変更なしで一時的にセッションを作成できるようになった&lt;/li&gt;&lt;li&gt;/usage コマンドがプレミアムリクエスト使用率をリアルタイムで更新し、グラフが狭い端末に合わせて表示を調整した&lt;/li&gt;&lt;li&gt;重複した MCP OAuth 再接続が防止され、認証がキャンセルされた後もサーバーが適切に needs-auth 状態を保持するようになった&lt;/li&gt;&lt;li&gt;端末幅が狭い場合のテーブルや UI 要素（例：Markdown テーブル、/environments、/share 画面など）のレイアウトが改善され、スクリーンリーダーやハイコントラストテーマでも可読性が向上した&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.111"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.111-0 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.111-0</link>
-      <guid isPermaLink="false">github-copilot-cli-443735173</guid>
-      <pubDate>Fri, 13 Nov 2026 02:15:45 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.111-0がリリースされました。エンタープライズ管理されたシェル、Bash、PowerShellパーミッションルールへの正規表現サポートの追加や、リモートクライアントがセッションを作成できる新オプションの導入が行われました。また、ポリシーガイダンスの改善、組織サポートリンクの表示、および多数のバグ修正とUI調整が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;エンタープライズ管理されたシェル、Bash、PowerShellパーミッションルールに正規表現サポートを追加しました。&lt;/li&gt;&lt;li&gt;CLIホスト上でリモートクライアントが1回起動分のセッションを作成できるようにする --host-allow-session-creation を追加しました。&lt;/li&gt;&lt;li&gt;ポリシーガイダンスや管理設定の通知において、組織のサポートリンクを表示するようにしました。&lt;/li&gt;&lt;li&gt;再起動後のインデックス検索がより早く利用可能になり、インデックスが検索を処理できる場合のみ有効化の通知を表示するように改善しました。&lt;/li&gt;&lt;li&gt;プレミアムリクエスト使用状況の /usage を更新し、パーセンテージが常に最新の状態を維持するように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.111-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.110 更新情報</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.110</link>
-      <guid isPermaLink="false">github-copilot-cli-443607978</guid>
-      <pubDate>Thu, 12 Nov 2026 22:59:42 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.110がリリースされ、エージェントコマンドからのパスワードプロンプトの試験的サポートや、Microsoft Entraサインイン時の不要なエラーポップアップの抑制が行われました。また、ターミナル幅に応じた表示の最適化、MCP・設定ファイルの堅牢性向上、UIレイアウトの修正など、多数の不具合修正と改善が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;git、ssh、sudoのパスワードプロンプトをマスクされたダイアログで応答する試験的機能を追加（/experimental onで有効化）&lt;/li&gt;&lt;li&gt;利用可能な組織アカウントがある場合、Microsoft Entraサインイン時の不要なエラーポップアップを回避&lt;/li&gt;&lt;li&gt;Sessionsリストにおいて、スクリーンリーダーが現在のセッションや注意・アイドル状態をアナウンスするよう改善&lt;/li&gt;&lt;li&gt;/mcp addや/mcp editで無効な設定ファイルに遭遇した際、既存のMCP設定を保持し保存エラーを表示するよう変更&lt;/li&gt;&lt;li&gt;設定（settings.json）が無効な値を含む場合でも、プラグインのインストールや削除等によって他のプラグイン設定が消去されないように修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.110"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Outlookモバイル版のCopilot ChatのUXアップデート</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579897</link>
-      <guid isPermaLink="false">m365-roadmap-7f740acfa3397edeb0ba</guid>
-      <pubDate>Thu, 12 Nov 2026 01:35:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;iOSおよびAndroid版OutlookのCopilot Chatがアップデートされます。アニメーションの円滑化、テキストの改善、ヘッダーの変更が含まれます。一般提供（GA）は2026年12月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;アニメーションの動作がよりスムーズに改善&lt;/li&gt;&lt;li&gt;テキスト（文字列）の表現を改善&lt;/li&gt;&lt;li&gt;新規・一時チャットボタンを「...」ボタンの配下に移動するなど、ヘッダー部分を変更&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579897"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.110-3 のアップデート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.110-3</link>
-      <guid isPermaLink="false">github-copilot-cli-442383990</guid>
-      <pubDate>Thu, 12 Nov 2026 01:32:29 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.110-3がリリースされ、Microsoft Entraサインイン時の不要なエラーポップアップの回避や、スクリーンリーダー対応の改善が行われました。また、端末幅に応じた `/usage` モデル行の折り返しや、スキル説明文のパース処理の修正など、複数の不具合が修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft Entraサインイン時に組織アカウントが利用可能な場合の不要なエラーポップアップを回避&lt;/li&gt;&lt;li&gt;スクリーンリーダーが現在のセッションを識別し、注意が必要な場合やアイドル状態のときにアナウンスするように改善&lt;/li&gt;&lt;li&gt;/usage モデル行が100列での固定ではなく端末の幅で折り返されるように変更&lt;/li&gt;&lt;li&gt;端末のエスケープシーケンス内に隠された単語がスキルとしてリスト表示、事前選択、実行されるのを修正&lt;/li&gt;&lt;li&gt;Ctrl+X ショートカットウィンドウが閉じる直気に入力されたキーを保持&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.110-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.110-2 の更新情報</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.110-2</link>
-      <guid isPermaLink="false">github-copilot-cli-442294779</guid>
-      <pubDate>Wed, 11 Nov 2026 23:19:33 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.110-2では、中断や失敗した試行のラベル付けの修正、削除されたディレクトリからの起動時のクラッシュ防止、AIクレジットの制限遵守など、多数のバグ修正と安定性向上が行われました。サイドバー表示時のレイアウト調整やMCPサーバーの管理機能も改善されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;中断または失敗した試行の部分的な応答や推論を不完全としてラベル付けしつつテキストを保持するように修正しました。&lt;/li&gt;&lt;li&gt;削除されたディレクトリから copilot を起動した際にスタックトレースでクラッシュせず、ディレクトリが存在しない旨と復元方法を表示するように改善しました。&lt;/li&gt;&lt;li&gt;/compact コマンドがセッションのAIクレジット制限を尊重し、制限到達時の追加課金を防止するようにしました。&lt;/li&gt;&lt;li&gt;Vimノーマルモードの動作改善や、プラグイン・MCPサーバー・設定まわりのエラー処理および表示不具合を修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.110-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>Visual Studio Code 1.146 — Copilot / Chat / Agents</title>
-      <link>https://code.visualstudio.com/updates/v1_146</link>
-      <guid isPermaLink="false">vscode-4c0f71dc47d14de2554d</guid>
-      <pubDate>Wed, 11 Nov 2026 11:40:18 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot in VS Code&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Visual Studio Code 1.146では、Copilot harnessが新しいセッションのデフォルトとして継続提供される一方で、旧Local harnessは非推奨となり2027年2月に削除される予定です。また、AgentsウィンドウにおけるInboxモード、チャットウィンドウ、拡張機能の管理、モデル比較機能などの新機能や実験的機能が追加されました。さらに、GitHub Copilot CLIのセッションをVS Codeへ引き継ぐ機能なども導入されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot harnessがデフォルトとなり、Local harnessは非推奨化され2027年2月に削除予定&lt;/li&gt;&lt;li&gt;Agentsウィンドウでセッションを管理できるInboxモードや、独立したチャットウィンドウ機能を追加（実験的／プレビュー）&lt;/li&gt;&lt;li&gt;Agentsウィンドウ内での拡張機能の検索・インストール・アンインストールに対応&lt;/li&gt;&lt;li&gt;モデル比較機能の強化により、ジャッジやシンセサイザーの構成、Copilot Fusionの選択などが容易に&lt;/li&gt;&lt;li&gt;GitHub Copilot CLIのセッションをコマンド経由でVS CodeのChatビューへ移行する機能を追加（実験的）&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://code.visualstudio.com/updates/v1_146"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot in VS Code</category>
-      <category>Release</category>
-      <category>high</category>
     </item>
   </channel>
 </rss>
