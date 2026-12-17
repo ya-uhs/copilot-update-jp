@@ -1,5 +1,33 @@
 [
   {
+    "id": "github-copilot-cli-485743164",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-2",
+    "published_at": "2026-12-17T02:28:40Z",
+    "title_original": "GitHub Copilot CLI v1.0.129-2",
+    "excerpt_original": "**Fixed** - On macOS, the sandbox applies the most restrictive filesystem rule when multiple paths listed in your sandbox policy point to the same file. - On Windows, Deno commands in the Copilot CLI sandbox can download and cache remote modules without setting DENO_DIR. - After an interrupted managed MCP policy refresh, sending another prompt can recover the session without restarting once the policy is successfully applied. - Conversations with mislabeled image attachments no longer fail when switching to Claude or resuming a session with Claude. - Copilot Fusion runs fewer unnecessary repair passes by recovering valid review results that were previously discarded. - The Environments screen now explains when your organization's remote-control policy blocks registering or adding an environment.",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.129-2 リリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.129-2がリリースされ、サンドイッチ機能のファイルシステム規則やWindows環境でのDenoコマンド実行に関する不具合が修正されました。また、MCPポリシーの更新中断からの復元機能や、Claudeモデル使用時の画像添付に関するエラーが改善されています。さらに、Copilot Fusionの修復処理の効率化や、組織のポリシーによる環境登録制限の説明表示が追加されました。",
+    "changes": [
+      "macOS上でサンドボックスポリシーの複数パスが同一ファイルを指す場合、最も制限の厳しいファイルシステム規則が適用されるように修正",
+      "Windows上のCopilot CLIサンドボックスで、DENO_DIRを設定せずにDenoコマンドがリモートモジュールをダウンロード・キャッシュできるよう改善",
+      "管理対象MCPポリシーの更新が中断された後、ポリシーが正常に適用されれば、セッションを再起動せずにプロンプト送信で回復可能に",
+      "画像添付のラベルに誤りがある会話において、Claudeへの切り替えやセッション再開時に失敗しないよう修正",
+      "Copilot Fusionにおいて、有効なレビュー結果が破棄されていた問題を修正し、不要な修復パスの実行を削減"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-17T10:45:39Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-17T10:45:37Z"
+  },
+  {
     "id": "github-changelog-ac629b49f5f767883d6b",
     "source": "GitHub Changelog",
     "source_url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
@@ -17344,33 +17372,5 @@
     "source_id": "m365-release-notes",
     "family": "microsoft365",
     "translation_attempted_at": "2026-09-29T10:23:55Z"
-  },
-  {
-    "id": "github-copilot-cli-485743164",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-2",
-    "published_at": "2026-12-17T02:28:40Z",
-    "title_original": "GitHub Copilot CLI v1.0.129-2",
-    "excerpt_original": "**Fixed** - On macOS, the sandbox applies the most restrictive filesystem rule when multiple paths listed in your sandbox policy point to the same file. - On Windows, Deno commands in the Copilot CLI sandbox can download and cache remote modules without setting DENO_DIR. - After an interrupted managed MCP policy refresh, sending another prompt can recover the session without restarting once the policy is successfully applied. - Conversations with mislabeled image attachments no longer fail when switching to Claude or resuming a session with Claude. - Copilot Fusion runs fewer unnecessary repair passes by recovering valid review results that were previously discarded. - The Environments screen now explains when your organization's remote-control policy blocks registering or adding an environment.",
-    "product": "GitHub Copilot CLI",
-    "status": "Pre-release",
-    "title_ja": "GitHub Copilot CLI v1.0.129-2 リリース",
-    "summary_ja": "GitHub Copilot CLI v1.0.129-2がリリースされ、サンドイッチ機能のファイルシステム規則やWindows環境でのDenoコマンド実行に関する不具合が修正されました。また、MCPポリシーの更新中断からの復元機能や、Claudeモデル使用時の画像添付に関するエラーが改善されています。さらに、Copilot Fusionの修復処理の効率化や、組織のポリシーによる環境登録制限の説明表示が追加されました。",
-    "changes": [
-      "macOS上でサンドボックスポリシーの複数パスが同一ファイルを指す場合、最も制限の厳しいファイルシステム規則が適用されるように修正",
-      "Windows上のCopilot CLIサンドボックスで、DENO_DIRを設定せずにDenoコマンドがリモートモジュールをダウンロード・キャッシュできるよう改善",
-      "管理対象MCPポリシーの更新が中断された後、ポリシーが正常に適用されれば、セッションを再起動せずにプロンプト送信で回復可能に",
-      "画像添付のラベルに誤りがある会話において、Claudeへの切り替えやセッション再開時に失敗しないよう修正",
-      "Copilot Fusionにおいて、有効なレビュー結果が破棄されていた問題を修正し、不要な修復パスの実行を削減"
-    ],
-    "target_user": [
-      "Developer"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-17T10:45:39Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-17T10:45:37Z"
   }
 ]
