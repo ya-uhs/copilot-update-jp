@@ -1,5 +1,175 @@
 [
   {
+    "id": "github-changelog-ac629b49f5f767883d6b",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+    "published_at": "2026-12-17T01:09:56Z",
+    "title_original": "GitHub Copilot is now generally available in Xcode",
+    "excerpt_original": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int… The post GitHub Copilot is now generally available in Xcode appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "GA",
+    "title_ja": "GitHub CopilotがXcodeで一般提供（GA）開始",
+    "summary_ja": "GitHub CopilotがXcodeで一般利用可能になりました。Xcode 27.3以降では、ベータ版をインストールすることなく、内蔵のコーディングアシスタントから直接GitHub Copilotを利用できます。この統合により、Copilotのエージェント型コーディング機能がXcode環境に導入されます。",
+    "changes": [
+      "Xcode 27.3におけるGitHub Copilotの一般提供（GA）開始",
+      "ベータ版を使用せずにXcodeの内蔵コーディングアシスタントから直接利用可能",
+      "Copilotのエージェント型コーディング機能の統合"
+    ],
+    "target_user": [
+      "Xcode開発者",
+      "GitHub Copilot利用者"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-17T02:01:27Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-17T02:01:26Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "m365-roadmap-0edea7be98941097ce69",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
+    "published_at": "2026-12-17T00:15:34Z",
+    "title_original": "[Roadmap] Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
+    "excerpt_original": "Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they’ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an issue. This feature is off by default. Admins must enable the new Microsoft Edge policy before users can turn it on. Users who are signed in to Microsoft Edge with an Entra ID account and have an eligible Microsoft 365 Copilot license can then turn on the feature in Microsoft Edge settings or Microsoft 365 Copilot. Browsing data is shared only after the user turns on the feature. Shared browsing data is stored in the organization's Microsoft 365 tenant, handled according to the organization's policies, and isn't used to train AI models. InPrivate and guest browsing are excluded. Users can turn off the feature at any time, which stops sharing and deletes browsing data that was previously shared. GA date: February CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft Edge: Edge の閲覧データで Microsoft 365 Copilot の応答をパーソナライズ",
+    "summary_ja": "Microsoft 365 Copilot は Microsoft Edge の閲覧データ（ページ内容を含む）を利用して、より関連性の高いパーソナライズされた応答を提供できるようになります。機能はデフォルトで無効で、管理者が Edge ポリシーを有効化した後、対象ユーザーが設定でオンにする必要があります。データはユーザーが機能を有効にしたときのみ共有され、組織のテナントに保存され、AI モデルの学習には使用されません。InPrivate およびゲスト閲覧は対象外で、ユーザーはいつでも機能をオフにして共有データを削除できます。",
+    "changes": [
+      "Copilot が Edge の閲覧データを利用してパーソナライズ応答を生成できるようになる",
+      "機能はデフォルトでオフで、管理者が新しい Edge ポリシーを有効化する必要がある",
+      "対象ユーザーは Entra ID でサインインし、適格な Copilot ライセンスを持つ場合に設定でオンにできる",
+      "共有された閲覧データは組織のテナントに保存され、AI 学習には使用されず、InPrivate とゲスト閲覧は除外される",
+      "ユーザーは機能をオフにすると共有を停止し、既に共有されたデータが削除される"
+    ],
+    "target_user": [
+      "Admins",
+      "End users"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-17T02:01:31Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-17T02:01:27Z",
+    "llm_provider": "Groq"
+  },
+  {
+    "id": "m365-roadmap-9a472fb493ef6c3434a1",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=580466",
+    "published_at": "2026-12-17T00:01:09Z",
+    "title_original": "[Roadmap] Dynamics 365 Finance and Operations cross-app: Access Dynamics 365 ERP apps data in Work IQ",
+    "excerpt_original": "Using Work IQ, users will be able to use Copilot Chat, Cowork and Agents to retrieve data from the most commonly used finance and operations entities. This will provide governed access to critical ERP data and operations through natural language. GA date: January CY2027 Preview date: November CY2026",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Dynamics 365 Finance and OperationsのデータへのWork IQ経由でのアクセス",
+    "summary_ja": "Work IQを通じて、ユーザーはCopilot Chat、Cowork、Agentsを使い、主要な財務およびオペレーションエンティティからのデータを取得できるようになります。これにより、自然言語を介した重要なERPデータおよびオペレーションへの統制されたアクセスが提供されます。",
+    "changes": [
+      "Work IQを利用して、主要な財務およびオペレーションエンティティからのデータを取得可能になる",
+      "Copilot Chat、Cowork、Agentsを通じて、自然言語によるERPデータおよびオペレーションへの統制されたアクセスを実現する"
+    ],
+    "target_user": [
+      "エンドユーザー"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-17T02:01:32Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-17T02:01:31Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-485620226",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-1",
+    "published_at": "2026-12-16T23:50:54Z",
+    "title_original": "GitHub Copilot CLI v1.0.129-1",
+    "excerpt_original": "**Added** - Load project skills from `.copilot/skills/` and MCP servers from `.copilot/mcp-config.json` in trusted workspaces. **Fixed** - Fix an “Access is denied” error when Copilot CLI launches PowerShell or Git inside a Windows AppContainer. - The suggested resume command now reflects the permissions active when you exit, without restoring permissions you turned off. - After you switch away from a session and return to approve a plan, Copilot implements it with the session model instead of the plan model. - Plan mode more consistently blocks in-place edits to workspace files by GNU sed.",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.129-1 リリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.129-1がリリースされました。信頼されたワークスペースでのプロジェクトスキルやMCPサーバーの読み込み機能が追加され、Windows AppContainer環境での権限エラーなどの不具合が修正されました。また、セッションモデルの適用や計画モードにおけるGNU sedによる直接編集のブロック処理が改善されています。",
+    "changes": [
+      "信頼されたワークスペースにおいて、.copilot/skills/ からのプロジェクトスキルの読み込みと、.copilot/mcp-config.json からのMCPサーバーの読み込みを追加",
+      "Windows AppContainer内でPowerShellまたはGitを起動する際の「Access is denied」エラーを修正",
+      "終了時の有効な権限を反映するように提案される再開コマンドを改善（無効化した権限は復元されない）",
+      "セッションから離れてから計画の承認に戻った際、計画モデルではなくセッションモデルで実装されるように修正",
+      "計画モードにおいて、GNU sedによるワークスペースファイルのインプレース編集をより一貫してブロックするように改善"
+    ],
+    "target_user": [
+      "開発者"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-17T02:01:35Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-17T02:01:32Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-6b6213e45192408481c9",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+    "published_at": "2026-12-16T21:24:56Z",
+    "title_original": "Enterprise teams now support up to 15,000 members",
+    "excerpt_original": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00… The post Enterprise teams now support up to 15,000 members appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "Enterpriseチームが最大15,000メンバーをサポート",
+    "summary_ja": "GitHub Enterprise Cloudにおいて、Enterpriseチームあたりのデフォルトメンバー数の上限が3倍の15,000に引き上げられました。これにより、複数のチームに分割することなく、より大規模なグループに対してGitHub Enterprise Copilotのシート管理やアクセス権の割り当てが可能になります。",
+    "changes": [
+      "Enterpriseチームのデフォルトメンバー数の上限が15,000に増加"
+    ],
+    "target_user": [
+      "Enterprise administrators",
+      "Enterprise teams"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-17T02:01:36Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-17T02:01:35Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-485425281",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-0",
+    "published_at": "2026-12-16T20:34:17Z",
+    "title_original": "GitHub Copilot CLI v1.0.129-0",
+    "excerpt_original": "**Added** - Disable built-in Computer Use by default when MCP sandboxing is enabled, and add `sandbox.computerUseBypass` (with managed settings and `/sandbox` dialog support) to opt in to running Computer Use unsandboxed. **Improved** - When single sign-on (SSO) blocks all Connectors, the CLI explains how to authorize your GitHub token and reconnects automatically after you update your credentials. - Request GitHub code search indexing only when a search needs it, not at session startup. Copilot can search a local checkout while the index is unavailable. **Fixed** - Switching GitHub accounts with /user switch keeps other CLI sessions and their in-progress requests on their original accounts. - Make Team plugin skills and agents available for the first prompt when they finish loading in time, and warn when plugins fail to load - Prevent sandboxed processes from accessing the host SSH agent and give them a private temporary directory when no custom one is configured on Linux and macOS. - Tool schemas that key a map by pattern usually keep their value types when sent to the model, instead of degrading to a text description; maps that already constrain their values another way still degrade as before - Copilot Fusion can switch to another model instead of failing when the system prompt and tool definitions don't fit the selected model's context budget. - Assisted Permissions can review MCP and custom tool calls that don't match an enterprise permission rule. Explicit ask rules still require your approval. - In shared CLI sessions, Assisted Permissions can approve eligible MCP and custom tool requests without prompting when enterprise policy defaults to ask. - On Windows, Assisted Permissions reviews ambiguous PowerShell commands instead of treating them as definitely read-only or relying on uncertain Git arguments.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.129-0 リリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.129-0がリリースされました。MCPサンドボックス有効時のComputer Useのデフォルト無効化やオプトイン設定の追加、SSOブロック時の自動再接続の改善、および複数のバグ修正が含まれています。 Assisted Permissionsの動作改善やプラグイン読み込みに関する修正も行われています。",
+    "changes": [
+      "MCPサンドボックス有効時にビルトインのComputer Useをデフォルトで無効化し、未サンドボックス実行用のsandbox.computerUseBypass設定を追加",
+      "SSOがすべてのコネクターをブロックした際のエラー説明と資格情報更新後の自動再接続機能の改善",
+      "GitHubコード検索のインデックス要求をセッション起動時ではなく検索が必要なタイミングに変更",
+      "アカウント切り替え時に他のCLIセッションが元のaccountsを維持するよう修正",
+      "サンドボックス化されたプロセスがホストのSSHエージェントにアクセスできないようにし、LinuxおよびmacOSでプライベートな一時ディレクトリを付与"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-17T02:01:37Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-17T02:01:36Z",
+    "llm_provider": "Gemini"
+  },
+  {
     "id": "github-changelog-bc49ea63ef2e6feb7204",
     "source": "GitHub Changelog",
     "source_url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",

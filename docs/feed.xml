@@ -5,9 +5,69 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:44:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:01:37 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub CopilotがXcodeで一般提供（GA）開始</title>
+      <link>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/</link>
+      <guid isPermaLink="false">github-changelog-ac629b49f5f767883d6b</guid>
+      <pubDate>Thu, 17 Dec 2026 01:09:56 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub CopilotがXcodeで一般利用可能になりました。Xcode 27.3以降では、ベータ版をインストールすることなく、内蔵のコーディングアシスタントから直接GitHub Copilotを利用できます。この統合により、Copilotのエージェント型コーディング機能がXcode環境に導入されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Xcode 27.3におけるGitHub Copilotの一般提供（GA）開始&lt;/li&gt;&lt;li&gt;ベータ版を使用せずにXcodeの内蔵コーディングアシスタントから直接利用可能&lt;/li&gt;&lt;li&gt;Copilotのエージェント型コーディング機能の統合&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>GA</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Edge: Edge の閲覧データで Microsoft 365 Copilot の応答をパーソナライズ</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583238</link>
+      <guid isPermaLink="false">m365-roadmap-0edea7be98941097ce69</guid>
+      <pubDate>Thu, 17 Dec 2026 00:15:34 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot は Microsoft Edge の閲覧データ（ページ内容を含む）を利用して、より関連性の高いパーソナライズされた応答を提供できるようになります。機能はデフォルトで無効で、管理者が Edge ポリシーを有効化した後、対象ユーザーが設定でオンにする必要があります。データはユーザーが機能を有効にしたときのみ共有され、組織のテナントに保存され、AI モデルの学習には使用されません。InPrivate およびゲスト閲覧は対象外で、ユーザーはいつでも機能をオフにして共有データを削除できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot が Edge の閲覧データを利用してパーソナライズ応答を生成できるようになる&lt;/li&gt;&lt;li&gt;機能はデフォルトでオフで、管理者が新しい Edge ポリシーを有効化する必要がある&lt;/li&gt;&lt;li&gt;対象ユーザーは Entra ID でサインインし、適格な Copilot ライセンスを持つ場合に設定でオンにできる&lt;/li&gt;&lt;li&gt;共有された閲覧データは組織のテナントに保存され、AI 学習には使用されず、InPrivate とゲスト閲覧は除外される&lt;/li&gt;&lt;li&gt;ユーザーは機能をオフにすると共有を停止し、既に共有されたデータが削除される&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583238"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Dynamics 365 Finance and OperationsのデータへのWork IQ経由でのアクセス</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=580466</link>
+      <guid isPermaLink="false">m365-roadmap-9a472fb493ef6c3434a1</guid>
+      <pubDate>Thu, 17 Dec 2026 00:01:09 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Work IQを通じて、ユーザーはCopilot Chat、Cowork、Agentsを使い、主要な財務およびオペレーションエンティティからのデータを取得できるようになります。これにより、自然言語を介した重要なERPデータおよびオペレーションへの統制されたアクセスが提供されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Work IQを利用して、主要な財務およびオペレーションエンティティからのデータを取得可能になる&lt;/li&gt;&lt;li&gt;Copilot Chat、Cowork、Agentsを通じて、自然言語によるERPデータおよびオペレーションへの統制されたアクセスを実現する&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=580466"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.129-1 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.129-1</link>
+      <guid isPermaLink="false">github-copilot-cli-485620226</guid>
+      <pubDate>Wed, 16 Dec 2026 23:50:54 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.129-1がリリースされました。信頼されたワークスペースでのプロジェクトスキルやMCPサーバーの読み込み機能が追加され、Windows AppContainer環境での権限エラーなどの不具合が修正されました。また、セッションモデルの適用や計画モードにおけるGNU sedによる直接編集のブロック処理が改善されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;信頼されたワークスペースにおいて、.copilot/skills/ からのプロジェクトスキルの読み込みと、.copilot/mcp-config.json からのMCPサーバーの読み込みを追加&lt;/li&gt;&lt;li&gt;Windows AppContainer内でPowerShellまたはGitを起動する際の「Access is denied」エラーを修正&lt;/li&gt;&lt;li&gt;終了時の有効な権限を反映するように提案される再開コマンドを改善（無効化した権限は復元されない）&lt;/li&gt;&lt;li&gt;セッションから離れてから計画の承認に戻った際、計画モデルではなくセッションモデルで実装されるように修正&lt;/li&gt;&lt;li&gt;計画モードにおいて、GNU sedによるワークスペースファイルのインプレース編集をより一貫してブロックするように改善&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.129-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>Enterpriseチームが最大15,000メンバーをサポート</title>
+      <link>https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/</link>
+      <guid isPermaLink="false">github-changelog-6b6213e45192408481c9</guid>
+      <pubDate>Wed, 16 Dec 2026 21:24:56 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Enterprise Cloudにおいて、Enterpriseチームあたりのデフォルトメンバー数の上限が3倍の15,000に引き上げられました。これにより、複数のチームに分割することなく、より大規模なグループに対してGitHub Enterprise Copilotのシート管理やアクセス権の割り当てが可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Enterpriseチームのデフォルトメンバー数の上限が15,000に増加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.129-0 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.129-0</link>
+      <guid isPermaLink="false">github-copilot-cli-485425281</guid>
+      <pubDate>Wed, 16 Dec 2026 20:34:17 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.129-0がリリースされました。MCPサンドボックス有効時のComputer Useのデフォルト無効化やオプトイン設定の追加、SSOブロック時の自動再接続の改善、および複数のバグ修正が含まれています。 Assisted Permissionsの動作改善やプラグイン読み込みに関する修正も行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;MCPサンドボックス有効時にビルトインのComputer Useをデフォルトで無効化し、未サンドボックス実行用のsandbox.computerUseBypass設定を追加&lt;/li&gt;&lt;li&gt;SSOがすべてのコネクターをブロックした際のエラー説明と資格情報更新後の自動再接続機能の改善&lt;/li&gt;&lt;li&gt;GitHubコード検索のインデックス要求をセッション起動時ではなく検索が必要なタイミングに変更&lt;/li&gt;&lt;li&gt;アカウント切り替え時に他のCLIセッションが元のaccountsを維持するよう修正&lt;/li&gt;&lt;li&gt;サンドボックス化されたプロセスがホストのSSHエージェントにアクセスできないようにし、LinuxおよびmacOSでプライベートな一時ディレクトリを付与&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.129-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub CopilotアプリにおけるMCP Appsの導入</title>
       <link>https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/</link>
@@ -1947,66 +2007,6 @@
       <category>GitHub Copilot</category>
       <category>Public Preview</category>
       <category>medium</category>
-    </item>
-    <item>
-      <title>Repository insightsでのGitHub Copilotコードレビュー結果の追跡</title>
-      <link>https://github.blog/changelog/2026-11-17-track-copilot-code-review-outcomes-in-repository-insights</link>
-      <guid isPermaLink="false">github-changelog-0c029933681c9df412cc</guid>
-      <pubDate>Tue, 17 Nov 2026 18:00:35 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;各リポジトリにおけるGitHub Copilotのコードレビューフィードバックの適用状況を確認できるようになりました。リポジトリのInsightsタブ内の最初の項目として、新しい「Repository insights」ページが追加されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;リポジトリのInsightsタブに新しい「Repository insights」ページを追加&lt;/li&gt;&lt;li&gt;GitHub Copilotのコードレビューフィードバックの適用状況を追跡可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-17-track-copilot-code-review-outcomes-in-repository-insights"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot Evalsのパブリックプレビュー提供開始</title>
-      <link>https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview</link>
-      <guid isPermaLink="false">github-changelog-7fdabf7446c0026f08de</guid>
-      <pubDate>Tue, 17 Nov 2026 18:00:33 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Public Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot Evalsのパブリックプレビューが開始されました。プロンプト、モデル、スキル、ツールの変更に合わせてGitHub Copilotを最適化することができます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Copilot Evalsのパブリックプレビューが利用可能になりました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>Public Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.113リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.113</link>
-      <guid isPermaLink="false">github-copilot-cli-448909563</guid>
-      <pubDate>Tue, 17 Nov 2026 16:35:43 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.113がリリースされました。管理者はmanaged settingのfeatures.browserUseを使用して、実行中のセッションを含めて組み込みのBrowser Useを無効化できるようになりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;管理者がmanaged settingのfeatures.browserUseを使用して組み込みのBrowser Useを無効化できる機能を追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.113"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.113-1</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.113-1</link>
-      <guid isPermaLink="false">github-copilot-cli-448092011</guid>
-      <pubDate>Tue, 17 Nov 2026 03:48:10 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;このリリースでは、管理者が組み込みのブラウザ使用機能を無効化できる設定 (features.browserUse) が追加されました。設定は実行中のセッションにも適用されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;管理者が managed setting features.browserUse を使用して、組み込みブラウザの使用を無効化できるようになった（実行中のセッションにも適用）&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.113-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>Microsoft 365 Copilot リリースノート（2026年11月17日）</title>
-      <link>https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#november-17-2026</link>
-      <guid isPermaLink="false">m365-release-notes-f18759254b030397c226</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotおよび関連サービスの更新情報が公開されました。Confluence CloudやTableauコネクタの機能強化、Outlookでのカスタムエンジンエージェントの利用、Copilot Studioにおけるエージェントノードの追加などが含まれています。また、管理者向けの組織属性の共有機能やOutlookのメッセージリストのソート改善なども提供されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft 365 Organizational Data Serviceに、管理者がカスタム組織属性をMicrosoft 365のピープルストアに共有できる設定が追加されました。&lt;/li&gt;&lt;li&gt;Confluence Cloudコネクタにおいて、スペースの含め方・除外やConfluence Query Language（CQL）文字列を使用したクエリフィルターの絞り込みがサポートされました。&lt;/li&gt;&lt;li&gt;Microsoft CopilotでTableauダッシュボードや視覚化を探索・解釈できるTableau Copilotコネクタが追加されました。&lt;/li&gt;&lt;li&gt;Outlook内でカスタムエンジンエージェントに直接アクセスし、メール処理やワークフローを自動化できるようになりました。&lt;/li&gt;&lt;li&gt;Microsoft 365 Copilot Studioのワークフローに、データ推論・ツール呼び出し・応答生成を1つのステップで行う「エージェントノード」が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#november-17-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.113-0</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.113-0</link>
-      <guid isPermaLink="false">github-copilot-cli-447583716</guid>
-      <pubDate>Mon, 16 Nov 2026 20:38:32 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.113-0がリリースされました。このリリースには、バグ修正と各種変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;バグ修正と変更の実装&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.113-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>low</category>
     </item>
   </channel>
 </rss>

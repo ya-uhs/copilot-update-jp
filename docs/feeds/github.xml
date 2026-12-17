@@ -5,9 +5,49 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:44:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:01:37 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub CopilotがXcodeで一般提供（GA）開始</title>
+      <link>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/</link>
+      <guid isPermaLink="false">github-changelog-ac629b49f5f767883d6b</guid>
+      <pubDate>Thu, 17 Dec 2026 01:09:56 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub CopilotがXcodeで一般利用可能になりました。Xcode 27.3以降では、ベータ版をインストールすることなく、内蔵のコーディングアシスタントから直接GitHub Copilotを利用できます。この統合により、Copilotのエージェント型コーディング機能がXcode環境に導入されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Xcode 27.3におけるGitHub Copilotの一般提供（GA）開始&lt;/li&gt;&lt;li&gt;ベータ版を使用せずにXcodeの内蔵コーディングアシスタントから直接利用可能&lt;/li&gt;&lt;li&gt;Copilotのエージェント型コーディング機能の統合&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>GA</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.129-1 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.129-1</link>
+      <guid isPermaLink="false">github-copilot-cli-485620226</guid>
+      <pubDate>Wed, 16 Dec 2026 23:50:54 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.129-1がリリースされました。信頼されたワークスペースでのプロジェクトスキルやMCPサーバーの読み込み機能が追加され、Windows AppContainer環境での権限エラーなどの不具合が修正されました。また、セッションモデルの適用や計画モードにおけるGNU sedによる直接編集のブロック処理が改善されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;信頼されたワークスペースにおいて、.copilot/skills/ からのプロジェクトスキルの読み込みと、.copilot/mcp-config.json からのMCPサーバーの読み込みを追加&lt;/li&gt;&lt;li&gt;Windows AppContainer内でPowerShellまたはGitを起動する際の「Access is denied」エラーを修正&lt;/li&gt;&lt;li&gt;終了時の有効な権限を反映するように提案される再開コマンドを改善（無効化した権限は復元されない）&lt;/li&gt;&lt;li&gt;セッションから離れてから計画の承認に戻った際、計画モデルではなくセッションモデルで実装されるように修正&lt;/li&gt;&lt;li&gt;計画モードにおいて、GNU sedによるワークスペースファイルのインプレース編集をより一貫してブロックするように改善&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.129-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>Enterpriseチームが最大15,000メンバーをサポート</title>
+      <link>https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/</link>
+      <guid isPermaLink="false">github-changelog-6b6213e45192408481c9</guid>
+      <pubDate>Wed, 16 Dec 2026 21:24:56 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Enterprise Cloudにおいて、Enterpriseチームあたりのデフォルトメンバー数の上限が3倍の15,000に引き上げられました。これにより、複数のチームに分割することなく、より大規模なグループに対してGitHub Enterprise Copilotのシート管理やアクセス権の割り当てが可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Enterpriseチームのデフォルトメンバー数の上限が15,000に増加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.129-0 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.129-0</link>
+      <guid isPermaLink="false">github-copilot-cli-485425281</guid>
+      <pubDate>Wed, 16 Dec 2026 20:34:17 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.129-0がリリースされました。MCPサンドボックス有効時のComputer Useのデフォルト無効化やオプトイン設定の追加、SSOブロック時の自動再接続の改善、および複数のバグ修正が含まれています。 Assisted Permissionsの動作改善やプラグイン読み込みに関する修正も行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;MCPサンドボックス有効時にビルトインのComputer Useをデフォルトで無効化し、未サンドボックス実行用のsandbox.computerUseBypass設定を追加&lt;/li&gt;&lt;li&gt;SSOがすべてのコネクターをブロックした際のエラー説明と資格情報更新後の自動再接続機能の改善&lt;/li&gt;&lt;li&gt;GitHubコード検索のインデックス要求をセッション起動時ではなく検索が必要なタイミングに変更&lt;/li&gt;&lt;li&gt;アカウント切り替え時に他のCLIセッションが元のaccountsを維持するよう修正&lt;/li&gt;&lt;li&gt;サンドボックス化されたプロセスがホストのSSHエージェントにアクセスできないようにし、LinuxおよびmacOSでプライベートな一時ディレクトリを付与&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.129-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub CopilotアプリにおけるMCP Appsの導入</title>
       <link>https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/</link>
@@ -1967,46 +2007,6 @@
       <category>GitHub Copilot</category>
       <category>GA</category>
       <category>high</category>
-    </item>
-    <item>
-      <title>GitHub CopilotにおけるGPT-6.1 Terraの提供開始</title>
-      <link>https://github.blog/changelog/2026-10-26-gpt-6-1-terra-in-github-copilot</link>
-      <guid isPermaLink="false">github-changelog-051483cefe7ff38558fb</guid>
-      <pubDate>Mon, 26 Oct 2026 19:15:53 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;OpenAIの最新モデルであるGPT-6.1 Terraが、GitHub Copilotで一般提供（GA）開始されました。本モデルは、日常的なエージェント型コーディングおよびターミナル作業向けに設計されており、GPT-6.1 Solよりも低いコストで利用可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub CopilotでGPT-6.1 Terraが一般提供（GA）開始&lt;/li&gt;&lt;li&gt;日々のエージェント型コーディングとターミナル作業に対応&lt;/li&gt;&lt;li&gt;GPT-6.1 Solよりも低コストで利用可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-26-gpt-6-1-terra-in-github-copilot"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>GA</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.104-3 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.104-3</link>
-      <guid isPermaLink="false">github-copilot-cli-422814045</guid>
-      <pubDate>Sat, 24 Oct 2026 15:28:50 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.104-3がリリースされました。本バージョンには不具合の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;不具合の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.104-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
-      <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.104-2のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.104-2</link>
-      <guid isPermaLink="false">github-copilot-cli-422435995</guid>
-      <pubDate>Sat, 24 Oct 2026 01:06:24 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.104-2がリリースされました。マネージドモデル「fusion」のセッション開始動作の修正や、インタラクティブおよびSDKのAutopilotセッションにおけるバックグラウンドタスク待機処理の改善が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;マネージドモデル「fusion」がAutoでセッションを開始し、fusionTier設定が適用されるように修正&lt;/li&gt;&lt;li&gt;インタラクティブおよびSDKのAutopilotセッションがCOPILOT_TASK_WAIT_TIMEOUT_SECONDSで停止せず、アタッチされたバックグラウンドタスクを待機し続けるように変更（-p --autopilotは引き続きタイムアウトを遵守）&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.104-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilotの利用状況メトリクスAPIがOpenCodeなどのツールからの利用データを追加</title>
-      <link>https://github.blog/changelog/2026-10-23-usage-metrics-api-adds-usage-from-tools-like-opencode</link>
-      <guid isPermaLink="false">github-changelog-dc1ed52c8837fe68c51d</guid>
-      <pubDate>Fri, 23 Oct 2026 23:42:03 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotの利用状況メトリクスAPIが更新され、OpenCodeをはじめとするこれまでレポートに含まれていなかったツールからのモデル利用状況も報告されるようになりました。これにより、開発者が利用する多様なツールからの利用データをより包括的に把握できるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenCodeなどのツールからのモデル利用状況がCopilot usage metrics APIで報告されるように機能拡張&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-23-usage-metrics-api-adds-usage-from-tools-like-opencode"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>

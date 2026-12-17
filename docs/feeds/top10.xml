@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:02:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:01:37 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub CopilotがXcodeで一般提供（GA）開始</title>
+      <link>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/</link>
+      <guid isPermaLink="false">github-changelog-ac629b49f5f767883d6b</guid>
+      <pubDate>Thu, 17 Dec 2026 01:09:56 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub CopilotがXcodeで一般利用可能になりました。Xcode 27.3以降では、ベータ版をインストールすることなく、内蔵のコーディングアシスタントから直接GitHub Copilotを利用できます。この統合により、Copilotのエージェント型コーディング機能がXcode環境に導入されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Xcode 27.3におけるGitHub Copilotの一般提供（GA）開始&lt;/li&gt;&lt;li&gt;ベータ版を使用せずにXcodeの内蔵コーディングアシスタントから直接利用可能&lt;/li&gt;&lt;li&gt;Copilotのエージェント型コーディング機能の統合&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>GA</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Edge: Edge の閲覧データで Microsoft 365 Copilot の応答をパーソナライズ</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583238</link>
+      <guid isPermaLink="false">m365-roadmap-0edea7be98941097ce69</guid>
+      <pubDate>Thu, 17 Dec 2026 00:15:34 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot は Microsoft Edge の閲覧データ（ページ内容を含む）を利用して、より関連性の高いパーソナライズされた応答を提供できるようになります。機能はデフォルトで無効で、管理者が Edge ポリシーを有効化した後、対象ユーザーが設定でオンにする必要があります。データはユーザーが機能を有効にしたときのみ共有され、組織のテナントに保存され、AI モデルの学習には使用されません。InPrivate およびゲスト閲覧は対象外で、ユーザーはいつでも機能をオフにして共有データを削除できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot が Edge の閲覧データを利用してパーソナライズ応答を生成できるようになる&lt;/li&gt;&lt;li&gt;機能はデフォルトでオフで、管理者が新しい Edge ポリシーを有効化する必要がある&lt;/li&gt;&lt;li&gt;対象ユーザーは Entra ID でサインインし、適格な Copilot ライセンスを持つ場合に設定でオンにできる&lt;/li&gt;&lt;li&gt;共有された閲覧データは組織のテナントに保存され、AI 学習には使用されず、InPrivate とゲスト閲覧は除外される&lt;/li&gt;&lt;li&gt;ユーザーは機能をオフにすると共有を停止し、既に共有されたデータが削除される&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583238"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.128</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.128</link>
@@ -86,26 +106,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの2026年12月15日更新では、ServiceConnectorやチケットコネクターの既存接続編集機能が追加されました。また、プロフィールデータの品質レポート機能や、Project Managerエージェントの基本プラン向け自動ステータスレポート機能が導入されています。さらに、Researcherの出力フォーマットの拡充や、Microsoft Edgeの新しいCopilotタブページのアップグレード、Copilot CoworkへのSalesスキルの追加が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ServiceNowコネクターおよびServiceNow Ticketsコネクターにおいて、新規接続を作成することなく既存接続のURLやロールベースのパーミッションを編集できるようになりました。&lt;/li&gt;&lt;li&gt;Microsoft 365 Organizational Data Serviceに、組織内の人物プロファイル属性の品質や網羅性を可視化するデータ品質レポートが追加されました。&lt;/li&gt;&lt;li&gt;Project Managerエージェントによる自動ステータスレポート機能が基本プランのユーザーにも利用可能になりました。&lt;/li&gt;&lt;li&gt;Researcherエージェントにおいて、生成されたレポートをPowerPoint、PDF、インフォグラフィック、オーディオ概要としてエクスポートする新しい出力フォーマットが追加されました。&lt;/li&gt;&lt;li&gt;Microsoft EdgeのCopilot新しいタブページがアップグレードされ、検索、チャット、厳選された仕事用コンテンツが1つの検索ボックスに統合されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-15-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.126 更新情報</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.126</link>
-      <guid isPermaLink="false">github-copilot-cli-481998454</guid>
-      <pubDate>Mon, 14 Dec 2026 17:03:48 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.126がリリースされました。GPT-6.3 Astraモデルの追加、reasoningSummary設定による推論サマリーの制御、ヘッドレスサーバーモードでのMCP OAuthサインインの再利用に対応しました。また、Windows環境におけるサンドボックスやPowerShellの挙動改善、MCPツール呼び出しのタイムアウト処理、アシステッドパーミッションの効率化など、多数の機能改善と不具合修正が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;アクセス権を持つアカウントのモデルピッカーにGPT-6.3 Astraを追加しました。&lt;/li&gt;&lt;li&gt;reasoningSummary設定により、Copilot CLIでの推論サマリーの挙動（自動、簡潔、詳細、なし）を選択可能になりました。&lt;/li&gt;&lt;li&gt;ヘッドレスサーバーモードにおいて、同じCOPILOT_HOMEを共有するプロセス間でMCP OAuthサインインを再利用するようにしました。&lt;/li&gt;&lt;li&gt;Windowsのサンドボックスにおいて、セーブ時の重複パス検出の改善や、ビルトインのWindows PowerShell 5.1コマンドの復元を行いました。&lt;/li&gt;&lt;li&gt;拡張機能によって追加されたモデルを指定して/resumeでセッションを開けるように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.126"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub CopilotにおけるGPT-6.3 Astraの提供開始</title>
-      <link>https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/</link>
-      <guid isPermaLink="false">github-changelog-352c1e2570d66ad26ea6</guid>
-      <pubDate>Sat, 12 Dec 2026 00:36:06 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;OpenAIの最新モデルであるGPT-6.3 Astraが、GitHub Copilotで一般提供（GA）開始されました。本モデルは、エージェント型コーディング、長時間実行されるタスク、およびターミナル作業向けに設計されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAIのGPT-6.3 AstraモデルがGitHub Copilotで利用可能に&lt;/li&gt;&lt;li&gt;エージェント型コーディング、長時間タスク、ターミナル作業に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>GA</category>
       <category>high</category>
     </item>
   </channel>

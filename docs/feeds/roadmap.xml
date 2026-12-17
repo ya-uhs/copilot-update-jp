@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:37:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:01:37 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/roadmap.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Edge: Edge の閲覧データで Microsoft 365 Copilot の応答をパーソナライズ</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583238</link>
+      <guid isPermaLink="false">m365-roadmap-0edea7be98941097ce69</guid>
+      <pubDate>Thu, 17 Dec 2026 00:15:34 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot は Microsoft Edge の閲覧データ（ページ内容を含む）を利用して、より関連性の高いパーソナライズされた応答を提供できるようになります。機能はデフォルトで無効で、管理者が Edge ポリシーを有効化した後、対象ユーザーが設定でオンにする必要があります。データはユーザーが機能を有効にしたときのみ共有され、組織のテナントに保存され、AI モデルの学習には使用されません。InPrivate およびゲスト閲覧は対象外で、ユーザーはいつでも機能をオフにして共有データを削除できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot が Edge の閲覧データを利用してパーソナライズ応答を生成できるようになる&lt;/li&gt;&lt;li&gt;機能はデフォルトでオフで、管理者が新しい Edge ポリシーを有効化する必要がある&lt;/li&gt;&lt;li&gt;対象ユーザーは Entra ID でサインインし、適格な Copilot ライセンスを持つ場合に設定でオンにできる&lt;/li&gt;&lt;li&gt;共有された閲覧データは組織のテナントに保存され、AI 学習には使用されず、InPrivate とゲスト閲覧は除外される&lt;/li&gt;&lt;li&gt;ユーザーは機能をオフにすると共有を停止し、既に共有されたデータが削除される&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583238"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Dynamics 365 Finance and OperationsのデータへのWork IQ経由でのアクセス</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=580466</link>
+      <guid isPermaLink="false">m365-roadmap-9a472fb493ef6c3434a1</guid>
+      <pubDate>Thu, 17 Dec 2026 00:01:09 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Work IQを通じて、ユーザーはCopilot Chat、Cowork、Agentsを使い、主要な財務およびオペレーションエンティティからのデータを取得できるようになります。これにより、自然言語を介した重要なERPデータおよびオペレーションへの統制されたアクセスが提供されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Work IQを利用して、主要な財務およびオペレーションエンティティからのデータを取得可能になる&lt;/li&gt;&lt;li&gt;Copilot Chat、Cowork、Agentsを通じて、自然言語によるERPデータおよびオペレーションへの統制されたアクセスを実現する&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=580466"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] Microsoft Agent 365: FinOps - エージェント価値メトリック</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=583100</link>
@@ -985,26 +1005,6 @@
       <pubDate>Fri, 23 Oct 2026 22:46:12 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;セールス資格認定エージェントが生成するアウトリーチメールを、自然言語でのシナリオ定義やコールトゥアクションの選択を通じてパーソナライズできるようになります。また、件名のガイダンス、メッセージの長さ、トーン、ブランドの言葉遣い、書式設定などの詳細な設定が可能です。これにより、より関連性が高く一貫性のあるコミュニケーションを実現し、応答率およびリード資格認定率の向上が期待できます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語によるアウトリーチのシナリオと目的の定義機能の追加&lt;/li&gt;&lt;li&gt;コールトゥアクション、件名ガイダンス、メッセージの長さ、簡潔さのターゲット設定機能の追加&lt;/li&gt;&lt;li&gt;トーン規則、ブランド言語、および音声ガードレール（承認されたフレーズや禁止用語）の設定機能の追加&lt;/li&gt;&lt;li&gt;箇条書きや段落の長さなどの書式設定の好みの指定機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=578077"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Sales: リード管理 - 単一環境での複数Sales Qualification Agentsの展開</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=578076</link>
-      <guid isPermaLink="false">m365-roadmap-4582c825860e034ba7bc</guid>
-      <pubDate>Fri, 23 Oct 2026 22:46:11 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Salesにおいて、単一環境内で複数のSales Qualification Agentsを展開できる機能が追加されます。各エージェントはセグメント別のプロファイルや知識ソースを持ち、インテリジェントなルーティングと連携してリードを処理します。管理者は一元的なダッシュボードを通じてアクティビティの監視やガバナンスを行うことができます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;セグメント別 qualificationにより、エージェントごとに異なる理想的顧客プロファイルや知識ソースを設定可能&lt;/li&gt;&lt;li&gt;インテリジェントなリードルーティングにより、基準に合致したエージェントへの所有権割り当てとフォールバック処理を実現&lt;/li&gt;&lt;li&gt;排他的なエンゲージメントと調整されたハンドオフにより、コンテキストの変更時に適切なエージェントへスムーズに引き継ぎ&lt;/li&gt;&lt;li&gt;共有知識基盤により、全社的な共通知識を活用しつつ専門的なソースを維持&lt;/li&gt;&lt;li&gt;スーパーバイザーの監督とガバナンス機能により、一元的なダッシュボードで活動を監視しリードを再割り当て&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=578076"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Customer Service: Workforce engagement management - 提出済み評価の修正と上書き</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=578070</link>
-      <guid isPermaLink="false">m365-roadmap-c9116c6eab6bdda094c1</guid>
-      <pubDate>Fri, 23 Oct 2026 22:46:06 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Dynamics 365 Customer Service&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;品質管理者は、完了または期限切れとなった評価結果を編集および上書きできるようになります。AI予測や手動評価の不備などの不一致が確認された場合、特権を持つユーザーが修正アクションを実行可能です。すべての変更は監査シグナルによって追跡され、上書きされた評価には明確なフラグが付与されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;完了または期限切れの評価結果に対する編集および上書き機能の追加&lt;/li&gt;&lt;li&gt;AI支援、AIエージェント生成、手動評価全体での一貫した修正体験の提供&lt;/li&gt;&lt;li&gt;編集者や日時の記録を含む監査シグナルによる変更の追跡と透明性の確保&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=578070"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Dynamics 365 Customer Service</category>
       <category>Roadmap</category>
       <category>medium</category>
     </item>
