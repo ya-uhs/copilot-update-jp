@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:01:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:45:39 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.129-2 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.129-2</link>
+      <guid isPermaLink="false">github-copilot-cli-485743164</guid>
+      <pubDate>Thu, 17 Dec 2026 02:28:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.129-2がリリースされ、サンドイッチ機能のファイルシステム規則やWindows環境でのDenoコマンド実行に関する不具合が修正されました。また、MCPポリシーの更新中断からの復元機能や、Claudeモデル使用時の画像添付に関するエラーが改善されています。さらに、Copilot Fusionの修復処理の効率化や、組織のポリシーによる環境登録制限の説明表示が追加されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;macOS上でサンドボックスポリシーの複数パスが同一ファイルを指す場合、最も制限の厳しいファイルシステム規則が適用されるように修正&lt;/li&gt;&lt;li&gt;Windows上のCopilot CLIサンドボックスで、DENO_DIRを設定せずにDenoコマンドがリモートモジュールをダウンロード・キャッシュできるよう改善&lt;/li&gt;&lt;li&gt;管理対象MCPポリシーの更新が中断された後、ポリシーが正常に適用されれば、セッションを再起動せずにプロンプト送信で回復可能に&lt;/li&gt;&lt;li&gt;画像添付のラベルに誤りがある会話において、Claudeへの切り替えやセッション再開時に失敗しないよう修正&lt;/li&gt;&lt;li&gt;Copilot Fusionにおいて、有効なレビュー結果が破棄されていた問題を修正し、不要な修復パスの実行を削減&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.129-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub CopilotがXcodeで一般提供（GA）開始</title>
       <link>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/</link>
@@ -1997,16 +2007,6 @@
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
       <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilotのアシステッドパーミッションが一般提供（GA）を開始</title>
-      <link>https://github.blog/changelog/2026-10-26-github-copilot-assisted-permissions-generally-available</link>
-      <guid isPermaLink="false">github-changelog-b26f70c790034ce0463a</guid>
-      <pubDate>Mon, 26 Oct 2026 22:31:30 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilotのアシステッドパーミッション機能が、GitHub Copilot CLI、GitHub Copilotアプリ、およびVisual Studio Codeで一般提供（GA）開始されました。Copilotがコマンドの実行やファイルシステムパスへのアクセスを要求する際に、この機能が適用されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Copilot CLIでアシステッドパーミッションが一般提供を開始&lt;/li&gt;&lt;li&gt;GitHub Copilotアプリでアシステッドパーミッションが一般提供を開始&lt;/li&gt;&lt;li&gt;Visual Studio Codeでアシステッドパーミッションが一般提供を開始&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-26-github-copilot-assisted-permissions-generally-available"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>GA</category>
-      <category>high</category>
     </item>
   </channel>
 </rss>
