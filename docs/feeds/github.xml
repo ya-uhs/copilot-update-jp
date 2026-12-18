@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:12:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:18:47 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.129-5のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.129-5</link>
+      <guid isPermaLink="false">github-copilot-cli-487296354</guid>
+      <pubDate>Fri, 18 Dec 2026 02:14:56 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.129-5がリリースされました。本バージョンには、各種の修正と変更が含まれています。詳細な機能追加や仕様変更の記述はありません。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;各種の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.129-5"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>low</category>
+    </item>
     <item>
       <title>Copilot利用状況メトリクスにおけるVS Codeエージェント集計の修正</title>
       <link>https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/</link>
@@ -1997,16 +2007,6 @@
       <category>GitHub Copilot</category>
       <category>GA</category>
       <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.105 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.105</link>
-      <guid isPermaLink="false">github-copilot-cli-426142964</guid>
-      <pubDate>Wed, 28 Oct 2026 00:44:43 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.105がリリースされました。本バージョンでは、長コンテキストセッションにおいて、/modelコマンドからCopilot Fusion HighまたはMaxを選択できるようになりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;長コンテキストセッション内の /model から Copilot Fusion High または Max を選択できる機能の修正と改善&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.105"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>low</category>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,31 @@
 [
   {
+    "id": "github-copilot-cli-487296354",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-5",
+    "published_at": "2026-12-18T02:14:56Z",
+    "title_original": "GitHub Copilot CLI v1.0.129-5",
+    "excerpt_original": "Fixes and changes",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.129-5のリリース",
+    "summary_ja": "GitHub Copilot CLIのバージョン1.0.129-5がリリースされました。本バージョンには、各種の修正と変更が含まれています。詳細な機能追加や仕様変更の記述はありません。",
+    "changes": [
+      "各種の修正と変更の適用"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI ユーザー",
+      "開発者"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2026-12-18T10:18:47Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-18T10:18:46Z",
+    "llm_provider": "Gemini"
+  },
+  {
     "id": "github-changelog-3673ac648f52ee96afc1",
     "source": "GitHub Changelog",
     "source_url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
