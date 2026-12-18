@@ -1,5 +1,32 @@
 [
   {
+    "id": "github-changelog-72be13365bf738a60e40",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+    "published_at": "2026-12-18T13:32:36Z",
+    "title_original": "Separate policy for Copilot in GitHub Mobile",
+    "excerpt_original": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. The post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "GA",
+    "title_ja": "GitHub Mobile における Copilot の個別ポリシー",
+    "summary_ja": "企業設定から、チームが GitHub Mobile で GitHub Copilot を利用できるかを制御できるようになりました。このポリシーは一般提供 (GA) されています。",
+    "changes": [
+      "企業設定で GitHub Mobile の Copilot 利用可否を管理できるようになった",
+      "ポリシーが一般提供 (GA) となり、全ユーザーが利用可能になった"
+    ],
+    "target_user": [
+      "Enterprise administrators",
+      "Team leads"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-18T16:00:21Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-18T16:00:18Z",
+    "llm_provider": "Groq"
+  },
+  {
     "id": "github-copilot-cli-487296354",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-5",
