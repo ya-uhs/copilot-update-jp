@@ -5,9 +5,59 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:45:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:12:50 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>Copilot利用状況メトリクスにおけるVS Codeエージェント集計の修正</title>
+      <link>https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/</link>
+      <guid isPermaLink="false">github-changelog-3673ac648f52ee96afc1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:58:37 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilotの利用状況メトリクスにおいて、Visual Studio CodeでのCopilotエージェントアクティビティが重複してカウントされていたバグが修正されました。実際の利用状況に変更はなく、集計方法のみが修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Visual Studio CodeでのCopilotエージェントアクティビティが二重にカウントされていたバグを修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilotアプリのバージョンがusage metrics APIで利用可能に</title>
+      <link>https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/</link>
+      <guid isPermaLink="false">github-changelog-9191af4e6d78589d7948</guid>
+      <pubDate>Fri, 18 Dec 2026 00:46:43 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;ユーザーごとのGitHub Copilot使用状況メトリクスレポートにおいて、各ユーザーの最新のCopilotアプリバージョンを確認できるようになりました。この機能により、管理者は利用されているアプリのバージョン情報を把握しやすくなります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ユーザーごとのCopilot使用状況メトリクスレポートに、各ユーザーのCopilotアプリの最新バージョンが記録されるようになりました。&lt;/li&gt;&lt;li&gt;usage metrics APIを通じてCopilotアプリのバージョン情報へのアクセスが可能になりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.129-4</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.129-4</link>
+      <guid isPermaLink="false">github-copilot-cli-487178028</guid>
+      <pubDate>Thu, 17 Dec 2026 23:37:42 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;このリリースでは、アカウント切替時にサンドボックス設定や --no-sandbox 警告が前のアカウントのポリシーを参照しなくなりました。また、Copilot CLI に組み込まれている Node.js の信頼ストアから eMudhra emSign Root CA - G1 ルート証明書が除外されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;アカウント切替時にサンドボックス設定と --no-sandbox 警告が前のアカウントのポリシーを反映しなくなった&lt;/li&gt;&lt;li&gt;組み込み Node.js 信頼ストアから eMudhra emSign Root CA - G1 ルート証明書が削除された&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.129-4"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.129-3 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.129-3</link>
+      <guid isPermaLink="false">github-copilot-cli-487002565</guid>
+      <pubDate>Thu, 17 Dec 2026 20:45:20 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.129-3がリリースされ、フォルダアクセスの保存機能やセッション一覧表示の改善、サンドボックス関連の通知機能が追加されました。また、Agentプラグインの読み込みやMCPツールの処理、認証・エラーハンドリングに関する多数の修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;`/add-dir &amp;lt;dir&amp;gt; --save` を使用して将来のセッション向けにフォルダアクセスを保存できるようになり、`/list-dirs` や `/remove-dir` で管理が可能になった。&lt;/li&gt;&lt;li&gt;`copilot sessions list` のテーブル表示がターミナルサイズに最適化され、大規模な履歴を持つ場合の `--local` の動作が高速化した。&lt;/li&gt;&lt;li&gt;サンドボックスがホストをブロックした際、プロキシの403エラーではなくブロックされたホスト名が表示されるようになった。&lt;/li&gt;&lt;li&gt;Copilot特有のフロントマターフィールドを使用するAgentプラグインのスキルを読み込めるようになり、未知のフィールドに対して警告が表示されるようになった。&lt;/li&gt;&lt;li&gt;無効な `settings.json` に対してアクション可能なエラーや警告が表示され、非対話型実行時にサイレント無視されずエラー終了するようになった。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.129-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>dotfilesを通じたクラウド版GitHub Copilotのカスタマイズ機能</title>
+      <link>https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/</link>
+      <guid isPermaLink="false">github-changelog-f8cc91a6207ada033043</guid>
+      <pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;dotfilesリポジトリにプッシュすることで、個人的なスキル、カスタムエージェント、カスタム指示をクラウド版Copilotに追加できるようになりました。これらのカスタマイズは、クラウドセッション間を通じて適用されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;dotfilesリポジトリを使用して個人のスキル、カスタムエージェント、カスタム指示をクラウド版Copilotに追加可能&lt;/li&gt;&lt;li&gt;クラウドセッション間でカスタマイズが自動的に適用される機能の提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.129-2 リリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.129-2</link>
@@ -1954,56 +2004,6 @@
       <guid isPermaLink="false">github-changelog-848186ead70c7091d6f2</guid>
       <pubDate>Tue, 17 Nov 2026 18:04:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot Fusionが新しいモデルの追加や利用可能なサーフェスの拡大を行い、さらに2つの公開Terminal-Benchリーダーボードの結果が公開されました。これにより、Fusionの活用方法の多様化とパフォーマンスの比較が可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;新しいモデルの追加&lt;/li&gt;&lt;li&gt;利用可能なCopilotサーフェスの拡大&lt;/li&gt;&lt;li&gt;2つの公開Terminal-Benchリーダーボードにおける結果の公開&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub CopilotアプリのアップデートとMicrosoft Igniteでのリリース</title>
-      <link>https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases</link>
-      <guid isPermaLink="false">github-changelog-ec0e66ec63db4a6c9f3f</guid>
-      <pubDate>Tue, 17 Nov 2026 18:03:42 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotアプリが拡張され、Azure DevOpsリポジトリ、GitHub Enterprise Serverインスタンス、およびブラウザのサポートが追加されました。これにより、ユーザーの作業環境に合わせてCopilotを利用できるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Azure DevOpsリポジトリのサポートを追加&lt;/li&gt;&lt;li&gt;GitHub Enterprise Serverインスタンスのサポートを追加&lt;/li&gt;&lt;li&gt;ブラウザでの利用をサポート&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot コードレビューのアップデート：適応型エフォートとシークレット検出</title>
-      <link>https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more</link>
-      <guid isPermaLink="false">github-changelog-11d7f4207e0fe0d2a885</guid>
-      <pubDate>Tue, 17 Nov 2026 18:02:05 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotのコードレビュー機能がアップデートされ、より多くの問題を早期に発見できるようになりました。プルリクエストの変更内容に応じてレビューの深さを自動調整する適応型エフォート機能などが導入されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;プルリクエストごとにレビューの深さを合わせる適応型エフォート機能を導入&lt;/li&gt;&lt;li&gt;定型的な変更には短いレビューを行い効率化&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub CopilotにおけるMAI Code 2およびMAI Code 2 Flashの提供</title>
-      <link>https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot</link>
-      <guid isPermaLink="false">github-changelog-467e19c06d56952c4a19</guid>
-      <pubDate>Tue, 17 Nov 2026 18:01:45 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;次世代のMicrosoft AI（MAI）コーディングモデルであるMAI Code 2およびMAI Code 2 FlashがGitHub Copilotに導入されました。これら2つの新しいモデルが、開発環境において利用可能となっています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;MAI Code 2の導入&lt;/li&gt;&lt;li&gt;MAI Code 2 Flashの導入&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>JetBrains 用 GitHub Copilot、Ignite リリース</title>
-      <link>https://github.blog/changelog/2026-11-17-github-copilot-in-jetbrains-ignite-releases</link>
-      <guid isPermaLink="false">github-changelog-e3592706e986cff320d9</guid>
-      <pubDate>Tue, 17 Nov 2026 18:00:59 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;このアップデートにより、GitHub Copilot for JetBrains にリモートアクセス、デバイス上での音声入力、ブラウザ使用制御が追加されました。JetBrains IDE の利用者は、コンテキスト使用ショートカットや過去の差分表示などの機能も利用可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;リモートアクセス機能の追加&lt;/li&gt;&lt;li&gt;デバイス上での音声入力（音声ディクテーション）機能の追加&lt;/li&gt;&lt;li&gt;ブラウザ使用制御の導入&lt;/li&gt;&lt;li&gt;コンテキスト使用ショートカットの提供&lt;/li&gt;&lt;li&gt;過去の差分（historical diffs）表示機能の提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-17-github-copilot-in-jetbrains-ignite-releases"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>Microsoft Agent 365を通じたGitHub Copilotアクティビティの監視</title>
-      <link>https://github.blog/changelog/2026-11-17-monitor-github-copilot-activity-through-microsoft-agent-365</link>
-      <guid isPermaLink="false">github-changelog-d42dbfbf4445ea07f392</guid>
-      <pubDate>Tue, 17 Nov 2026 18:00:59 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;企業はGitHub CopilotのエージェントアクティビティをMicrosoft Agent 365へ直接ストリーミングできるようになりました。これにより、さまざまなGitHub Copilotクライアントからの監査データをMicrosoftのエージェントコントロールプレーンに集約することが可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub CopilotのエージェントアクティビティをMicrosoft Agent 365へストリーミングする機能を追加&lt;/li&gt;&lt;li&gt;各GitHub Copilotクライアントからの監査データをMicrosoftのエージェントコントロールプレーンへ統合&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-17-monitor-github-copilot-activity-through-microsoft-agent-365"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot</category>
       <category>unknown</category>
       <category>medium</category>

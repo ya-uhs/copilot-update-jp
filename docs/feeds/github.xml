@@ -5,9 +5,59 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:45:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:12:50 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>Copilot利用状況メトリクスにおけるVS Codeエージェント集計の修正</title>
+      <link>https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/</link>
+      <guid isPermaLink="false">github-changelog-3673ac648f52ee96afc1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:58:37 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilotの利用状況メトリクスにおいて、Visual Studio CodeでのCopilotエージェントアクティビティが重複してカウントされていたバグが修正されました。実際の利用状況に変更はなく、集計方法のみが修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Visual Studio CodeでのCopilotエージェントアクティビティが二重にカウントされていたバグを修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilotアプリのバージョンがusage metrics APIで利用可能に</title>
+      <link>https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/</link>
+      <guid isPermaLink="false">github-changelog-9191af4e6d78589d7948</guid>
+      <pubDate>Fri, 18 Dec 2026 00:46:43 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;ユーザーごとのGitHub Copilot使用状況メトリクスレポートにおいて、各ユーザーの最新のCopilotアプリバージョンを確認できるようになりました。この機能により、管理者は利用されているアプリのバージョン情報を把握しやすくなります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ユーザーごとのCopilot使用状況メトリクスレポートに、各ユーザーのCopilotアプリの最新バージョンが記録されるようになりました。&lt;/li&gt;&lt;li&gt;usage metrics APIを通じてCopilotアプリのバージョン情報へのアクセスが可能になりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.129-4</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.129-4</link>
+      <guid isPermaLink="false">github-copilot-cli-487178028</guid>
+      <pubDate>Thu, 17 Dec 2026 23:37:42 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;このリリースでは、アカウント切替時にサンドボックス設定や --no-sandbox 警告が前のアカウントのポリシーを参照しなくなりました。また、Copilot CLI に組み込まれている Node.js の信頼ストアから eMudhra emSign Root CA - G1 ルート証明書が除外されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;アカウント切替時にサンドボックス設定と --no-sandbox 警告が前のアカウントのポリシーを反映しなくなった&lt;/li&gt;&lt;li&gt;組み込み Node.js 信頼ストアから eMudhra emSign Root CA - G1 ルート証明書が削除された&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.129-4"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.129-3 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.129-3</link>
+      <guid isPermaLink="false">github-copilot-cli-487002565</guid>
+      <pubDate>Thu, 17 Dec 2026 20:45:20 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.129-3がリリースされ、フォルダアクセスの保存機能やセッション一覧表示の改善、サンドボックス関連の通知機能が追加されました。また、Agentプラグインの読み込みやMCPツールの処理、認証・エラーハンドリングに関する多数の修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;`/add-dir &amp;lt;dir&amp;gt; --save` を使用して将来のセッション向けにフォルダアクセスを保存できるようになり、`/list-dirs` や `/remove-dir` で管理が可能になった。&lt;/li&gt;&lt;li&gt;`copilot sessions list` のテーブル表示がターミナルサイズに最適化され、大規模な履歴を持つ場合の `--local` の動作が高速化した。&lt;/li&gt;&lt;li&gt;サンドボックスがホストをブロックした際、プロキシの403エラーではなくブロックされたホスト名が表示されるようになった。&lt;/li&gt;&lt;li&gt;Copilot特有のフロントマターフィールドを使用するAgentプラグインのスキルを読み込めるようになり、未知のフィールドに対して警告が表示されるようになった。&lt;/li&gt;&lt;li&gt;無効な `settings.json` に対してアクション可能なエラーや警告が表示され、非対話型実行時にサイレント無視されずエラー終了するようになった。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.129-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>dotfilesを通じたクラウド版GitHub Copilotのカスタマイズ機能</title>
+      <link>https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/</link>
+      <guid isPermaLink="false">github-changelog-f8cc91a6207ada033043</guid>
+      <pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;dotfilesリポジトリにプッシュすることで、個人的なスキル、カスタムエージェント、カスタム指示をクラウド版Copilotに追加できるようになりました。これらのカスタマイズは、クラウドセッション間を通じて適用されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;dotfilesリポジトリを使用して個人のスキル、カスタムエージェント、カスタム指示をクラウド版Copilotに追加可能&lt;/li&gt;&lt;li&gt;クラウドセッション間でカスタマイズが自動的に適用される機能の提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.129-2 リリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.129-2</link>
@@ -1956,56 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.105がリリースされました。本バージョンでは、長コンテキストセッションにおいて、/modelコマンドからCopilot Fusion HighまたはMaxを選択できるようになりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;長コンテキストセッション内の /model から Copilot Fusion High または Max を選択できる機能の修正と改善&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.105"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Release</category>
-      <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.105-1 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.105-1</link>
-      <guid isPermaLink="false">github-copilot-cli-426062488</guid>
-      <pubDate>Tue, 27 Oct 2026 22:38:37 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.105-1がリリースされました。本バージョンには、各種の修正と変更が含まれています。詳細な機能追加や仕様変更の記載はありません。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;バグ修正とその他の変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.105-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
-      <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilotがサーバー間認証をサポート</title>
-      <link>https://github.blog/changelog/2026-10-27-github-copilot-supports-server-to-server-authentication</link>
-      <guid isPermaLink="false">github-changelog-92608e65bdba9862559e</guid>
-      <pubDate>Tue, 27 Oct 2026 21:36:55 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Public Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotは、組織にインストールされたGitHub Apps向けのサーバー間認証のサポートを開始しました。GitHub Copilot SDKを使用して構築されたサービスやエージェントは、リクエストの送信が可能になります。この機能は現在パブリックプレビューとして提供されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;組織にインストールされたGitHub Apps向けのサーバー間認証を追加&lt;/li&gt;&lt;li&gt;GitHub Copilot SDKを使用したサービスおよびエージェントからのリクエスト送信に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-27-github-copilot-supports-server-to-server-authentication"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>Public Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.105-0のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.105-0</link>
-      <guid isPermaLink="false">github-copilot-cli-425866102</guid>
-      <pubDate>Tue, 27 Oct 2026 18:59:58 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.105-0がリリースされました。長時間のコンテキストセッションにおいて、/modelからCopilot Fusion HighまたはMaxを選択できるようになる不具合修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;長時間のコンテキストセッションで、/modelからCopilot Fusion HighまたはMaxを選択できるよう修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.105-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.104のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.104</link>
-      <guid isPermaLink="false">github-copilot-cli-424965462</guid>
-      <pubDate>Tue, 27 Oct 2026 02:15:11 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.104がリリースされました。マネージドモデル「fusion」のセッション開始動作の改善や、Autopilotセッションにおけるバックグラウンドタスクの待機処理の更新が含まれています。また、Auto設定のフォールバック動作の修正や、実験的モードを有効化しなくてもAssisted Permissionsが利用できるようになるなどの変更が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;マネージドモデル「fusion」がAutoでセッションを開始し、fusionTier設定を適用するように変更&lt;/li&gt;&lt;li&gt;インタラクティブおよびSDKのAutopilotセッションが、COPILOT_TASK_WAIT_TIMEOUT_SECONDSで停止せず、アタッチされたバックグラウンドタスクの待機を継続するように変更（-p --autopilotは引き続きタイムアウトを遵守）&lt;/li&gt;&lt;li&gt;保存されたAuto設定が利用できない場合、毎ターン失敗するのではなくデフォルト設定にフォールバックするように修正&lt;/li&gt;&lt;li&gt;実験的モードを有効にしなくてもAssisted Permissionsが利用可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.104"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.104-4</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.104-4</link>
-      <guid isPermaLink="false">github-copilot-cli-424842620</guid>
-      <pubDate>Mon, 26 Oct 2026 22:35:14 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.104-4がリリースされました。本バージョンには、各種の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;不具合の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.104-4"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
       <category>low</category>
     </item>
   </channel>

@@ -1,5 +1,140 @@
 [
   {
+    "id": "github-changelog-3673ac648f52ee96afc1",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+    "published_at": "2026-12-18T00:58:37Z",
+    "title_original": "Corrected VS Code agent counts in Copilot usage metrics",
+    "excerpt_original": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "Copilot利用状況メトリクスにおけるVS Codeエージェント集計の修正",
+    "summary_ja": "GitHub Copilotの利用状況メトリクスにおいて、Visual Studio CodeでのCopilotエージェントアクティビティが重複してカウントされていたバグが修正されました。実際の利用状況に変更はなく、集計方法のみが修正されています。",
+    "changes": [
+      "Visual Studio CodeでのCopilotエージェントアクティビティが二重にカウントされていたバグを修正"
+    ],
+    "target_user": [
+      "developers",
+      "administrators"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2026-12-18T01:12:42Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-18T01:12:41Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-9191af4e6d78589d7948",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+    "published_at": "2026-12-18T00:46:43Z",
+    "title_original": "GitHub Copilot app versions now available in the usage metrics API",
+    "excerpt_original": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "GitHub Copilotアプリのバージョンがusage metrics APIで利用可能に",
+    "summary_ja": "ユーザーごとのGitHub Copilot使用状況メトリクスレポートにおいて、各ユーザーの最新のCopilotアプリバージョンを確認できるようになりました。この機能により、管理者は利用されているアプリのバージョン情報を把握しやすくなります。",
+    "changes": [
+      "ユーザーごとのCopilot使用状況メトリクスレポートに、各ユーザーのCopilotアプリの最新バージョンが記録されるようになりました。",
+      "usage metrics APIを通じてCopilotアプリのバージョン情報へのアクセスが可能になりました。"
+    ],
+    "target_user": [
+      "管理者",
+      "開発者"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-18T01:12:43Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-18T01:12:42Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-487178028",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-4",
+    "published_at": "2026-12-17T23:37:42Z",
+    "title_original": "GitHub Copilot CLI v1.0.129-4",
+    "excerpt_original": "**Fixed** - When you switch accounts, sandbox settings and --no-sandbox warnings no longer reflect the previous account's policy. - Copilot CLI's built-in Node.js trust store no longer includes the eMudhra emSign Root CA - G1 root certificate",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.129-4",
+    "summary_ja": "このリリースでは、アカウント切替時にサンドボックス設定や --no-sandbox 警告が前のアカウントのポリシーを参照しなくなりました。また、Copilot CLI に組み込まれている Node.js の信頼ストアから eMudhra emSign Root CA - G1 ルート証明書が除外されました。",
+    "changes": [
+      "アカウント切替時にサンドボックス設定と --no-sandbox 警告が前のアカウントのポリシーを反映しなくなった",
+      "組み込み Node.js 信頼ストアから eMudhra emSign Root CA - G1 ルート証明書が削除された"
+    ],
+    "target_user": [
+      "開発者",
+      "CLI ユーザー"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2026-12-18T01:12:46Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-18T01:12:43Z",
+    "llm_provider": "Groq"
+  },
+  {
+    "id": "github-copilot-cli-487002565",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-3",
+    "published_at": "2026-12-17T20:45:20Z",
+    "title_original": "GitHub Copilot CLI v1.0.129-3",
+    "excerpt_original": "**Added** - Save folder access for future sessions in the same repository with `/add-dir <dir> --save` or eligible permission prompts. View saved folders with `/list-dirs` and revoke access with `/remove-dir`. **Improved** - `copilot sessions list` displays a table that fits your terminal, and `--local` lists sessions faster when you have a large session history. - When the sandbox blocks a host, Copilot now names the blocked host so you can allow it, instead of a bare proxy 403 from tools like NuGet. - Copilot Fusion can ask for feedback when you switch tiers, and you can add written feedback after giving a thumbs-down. - HydraFusion starts processing prompts sooner, with a shorter wait before the first model call. - Show when MCP tools are waiting for sign-in or authorization, and time out unanswered sign-in requests sooner. **Fixed** - Load Agent Plugins skills that use Copilot-specific frontmatter fields, and warn about unknown fields instead of skipping the skill. - Ensure `/logout` clears the signed-out account's sandbox rules while keeping device-managed protections in place, even when the device policy can't be read. - Show actionable errors for malformed settings.json and warnings for invalid settings. Non-interactive runs now exit with an error instead of silently ignoring malformed JSON. - Programmatic tool calling handles MCP tools that return arrays or scalars and distinguishes an explicit JSON null from a missing result. - Copilot Fusion shows progress messages and tool activity while the timeline is collapsed, so you can see the context before answering a question. - Fix OAuth sign-in for Figma MCP and support custom callback paths via `auth.redirectPath` for remote MCP servers. - Tool search recognizes already-loaded MCP tools and reports when MCP servers are still starting instead of treating their tools as unavailable. - Prevent Copilot CLI from hanging or running out of memory when an MCP configuration points to an idle named pipe or a device file. - Show a sandbox policy hint when a PowerShell pipeline reports success despite a blocked file read. - Keep Anthropic prompt caching adaptive and show one-hour cache-write pricing where available, even when the CLI receives no experiment assignment. - Copilot Fusion tries another available model instead of failing a turn when the selected model isn't supported for your account. - With a BYOK Anthropic-compatible provider such as DeepSeek and thinking enabled, the turn that starts when a background shell command finishes no longer fails with `400 The content[].thinking in the thinking mode must be passed back to the API`. - Autopilot with Assisted Permissions directs you to interactive confirmation instead of asking you to approve in chat when a blocked action requires it. - PowerShell commands with ambiguous quoting or parsing now go through permission review instead of being automatically approved as read-only. - Assisted Permissions prompts for confirmation before deleting a remote Git branch or tag when it can't verify that the deletion is recoverable.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.129-3 リリースノート",
+    "summary_ja": "GitHub Copilot CLI v1.0.129-3がリリースされ、フォルダアクセスの保存機能やセッション一覧表示の改善、サンドボックス関連の通知機能が追加されました。また、Agentプラグインの読み込みやMCPツールの処理、認証・エラーハンドリングに関する多数の修正が含まれています。",
+    "changes": [
+      "`/add-dir <dir> --save` を使用して将来のセッション向けにフォルダアクセスを保存できるようになり、`/list-dirs` や `/remove-dir` で管理が可能になった。",
+      "`copilot sessions list` のテーブル表示がターミナルサイズに最適化され、大規模な履歴を持つ場合の `--local` の動作が高速化した。",
+      "サンドボックスがホストをブロックした際、プロキシの403エラーではなくブロックされたホスト名が表示されるようになった。",
+      "Copilot特有のフロントマターフィールドを使用するAgentプラグインのスキルを読み込めるようになり、未知のフィールドに対して警告が表示されるようになった。",
+      "無効な `settings.json` に対してアクション可能なエラーや警告が表示され、非対話型実行時にサイレント無視されずエラー終了するようになった。"
+    ],
+    "target_user": [
+      "開発者"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-18T01:12:48Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-18T01:12:46Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-f8cc91a6207ada033043",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+    "published_at": "2026-12-17T17:45:23Z",
+    "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
+    "excerpt_original": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "dotfilesを通じたクラウド版GitHub Copilotのカスタマイズ機能",
+    "summary_ja": "dotfilesリポジトリにプッシュすることで、個人的なスキル、カスタムエージェント、カスタム指示をクラウド版Copilotに追加できるようになりました。これらのカスタマイズは、クラウドセッション間を通じて適用されます。",
+    "changes": [
+      "dotfilesリポジトリを使用して個人のスキル、カスタムエージェント、カスタム指示をクラウド版Copilotに追加可能",
+      "クラウドセッション間でカスタマイズが自動的に適用される機能の提供"
+    ],
+    "target_user": [
+      "GitHub Copilot利用者"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-18T01:12:50Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-18T01:12:48Z",
+    "llm_provider": "Gemini"
+  },
+  {
     "id": "github-copilot-cli-485743164",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-2",
