@@ -1,5 +1,116 @@
 [
   {
+    "id": "m365-roadmap-88ca5c5a1ae3becef03a",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
+    "published_at": "2026-12-18T23:15:16Z",
+    "title_original": "[Roadmap] Microsoft Edge: Separate Copilot conversations across browser tabs",
+    "excerpt_original": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time. When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users continue the same task. This update changes how Copilot conversations are displayed across tabs without changing existing page context capabilities. GA date: January CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft Edge：ブラウザータブ間におけるCopilotの会話の分離",
+    "summary_ja": "Microsoft EdgeのCopilotがブラウザータブごとの別々の会話をサポートし、ユーザーが複数の会話を同時に開けるようになります。タブを切り替えるとEdgeはそのタブに関連付けられた会話を表示し、既存のページコンテキスト機能には影響しません。GAは2027年1月を予定しています。",
+    "changes": [
+      "ブラウザータブごとに別々のCopilotの会話をサポート",
+      "タブの切り替え時に、そのタブに関連付けられた会話を表示",
+      "既存のタブやCopilotの会話から開かれたタブは会話を維持",
+      "既存のページコンテキスト機能を変更せずに会話の表示方法を更新"
+    ],
+    "target_user": [
+      "Microsoft Edge users",
+      "Microsoft 365 Copilot users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-19T01:00:08Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-19T01:00:07Z"
+  },
+  {
+    "id": "m365-roadmap-20bcfaac56058a8f2a56",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583236",
+    "published_at": "2026-12-18T23:15:16Z",
+    "title_original": "[Roadmap] Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches",
+    "excerpt_original": "The auto-claim policy for Power Apps Premium will also assign licenses when users launch apps on Copilot Managed Runtime. This change applies only to organizations that have an auto-claim policy for Power Apps Premium turned on in the Microsoft 365 admin center. When it's on: If the user launching the app has no license and is not covered by a spending policy for Copilot Managed Runtime, the auto-claim policy will assign them a license. Users covered by a spending policy for Copilot Managed Runtime won't be assigned a license, and their app launches will continue to consume Copilot Credits. A setting to also assign available licenses to these users will be available at release. This change applies only to app launches. Building apps on Copilot Managed Runtime isn't affected. The change happens automatically. No admin action is required. GA date: February CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Power Apps Premiumの自動クレームポリシーがCopilot Managed Runtimeのアプリ起動に対応",
+    "summary_ja": "Power Apps Premiumの自動クレームポリシーが、Copilot Managed Runtimeでのアプリ起動時にもライセンスを割り当てるようになります。この変更は、Microsoft 365管理センターで自動クレームポリシーが有効な組織にのみ適用されます。ライセンスを持たず支出ポリシーの対象外であるユーザーには自動でライセンスが割り当てられますが、アプリのビルドには影響しません。",
+    "changes": [
+      "Copilot Managed Runtimeでのアプリ起動時にPower Apps Premiumライセンスが自動割り当て可能になる",
+      "支出ポリシーの対象外である未ライセンスユーザーに自動でライセンスが付与される",
+      "Copilot Managed Runtimeの支出ポリシーの対象ユーザーは対象外（将来の設定追加予定あり）",
+      "アプリのビルド作業には影響せず、アプリ起動のみが対象"
+    ],
+    "target_user": [
+      "Microsoft 365 Administrators",
+      "Power Platform Administrators"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-19T01:00:09Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-19T01:00:08Z"
+  },
+  {
+    "id": "github-changelog-97b2d4b858f480722fd1",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+    "published_at": "2026-12-18T18:58:43Z",
+    "title_original": "Gemini Helium in GitHub Copilot",
+    "excerpt_original": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "GA",
+    "title_ja": "GitHub CopilotにおけるGemini Heliumの一般提供開始",
+    "summary_ja": "GoogleのGemini HeliumがGitHub Copilotで一般提供を開始しました。エージェント型コーディングや、一連のツール呼び出しを通じたタスクの実行を目的として設計されています。ツールを活用した複数ステップの作業にお試しください。",
+    "changes": [
+      "GoogleのGemini HeliumがGitHub Copilotで一般提供（GA）を開始",
+      "エージェント型コーディングおよび一連のツール呼び出しによるタスク実行をサポート"
+    ],
+    "target_user": [
+      "Developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-19T01:00:10Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-19T01:00:09Z"
+  },
+  {
+    "id": "github-copilot-cli-488160427",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129",
+    "published_at": "2026-12-18T16:21:21Z",
+    "title_original": "GitHub Copilot CLI v1.0.129",
+    "excerpt_original": "2026-12-18 - Save folder access for future sessions in the same repository with `/add-dir <dir> --save` or eligible permission prompts. View saved folders with `/list-dirs` and revoke access with `/remove-dir`. - Load project skills from `.copilot/skills/` and MCP servers from `.copilot/mcp-config.json` in trusted workspaces. - Disable built-in Computer Use by default when MCP sandboxing is enabled, and add `sandbox.computerUseBypass` (with managed settings and `/sandbox` dialog support) to opt in to running Computer Use unsandboxed. - When you switch accounts, sandbox settings and --no-sandbox warnings no longer reflect the previous account's policy. - Copilot CLI's built-in Node.js trust store no longer includes the eMudhra emSign Root CA - G1 root certificate - Load Agent Plugins skills that use Copilot-specific frontmatter fields, and warn about unknown fields instead of skipping the skill. - Ensure `/logout` clears the signed-out account's sandbox rules while keeping device-managed protections in place, even when the device policy can't be read. - Show actionable errors for malformed settings.json and warnings for invalid settings. Non-interactive runs now exit with an error instead of silently ignoring malformed JSON. - Programmatic tool calling handles MCP tools that return arrays or scalars and distinguishes an explicit JSON null from a missing result. - Copilot Fusion shows progress messages and tool activity while the timeline is collapsed, so you can see the context before answering a question. - Fix OAuth sign-in for Figma MCP and support custom callback paths via `auth.redirectPath` for remote MCP servers. - Tool search recognizes already-loaded MCP tools and reports when MCP servers are still starting instead of treating their tools as unavailable. - Prevent Copilot CLI from hanging or running out of memory when an MCP configuration points to an idle named pipe or a device file. - Show a sandbox policy hint when a PowerShell pipeline reports success despite a blocked file read. - Keep Anthropic prompt caching adaptive and show one-hour cache-write pricing where available, even when the CLI receives no experiment assignment. - Copilot Fusion tries another available model instead of failing a turn when the selected model isn't supported for your account. - With a BYOK Anthropic-compatible provider such as DeepSeek and thinking enabled, the turn that starts when a background shell command finishes no longer fails with `400 The content[].thinking in the thinking mode must be passed back to the API`. - Autopilot with Assisted Permissions directs you to interactive confirmation instead of asking you to approve in chat when a blocked action requires it. - PowerShell commands with ambiguous quoting or parsing now go through permission review instead of being automatically approved as read-only. - Assisted Permissions prompts for confirmation before deleting a remote Git branch or tag when it can't verify that the deletion is recoverable. - On macOS, the sandbox applies the most restrictive filesystem rule when multiple paths listed in your sandbox policy point to the same file. - On Windows, Deno commands in the Copilot CLI sandbox can download and cache remote modules without setting DENO_DIR. - After an interrupted managed MCP policy refresh, sending another prompt can recover the session without restarting once the policy is successfully applied. - Conversations with mislabeled image attachments no longer fail when switching to Claude or resuming a session with Claude. - Copilot Fusion runs fewer unnecessary repair passes by recovering valid review results that were previously discarded. - The Environments screen now explains when your organization's remote-control policy blocks registering or adding an environment. - Fix an “Access is denied” error when Copilot CLI launches PowerShell or Git inside a Windows AppContainer. - The suggested resume command now reflects the permissions active when you exit, without restoring permissions you turned off. - After you switch away from a session and return to approve a plan, Copilot implements it with the session model instead of the plan model. - Plan mode more consistently blocks in-place edits to workspace files by GNU sed. - Switching GitHub accounts with /user switch keeps other CLI sessions and their in-progress requests on their original accounts. - Make Team plugin skills and agents available for the first prompt when they finish loading in time, and warn when plugins fail to load - Prevent sandboxed processes from accessing the host SSH agent and give them a private temporary directory when no custom one is configured on Linux and macOS. - Tool schemas that key a map by pattern usually keep their value types when sent to the model, instead of degrading to a text description; maps that already constrain their values another way still degrade as before - Copilot Fusion can switch to another model instead of failing when the system prompt and tool definitions don't fit the selected model's context budget. - Assisted Permissions can review MCP and custom tool calls that don't match an enterprise permission rule. Explicit ask rules still require your approval. - In shared CLI sessions, Assisted Permissions can approve eligible MCP and custom tool requests without prompting when enterprise policy defaults to ask. - On Windows, Assisted Permissions reviews ambiguous PowerShell commands instead of treating them as definitely read-only or relying on uncertain Git arguments. - `copilot sessions list` displays a table that fits your terminal, and `--local` lists sessions faster when you have a large session history. - When the sandbox blocks a host, Copilot now names the blocked host so you can allow it, instead of a bare proxy 403 from tools like NuGet. - Copilot Fusion can ask for feedback when you switch tiers, and you can add written feedback after giving a thumbs-down. - HydraFusion starts processing prompts sooner, with a shorter wait before the first model call. - Show when MCP tools are waiting for sign-in or authorization, and time out unanswered sign-in requests sooner. - When single sign-on (SSO) blocks all Connectors, the CLI explains how to authorize your GitHub token and reconnects automatically after you update your credentials. - Request GitHub code search indexing only when a search needs it, not at session startup. Copilot can search a local checkout while the index is unavailable.",
+    "product": "GitHub Copilot CLI",
+    "status": "Release",
+    "title_ja": "GitHub Copilot CLI v1.0.129のアップデート",
+    "summary_ja": "GitHub Copilot CLI v1.0.129がリリースされました。今回のアップデートでは、フォルダアクセスの保存機能やプロジェクトスキル・MCPサーバーの読み込み改善、サンドボックスおよび権限管理の強化、Copilot FusionやMCPツールに関する多数の不具合修正と機能改善が含まれています。",
+    "changes": [
+      "/add-dir --saveや権限プロンプトを使用して、同一リポジトリでの将来のセッション用にフォルダアクセスを保存できるようになりました。",
+      "信頼されたワークスペースにおいて、.copilot/skills/からのプロジェクトスキルや.copilot/mcp-config.jsonからのMCPサーバーの読み込みに対応しました。",
+      "MCPサンドボックスが有効な場合、組み込みのComputer Useがデフォルトで無効になり、オプトイン用の設定が追加されました。",
+      "不正なsettings.jsonに対して実行時エラーや警告を表示し、非対話型実行時はサイレント無視せずエラー終了するように変更しました。",
+      "Copilot Fusionにおいて、タイムライン折りたたみ時にも進捗メッセージやツールアクティビティが表示されるようになりました。"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-19T01:00:12Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-19T01:00:10Z"
+  },
+  {
     "id": "github-changelog-72be13365bf738a60e40",
     "source": "GitHub Changelog",
     "source_url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
@@ -17553,116 +17664,5 @@
     "source_id": "m365-release-notes",
     "family": "microsoft365",
     "translation_attempted_at": "2026-09-29T10:23:55Z"
-  },
-  {
-    "id": "github-changelog-97b2d4b858f480722fd1",
-    "source": "GitHub Changelog",
-    "source_url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-    "published_at": "2026-12-18T18:58:43Z",
-    "title_original": "Gemini Helium in GitHub Copilot",
-    "excerpt_original": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog .",
-    "product": "GitHub Copilot",
-    "status": "GA",
-    "title_ja": "GitHub CopilotにおけるGemini Heliumの一般提供開始",
-    "summary_ja": "GoogleのGemini HeliumがGitHub Copilotで一般提供を開始しました。エージェント型コーディングや、一連のツール呼び出しを通じたタスクの実行を目的として設計されています。ツールを活用した複数ステップの作業にお試しください。",
-    "changes": [
-      "GoogleのGemini HeliumがGitHub Copilotで一般提供（GA）を開始",
-      "エージェント型コーディングおよび一連のツール呼び出しによるタスク実行をサポート"
-    ],
-    "target_user": [
-      "Developers"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-19T01:00:10Z",
-    "source_id": "github-changelog",
-    "family": "github",
-    "translation_attempted_at": "2026-12-19T01:00:09Z"
-  },
-  {
-    "id": "github-copilot-cli-488160427",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129",
-    "published_at": "2026-12-18T16:21:21Z",
-    "title_original": "GitHub Copilot CLI v1.0.129",
-    "excerpt_original": "2026-12-18 - Save folder access for future sessions in the same repository with `/add-dir <dir> --save` or eligible permission prompts. View saved folders with `/list-dirs` and revoke access with `/remove-dir`. - Load project skills from `.copilot/skills/` and MCP servers from `.copilot/mcp-config.json` in trusted workspaces. - Disable built-in Computer Use by default when MCP sandboxing is enabled, and add `sandbox.computerUseBypass` (with managed settings and `/sandbox` dialog support) to opt in to running Computer Use unsandboxed. - When you switch accounts, sandbox settings and --no-sandbox warnings no longer reflect the previous account's policy. - Copilot CLI's built-in Node.js trust store no longer includes the eMudhra emSign Root CA - G1 root certificate - Load Agent Plugins skills that use Copilot-specific frontmatter fields, and warn about unknown fields instead of skipping the skill. - Ensure `/logout` clears the signed-out account's sandbox rules while keeping device-managed protections in place, even when the device policy can't be read. - Show actionable errors for malformed settings.json and warnings for invalid settings. Non-interactive runs now exit with an error instead of silently ignoring malformed JSON. - Programmatic tool calling handles MCP tools that return arrays or scalars and distinguishes an explicit JSON null from a missing result. - Copilot Fusion shows progress messages and tool activity while the timeline is collapsed, so you can see the context before answering a question. - Fix OAuth sign-in for Figma MCP and support custom callback paths via `auth.redirectPath` for remote MCP servers. - Tool search recognizes already-loaded MCP tools and reports when MCP servers are still starting instead of treating their tools as unavailable. - Prevent Copilot CLI from hanging or running out of memory when an MCP configuration points to an idle named pipe or a device file. - Show a sandbox policy hint when a PowerShell pipeline reports success despite a blocked file read. - Keep Anthropic prompt caching adaptive and show one-hour cache-write pricing where available, even when the CLI receives no experiment assignment. - Copilot Fusion tries another available model instead of failing a turn when the selected model isn't supported for your account. - With a BYOK Anthropic-compatible provider such as DeepSeek and thinking enabled, the turn that starts when a background shell command finishes no longer fails with `400 The content[].thinking in the thinking mode must be passed back to the API`. - Autopilot with Assisted Permissions directs you to interactive confirmation instead of asking you to approve in chat when a blocked action requires it. - PowerShell commands with ambiguous quoting or parsing now go through permission review instead of being automatically approved as read-only. - Assisted Permissions prompts for confirmation before deleting a remote Git branch or tag when it can't verify that the deletion is recoverable. - On macOS, the sandbox applies the most restrictive filesystem rule when multiple paths listed in your sandbox policy point to the same file. - On Windows, Deno commands in the Copilot CLI sandbox can download and cache remote modules without setting DENO_DIR. - After an interrupted managed MCP policy refresh, sending another prompt can recover the session without restarting once the policy is successfully applied. - Conversations with mislabeled image attachments no longer fail when switching to Claude or resuming a session with Claude. - Copilot Fusion runs fewer unnecessary repair passes by recovering valid review results that were previously discarded. - The Environments screen now explains when your organization's remote-control policy blocks registering or adding an environment. - Fix an “Access is denied” error when Copilot CLI launches PowerShell or Git inside a Windows AppContainer. - The suggested resume command now reflects the permissions active when you exit, without restoring permissions you turned off. - After you switch away from a session and return to approve a plan, Copilot implements it with the session model instead of the plan model. - Plan mode more consistently blocks in-place edits to workspace files by GNU sed. - Switching GitHub accounts with /user switch keeps other CLI sessions and their in-progress requests on their original accounts. - Make Team plugin skills and agents available for the first prompt when they finish loading in time, and warn when plugins fail to load - Prevent sandboxed processes from accessing the host SSH agent and give them a private temporary directory when no custom one is configured on Linux and macOS. - Tool schemas that key a map by pattern usually keep their value types when sent to the model, instead of degrading to a text description; maps that already constrain their values another way still degrade as before - Copilot Fusion can switch to another model instead of failing when the system prompt and tool definitions don't fit the selected model's context budget. - Assisted Permissions can review MCP and custom tool calls that don't match an enterprise permission rule. Explicit ask rules still require your approval. - In shared CLI sessions, Assisted Permissions can approve eligible MCP and custom tool requests without prompting when enterprise policy defaults to ask. - On Windows, Assisted Permissions reviews ambiguous PowerShell commands instead of treating them as definitely read-only or relying on uncertain Git arguments. - `copilot sessions list` displays a table that fits your terminal, and `--local` lists sessions faster when you have a large session history. - When the sandbox blocks a host, Copilot now names the blocked host so you can allow it, instead of a bare proxy 403 from tools like NuGet. - Copilot Fusion can ask for feedback when you switch tiers, and you can add written feedback after giving a thumbs-down. - HydraFusion starts processing prompts sooner, with a shorter wait before the first model call. - Show when MCP tools are waiting for sign-in or authorization, and time out unanswered sign-in requests sooner. - When single sign-on (SSO) blocks all Connectors, the CLI explains how to authorize your GitHub token and reconnects automatically after you update your credentials. - Request GitHub code search indexing only when a search needs it, not at session startup. Copilot can search a local checkout while the index is unavailable.",
-    "product": "GitHub Copilot CLI",
-    "status": "Release",
-    "title_ja": "GitHub Copilot CLI v1.0.129のアップデート",
-    "summary_ja": "GitHub Copilot CLI v1.0.129がリリースされました。今回のアップデートでは、フォルダアクセスの保存機能やプロジェクトスキル・MCPサーバーの読み込み改善、サンドボックスおよび権限管理の強化、Copilot FusionやMCPツールに関する多数の不具合修正と機能改善が含まれています。",
-    "changes": [
-      "/add-dir --saveや権限プロンプトを使用して、同一リポジトリでの将来のセッション用にフォルダアクセスを保存できるようになりました。",
-      "信頼されたワークスペースにおいて、.copilot/skills/からのプロジェクトスキルや.copilot/mcp-config.jsonからのMCPサーバーの読み込みに対応しました。",
-      "MCPサンドボックスが有効な場合、組み込みのComputer Useがデフォルトで無効になり、オプトイン用の設定が追加されました。",
-      "不正なsettings.jsonに対して実行時エラーや警告を表示し、非対話型実行時はサイレント無視せずエラー終了するように変更しました。",
-      "Copilot Fusionにおいて、タイムライン折りたたみ時にも進捗メッセージやツールアクティビティが表示されるようになりました。"
-    ],
-    "target_user": [
-      "Developer"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-19T01:00:12Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-19T01:00:10Z"
-  },
-  {
-    "id": "m365-roadmap-88ca5c5a1ae3becef03a",
-    "source": "Microsoft 365 Roadmap",
-    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
-    "published_at": "2026-12-18T23:15:16Z",
-    "title_original": "[Roadmap] Microsoft Edge: Separate Copilot conversations across browser tabs",
-    "excerpt_original": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time. When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users continue the same task. This update changes how Copilot conversations are displayed across tabs without changing existing page context capabilities. GA date: January CY2027",
-    "product": "Microsoft 365 Copilot",
-    "status": "Roadmap",
-    "title_ja": "[提供予定・ロードマップ] Microsoft Edge：ブラウザータブ間におけるCopilotの会話の分離",
-    "summary_ja": "Microsoft EdgeのCopilotがブラウザータブごとの別々の会話をサポートし、ユーザーが複数の会話を同時に開けるようになります。タブを切り替えるとEdgeはそのタブに関連付けられた会話を表示し、既存のページコンテキスト機能には影響しません。GAは2027年1月を予定しています。",
-    "changes": [
-      "ブラウザータブごとに別々のCopilotの会話をサポート",
-      "タブの切り替え時に、そのタブに関連付けられた会話を表示",
-      "既存のタブやCopilotの会話から開かれたタブは会話を維持",
-      "既存のページコンテキスト機能を変更せずに会話の表示方法を更新"
-    ],
-    "target_user": [
-      "Microsoft Edge users",
-      "Microsoft 365 Copilot users"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-19T01:00:08Z",
-    "content_type": "roadmap",
-    "source_id": "m365-roadmap",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-19T01:00:07Z"
-  },
-  {
-    "id": "m365-roadmap-20bcfaac56058a8f2a56",
-    "source": "Microsoft 365 Roadmap",
-    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583236",
-    "published_at": "2026-12-18T23:15:16Z",
-    "title_original": "[Roadmap] Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches",
-    "excerpt_original": "The auto-claim policy for Power Apps Premium will also assign licenses when users launch apps on Copilot Managed Runtime. This change applies only to organizations that have an auto-claim policy for Power Apps Premium turned on in the Microsoft 365 admin center. When it's on: If the user launching the app has no license and is not covered by a spending policy for Copilot Managed Runtime, the auto-claim policy will assign them a license. Users covered by a spending policy for Copilot Managed Runtime won't be assigned a license, and their app launches will continue to consume Copilot Credits. A setting to also assign available licenses to these users will be available at release. This change applies only to app launches. Building apps on Copilot Managed Runtime isn't affected. The change happens automatically. No admin action is required. GA date: February CY2027",
-    "product": "Microsoft 365 Copilot",
-    "status": "Roadmap",
-    "title_ja": "[提供予定・ロードマップ] Power Apps Premiumの自動クレームポリシーがCopilot Managed Runtimeのアプリ起動に対応",
-    "summary_ja": "Power Apps Premiumの自動クレームポリシーが、Copilot Managed Runtimeでのアプリ起動時にもライセンスを割り当てるようになります。この変更は、Microsoft 365管理センターで自動クレームポリシーが有効な組織にのみ適用されます。ライセンスを持たず支出ポリシーの対象外であるユーザーには自動でライセンスが割り当てられますが、アプリのビルドには影響しません。",
-    "changes": [
-      "Copilot Managed Runtimeでのアプリ起動時にPower Apps Premiumライセンスが自動割り当て可能になる",
-      "支出ポリシーの対象外である未ライセンスユーザーに自動でライセンスが付与される",
-      "Copilot Managed Runtimeの支出ポリシーの対象ユーザーは対象外（将来の設定追加予定あり）",
-      "アプリのビルド作業には影響せず、アプリ起動のみが対象"
-    ],
-    "target_user": [
-      "Microsoft 365 Administrators",
-      "Power Platform Administrators"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-19T01:00:09Z",
-    "content_type": "roadmap",
-    "source_id": "m365-roadmap",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-19T01:00:08Z"
   }
 ]
