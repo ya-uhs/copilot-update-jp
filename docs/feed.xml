@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:00:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:17:35 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -566,6 +566,16 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.126-0がリリースされました。このバージョンでは、サンドボックスのエラーメッセージの改善やセキュリティおよび環境分離の強化に加え、Windows環境でのPowerShellやPython仮想環境に関する複数の不具合修正が行われています。また、Copilot Fusionの効率化やアシステッド権限のプロンプト動作の改善も含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;サンドボックスのエラーメッセージで、未設定または空の変数の回復方法の説明を追加し、/sandboxコマンドでリテラル$のエスケープ方法を表示するように改善&lt;/li&gt;&lt;li&gt;すべてのプラットフォームでGH_CONFIG_DIRを常に隔離し、ホストのgh設定ファイルへの重複するアクセス権限を拒否するよう変更&lt;/li&gt;&lt;li&gt;Copilot Fusionが応答の修正時に以前のツール結果を使用するようになり、同じタスクに対する重複作業を回避&lt;/li&gt;&lt;li&gt;Windows上のPowerShellコマンドがConstrained Languageモードで正確な終了コードを報告するように修正&lt;/li&gt;&lt;li&gt;スクロールが必要な権限プロンプトにおいて、最後までスクロールするまで「Yes」が選択済みの回答として強調表示されないように修正し、マウスホイールでのスクロールに対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.126-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>AI FinOpsの必要性と選定ポイントについて</title>
+      <link>https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/</link>
+      <guid isPermaLink="false">m365-blog-98ce6a058cb551b62189</guid>
+      <pubDate>Fri, 11 Dec 2026 18:45:59 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;サブスクリプションとは異なり、多段階の作業を実行するエージェントの支出管理には新しいツールが必要です。企業におけるAI FinOpsの重要性と、ツール選定時に確認すべき事項について解説しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;多段階の作業を行うAIエージェントの支出管理における課題の提示&lt;/li&gt;&lt;li&gt;新しい管理ツールに求められる要件の解説&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>unknown</category>
       <category>medium</category>
     </item>
     <item>
@@ -1994,16 +2004,6 @@
       <guid isPermaLink="false">m365-roadmap-2cb5ec25b94518356cce</guid>
       <pubDate>Tue, 17 Nov 2026 18:36:41 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Salesに、従来のダッシュボードの代わりにすべてのセールスAIを集約した「Sales agent」が導入されます。構造化されたワークフローにより、エージェントからの推奨事項や顧客エンゲージメントの準備機能が統合され、ユーザーはプロンプトの入力や複数の画面を行き来することなく次のアクションを把握できます。これにより、優先順位付けされた推奨事項の確認、ミーティングの準備や振り返り、インサイトからワークフローへの移行がスムーズに行えるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;従来のダッシュボードに代わり、Sales agentをホームページとして表示する機能の追加&lt;/li&gt;&lt;li&gt;エージェントからの推奨事項や顧客エンゲージメント準備機能の統合&lt;/li&gt;&lt;li&gt;今後の顧客ミーティングの準備および過去のミーティング情報の確認機能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579978"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: Learning AgentによるMicrosoft Teams内のAI・Copilotスキル向上通知</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579905</link>
-      <guid isPermaLink="false">m365-roadmap-2ec81254642aa77a0ac3</guid>
-      <pubDate>Tue, 17 Nov 2026 18:36:41 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Learning AgentがMicrosoft Teamsを通じて、パーソナライズされたAIおよびCopilotのスキル向上通知をプロアクティブに配信します。この機能はユーザーの役割、Copilotの導入段階、利用パターンに合わせて調整され、日々の業務で活用できる実践的な学習機会の発見を支援します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Learning AgentによるMicrosoft Teams内でのAIおよびCopilotスキル向上通知の提供&lt;/li&gt;&lt;li&gt;ユーザーの役割、導入段階、利用パターンに基づくパーソナライズされた通知&lt;/li&gt;&lt;li&gt;プレビュー提供開始時期は2026年11月、一般提供（GA）開始時期は2026年12月を予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579905"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>
