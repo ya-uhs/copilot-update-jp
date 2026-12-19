@@ -5,9 +5,49 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:00:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:00:12 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Edge：ブラウザータブ間におけるCopilotの会話の分離</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583361</link>
+      <guid isPermaLink="false">m365-roadmap-88ca5c5a1ae3becef03a</guid>
+      <pubDate>Fri, 18 Dec 2026 23:15:16 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft EdgeのCopilotがブラウザータブごとの別々の会話をサポートし、ユーザーが複数の会話を同時に開けるようになります。タブを切り替えるとEdgeはそのタブに関連付けられた会話を表示し、既存のページコンテキスト機能には影響しません。GAは2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ブラウザータブごとに別々のCopilotの会話をサポート&lt;/li&gt;&lt;li&gt;タブの切り替え時に、そのタブに関連付けられた会話を表示&lt;/li&gt;&lt;li&gt;既存のタブやCopilotの会話から開かれたタブは会話を維持&lt;/li&gt;&lt;li&gt;既存のページコンテキスト機能を変更せずに会話の表示方法を更新&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583361"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Power Apps Premiumの自動クレームポリシーがCopilot Managed Runtimeのアプリ起動に対応</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583236</link>
+      <guid isPermaLink="false">m365-roadmap-20bcfaac56058a8f2a56</guid>
+      <pubDate>Fri, 18 Dec 2026 23:15:16 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Power Apps Premiumの自動クレームポリシーが、Copilot Managed Runtimeでのアプリ起動時にもライセンスを割り当てるようになります。この変更は、Microsoft 365管理センターで自動クレームポリシーが有効な組織にのみ適用されます。ライセンスを持たず支出ポリシーの対象外であるユーザーには自動でライセンスが割り当てられますが、アプリのビルドには影響しません。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot Managed Runtimeでのアプリ起動時にPower Apps Premiumライセンスが自動割り当て可能になる&lt;/li&gt;&lt;li&gt;支出ポリシーの対象外である未ライセンスユーザーに自動でライセンスが付与される&lt;/li&gt;&lt;li&gt;Copilot Managed Runtimeの支出ポリシーの対象ユーザーは対象外（将来の設定追加予定あり）&lt;/li&gt;&lt;li&gt;アプリのビルド作業には影響せず、アプリ起動のみが対象&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583236"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub CopilotにおけるGemini Heliumの一般提供開始</title>
+      <link>https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/</link>
+      <guid isPermaLink="false">github-changelog-97b2d4b858f480722fd1</guid>
+      <pubDate>Fri, 18 Dec 2026 18:58:43 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GoogleのGemini HeliumがGitHub Copilotで一般提供を開始しました。エージェント型コーディングや、一連のツール呼び出しを通じたタスクの実行を目的として設計されています。ツールを活用した複数ステップの作業にお試しください。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GoogleのGemini HeliumがGitHub Copilotで一般提供（GA）を開始&lt;/li&gt;&lt;li&gt;エージェント型コーディングおよび一連のツール呼び出しによるタスク実行をサポート&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>GA</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.129のアップデート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.129</link>
+      <guid isPermaLink="false">github-copilot-cli-488160427</guid>
+      <pubDate>Fri, 18 Dec 2026 16:21:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.129がリリースされました。今回のアップデートでは、フォルダアクセスの保存機能やプロジェクトスキル・MCPサーバーの読み込み改善、サンドボックスおよび権限管理の強化、Copilot FusionやMCPツールに関する多数の不具合修正と機能改善が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;/add-dir --saveや権限プロンプトを使用して、同一リポジトリでの将来のセッション用にフォルダアクセスを保存できるようになりました。&lt;/li&gt;&lt;li&gt;信頼されたワークスペースにおいて、.copilot/skills/からのプロジェクトスキルや.copilot/mcp-config.jsonからのMCPサーバーの読み込みに対応しました。&lt;/li&gt;&lt;li&gt;MCPサンドボックスが有効な場合、組み込みのComputer Useがデフォルトで無効になり、オプトイン用の設定が追加されました。&lt;/li&gt;&lt;li&gt;不正なsettings.jsonに対して実行時エラーや警告を表示し、非対話型実行時はサイレント無視せずエラー終了するように変更しました。&lt;/li&gt;&lt;li&gt;Copilot Fusionにおいて、タイムライン折りたたみ時にも進捗メッセージやツールアクティビティが表示されるようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.129"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Mobile における Copilot の個別ポリシー</title>
       <link>https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/</link>
@@ -1964,46 +2004,6 @@
       <guid isPermaLink="false">m365-roadmap-2ec81254642aa77a0ac3</guid>
       <pubDate>Tue, 17 Nov 2026 18:36:41 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Learning AgentがMicrosoft Teamsを通じて、パーソナライズされたAIおよびCopilotのスキル向上通知をプロアクティブに配信します。この機能はユーザーの役割、Copilotの導入段階、利用パターンに合わせて調整され、日々の業務で活用できる実践的な学習機会の発見を支援します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Learning AgentによるMicrosoft Teams内でのAIおよびCopilotスキル向上通知の提供&lt;/li&gt;&lt;li&gt;ユーザーの役割、導入段階、利用パターンに基づくパーソナライズされた通知&lt;/li&gt;&lt;li&gt;プレビュー提供開始時期は2026年11月、一般提供（GA）開始時期は2026年12月を予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579905"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: Copilot Workspacesのアップデート</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579889</link>
-      <guid isPermaLink="false">m365-roadmap-20a2202f494fc036afc6</guid>
-      <pubDate>Tue, 17 Nov 2026 18:36:41 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 CopilotのCopilot Workspacesに新しいアップデートが追加されます。Work IQにより現在のワークストリームに基づいた関連ワークスペースの提案が可能になり、チームメンバーは共有ドキュメント上で共同作業を行いながら、Copilotを通じて変更点や未解決の事項、必要なアクションを把握できるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Work IQによる現在のワークストリームに基づいた関連ワークスペースの提案機能の追加&lt;/li&gt;&lt;li&gt;共有ドキュメント上でのチーム共同作業機能&lt;/li&gt;&lt;li&gt;変更点、未解決事項、要対応アクションをCopilotが提示する機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579889"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: Agent 365 ビジネスアナリティクス エクスペリエンス</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=577548</link>
-      <guid isPermaLink="false">m365-roadmap-f9ae29a431d7d70c140e</guid>
-      <pubDate>Tue, 17 Nov 2026 18:36:41 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Agent 365 Business Analyticsは、AIの支出、利用状況、価値を1箇所に統合し、リーダーが投資対効果の把握や将来の支出予測を行えるようにする機能です。サービス、モデル、エージェント、ユーザーごとのコスト確認や、AIがサポートするビジネスユースケースの理解を支援します。プレビュー版の提供は2026年11月、一般提供（GA）は2026年12月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;AIの支出、利用状況、価値を統合して確認できるダッシュボードの提供&lt;/li&gt;&lt;li&gt;サービス、モデル、エージェント、ユーザーごとのコスト分析機能&lt;/li&gt;&lt;li&gt;AIがサポートするビジネスユースケースと創出される価値の可視化&lt;/li&gt;&lt;li&gt;将来のAI支出の予測による投資判断の支援&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577548"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: Copilot Code</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=571887</link>
-      <guid isPermaLink="false">m365-roadmap-0feaa8b2942b5607a307</guid>
-      <pubDate>Tue, 17 Nov 2026 18:36:41 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Copilot Codeは、Microsoft Copilotに導入されるAI駆動のコーディング体験であり、自然言語や既存の作業を基にアイデアをソフトウェアへと変換することを支援します。Work IQに基づき、GitHubリポジトリやプルリクエストとの連携、およびCopilot Managed Runtimeを通じた管理アプリとしての公開に対応します。プレビュー版の提供は2026年10月、一般提供（GA）は2026年12月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語とWork IQに基づくデータ連携を活用したAIコーディング機能の追加&lt;/li&gt;&lt;li&gt;GitHubリポジトリおよびプルリクエストとの連携による開発・レビューの拡張&lt;/li&gt;&lt;li&gt;Copilot Managed Runtimeを通じた管理アプリとしてのプロジェクト公開機能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=571887"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] [ロードマップ] Word: リーガルプラグイン</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=571885</link>
-      <guid isPermaLink="false">m365-roadmap-adea4ca1a95323628079</guid>
-      <pubDate>Tue, 17 Nov 2026 18:36:41 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;WordのCopilotを使用して、法的文書の理解、要約、編集、レビュー、ドラフト作成が可能になります。2026年4月にプレビュー版が提供され、2026年12月に一般提供（GA）が開始される予定です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;WordのCopilotで法的文書の理解、要約、編集、レビュー、ドラフト作成機能を提供&lt;/li&gt;&lt;li&gt;プレビュー提供時期: 2026年4月&lt;/li&gt;&lt;li&gt;一般提供（GA）時期: 2026年12月&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=571885"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>
