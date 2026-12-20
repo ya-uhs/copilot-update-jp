@@ -1520,6 +1520,33 @@
     "translation_attempted_at": "2026-12-11T20:26:43Z"
   },
   {
+    "id": "m365-blog-98ce6a058cb551b62189",
+    "source": "Microsoft 365 Copilot Blog",
+    "source_url": "https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/",
+    "published_at": "2026-12-11T18:45:59Z",
+    "title_original": "Every business needs AI FinOps. Here’s what to look for.",
+    "excerpt_original": "Subscriptions are easy to budget for. Agents doing multi-step work aren't—and that's the spend leaders need new tools to manage. The post Every business needs AI FinOps. Here’s what to look for. appeared first on Microsoft Copilot Blog .",
+    "product": "Microsoft 365 Copilot",
+    "status": "unknown",
+    "title_ja": "AI FinOpsの必要性と選定ポイントについて",
+    "summary_ja": "サブスクリプションとは異なり、多段階の作業を実行するエージェントの支出管理には新しいツールが必要です。企業におけるAI FinOpsの重要性と、ツール選定時に確認すべき事項について解説しています。",
+    "changes": [
+      "多段階の作業を行うAIエージェントの支出管理における課題の提示",
+      "新しい管理ツールに求められる要件の解説"
+    ],
+    "target_user": [
+      "ビジネスリーダー",
+      "財務管理者",
+      "IT管理者"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-19T15:17:35Z",
+    "source_id": "m365-blog",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-19T15:17:34Z"
+  },
+  {
     "id": "github-copilot-cli-478597617",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125",
@@ -17664,32 +17691,5 @@
     "source_id": "m365-release-notes",
     "family": "microsoft365",
     "translation_attempted_at": "2026-09-29T10:23:55Z"
-  },
-  {
-    "id": "m365-blog-98ce6a058cb551b62189",
-    "source": "Microsoft 365 Copilot Blog",
-    "source_url": "https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/",
-    "published_at": "2026-12-11T18:45:59Z",
-    "title_original": "Every business needs AI FinOps. Here’s what to look for.",
-    "excerpt_original": "Subscriptions are easy to budget for. Agents doing multi-step work aren't—and that's the spend leaders need new tools to manage. The post Every business needs AI FinOps. Here’s what to look for. appeared first on Microsoft Copilot Blog .",
-    "product": "Microsoft 365 Copilot",
-    "status": "unknown",
-    "title_ja": "AI FinOpsの必要性と選定ポイントについて",
-    "summary_ja": "サブスクリプションとは異なり、多段階の作業を実行するエージェントの支出管理には新しいツールが必要です。企業におけるAI FinOpsの重要性と、ツール選定時に確認すべき事項について解説しています。",
-    "changes": [
-      "多段階の作業を行うAIエージェントの支出管理における課題の提示",
-      "新しい管理ツールに求められる要件の解説"
-    ],
-    "target_user": [
-      "ビジネスリーダー",
-      "財務管理者",
-      "IT管理者"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-19T15:17:35Z",
-    "source_id": "m365-blog",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-19T15:17:34Z"
   }
 ]
