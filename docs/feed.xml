@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 11:30:21 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:38:10 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot向けGPT-Adaのプライベートプレビュー提供開始</title>
+      <link>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/</link>
+      <guid isPermaLink="false">github-changelog-6bb05a02ab70ee60eeb2</guid>
+      <pubDate>Mon, 21 Dec 2026 14:43:59 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;OpenAIのGPT-Adaが、一部の限定された顧客を対象にGitHub Copilot向けプライベートプレビューとして提供開始されました。この機能は現在、限られたユーザーグループのみで利用可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAIのGPT-AdaモデルがGitHub Copilotで利用可能に&lt;/li&gt;&lt;li&gt;限定された顧客グループ向けにプライベートプレビューとして提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.130-1 リリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-1</link>
@@ -1994,16 +2004,6 @@
       <guid isPermaLink="false">m365-roadmap-9baf5cac0134e2715ee5</guid>
       <pubDate>Tue, 17 Nov 2026 19:53:11 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;信頼されたプラットフォーム、ワークロード、およびサポートされている操作に対するMCPアクセスを制限する、粒度の細かいポリシーを提供します。プレビュー版の提供は2026年11月、一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;信頼されたプラットフォーム、ワークロード、サポートされている操作へのMCPアクセスを制限する粒度の細かいポリシーの提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570671"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: Copilot Workspaces - ワークスペースメモリの更新</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=580869</link>
-      <guid isPermaLink="false">m365-roadmap-bbeef1602b6f51b37778</guid>
-      <pubDate>Tue, 17 Nov 2026 18:36:41 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotのワークスペースに、作業コンテキストを保持してより関連性の高い応答を提供するWork IQ機能が追加されます。保存されたメモリを活用することで、詳細や設定、繰り返し行う指示の再入力の手間を減らし、セッション間での効率的な作業継続が可能になります。Previewは2026年11月に、GAは2026年12月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Work IQにより、ワークスペースでの作業コンテキストをCopilotが保持し、応答の関連性、一貫性、パーソナライズを向上&lt;/li&gt;&lt;li&gt;ワークスペースの詳細、作業の好み、繰り返し行う指示などの保存されたメモリを使用し、再設定の手間を削減&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=580869"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>

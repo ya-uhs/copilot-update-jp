@@ -1,5 +1,32 @@
 [
   {
+    "id": "github-changelog-6bb05a02ab70ee60eeb2",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+    "published_at": "2026-12-21T14:43:59Z",
+    "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
+    "excerpt_original": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot向けGPT-Adaのプライベートプレビュー提供開始",
+    "summary_ja": "OpenAIのGPT-Adaが、一部の限定された顧客を対象にGitHub Copilot向けプライベートプレビューとして提供開始されました。この機能は現在、限られたユーザーグループのみで利用可能です。",
+    "changes": [
+      "OpenAIのGPT-AdaモデルがGitHub Copilotで利用可能に",
+      "限定された顧客グループ向けにプライベートプレビューとして提供"
+    ],
+    "target_user": [
+      "GitHub Copilot users",
+      "developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-21T19:38:10Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-21T19:38:08Z",
+    "llm_provider": "Gemini"
+  },
+  {
     "id": "github-copilot-cli-490725923",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-1",
