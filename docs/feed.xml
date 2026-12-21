@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:17:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:30:21 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-1 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-1</link>
+      <guid isPermaLink="false">github-copilot-cli-490725923</guid>
+      <pubDate>Mon, 21 Dec 2026 05:02:25 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-1がリリースされました。本バージョンには各種の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;各種の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-0 のアップデート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-0</link>
+      <guid isPermaLink="false">github-copilot-cli-490637357</guid>
+      <pubDate>Mon, 21 Dec 2026 02:53:18 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-0 がリリースされました。バンドルされたスキルやプロンプトモードでの新機能の追加、会話タイトルの自動生成やタイムラインの改善が行われています。また、入力処理やMCPサーバー連携、権限管理に関する多数の不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;接続されたCopilot Connectorを通じて、CLIから直接バンドルされたスキル（/workiqmcpなど）を利用可能になりました。&lt;/li&gt;&lt;li&gt;プロンプトモードにおいて、対応モデルでの低コストリクエスト向けに `--service-tier flex` の利用が可能になりました。&lt;/li&gt;&lt;li&gt;ACP対応エディターでの新しい会話に対する短いタイトルの自動生成や、Copilot Fusionタイムラインの表示改善などが行われました。&lt;/li&gt;&lt;li&gt;コマンド入力の割り込み防止、スラッシュコマンドの誤動作修正、MCPサーバーおよび権限管理に関する多くの不具合が修正されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] Microsoft Edge：ブラウザータブ間におけるCopilotの会話の分離</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=583361</link>
@@ -1984,26 +2004,6 @@
       <guid isPermaLink="false">m365-roadmap-bbeef1602b6f51b37778</guid>
       <pubDate>Tue, 17 Nov 2026 18:36:41 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotのワークスペースに、作業コンテキストを保持してより関連性の高い応答を提供するWork IQ機能が追加されます。保存されたメモリを活用することで、詳細や設定、繰り返し行う指示の再入力の手間を減らし、セッション間での効率的な作業継続が可能になります。Previewは2026年11月に、GAは2026年12月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Work IQにより、ワークスペースでの作業コンテキストをCopilotが保持し、応答の関連性、一貫性、パーソナライズを向上&lt;/li&gt;&lt;li&gt;ワークスペースの詳細、作業の好み、繰り返し行う指示などの保存されたメモリを使用し、再設定の手間を削減&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=580869"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Power Apps: Copilot Coworkによるモデル駆動型アプリの構築</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579979</link>
-      <guid isPermaLink="false">m365-roadmap-d979e2161d89af2e3ebd</guid>
-      <pubDate>Tue, 17 Nov 2026 18:36:41 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;情報ワーカーはCopilot Coworkのmodel-app-builderスキルを使用して、自然言語の要件からモデル駆動型アプリを作成および洗練できるようになります。Coworkはビジネスシナリオをアプリの仕様と構築計画に変換し、レビューを経てからアプリや関連するPower AppsおよびMicrosoft Dataverseの成果物を自動作成します。製作者は反復的な成果物の作成作業を効率化し、アプリの設計やビジネス体験の洗練に集中することが可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語の要件からモデル駆動型アプリを作成・洗練するmodel-app-builderスキルを追加&lt;/li&gt;&lt;li&gt;ビジネスシナリオをアプリの仕様および構築計画に変換する機能を提供&lt;/li&gt;&lt;li&gt;作成された成果物はPower Appsで直接カスタマイズまたは対話形式で反復修正が可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579979"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 SalesにおけるSales agentの導入</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579978</link>
-      <guid isPermaLink="false">m365-roadmap-2cb5ec25b94518356cce</guid>
-      <pubDate>Tue, 17 Nov 2026 18:36:41 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Salesに、従来のダッシュボードの代わりにすべてのセールスAIを集約した「Sales agent」が導入されます。構造化されたワークフローにより、エージェントからの推奨事項や顧客エンゲージメントの準備機能が統合され、ユーザーはプロンプトの入力や複数の画面を行き来することなく次のアクションを把握できます。これにより、優先順位付けされた推奨事項の確認、ミーティングの準備や振り返り、インサイトからワークフローへの移行がスムーズに行えるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;従来のダッシュボードに代わり、Sales agentをホームページとして表示する機能の追加&lt;/li&gt;&lt;li&gt;エージェントからの推奨事項や顧客エンゲージメント準備機能の統合&lt;/li&gt;&lt;li&gt;今後の顧客ミーティングの準備および過去のミーティング情報の確認機能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579978"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>
