@@ -1,5 +1,112 @@
 [
   {
+    "id": "github-copilot-cli-492159217",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-3",
+    "published_at": "2026-12-22T02:33:09Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-3",
+    "excerpt_original": "Fixes and changes",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-3",
+    "summary_ja": "GitHub Copilot CLIのバージョン1.0.130-3がリリースされました。このバージョンには、各種の修正と変更が含まれています。",
+    "changes": [
+      "不具合の修正と変更の適用"
+    ],
+    "target_user": [
+      "developers"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2026-12-22T02:59:47Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-22T02:59:45Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-492039821",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-2",
+    "published_at": "2026-12-22T00:08:04Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-2",
+    "excerpt_original": "**Added** - Add support for Claude Opus 5.6 and Claude Sonnet 5.6 **Improved** - Assisted Permissions approves more routine actions faster and prompts less often for manual approval. - Assisted Permissions reviews a script's content when the shell environment can also load startup code it can't show, asks before running scripts outside allowed directories in those sessions, and stops such a command if that environment changes after review. - Assisted Permissions can now review commands up to 48,000 characters long, so Autopilot no longer denies long commands it could have reviewed, and denying one no longer blocks later requests in the session. **Fixed** - Copilot CLI can recover from a rejected GitHub credential linked to Microsoft Entra without asking you to sign in again when automatic renewal succeeds. - Assisted Permissions no longer reuses one-time approvals. It reviews repeated requests again and asks you if it can't approve them. Session approvals still apply. - Autopilot with Assisted Permissions can retry a blocked action once after you reply to its report by approving the action or asking it to continue. The retry still goes through permission review.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-2 の更新情報",
+    "summary_ja": "GitHub Copilot CLI v1.0.130-2 がリリースされ、Claude Opus 5.6 と Claude Sonnet 5.6 のサポートが追加されました。Assisted Permissions が改善され、ルーチン操作の承認が高速化され、手動承認の頻度が減少し、最大48,000文字のコマンドやスクリプトのレビューが強化されました。認証エラーの自動復旧や一時承認の再利用防止、ブロックされたアクションの再試行機能などが修正されています。",
+    "changes": [
+      "Claude Opus 5.6 と Claude Sonnet 5.6 のサポートを追加",
+      "Assisted Permissions がルーチン操作の承認を高速化し、手動承認の頻度を削減",
+      "シェル環境でのスタートアップコードがロードされる場合のスクリプト内容レビューとディレクトリ制限を強化",
+      "コマンド長上限を48,000文字に拡大し、長コマンドの自動拒否を防止",
+      "GitHub 資格情報が Microsoft Entra と連携した際の自動更新失敗からの復旧を実装、その他のバグ修正"
+    ],
+    "target_user": [
+      "Developers"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-22T02:59:50Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-22T02:59:47Z",
+    "llm_provider": "Groq"
+  },
+  {
+    "id": "m365-roadmap-afa1c8555137cbceb952",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583099",
+    "published_at": "2026-12-22T00:03:26Z",
+    "title_original": "[Roadmap] Microsoft Copilot (Microsoft 365): Cowork for GCC High",
+    "excerpt_original": "Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data. GA date: January CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Copilot Cowork の GCC High 向け提供",
+    "summary_ja": "Microsoft 365 Copilot に、作業の委任を容易にする「Copilot Cowork」機能が追加されます。望ましい成果を入力するだけで、メール、会議、メッセージ、ファイル、データに基づいて作業が自動的に根拠付けられます。一般提供（GA）は2027年1月を予定しています。",
+    "changes": [
+      "Copilot Cowork機能により、メールや会議、ファイルなどのデータに基づいた作業の自動委任が可能になる",
+      "一般提供（GA）の時期は2027年1月を予定している"
+    ],
+    "target_user": [
+      "GCC High users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-22T02:59:51Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-22T02:59:50Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-12900a1e3ba9b8f146b7",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+    "published_at": "2026-12-21T22:00:36Z",
+    "title_original": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+    "excerpt_original": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "GA",
+    "title_ja": "GitHub CopilotにおけるClaude Opus 5.6およびClaude Sonnet 5.6の提供開始",
+    "summary_ja": "Anthropicの最新モデルであるClaude Opus 5.6およびClaude Sonnet 5.6が、GitHub Copilotで一般提供（GA）開始されました。ユーザーはこれらの新しいモデルをGitHub Copilot内で利用できるようになります。",
+    "changes": [
+      "Claude Opus 5.6がGitHub Copilotに追加されました",
+      "Claude Sonnet 5.6がGitHub Copilotに追加されました"
+    ],
+    "target_user": [
+      "GitHub Copilot ユーザー"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-22T02:59:54Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-22T02:59:51Z",
+    "llm_provider": "Gemini"
+  },
+  {
     "id": "github-changelog-6bb05a02ab70ee60eeb2",
     "source": "GitHub Changelog",
     "source_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",

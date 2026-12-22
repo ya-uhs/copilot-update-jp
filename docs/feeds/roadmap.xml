@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:00:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:59:54 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/roadmap.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Copilot Cowork の GCC High 向け提供</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583099</link>
+      <guid isPermaLink="false">m365-roadmap-afa1c8555137cbceb952</guid>
+      <pubDate>Tue, 22 Dec 2026 00:03:26 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot に、作業の委任を容易にする「Copilot Cowork」機能が追加されます。望ましい成果を入力するだけで、メール、会議、メッセージ、ファイル、データに基づいて作業が自動的に根拠付けられます。一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot Cowork機能により、メールや会議、ファイルなどのデータに基づいた作業の自動委任が可能になる&lt;/li&gt;&lt;li&gt;一般提供（GA）の時期は2027年1月を予定している&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583099"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] Microsoft Edge：ブラウザータブ間におけるCopilotの会話の分離</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=583361</link>
@@ -994,16 +1004,6 @@
       <guid isPermaLink="false">m365-roadmap-ba5da2c459f6d5b40f38</guid>
       <pubDate>Mon, 26 Oct 2026 23:15:50 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotにより、iPhoneのExcelで自然言語を用いたワークブックの編集や変換が可能になります。バックグラウンド処理に対応しており、アプリを離れてもタスクが継続されるため、完了後に結果を確認できます。また、変更を加えることなく質問やインサイトの取得ができるチャットモードも利用可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語を使用したExcelワークブックの編集と変換機能の提供&lt;/li&gt;&lt;li&gt;アプリを離れてもバックグラウンドで処理が継続する機能&lt;/li&gt;&lt;li&gt;変更を加えずに対話やインサイト取得ができるチャットモードの利用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577177"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: SharePoint Site Builder</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=576708</link>
-      <guid isPermaLink="false">m365-roadmap-2dd441ededdfb9b72861</guid>
-      <pubDate>Mon, 26 Oct 2026 23:15:50 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Copilotを使用して新しいSharePointサイトを簡単に作成できる機能が追加されます。ユーザーは、Copilotがサイトを構築する前に、明確なサイトプランを確認して確定させることができます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilotを活用した新しいSharePointサイトの作成機能&lt;/li&gt;&lt;li&gt;構築前のサイトプランの確認と確定プロセス&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=576708"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>

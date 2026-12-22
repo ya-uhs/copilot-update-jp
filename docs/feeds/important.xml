@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:01:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:59:54 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/important.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-2 の更新情報</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-2</link>
+      <guid isPermaLink="false">github-copilot-cli-492039821</guid>
+      <pubDate>Tue, 22 Dec 2026 00:08:04 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-2 がリリースされ、Claude Opus 5.6 と Claude Sonnet 5.6 のサポートが追加されました。Assisted Permissions が改善され、ルーチン操作の承認が高速化され、手動承認の頻度が減少し、最大48,000文字のコマンドやスクリプトのレビューが強化されました。認証エラーの自動復旧や一時承認の再利用防止、ブロックされたアクションの再試行機能などが修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Claude Opus 5.6 と Claude Sonnet 5.6 のサポートを追加&lt;/li&gt;&lt;li&gt;Assisted Permissions がルーチン操作の承認を高速化し、手動承認の頻度を削減&lt;/li&gt;&lt;li&gt;シェル環境でのスタートアップコードがロードされる場合のスクリプト内容レビューとディレクトリ制限を強化&lt;/li&gt;&lt;li&gt;コマンド長上限を48,000文字に拡大し、長コマンドの自動拒否を防止&lt;/li&gt;&lt;li&gt;GitHub 資格情報が Microsoft Entra と連携した際の自動更新失敗からの復旧を実装、その他のバグ修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub CopilotにおけるClaude Opus 5.6およびClaude Sonnet 5.6の提供開始</title>
+      <link>https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/</link>
+      <guid isPermaLink="false">github-changelog-12900a1e3ba9b8f146b7</guid>
+      <pubDate>Mon, 21 Dec 2026 22:00:36 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Anthropicの最新モデルであるClaude Opus 5.6およびClaude Sonnet 5.6が、GitHub Copilotで一般提供（GA）開始されました。ユーザーはこれらの新しいモデルをGitHub Copilot内で利用できるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Claude Opus 5.6がGitHub Copilotに追加されました&lt;/li&gt;&lt;li&gt;Claude Sonnet 5.6がGitHub Copilotに追加されました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>GA</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub CopilotがXcodeで一般提供（GA）開始</title>
       <link>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/</link>
@@ -986,26 +1006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.85がリリースされ、Vimモードの一般提供や新しい設定・管理コマンドの追加が行われました。さらに、サンドボックス機能、MCP、プラグイン、およびWindows環境に関連する多数のバグ修正と動作改善が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;すべてのユーザーがVimモードを利用可能になり、`/vim` または `editorMode` 設定で有効化できるようになりました。&lt;/li&gt;&lt;li&gt;コンテキスト管理ツール、設定サイドバー、ネットワークホストの許可/拒否ルールを追加するための新しい `/settings` および `/config` オプションが追加されました。&lt;/li&gt;&lt;li&gt;GPT-6 Astra モデルのサポートが追加されました。&lt;/li&gt;&lt;li&gt;Windows環境での1コマンドサンドボックスバイパスの修正や、Visual C++ RedistributableなしでのCLI成果物の実行対応が行われました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.85"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.83 の更新情報</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.83</link>
-      <guid isPermaLink="false">github-copilot-cli-382838246</guid>
-      <pubDate>Fri, 04 Sep 2026 15:38:08 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.83 がリリースされ、Windows 11タスクバーでのライブホバーステータス表示や、MCP OAuthサインイン向けのClient ID Metadata Document (CIMD) サポートなどの新機能が追加されました。また、カスタムエージェントのフォールバックモデル機能や、セッションサイドバーの並び替えオプション、エンタープライズ向けの強制ログイン組織設定（forceLoginOrgs）などが導入されています。さらに、MCPサーバーやサンドボックス環境、メモリ管理、UI表示に関連する多数のバグ修正と安定性向上が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Windows 11タスクバーで実行中のCopilotセッションとライブホバーステータスカードを表示する機能を追加&lt;/li&gt;&lt;li&gt;MCP OAuthサインインのためのClient ID Metadata Document (CIMD) サポートを追加&lt;/li&gt;&lt;li&gt;カスタムエージェントで複数のモデルを順番に試行する設定と、モデル変更を維持する model-policy: required を追加&lt;/li&gt;&lt;li&gt;claude-fable-5.1 モデルのサポートを追加し、廃止されたClaudeおよびGeminiモデルを /model ピッカーから削除&lt;/li&gt;&lt;li&gt;セッションサイドバーの分割表示に Recent, Created, Name, None の並び替えオプションを追加し、選択した順序を保存&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.83"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Copilot Studio：ツール実行における人間の承認を必須化する機能の追加</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=570434</link>
-      <guid isPermaLink="false">m365-roadmap-1d4a08028bd4848c885d</guid>
-      <pubDate>Tue, 01 Sep 2026 22:59:38 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft Copilot Studioにおいて、エージェントが特定のツールを実行する前に人間の承認を必須とする機能が追加されました。作成者はエージェントおよびツールごとに承認を有効化でき、メール送信や決済処理などの重要・機密性の高い操作に対して、独立したガードレールを適用できます。承認依頼はMicrosoft TeamsやMicrosoft 365 Copilotなどの展開チャネルにインラインで表示されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;エージェントによる特定ツールの実行前に人間の承認を求める設定が可能になった&lt;/li&gt;&lt;li&gt;ツールごと・エージェントごとのトグルで承認の有効化を設定できる&lt;/li&gt;&lt;li&gt;承認依頼には「承認」「セッション中の承認」「拒否」の選択肢が含まれ、展開チャネルにインラインで表示される&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570434"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
       <category>high</category>
     </item>
   </channel>

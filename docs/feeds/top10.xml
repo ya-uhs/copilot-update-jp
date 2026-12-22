@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:01:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:59:54 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-2 の更新情報</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-2</link>
+      <guid isPermaLink="false">github-copilot-cli-492039821</guid>
+      <pubDate>Tue, 22 Dec 2026 00:08:04 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-2 がリリースされ、Claude Opus 5.6 と Claude Sonnet 5.6 のサポートが追加されました。Assisted Permissions が改善され、ルーチン操作の承認が高速化され、手動承認の頻度が減少し、最大48,000文字のコマンドやスクリプトのレビューが強化されました。認証エラーの自動復旧や一時承認の再利用防止、ブロックされたアクションの再試行機能などが修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Claude Opus 5.6 と Claude Sonnet 5.6 のサポートを追加&lt;/li&gt;&lt;li&gt;Assisted Permissions がルーチン操作の承認を高速化し、手動承認の頻度を削減&lt;/li&gt;&lt;li&gt;シェル環境でのスタートアップコードがロードされる場合のスクリプト内容レビューとディレクトリ制限を強化&lt;/li&gt;&lt;li&gt;コマンド長上限を48,000文字に拡大し、長コマンドの自動拒否を防止&lt;/li&gt;&lt;li&gt;GitHub 資格情報が Microsoft Entra と連携した際の自動更新失敗からの復旧を実装、その他のバグ修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub CopilotにおけるClaude Opus 5.6およびClaude Sonnet 5.6の提供開始</title>
+      <link>https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/</link>
+      <guid isPermaLink="false">github-changelog-12900a1e3ba9b8f146b7</guid>
+      <pubDate>Mon, 21 Dec 2026 22:00:36 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Anthropicの最新モデルであるClaude Opus 5.6およびClaude Sonnet 5.6が、GitHub Copilotで一般提供（GA）開始されました。ユーザーはこれらの新しいモデルをGitHub Copilot内で利用できるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Claude Opus 5.6がGitHub Copilotに追加されました&lt;/li&gt;&lt;li&gt;Claude Sonnet 5.6がGitHub Copilotに追加されました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>GA</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub CopilotがXcodeで一般提供（GA）開始</title>
       <link>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/</link>
@@ -79,34 +99,14 @@
       <category>high</category>
     </item>
     <item>
-      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): SharePoint の AI</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583088</link>
-      <guid isPermaLink="false">m365-roadmap-74a477998a25e3d9d263</guid>
-      <pubDate>Tue, 15 Dec 2026 00:07:57 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;AI を活用した SharePoint は、チームがソリューションを構築し、コンテンツを公開し、情報を整理する方法を変えます。自然言語で意図を記述すると、業務に即したサイトやページ、リスト、ライブラリが自動的に生成されます。作成から設定、利用までのマルチターンの共同体験が提供されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語による意図入力でサイト・ページ・リスト・ライブラリを自動生成&lt;/li&gt;&lt;li&gt;マルチターンの共同作業フローで作成・構成・利用を支援&lt;/li&gt;&lt;li&gt;AI がソリューション構築・コンテンツ公開・情報整理を支援&lt;/li&gt;&lt;li&gt;2027 年 2 月に一般提供 (GA) が予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583088"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <title>[提供予定・ロードマップ] Copilot Cowork の GCC High 向け提供</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583099</link>
+      <guid isPermaLink="false">m365-roadmap-afa1c8555137cbceb952</guid>
+      <pubDate>Tue, 22 Dec 2026 00:03:26 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot に、作業の委任を容易にする「Copilot Cowork」機能が追加されます。望ましい成果を入力するだけで、メール、会議、メッセージ、ファイル、データに基づいて作業が自動的に根拠付けられます。一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot Cowork機能により、メールや会議、ファイルなどのデータに基づいた作業の自動委任が可能になる&lt;/li&gt;&lt;li&gt;一般提供（GA）の時期は2027年1月を予定している&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583099"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): Sales Agent から CRM レコードの作成・更新</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579900</link>
-      <guid isPermaLink="false">m365-roadmap-06e2a23c8b23be59cba7</guid>
-      <pubDate>Tue, 15 Dec 2026 00:07:57 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;販売担当者は Sales Agent 内で自然言語を用いて CRM のレコードを作成、更新、削除できるようになります。会話を離れることなくデータを管理でき、既存の CRM 権限を尊重します。レコード操作はデフォルトで無効化されており、管理者が環境ごとに有効化する必要があります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語リクエストで CRM レコードの作成、更新、削除が可能になる&lt;/li&gt;&lt;li&gt;Sales Agent から別アプリに切り替えることなく CRM データを管理&lt;/li&gt;&lt;li&gt;レコード操作は管理者が明示的に有効化する必要がある&lt;/li&gt;&lt;li&gt;操作は既存の CRM 権限に従う&lt;/li&gt;&lt;li&gt;パブリックプレビューは 2026 年 12 月中旬に予定&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579900"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>Microsoft 365 Copilot リリースノート（2026年12月15日）</title>
-      <link>https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-15-2026</link>
-      <guid isPermaLink="false">m365-release-notes-0af22d02ec0991366ea1</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの2026年12月15日更新では、ServiceConnectorやチケットコネクターの既存接続編集機能が追加されました。また、プロフィールデータの品質レポート機能や、Project Managerエージェントの基本プラン向け自動ステータスレポート機能が導入されています。さらに、Researcherの出力フォーマットの拡充や、Microsoft Edgeの新しいCopilotタブページのアップグレード、Copilot CoworkへのSalesスキルの追加が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ServiceNowコネクターおよびServiceNow Ticketsコネクターにおいて、新規接続を作成することなく既存接続のURLやロールベースのパーミッションを編集できるようになりました。&lt;/li&gt;&lt;li&gt;Microsoft 365 Organizational Data Serviceに、組織内の人物プロファイル属性の品質や網羅性を可視化するデータ品質レポートが追加されました。&lt;/li&gt;&lt;li&gt;Project Managerエージェントによる自動ステータスレポート機能が基本プランのユーザーにも利用可能になりました。&lt;/li&gt;&lt;li&gt;Researcherエージェントにおいて、生成されたレポートをPowerPoint、PDF、インフォグラフィック、オーディオ概要としてエクスポートする新しい出力フォーマットが追加されました。&lt;/li&gt;&lt;li&gt;Microsoft EdgeのCopilot新しいタブページがアップグレードされ、検索、チャット、厳選された仕事用コンテンツが1つの検索ボックスに統合されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#december-15-2026"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Release</category>
-      <category>high</category>
+      <category>medium</category>
     </item>
   </channel>
 </rss>

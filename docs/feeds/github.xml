@@ -5,9 +5,39 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:38:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:59:54 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-3</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-3</link>
+      <guid isPermaLink="false">github-copilot-cli-492159217</guid>
+      <pubDate>Tue, 22 Dec 2026 02:33:09 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.130-3がリリースされました。このバージョンには、各種の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;不具合の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-2 の更新情報</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-2</link>
+      <guid isPermaLink="false">github-copilot-cli-492039821</guid>
+      <pubDate>Tue, 22 Dec 2026 00:08:04 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-2 がリリースされ、Claude Opus 5.6 と Claude Sonnet 5.6 のサポートが追加されました。Assisted Permissions が改善され、ルーチン操作の承認が高速化され、手動承認の頻度が減少し、最大48,000文字のコマンドやスクリプトのレビューが強化されました。認証エラーの自動復旧や一時承認の再利用防止、ブロックされたアクションの再試行機能などが修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Claude Opus 5.6 と Claude Sonnet 5.6 のサポートを追加&lt;/li&gt;&lt;li&gt;Assisted Permissions がルーチン操作の承認を高速化し、手動承認の頻度を削減&lt;/li&gt;&lt;li&gt;シェル環境でのスタートアップコードがロードされる場合のスクリプト内容レビューとディレクトリ制限を強化&lt;/li&gt;&lt;li&gt;コマンド長上限を48,000文字に拡大し、長コマンドの自動拒否を防止&lt;/li&gt;&lt;li&gt;GitHub 資格情報が Microsoft Entra と連携した際の自動更新失敗からの復旧を実装、その他のバグ修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>GitHub CopilotにおけるClaude Opus 5.6およびClaude Sonnet 5.6の提供開始</title>
+      <link>https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/</link>
+      <guid isPermaLink="false">github-changelog-12900a1e3ba9b8f146b7</guid>
+      <pubDate>Mon, 21 Dec 2026 22:00:36 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Anthropicの最新モデルであるClaude Opus 5.6およびClaude Sonnet 5.6が、GitHub Copilotで一般提供（GA）開始されました。ユーザーはこれらの新しいモデルをGitHub Copilot内で利用できるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Claude Opus 5.6がGitHub Copilotに追加されました&lt;/li&gt;&lt;li&gt;Claude Sonnet 5.6がGitHub Copilotに追加されました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>GA</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub Copilot向けGPT-Adaのプライベートプレビュー提供開始</title>
       <link>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/</link>
@@ -1974,36 +2004,6 @@
       <guid isPermaLink="false">github-changelog-60148f43d4c53f3ff836</guid>
       <pubDate>Wed, 28 Oct 2026 15:55:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotのアップデートに関する情報が発表されました。単一のリポジトリやセッションに収まらない複数リポジトリにまたがる作業や、リポジトリに依存しない仕様書・デザイン・アセットの活用に対応する機能が含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;複数リポジトリにまたがる機能開発への対応&lt;/li&gt;&lt;li&gt;リポジトリを変更せずに仕様書やデザイン、アセットを取り込む運用への対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-28-github-copilot-app-universe-releases"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub EnterpriseにGitHub Copilotが含まれるように</title>
-      <link>https://github.blog/changelog/2026-10-28-github-enterprise-now-includes-access-to-github-copilot</link>
-      <guid isPermaLink="false">github-changelog-52eae160f737565b8d60</guid>
-      <pubDate>Wed, 28 Oct 2026 15:50:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHubやMicrosoftのアカウントチームと作業しているEnterpriseは、すべてのライセンスユーザーに対してGitHub Copilotを利用できるようになりました。これにより、ライセンスの別管理が必要だった従来の状態から変更されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Enterpriseのライセンスユーザー全員にGitHub Copilotが同梱されるようになりました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-28-github-enterprise-now-includes-access-to-github-copilot"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilotアプリ向けセキュリティ拡張機能</title>
-      <link>https://github.blog/changelog/2026-10-28-security-extension-for-the-github-copilot-app</link>
-      <guid isPermaLink="false">github-changelog-dd4b9a8fd034b6f22463</guid>
-      <pubDate>Wed, 28 Oct 2026 15:45:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Public Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotアプリ内でリポジトリのGitHub code scanningアラートに対応できるようになりました。新しいGitHubセキュリティ拡張機能により、Copilotアプリを離れることなく関連する情報の検索などが可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Copilotアプリ内でリポジトリのGitHub code scanningアラートへの対応が可能になりました。&lt;/li&gt;&lt;li&gt;新機能としてGitHubセキュリティ拡張機能が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-28-security-extension-for-the-github-copilot-app"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>Public Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHubインテリジェンスがコード、コンテキスト、履歴を活用</title>
-      <link>https://github.blog/changelog/2026-10-28-github-intelligence-puts-your-code-context-and-history-to-work</link>
-      <guid isPermaLink="false">github-changelog-44e340e26d727db5d635</guid>
-      <pubDate>Wed, 28 Oct 2026 15:40:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHubは、エージェントがコードベースだけでなくチームの作業方法も理解できるようにする機能について発表しました。好み、リポジトリの規約、スキル、カスタム指示が変更の適用方法をガイドします。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;エージェントがチームの作業方法、好み、リポジトリ規約を理解する機能の導入&lt;/li&gt;&lt;li&gt;スキルやカスタム指示によって変更の適用方法をガイドすることが可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-28-github-intelligence-puts-your-code-context-and-history-to-work"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot</category>
       <category>unknown</category>
       <category>medium</category>

@@ -5,9 +5,49 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:38:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:59:54 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-3</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-3</link>
+      <guid isPermaLink="false">github-copilot-cli-492159217</guid>
+      <pubDate>Tue, 22 Dec 2026 02:33:09 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.130-3がリリースされました。このバージョンには、各種の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;不具合の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-3"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-2 の更新情報</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-2</link>
+      <guid isPermaLink="false">github-copilot-cli-492039821</guid>
+      <pubDate>Tue, 22 Dec 2026 00:08:04 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-2 がリリースされ、Claude Opus 5.6 と Claude Sonnet 5.6 のサポートが追加されました。Assisted Permissions が改善され、ルーチン操作の承認が高速化され、手動承認の頻度が減少し、最大48,000文字のコマンドやスクリプトのレビューが強化されました。認証エラーの自動復旧や一時承認の再利用防止、ブロックされたアクションの再試行機能などが修正されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Claude Opus 5.6 と Claude Sonnet 5.6 のサポートを追加&lt;/li&gt;&lt;li&gt;Assisted Permissions がルーチン操作の承認を高速化し、手動承認の頻度を削減&lt;/li&gt;&lt;li&gt;シェル環境でのスタートアップコードがロードされる場合のスクリプト内容レビューとディレクトリ制限を強化&lt;/li&gt;&lt;li&gt;コマンド長上限を48,000文字に拡大し、長コマンドの自動拒否を防止&lt;/li&gt;&lt;li&gt;GitHub 資格情報が Microsoft Entra と連携した際の自動更新失敗からの復旧を実装、その他のバグ修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Copilot Cowork の GCC High 向け提供</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583099</link>
+      <guid isPermaLink="false">m365-roadmap-afa1c8555137cbceb952</guid>
+      <pubDate>Tue, 22 Dec 2026 00:03:26 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot に、作業の委任を容易にする「Copilot Cowork」機能が追加されます。望ましい成果を入力するだけで、メール、会議、メッセージ、ファイル、データに基づいて作業が自動的に根拠付けられます。一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot Cowork機能により、メールや会議、ファイルなどのデータに基づいた作業の自動委任が可能になる&lt;/li&gt;&lt;li&gt;一般提供（GA）の時期は2027年1月を予定している&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583099"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub CopilotにおけるClaude Opus 5.6およびClaude Sonnet 5.6の提供開始</title>
+      <link>https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/</link>
+      <guid isPermaLink="false">github-changelog-12900a1e3ba9b8f146b7</guid>
+      <pubDate>Mon, 21 Dec 2026 22:00:36 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Anthropicの最新モデルであるClaude Opus 5.6およびClaude Sonnet 5.6が、GitHub Copilotで一般提供（GA）開始されました。ユーザーはこれらの新しいモデルをGitHub Copilot内で利用できるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Claude Opus 5.6がGitHub Copilotに追加されました&lt;/li&gt;&lt;li&gt;Claude Sonnet 5.6がGitHub Copilotに追加されました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>GA</category>
+      <category>high</category>
+    </item>
     <item>
       <title>GitHub Copilot向けGPT-Adaのプライベートプレビュー提供開始</title>
       <link>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/</link>
@@ -1964,46 +2004,6 @@
       <guid isPermaLink="false">m365-roadmap-2a7716c616c862193088</guid>
       <pubDate>Tue, 17 Nov 2026 22:45:29 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Contact Centerに、顧客とのやり取り終了後の後処理作業に対応するシステム生成のプレゼンスステータスが導入されます。管理者はCopilot Service管理センターで、セッション終了までブロック、カスタム時間、ブロックなしのいずれかの動作を設定可能です。これにより、スーパーバイザーは担当者の後処理中のステータスを表示およびフィルタリングできるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;顧客対応後の作業用に、専用のプレゼンスステータス（Busy – After Conversation Work、DND – After Conversation Work）が自動設定されるようになります。&lt;/li&gt;&lt;li&gt;管理者はCopilot Service管理センターのワークストリーム設定で、常時ブロック、カスタム時間、ブロックなしの動作を選択可能です。&lt;/li&gt;&lt;li&gt;スーパーバイザーは、このステータスを使用して担当者の表示やフィルタリングができるようになります。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577396"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Sales: Microsoft 365 Copilot CoworkとSales Research Agentを通じたアカウント計画の策定</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=580440</link>
-      <guid isPermaLink="false">m365-roadmap-c7a89ef05a385d316467</guid>
-      <pubDate>Tue, 17 Nov 2026 20:22:13 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;営業担当者は、Microsoft 365 Copilot Coworkから直接Dynamics 365 Salesのアカウント計画を作成、確認、および作業できるようになります。Sales Research Agentにより、CRMデータに基づいた目的、目標、アクション、ギャップを含むアカウント計画の体験が日常の作業環境にもたらされ、変更内容はDynamics 365 Salesの計画に保存されます。プレビューは2026年12月に、一般提供（GA）は2027年3月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Cowork経由でDynamics 365 Salesのアカウント計画のドラフト作成、確認、作業が可能になる&lt;/li&gt;&lt;li&gt;Sales Research AgentによりCRMデータに基づいたアカウント計画の体験が日常の作業環境で利用可能になる&lt;/li&gt;&lt;li&gt;変更内容はDynamics 365 Salesの計画に自動で保存される&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=580440"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Work IQ: 動的スキル</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=570869</link>
-      <guid isPermaLink="false">m365-roadmap-57399879a6a42d04def5</guid>
-      <pubDate>Tue, 17 Nov 2026 20:22:13 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotにおいて、エージェントが各リクエストに対して最も関連性の高いスキルを動的に選択して使用できるようになります。この機能により、プレビュー版は2026年10月に、一般提供（GA）は2026年11月に開始される予定です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;エージェントがリクエストに応じて最も関連性の高いスキルを動的に選択・利用可能になる機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570869"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>OpenAIのGPT-6.2 AstraおよびGPT-6.2 Solが利用可能に</title>
-      <link>https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available</link>
-      <guid isPermaLink="false">github-changelog-57e7781a892d4960f0cc</guid>
-      <pubDate>Tue, 17 Nov 2026 20:20:29 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilotにおいて、OpenAIの「GPT-6.2 Astra」および「GPT-6.2 Sol」が一般提供開始となりました。両モデルはエージェント型コーディングおよびコードレビュー向けに設計されており、従来のGPT-6と比較してより強力なコーディング判断力を備えています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub CopilotでOpenAIのGPT-6.2 Astraが利用可能になった&lt;/li&gt;&lt;li&gt;GitHub CopilotでOpenAIのGPT-6.2 Solが利用可能になった&lt;/li&gt;&lt;li&gt;エージェント型コーディングとコードレビュー向けの機能強化が提供された&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>GA</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Work IQ: 粒度の細かいMCPポリシー</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=570671</link>
-      <guid isPermaLink="false">m365-roadmap-9baf5cac0134e2715ee5</guid>
-      <pubDate>Tue, 17 Nov 2026 19:53:11 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;信頼されたプラットフォーム、ワークロード、およびサポートされている操作に対するMCPアクセスを制限する、粒度の細かいポリシーを提供します。プレビュー版の提供は2026年11月、一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;信頼されたプラットフォーム、ワークロード、サポートされている操作へのMCPアクセスを制限する粒度の細かいポリシーの提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570671"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>
