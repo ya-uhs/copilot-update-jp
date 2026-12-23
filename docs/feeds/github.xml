@@ -5,9 +5,39 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:59:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:57:08 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-6 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-6</link>
+      <guid isPermaLink="false">github-copilot-cli-493862832</guid>
+      <pubDate>Wed, 23 Dec 2026 01:38:29 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.130-6がリリースされました。このバージョンには、各種の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;不具合の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-6"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-5 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-5</link>
+      <guid isPermaLink="false">github-copilot-cli-493698583</guid>
+      <pubDate>Tue, 22 Dec 2026 23:10:05 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-5がリリースされました。PowerShellのパス処理における不要なドライブアクセスプロンプトの修正や、ACP経由で接続されたエディタにおけるビルトインMCPツールの維持、Linux環境でのGNOMEシステムプロキシ設定の適用、およびCLIセッション中のクラッシュ防止が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;パス区切り文字を使用するPowerShellコマンドで、ドライブ根元へのアクセス確認が不要になり、Join-Path使用時のパス判定の不具合を修正&lt;/li&gt;&lt;li&gt;ACP経由で接続されたエディタが同名のMCPサーバーを提供する場合でも、ビルトインのGitHub MCPツールを利用可能に維持&lt;/li&gt;&lt;li&gt;Linux環境において、XDG_RUNTIME_DIRが書き込み不可な場合でもGNOMEのシステムプロキシ設定を適用&lt;/li&gt;&lt;li&gt;同じCLIセッション内で別のモデルリクエストがストリーミング中の場合に、別のモデルリクエストが完了した際のクラッシュを防止&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-5"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-4 の更新情報</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-4</link>
+      <guid isPermaLink="false">github-copilot-cli-493487072</guid>
+      <pubDate>Tue, 22 Dec 2026 20:30:38 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-4では、前回終了時のセッションを復元する機能が追加されました。また、短いターミナルでのパーミッションプロンプトの改善や、特定の操作における確認頻度の削減が行われています。さらに、警告の重複表示の修正や、Classicモードでのフォールバックリリースノートの表示対応などが行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;コマンド copilot --resume-all を使用して、前回の終了時に読み込んでいたローカルセッションを再開可能になりました。&lt;/li&gt;&lt;li&gt;短いターミナル画面において、承認の選択肢がスクロール可能なツール出力を分離して表示されるようになりました。&lt;/li&gt;&lt;li&gt;自身のレポジトリへの通常プッシュや通常のローカルGit操作、指定したサポートチケットや顧客レコードの参照における確認頻度が削減されました。&lt;/li&gt;&lt;li&gt;必須の組織管理プラグインの読み込み失敗時に、同一の警告が重複して表示される不具合が修正されました。&lt;/li&gt;&lt;li&gt;Classicモードにおいて、最新のバンドルされたリリースにエントリがない場合、/changelog last 1 がフォールバックリリースノートを表示するようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-4"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.130-3</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-3</link>
@@ -1976,36 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.106-1がリリースされました。本バージョンでは、改行コードの混在するファイルにおける修正処理の改善、環境変数設定の不具合修正、複数行テキストの貼り付け時のフォーマット保持など、複数のバグ修正と動作の安定化が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;apply_patchが、LFとCRLFが混在するファイルの変更部分以外で不要な改行コードの書き換えを行わないように修正しました。&lt;/li&gt;&lt;li&gt;COPILOT_PROVIDER_GHES_HOSTがブラウザのアドレスを受け付けるようになり、不正なURL生成エラーを防止しました。&lt;/li&gt;&lt;li&gt;クリアや新規などのコマンド後に複数行のテキストを貼り付けた際、改行とインデントが維持されるように修正しました。&lt;/li&gt;&lt;li&gt;Ctrl+Cなどで停止したcopilot -pの実行が、終了前にセッションのシャットダウン記録を書き終えるように修正しました。&lt;/li&gt;&lt;li&gt;web_fetchが宣言された文字エンコーディングでページをデコードするように修正しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.106-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>Visual Studio Code 1.144 — Copilot / Chat / Agents</title>
-      <link>https://code.visualstudio.com/updates/v1_144</link>
-      <guid isPermaLink="false">vscode-1760a15dd7dbe3176f46</guid>
-      <pubDate>Thu, 29 Oct 2026 01:31:19 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot in VS Code&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Visual Studio Code 1.144では、デスクトップアプリを操作するComputer Use機能や、LLMによるリスク評価を行うAssisted permissionsの一般提供（GA）など、AIエージェント関連の機能が大幅に拡張されました。また、CopilotハーネスでのCopilot Memoryのサポートや、セッション作成コントロールの実験的導入、Copilotコネクタやマーケットプレイスによるカスタマイズのプレビュー機能が追加されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Computer Use機能により、エージェントがデスクトップアプリの表示と操作を実行可能に&lt;/li&gt;&lt;li&gt;Assisted permissions（アシステッド権限）が一般提供（GA）となり、LLMによる低リスクなツール呼び出しの自動承認を実現&lt;/li&gt;&lt;li&gt;CopilotハーネスセッションでCopilot Memoryが利用可能になり、リポジトリの事実やユーザー設定を記憶・再現&lt;/li&gt;&lt;li&gt;新規セッション作成時の環境選択、ワークスペースなしのチャット、表示の簡素化などのセッションコンポーザーコントロールを実験的に追加&lt;/li&gt;&lt;li&gt;Copilotコネクタおよびマーケットプレイスのカスタマイズ機能（Browse）をプレビューとして提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://code.visualstudio.com/updates/v1_144"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot in VS Code</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot Fusionによるモデルのルーティングとオーケストレーション機能の提供</title>
-      <link>https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion</link>
-      <guid isPermaLink="false">github-changelog-cf876ffc1c86119489a5</guid>
-      <pubDate>Wed, 28 Oct 2026 16:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot Fusionが一般提供（GA）開始されました。タスクごとにモデルを手動で選択する代わりに、Copilot Fusionを選択することで、Copilotが使用するモデルを自動的かつ知的にルーティングおよびオーケストレーションします。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;GitHub Copilot Fusionの一般提供（GA）開始&lt;/li&gt;&lt;li&gt;タスクに応じたモデルの自動ルーティングおよびオーケストレーション機能の導入&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>GA</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub CopilotアプリとUniverseリリース</title>
-      <link>https://github.blog/changelog/2026-10-28-github-copilot-app-universe-releases</link>
-      <guid isPermaLink="false">github-changelog-60148f43d4c53f3ff836</guid>
-      <pubDate>Wed, 28 Oct 2026 15:55:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotのアップデートに関する情報が発表されました。単一のリポジトリやセッションに収まらない複数リポジトリにまたがる作業や、リポジトリに依存しない仕様書・デザイン・アセットの活用に対応する機能が含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;複数リポジトリにまたがる機能開発への対応&lt;/li&gt;&lt;li&gt;リポジトリを変更せずに仕様書やデザイン、アセットを取り込む運用への対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-10-28-github-copilot-app-universe-releases"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
       <category>medium</category>
     </item>
   </channel>

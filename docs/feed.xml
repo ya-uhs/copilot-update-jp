@@ -5,9 +5,59 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:59:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:57:08 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-6 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-6</link>
+      <guid isPermaLink="false">github-copilot-cli-493862832</guid>
+      <pubDate>Wed, 23 Dec 2026 01:38:29 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.130-6がリリースされました。このバージョンには、各種の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;不具合の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-6"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] SharePoint：AIを活用したワークフロー</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583886</link>
+      <guid isPermaLink="false">m365-roadmap-012ec1ba5d470f0b1f50</guid>
+      <pubDate>Wed, 23 Dec 2026 00:15:15 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;ユーザーは自然言語を使用してワークフローを作成し、AI機能と既存のワークフローアクションを組み合わせてビジネスプロセスを自動化できます。AIステップではSharePointコンテンツの分析と推論が可能であり、トリガーやスケジュールに基づいてワークフローを自動実行できます。AIステップの実行にはCopilot Creditsが消費されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語によるワークフローの作成とAI機能の統合&lt;/li&gt;&lt;li&gt;SharePointコンテンツを分析・推論するAIステップの追加&lt;/li&gt;&lt;li&gt;トリガーやスケジュールに基づくワークフローの自動実行&lt;/li&gt;&lt;li&gt;AIステップ実行時のCopilot Creditsの消費&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583886"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Microsoft Purview: Microsoft Cowork向けデータ損失防止（DLP）</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583635</link>
+      <guid isPermaLink="false">m365-roadmap-6082cf525c355f4cd605</guid>
+      <pubDate>Wed, 23 Dec 2026 00:15:15 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Purviewのデータ損失防止（DLP）機能がMicrosoft Coworkに拡張され、Microsoft 365 CopilotとCoworkの間で単一のポリシー運用が可能になります。これにより、ラベル付き知識ソースの利用制限、機密情報を含むプロンプトのブロック、Bing検索への機密プロンプト送信の制限を通じて、AI上の機密インタラクションの保護が強化されます。一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft 365 CopilotとMicrosoft Coworkで単一のDLPポリシーの適用が可能に&lt;/li&gt;&lt;li&gt;ラベル付き知識ソースの使用を防止&lt;/li&gt;&lt;li&gt;サポートされている機密情報を含むプロンプトをブロック&lt;/li&gt;&lt;li&gt;BingでのWeb検索への機密プロンプトの送信を制限&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583635"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-5 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-5</link>
+      <guid isPermaLink="false">github-copilot-cli-493698583</guid>
+      <pubDate>Tue, 22 Dec 2026 23:10:05 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-5がリリースされました。PowerShellのパス処理における不要なドライブアクセスプロンプトの修正や、ACP経由で接続されたエディタにおけるビルトインMCPツールの維持、Linux環境でのGNOMEシステムプロキシ設定の適用、およびCLIセッション中のクラッシュ防止が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;パス区切り文字を使用するPowerShellコマンドで、ドライブ根元へのアクセス確認が不要になり、Join-Path使用時のパス判定の不具合を修正&lt;/li&gt;&lt;li&gt;ACP経由で接続されたエディタが同名のMCPサーバーを提供する場合でも、ビルトインのGitHub MCPツールを利用可能に維持&lt;/li&gt;&lt;li&gt;Linux環境において、XDG_RUNTIME_DIRが書き込み不可な場合でもGNOMEのシステムプロキシ設定を適用&lt;/li&gt;&lt;li&gt;同じCLIセッション内で別のモデルリクエストがストリーミング中の場合に、別のモデルリクエストが完了した際のクラッシュを防止&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-5"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-4 の更新情報</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-4</link>
+      <guid isPermaLink="false">github-copilot-cli-493487072</guid>
+      <pubDate>Tue, 22 Dec 2026 20:30:38 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-4では、前回終了時のセッションを復元する機能が追加されました。また、短いターミナルでのパーミッションプロンプトの改善や、特定の操作における確認頻度の削減が行われています。さらに、警告の重複表示の修正や、Classicモードでのフォールバックリリースノートの表示対応などが行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;コマンド copilot --resume-all を使用して、前回の終了時に読み込んでいたローカルセッションを再開可能になりました。&lt;/li&gt;&lt;li&gt;短いターミナル画面において、承認の選択肢がスクロール可能なツール出力を分離して表示されるようになりました。&lt;/li&gt;&lt;li&gt;自身のレポジトリへの通常プッシュや通常のローカルGit操作、指定したサポートチケットや顧客レコードの参照における確認頻度が削減されました。&lt;/li&gt;&lt;li&gt;必須の組織管理プラグインの読み込み失敗時に、同一の警告が重複して表示される不具合が修正されました。&lt;/li&gt;&lt;li&gt;Classicモードにおいて、最新のバンドルされたリリースにエントリがない場合、/changelog last 1 がフォールバックリリースノートを表示するようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-4"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.130-3</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-3</link>
@@ -1957,56 +2007,6 @@
       <category>GitHub Copilot CLI</category>
       <category>Release</category>
       <category>low</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.114-0 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.114-0</link>
-      <guid isPermaLink="false">github-copilot-cli-449300583</guid>
-      <pubDate>Tue, 17 Nov 2026 22:57:49 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.114-0が公開されました。このバージョンには、各種の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;各種の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.114-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
-      <category>low</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Copilot (Microsoft 365): ページ上のキャンバスでのCopilotによる編集機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=580449</link>
-      <guid isPermaLink="false">m365-roadmap-6e9067a061636fc3ea20</guid>
-      <pubDate>Tue, 17 Nov 2026 22:45:29 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;ページ上のチャットボックスだけでなく、コラボレーションフローの中にMicrosoft Copilotを統合する機能です。ページ上にコメントを残してCopilotに質問したり直接編集を依頼することが可能になり、ユーザーとCopilotがプレゼンスや変更を確認しながらページ上で共同作業を行えるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ページ上のコメントを通じてCopilotに質問や直接の編集リクエストが可能になります&lt;/li&gt;&lt;li&gt;ユーザーとCopilotがプレゼンスと変更を確認しながらページ上で共同作業を行えるようになります&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=580449"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: Pagesによるインタラクティブなレポートとダッシュボードの構築</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=580445</link>
-      <guid isPermaLink="false">m365-roadmap-668a5806737ea733dea2</guid>
-      <pubDate>Tue, 17 Nov 2026 22:45:29 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの「Pages」機能により、プロンプトからコンテンツ、ビジュアル、チャート、インタラクティブ要素を統合したリッチなレポートやダッシュボードの作成が可能になります。作成したPageは他の共同作業者やエージェントと共有でき、他のMicrosoft 365ファイルと同様に直接編集が可能です。プレビュー提供は2026年11月、一般提供（GA）は2026年12月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;プロンプトを起点として、コンテンツやビジュアル、チャート、インタラクティブ要素を統合したPageを作成可能&lt;/li&gt;&lt;li&gt;作成したPageを共同作業者やエージェントと共有し、Microsoft 365ファイルと同様に直接編集が可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=580445"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: Microsoft 365におけるサービスエージェント機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=577829</link>
-      <guid isPermaLink="false">m365-roadmap-935e145299a038c6df29</guid>
-      <pubDate>Tue, 17 Nov 2026 22:45:29 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot向けに「Service Agent in Microsoft 365」が提供されます。本機能により、企業の知識ソースやガイドラインを活用した24時間体制のサポートや、管理者の監視・オブザーバビリティ機能を利用可能です。また、CRM非依存でありながら各種MCPツールやカスタムスキルによる拡張性を備えています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;企業の知識ソースやガイドラインを用いた迅速なオンボーディングと、半自律または完全自律モードの選択が可能&lt;/li&gt;&lt;li&gt;Microsoft 365エコシステムにネイティブ接続し、リアルタイムデータやCRMレコード等を用いて24時間体制で対応&lt;/li&gt;&lt;li&gt;エンタープライズグレードのセキュリティとコンプライアンスを維持し、管理者がエージェントの活動や推論プロセスを監視可能&lt;/li&gt;&lt;li&gt;CRMが必須ではなく、必要に応じてCRMと接続してチケット作成等の操作を行うことが可能&lt;/li&gt;&lt;li&gt;MCPツールへの接続やカスタムスキルの作成による拡張性をサポート&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577829"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Contact Center: 通話後プレゼンスステータスの導入</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=577396</link>
-      <guid isPermaLink="false">m365-roadmap-2a7716c616c862193088</guid>
-      <pubDate>Tue, 17 Nov 2026 22:45:29 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Contact Centerに、顧客とのやり取り終了後の後処理作業に対応するシステム生成のプレゼンスステータスが導入されます。管理者はCopilot Service管理センターで、セッション終了までブロック、カスタム時間、ブロックなしのいずれかの動作を設定可能です。これにより、スーパーバイザーは担当者の後処理中のステータスを表示およびフィルタリングできるようになります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;顧客対応後の作業用に、専用のプレゼンスステータス（Busy – After Conversation Work、DND – After Conversation Work）が自動設定されるようになります。&lt;/li&gt;&lt;li&gt;管理者はCopilot Service管理センターのワークストリーム設定で、常時ブロック、カスタム時間、ブロックなしの動作を選択可能です。&lt;/li&gt;&lt;li&gt;スーパーバイザーは、このステータスを使用して担当者の表示やフィルタリングができるようになります。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577396"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>
