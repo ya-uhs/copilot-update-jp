@@ -1,5 +1,142 @@
 [
   {
+    "id": "github-copilot-cli-493862832",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-6",
+    "published_at": "2026-12-23T01:38:29Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-6",
+    "excerpt_original": "Fixes and changes",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-6 リリース",
+    "summary_ja": "GitHub Copilot CLIのバージョン1.0.130-6がリリースされました。このバージョンには、各種の修正と変更が含まれています。",
+    "changes": [
+      "不具合の修正と変更の適用"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2026-12-23T01:56:58Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-23T01:56:57Z"
+  },
+  {
+    "id": "m365-roadmap-012ec1ba5d470f0b1f50",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583886",
+    "published_at": "2026-12-23T00:15:15Z",
+    "title_original": "[Roadmap] SharePoint: AI-powered workflows",
+    "excerpt_original": "Users can create workflows using natural language and combine AI capabilities with existing workflow actions to automate business processes. AI steps can analyze and reason over SharePoint content, and workflows can run automatically based on triggers or schedules. For example, when a new document is uploaded to a SharePoint library, a workflow can review it against business requirements, identify potential issues, and notify the appropriate people. AI steps in workflows consume Copilot Credits. GA date: January CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] SharePoint：AIを活用したワークフロー",
+    "summary_ja": "ユーザーは自然言語を使用してワークフローを作成し、AI機能と既存のワークフローアクションを組み合わせてビジネスプロセスを自動化できます。AIステップではSharePointコンテンツの分析と推論が可能であり、トリガーやスケジュールに基づいてワークフローを自動実行できます。AIステップの実行にはCopilot Creditsが消費されます。",
+    "changes": [
+      "自然言語によるワークフローの作成とAI機能の統合",
+      "SharePointコンテンツを分析・推論するAIステップの追加",
+      "トリガーやスケジュールに基づくワークフローの自動実行",
+      "AIステップ実行時のCopilot Creditsの消費"
+    ],
+    "target_user": [
+      "SharePoint ユーザー",
+      "ビジネスプロセス管理者"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-23T01:56:59Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-23T01:56:58Z"
+  },
+  {
+    "id": "m365-roadmap-6082cf525c355f4cd605",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583635",
+    "published_at": "2026-12-23T00:15:15Z",
+    "title_original": "[Roadmap] Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
+    "excerpt_original": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork. This integration helps protect sensitive AI interactions by: Preventing the use of labeled knowledge sources Blocking prompts that contain supported sensitive information types Restricting sensitive prompts from being sent to Bing for web search GA date: January CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Microsoft Purview: Microsoft Cowork向けデータ損失防止（DLP）",
+    "summary_ja": "Microsoft Purviewのデータ損失防止（DLP）機能がMicrosoft Coworkに拡張され、Microsoft 365 CopilotとCoworkの間で単一のポリシー運用が可能になります。これにより、ラベル付き知識ソースの利用制限、機密情報を含むプロンプトのブロック、Bing検索への機密プロンプト送信の制限を通じて、AI上の機密インタラクションの保護が強化されます。一般提供（GA）は2027年1月を予定しています。",
+    "changes": [
+      "Microsoft 365 CopilotとMicrosoft Coworkで単一のDLPポリシーの適用が可能に",
+      "ラベル付き知識ソースの使用を防止",
+      "サポートされている機密情報を含むプロンプトをブロック",
+      "BingでのWeb検索への機密プロンプトの送信を制限"
+    ],
+    "target_user": [
+      "Data security admins",
+      "Administrators"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-23T01:57:02Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-23T01:56:59Z"
+  },
+  {
+    "id": "github-copilot-cli-493698583",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-5",
+    "published_at": "2026-12-22T23:10:05Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-5",
+    "excerpt_original": "**Fixed** - PowerShell commands that trim or split at a path separator, such as `$root.TrimEnd('\\')`, or that check a path with `$path.StartsWith($root + '\\')`, no longer ask for access to the drive root, and after `Set-Location (Join-Path ...)` later paths are no longer checked as if they were in a directory named `(Join-Path` - Keep built-in GitHub MCP tools available when an editor connected through ACP supplies an MCP server with the same name - On Linux, Copilot CLI honors GNOME system proxy settings even when XDG_RUNTIME_DIR is not writable. - Prevent a crash when one model request finishes while another is still streaming in the same CLI session.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-5 リリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.130-5がリリースされました。PowerShellのパス処理における不要なドライブアクセスプロンプトの修正や、ACP経由で接続されたエディタにおけるビルトインMCPツールの維持、Linux環境でのGNOMEシステムプロキシ設定の適用、およびCLIセッション中のクラッシュ防止が含まれています。",
+    "changes": [
+      "パス区切り文字を使用するPowerShellコマンドで、ドライブ根元へのアクセス確認が不要になり、Join-Path使用時のパス判定の不具合を修正",
+      "ACP経由で接続されたエディタが同名のMCPサーバーを提供する場合でも、ビルトインのGitHub MCPツールを利用可能に維持",
+      "Linux環境において、XDG_RUNTIME_DIRが書き込み不可な場合でもGNOMEのシステムプロキシ設定を適用",
+      "同じCLIセッション内で別のモデルリクエストがストリーミング中の場合に、別のモデルリクエストが完了した際のクラッシュを防止"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-23T01:57:06Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-23T01:57:02Z"
+  },
+  {
+    "id": "github-copilot-cli-493487072",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-4",
+    "published_at": "2026-12-22T20:30:38Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-4",
+    "excerpt_original": "**Added** - Use `copilot --resume-all` to reopen the local sessions you had loaded when you last quit in this folder. **Improved** - On short terminals, permission prompts keep approval choices separate from scrollable tool output, so you can respond without paging through clipped output. - Assisted Permissions asks less often for normal pushes to your session's own repository including its default branch, routine local Git such as commits, and lookups of support tickets or customer records you named. It now asks before pushes through a remote the agent added or changed, and before actions that a limit you set rules out when another agent relays that limit. **Fixed** - The CLI no longer repeats identical warnings when a required organization-managed plugin fails to load. - In Classic, `/changelog last 1` shows fallback release notes when the latest bundled release has no entries.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-4 の更新情報",
+    "summary_ja": "GitHub Copilot CLI v1.0.130-4では、前回終了時のセッションを復元する機能が追加されました。また、短いターミナルでのパーミッションプロンプトの改善や、特定の操作における確認頻度の削減が行われています。さらに、警告の重複表示の修正や、Classicモードでのフォールバックリリースノートの表示対応などが行われました。",
+    "changes": [
+      "コマンド copilot --resume-all を使用して、前回の終了時に読み込んでいたローカルセッションを再開可能になりました。",
+      "短いターミナル画面において、承認の選択肢がスクロール可能なツール出力を分離して表示されるようになりました。",
+      "自身のレポジトリへの通常プッシュや通常のローカルGit操作、指定したサポートチケットや顧客レコードの参照における確認頻度が削減されました。",
+      "必須の組織管理プラグインの読み込み失敗時に、同一の警告が重複して表示される不具合が修正されました。",
+      "Classicモードにおいて、最新のバンドルされたリリースにエントリがない場合、/changelog last 1 がフォールバックリリースノートを表示するようになりました。"
+    ],
+    "target_user": [
+      "Developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-23T01:57:08Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-23T01:57:06Z"
+  },
+  {
     "id": "github-copilot-cli-492159217",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-3",
@@ -17871,142 +18008,5 @@
     "source_id": "m365-release-notes",
     "family": "microsoft365",
     "translation_attempted_at": "2026-09-29T10:23:55Z"
-  },
-  {
-    "id": "github-copilot-cli-493862832",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-6",
-    "published_at": "2026-12-23T01:38:29Z",
-    "title_original": "GitHub Copilot CLI v1.0.130-6",
-    "excerpt_original": "Fixes and changes",
-    "product": "GitHub Copilot CLI",
-    "status": "Preview",
-    "title_ja": "GitHub Copilot CLI v1.0.130-6 リリース",
-    "summary_ja": "GitHub Copilot CLIのバージョン1.0.130-6がリリースされました。このバージョンには、各種の修正と変更が含まれています。",
-    "changes": [
-      "不具合の修正と変更の適用"
-    ],
-    "target_user": [
-      "Developer"
-    ],
-    "importance": "low",
-    "translated": true,
-    "processed_at": "2026-12-23T01:56:58Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-23T01:56:57Z"
-  },
-  {
-    "id": "github-copilot-cli-493698583",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-5",
-    "published_at": "2026-12-22T23:10:05Z",
-    "title_original": "GitHub Copilot CLI v1.0.130-5",
-    "excerpt_original": "**Fixed** - PowerShell commands that trim or split at a path separator, such as `$root.TrimEnd('\\')`, or that check a path with `$path.StartsWith($root + '\\')`, no longer ask for access to the drive root, and after `Set-Location (Join-Path ...)` later paths are no longer checked as if they were in a directory named `(Join-Path` - Keep built-in GitHub MCP tools available when an editor connected through ACP supplies an MCP server with the same name - On Linux, Copilot CLI honors GNOME system proxy settings even when XDG_RUNTIME_DIR is not writable. - Prevent a crash when one model request finishes while another is still streaming in the same CLI session.",
-    "product": "GitHub Copilot CLI",
-    "status": "Preview",
-    "title_ja": "GitHub Copilot CLI v1.0.130-5 リリース",
-    "summary_ja": "GitHub Copilot CLI v1.0.130-5がリリースされました。PowerShellのパス処理における不要なドライブアクセスプロンプトの修正や、ACP経由で接続されたエディタにおけるビルトインMCPツールの維持、Linux環境でのGNOMEシステムプロキシ設定の適用、およびCLIセッション中のクラッシュ防止が含まれています。",
-    "changes": [
-      "パス区切り文字を使用するPowerShellコマンドで、ドライブ根元へのアクセス確認が不要になり、Join-Path使用時のパス判定の不具合を修正",
-      "ACP経由で接続されたエディタが同名のMCPサーバーを提供する場合でも、ビルトインのGitHub MCPツールを利用可能に維持",
-      "Linux環境において、XDG_RUNTIME_DIRが書き込み不可な場合でもGNOMEのシステムプロキシ設定を適用",
-      "同じCLIセッション内で別のモデルリクエストがストリーミング中の場合に、別のモデルリクエストが完了した際のクラッシュを防止"
-    ],
-    "target_user": [
-      "Developer"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-23T01:57:06Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-23T01:57:02Z"
-  },
-  {
-    "id": "github-copilot-cli-493487072",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-4",
-    "published_at": "2026-12-22T20:30:38Z",
-    "title_original": "GitHub Copilot CLI v1.0.130-4",
-    "excerpt_original": "**Added** - Use `copilot --resume-all` to reopen the local sessions you had loaded when you last quit in this folder. **Improved** - On short terminals, permission prompts keep approval choices separate from scrollable tool output, so you can respond without paging through clipped output. - Assisted Permissions asks less often for normal pushes to your session's own repository including its default branch, routine local Git such as commits, and lookups of support tickets or customer records you named. It now asks before pushes through a remote the agent added or changed, and before actions that a limit you set rules out when another agent relays that limit. **Fixed** - The CLI no longer repeats identical warnings when a required organization-managed plugin fails to load. - In Classic, `/changelog last 1` shows fallback release notes when the latest bundled release has no entries.",
-    "product": "GitHub Copilot CLI",
-    "status": "Preview",
-    "title_ja": "GitHub Copilot CLI v1.0.130-4 の更新情報",
-    "summary_ja": "GitHub Copilot CLI v1.0.130-4では、前回終了時のセッションを復元する機能が追加されました。また、短いターミナルでのパーミッションプロンプトの改善や、特定の操作における確認頻度の削減が行われています。さらに、警告の重複表示の修正や、Classicモードでのフォールバックリリースノートの表示対応などが行われました。",
-    "changes": [
-      "コマンド copilot --resume-all を使用して、前回の終了時に読み込んでいたローカルセッションを再開可能になりました。",
-      "短いターミナル画面において、承認の選択肢がスクロール可能なツール出力を分離して表示されるようになりました。",
-      "自身のレポジトリへの通常プッシュや通常のローカルGit操作、指定したサポートチケットや顧客レコードの参照における確認頻度が削減されました。",
-      "必須の組織管理プラグインの読み込み失敗時に、同一の警告が重複して表示される不具合が修正されました。",
-      "Classicモードにおいて、最新のバンドルされたリリースにエントリがない場合、/changelog last 1 がフォールバックリリースノートを表示するようになりました。"
-    ],
-    "target_user": [
-      "Developers"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-23T01:57:08Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-23T01:57:06Z"
-  },
-  {
-    "id": "m365-roadmap-012ec1ba5d470f0b1f50",
-    "source": "Microsoft 365 Roadmap",
-    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583886",
-    "published_at": "2026-12-23T00:15:15Z",
-    "title_original": "[Roadmap] SharePoint: AI-powered workflows",
-    "excerpt_original": "Users can create workflows using natural language and combine AI capabilities with existing workflow actions to automate business processes. AI steps can analyze and reason over SharePoint content, and workflows can run automatically based on triggers or schedules. For example, when a new document is uploaded to a SharePoint library, a workflow can review it against business requirements, identify potential issues, and notify the appropriate people. AI steps in workflows consume Copilot Credits. GA date: January CY2027",
-    "product": "Microsoft 365 Copilot",
-    "status": "Roadmap",
-    "title_ja": "[提供予定・ロードマップ] SharePoint：AIを活用したワークフロー",
-    "summary_ja": "ユーザーは自然言語を使用してワークフローを作成し、AI機能と既存のワークフローアクションを組み合わせてビジネスプロセスを自動化できます。AIステップではSharePointコンテンツの分析と推論が可能であり、トリガーやスケジュールに基づいてワークフローを自動実行できます。AIステップの実行にはCopilot Creditsが消費されます。",
-    "changes": [
-      "自然言語によるワークフローの作成とAI機能の統合",
-      "SharePointコンテンツを分析・推論するAIステップの追加",
-      "トリガーやスケジュールに基づくワークフローの自動実行",
-      "AIステップ実行時のCopilot Creditsの消費"
-    ],
-    "target_user": [
-      "SharePoint ユーザー",
-      "ビジネスプロセス管理者"
-    ],
-    "importance": "high",
-    "translated": true,
-    "processed_at": "2026-12-23T01:56:59Z",
-    "content_type": "roadmap",
-    "source_id": "m365-roadmap",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-23T01:56:58Z"
-  },
-  {
-    "id": "m365-roadmap-6082cf525c355f4cd605",
-    "source": "Microsoft 365 Roadmap",
-    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583635",
-    "published_at": "2026-12-23T00:15:15Z",
-    "title_original": "[Roadmap] Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
-    "excerpt_original": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork. This integration helps protect sensitive AI interactions by: Preventing the use of labeled knowledge sources Blocking prompts that contain supported sensitive information types Restricting sensitive prompts from being sent to Bing for web search GA date: January CY2027",
-    "product": "Microsoft 365 Copilot",
-    "status": "Roadmap",
-    "title_ja": "[提供予定・ロードマップ] Microsoft Purview: Microsoft Cowork向けデータ損失防止（DLP）",
-    "summary_ja": "Microsoft Purviewのデータ損失防止（DLP）機能がMicrosoft Coworkに拡張され、Microsoft 365 CopilotとCoworkの間で単一のポリシー運用が可能になります。これにより、ラベル付き知識ソースの利用制限、機密情報を含むプロンプトのブロック、Bing検索への機密プロンプト送信の制限を通じて、AI上の機密インタラクションの保護が強化されます。一般提供（GA）は2027年1月を予定しています。",
-    "changes": [
-      "Microsoft 365 CopilotとMicrosoft Coworkで単一のDLPポリシーの適用が可能に",
-      "ラベル付き知識ソースの使用を防止",
-      "サポートされている機密情報を含むプロンプトをブロック",
-      "BingでのWeb検索への機密プロンプトの送信を制限"
-    ],
-    "target_user": [
-      "Data security admins",
-      "Administrators"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-23T01:57:02Z",
-    "content_type": "roadmap",
-    "source_id": "m365-roadmap",
-    "family": "microsoft365",
-    "translation_attempted_at": "2026-12-23T01:56:59Z"
   }
 ]
