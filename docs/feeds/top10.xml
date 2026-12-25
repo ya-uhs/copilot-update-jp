@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:12:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:09:23 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -37,6 +37,26 @@
       <category>GitHub Copilot</category>
       <category>GA</category>
       <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-7のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-7</link>
+      <guid isPermaLink="false">github-copilot-cli-496556638</guid>
+      <pubDate>Thu, 24 Dec 2026 20:01:37 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-7では、パッケージキャッシュが空の際の起動速度が向上し、長時間のセッションにおけるAIクレジット消費の最適化が行われました。また、MCPサーバーの検出やAHPホストでの再起動処理、ログイン時のセキュリティに関する不具合などが修正されました。セッション管理やメッセージ履歴の保持に関する安定性も向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;パッケージキャッシュが空の場合のCopilot CLIの起動速度を向上。&lt;/li&gt;&lt;li&gt;長時間のCLIセッションにおいて、デフォルトの判定機能による自動レビューのAIクレジット消費量を削減。&lt;/li&gt;&lt;li&gt;ポリシーがキャッシュされていない場合でも、エンタープライズ管理プラグインから `copilot mcp list` および `copilot mcp get` がサーバーを検出できるように修正。&lt;/li&gt;&lt;li&gt;AHPホスト上のセッション終了とランタイムが同時に発生した場合に `/restart` が置換CLIを起動するように修正。&lt;/li&gt;&lt;li&gt;プロンプト表示中にシグナルによってログインが終了した場合、`copilot mcp` や `copilot login --with-token` で入力されたテキストがシェルに漏れないように修正。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-7"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot for JetBrainsのアップデート：自動化のcronトリガーなど</title>
+      <link>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</link>
+      <guid isPermaLink="false">github-changelog-fcd30b53b6d5085b7c8b</guid>
+      <pubDate>Thu, 24 Dec 2026 19:35:18 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot for JetBrainsの最新アップデートにより、インラインチャットの引き継ぎ機能や、自動化のための追加のスケジュールオプション、リモートセッションを開始する新しい方法が導入されました。また、MCP elicitationのサポートも追加されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;インラインチャットの引き継ぎ機能を追加&lt;/li&gt;&lt;li&gt;自動化のためのスケジュールオプションを拡充&lt;/li&gt;&lt;li&gt;リモートセッションを開始する新しい方法を提供&lt;/li&gt;&lt;li&gt;MCP elicitationのサポートを追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
     </item>
     <item>
       <title>[提供予定・ロードマップ] Microsoft Purview: Microsoft Cowork向けデータ損失防止（DLP）</title>
@@ -86,26 +106,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;OpenAIのGPT-Adaが、一部の限定された顧客を対象にGitHub Copilot向けプライベートプレビューとして提供開始されました。この機能は現在、限られたユーザーグループのみで利用可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAIのGPT-AdaモデルがGitHub Copilotで利用可能に&lt;/li&gt;&lt;li&gt;限定された顧客グループ向けにプライベートプレビューとして提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot</category>
       <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.130-0 のアップデート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-0</link>
-      <guid isPermaLink="false">github-copilot-cli-490637357</guid>
-      <pubDate>Mon, 21 Dec 2026 02:53:18 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-0 がリリースされました。バンドルされたスキルやプロンプトモードでの新機能の追加、会話タイトルの自動生成やタイムラインの改善が行われています。また、入力処理やMCPサーバー連携、権限管理に関する多数の不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;接続されたCopilot Connectorを通じて、CLIから直接バンドルされたスキル（/workiqmcpなど）を利用可能になりました。&lt;/li&gt;&lt;li&gt;プロンプトモードにおいて、対応モデルでの低コストリクエスト向けに `--service-tier flex` の利用が可能になりました。&lt;/li&gt;&lt;li&gt;ACP対応エディターでの新しい会話に対する短いタイトルの自動生成や、Copilot Fusionタイムラインの表示改善などが行われました。&lt;/li&gt;&lt;li&gt;コマンド入力の割り込み防止、スラッシュコマンドの誤動作修正、MCPサーバーおよび権限管理に関する多くの不具合が修正されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Edge：ブラウザータブ間におけるCopilotの会話の分離</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583361</link>
-      <guid isPermaLink="false">m365-roadmap-88ca5c5a1ae3becef03a</guid>
-      <pubDate>Fri, 18 Dec 2026 23:15:16 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft EdgeのCopilotがブラウザータブごとの別々の会話をサポートし、ユーザーが複数の会話を同時に開けるようになります。タブを切り替えるとEdgeはそのタブに関連付けられた会話を表示し、既存のページコンテキスト機能には影響しません。GAは2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ブラウザータブごとに別々のCopilotの会話をサポート&lt;/li&gt;&lt;li&gt;タブの切り替え時に、そのタブに関連付けられた会話を表示&lt;/li&gt;&lt;li&gt;既存のタブやCopilotの会話から開かれたタブは会話を維持&lt;/li&gt;&lt;li&gt;既存のページコンテキスト機能を変更せずに会話の表示方法を更新&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583361"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
       <category>medium</category>
     </item>
   </channel>

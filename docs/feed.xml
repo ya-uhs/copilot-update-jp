@@ -5,9 +5,49 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:57:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:09:23 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-9 のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-9</link>
+      <guid isPermaLink="false">github-copilot-cli-496804522</guid>
+      <pubDate>Fri, 25 Dec 2026 01:33:26 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-9 がリリースされました。このバージョンには不具合の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;不具合の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-9"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-8 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-8</link>
+      <guid isPermaLink="false">github-copilot-cli-496701439</guid>
+      <pubDate>Thu, 24 Dec 2026 23:07:03 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.130-8がリリースされました。このバージョンには不具合の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;不具合の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-8"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-7のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-7</link>
+      <guid isPermaLink="false">github-copilot-cli-496556638</guid>
+      <pubDate>Thu, 24 Dec 2026 20:01:37 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-7では、パッケージキャッシュが空の際の起動速度が向上し、長時間のセッションにおけるAIクレジット消費の最適化が行われました。また、MCPサーバーの検出やAHPホストでの再起動処理、ログイン時のセキュリティに関する不具合などが修正されました。セッション管理やメッセージ履歴の保持に関する安定性も向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;パッケージキャッシュが空の場合のCopilot CLIの起動速度を向上。&lt;/li&gt;&lt;li&gt;長時間のCLIセッションにおいて、デフォルトの判定機能による自動レビューのAIクレジット消費量を削減。&lt;/li&gt;&lt;li&gt;ポリシーがキャッシュされていない場合でも、エンタープライズ管理プラグインから `copilot mcp list` および `copilot mcp get` がサーバーを検出できるように修正。&lt;/li&gt;&lt;li&gt;AHPホスト上のセッション終了とランタイムが同時に発生した場合に `/restart` が置換CLIを起動するように修正。&lt;/li&gt;&lt;li&gt;プロンプト表示中にシグナルによってログインが終了した場合、`copilot mcp` や `copilot login --with-token` で入力されたテキストがシェルに漏れないように修正。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-7"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot for JetBrainsのアップデート：自動化のcronトリガーなど</title>
+      <link>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</link>
+      <guid isPermaLink="false">github-changelog-fcd30b53b6d5085b7c8b</guid>
+      <pubDate>Thu, 24 Dec 2026 19:35:18 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot for JetBrainsの最新アップデートにより、インラインチャットの引き継ぎ機能や、自動化のための追加のスケジュールオプション、リモートセッションを開始する新しい方法が導入されました。また、MCP elicitationのサポートも追加されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;インラインチャットの引き継ぎ機能を追加&lt;/li&gt;&lt;li&gt;自動化のためのスケジュールオプションを拡充&lt;/li&gt;&lt;li&gt;リモートセッションを開始する新しい方法を提供&lt;/li&gt;&lt;li&gt;MCP elicitationのサポートを追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.130-6 リリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-6</link>
@@ -1967,46 +2007,6 @@
       <category>GitHub Copilot</category>
       <category>GA</category>
       <category>high</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Copilot Studio：PPAC Reporting API</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=579968</link>
-      <guid isPermaLink="false">m365-roadmap-39b40a6e19e078762085</guid>
-      <pubDate>Wed, 18 Nov 2026 18:32:08 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft Copilot Studio&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Copilot StudioにPPAC Reporting APIが導入され、サポート対象外となっていた従来の消費データ取得方法に代わり、レイクハウスから利用データをスケーラブルかつプログラムで取得できるようになります。環境、ユーザー、エージェント、機能ごとの日次JSONデータにより、ダッシュボード、FinOpsレポート、自動コスト管理が可能になります。プレビュー版の提供は2026年11月、一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;PPAC Reporting APIの提供開始により、レイクハウスからCopilot Studioの利用データへプログラムによるスケーラブルなアクセスが可能になる&lt;/li&gt;&lt;li&gt;環境、ユーザー、エージェント、機能ごとの日次JSONデータによって、ダッシュボード、FinOpsレポート、自動コスト管理を実現する&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=579968"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft Copilot Studio</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>チーム向けのGitHub Copilotカスタマイズ機能</title>
-      <link>https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team</link>
-      <guid isPermaLink="false">github-changelog-6e93a4cc09914f56e319</guid>
-      <pubDate>Wed, 18 Nov 2026 16:00:13 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilotにおいて、組織のチーム全体でプラグインやカスタマイズを共有できるようになりました。各メンバーが個別に同じセットアップを行う必要がなくなります。このチーム向けカスタマイズ機能は、組織のチームを対象に一般提供（GA）されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;組織のチーム向けにGitHub Copilotのカスタマイズ機能が提供開始&lt;/li&gt;&lt;li&gt;チームが利用するプラグインを共有し、個別のセットアップ作業を省略可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>GA</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>Visual Studio Code 1.147 (Copilot / Chat / Agents)</title>
-      <link>https://code.visualstudio.com/updates/v1_147</link>
-      <guid isPermaLink="false">vscode-092d312dd2f17011c777</guid>
-      <pubDate>Wed, 18 Nov 2026 12:38:09 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot in VS Code&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Visual Studio Codeの最新リリースでは、エージェントセッション向けの「Send Later」やドラフト保存機能が実験的機能として追加されました。また、GitHub Environmentsを通じたリモート環境の共有、Inboxモードの改善、HTMLプレビューやネイティブビジュアルの表示機能が導入されています。さらに、自動化機能のセットアップガイドやアシステッドパーミッションのカスタム指示など、多くの拡張が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Send Later機能により、チャットリクエストの送信を指定時間まで延期できるようになりました。&lt;/li&gt;&lt;li&gt;ドラフト機能を使用して、送信前のリクエストを複数保持し、ワークスペースや設定ごとに管理できるようになりました。&lt;/li&gt;&lt;li&gt;リモート環境（SSH、WSL、Dev Tunnel）をGitHub Environmentとして共有できるようになりました。&lt;/li&gt;&lt;li&gt;Inbox modeの改善により、対応が必要なセッションのグループ化や確認済み（Acknowledged）状態への移行が容易になりました。&lt;/li&gt;&lt;li&gt;エージェントの応答内でHTMLプレビューやネイティブビジュアル（チャートやメトリクスなど）を表示できるようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://code.visualstudio.com/updates/v1_147"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot in VS Code</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.114 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.114</link>
-      <guid isPermaLink="false">github-copilot-cli-449582336</guid>
-      <pubDate>Wed, 18 Nov 2026 05:59:26 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.114がリリースされました。本バージョンには、各種の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;各種の修正と変更の実施&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.114"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>low</category>
     </item>
   </channel>
 </rss>

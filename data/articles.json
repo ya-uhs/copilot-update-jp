@@ -1,5 +1,114 @@
 [
   {
+    "id": "github-copilot-cli-496804522",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-9",
+    "published_at": "2026-12-25T01:33:26Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-9",
+    "excerpt_original": "Fixes and changes",
+    "product": "GitHub Copilot CLI",
+    "status": "Release",
+    "title_ja": "GitHub Copilot CLI v1.0.130-9 のリリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.130-9 がリリースされました。このバージョンには不具合の修正と変更が含まれています。",
+    "changes": [
+      "不具合の修正と変更の適用"
+    ],
+    "target_user": [
+      "developers"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2026-12-25T02:09:16Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-25T02:09:13Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-496701439",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-8",
+    "published_at": "2026-12-24T23:07:03Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-8",
+    "excerpt_original": "Fixes and changes",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-8 リリース",
+    "summary_ja": "GitHub Copilot CLIのバージョン1.0.130-8がリリースされました。このバージョンには不具合の修正と変更が含まれています。",
+    "changes": [
+      "不具合の修正と変更の適用"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2026-12-25T02:09:17Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-25T02:09:16Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-496556638",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-7",
+    "published_at": "2026-12-24T20:01:37Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-7",
+    "excerpt_original": "**Improved** - Speed up Copilot CLI startup when the package cache is empty - In long CLI sessions, Assisted Permissions can use fewer AI credits for automatic reviews with its default judge. **Fixed** - `copilot mcp list` and `copilot mcp get` find servers from enterprise-managed plugins even when policy isn't cached. - `/restart` starts the replacement CLI when a session on an AHP host closes at the same moment as the runtime - Text typed at the `copilot login --with-token` prompt no longer reaches the shell when a signal ends login while the prompt is still being displayed - Closing or switching a session while its telemetry is still being sent no longer shows an error in the timeline - Sessions recover from provider \"too many messages\" errors by compacting and retrying once - Keep your place when you're scrolled up in a very long session and older messages are unloaded to save memory.",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.130-7のリリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.130-7では、パッケージキャッシュが空の際の起動速度が向上し、長時間のセッションにおけるAIクレジット消費の最適化が行われました。また、MCPサーバーの検出やAHPホストでの再起動処理、ログイン時のセキュリティに関する不具合などが修正されました。セッション管理やメッセージ履歴の保持に関する安定性も向上しています。",
+    "changes": [
+      "パッケージキャッシュが空の場合のCopilot CLIの起動速度を向上。",
+      "長時間のCLIセッションにおいて、デフォルトの判定機能による自動レビューのAIクレジット消費量を削減。",
+      "ポリシーがキャッシュされていない場合でも、エンタープライズ管理プラグインから `copilot mcp list` および `copilot mcp get` がサーバーを検出できるように修正。",
+      "AHPホスト上のセッション終了とランタイムが同時に発生した場合に `/restart` が置換CLIを起動するように修正。",
+      "プロンプト表示中にシグナルによってログインが終了した場合、`copilot mcp` や `copilot login --with-token` で入力されたテキストがシェルに漏れないように修正。"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI ユーザー",
+      "開発者"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-25T02:09:20Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-25T02:09:17Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-changelog-fcd30b53b6d5085b7c8b",
+    "source": "GitHub Changelog",
+    "source_url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+    "published_at": "2026-12-24T19:35:18Z",
+    "title_original": "Automations cron trigger and more in Copilot for JetBrains",
+    "excerpt_original": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub Blog .",
+    "product": "GitHub Copilot",
+    "status": "unknown",
+    "title_ja": "GitHub Copilot for JetBrainsのアップデート：自動化のcronトリガーなど",
+    "summary_ja": "GitHub Copilot for JetBrainsの最新アップデートにより、インラインチャットの引き継ぎ機能や、自動化のための追加のスケジュールオプション、リモートセッションを開始する新しい方法が導入されました。また、MCP elicitationのサポートも追加されています。",
+    "changes": [
+      "インラインチャットの引き継ぎ機能を追加",
+      "自動化のためのスケジュールオプションを拡充",
+      "リモートセッションを開始する新しい方法を提供",
+      "MCP elicitationのサポートを追加"
+    ],
+    "target_user": [
+      "JetBrains users",
+      "developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-25T02:09:23Z",
+    "source_id": "github-changelog",
+    "family": "github",
+    "translation_attempted_at": "2026-12-25T02:09:20Z",
+    "llm_provider": "Gemini"
+  },
+  {
     "id": "github-copilot-cli-493862832",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-6",
