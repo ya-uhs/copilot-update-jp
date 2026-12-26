@@ -5,9 +5,39 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 02:09:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:00:39 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-12 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-12</link>
+      <guid isPermaLink="false">github-copilot-cli-497907951</guid>
+      <pubDate>Sat, 26 Dec 2026 01:19:02 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.130-12がリリースされました。このバージョンには、不具合の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;不具合の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-12"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-11</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-11</link>
+      <guid isPermaLink="false">github-copilot-cli-497816259</guid>
+      <pubDate>Fri, 25 Dec 2026 23:12:45 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.130-11がリリースされました。起動後の最初の応答速度の向上や、Windows環境における大規模セッションの再開処理の高速化が含まれています。また、AHPホスト上のセッション削除時に発生する不具合の修正が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;起動後の最初の応答開始速度が向上しました&lt;/li&gt;&lt;li&gt;Windowsでの大規模セッションの再開処理が高速化されました&lt;/li&gt;&lt;li&gt;AHPホスト上でセッションが削除された際に、ランタイムのシャットダウンと同時に置き換え用CLIを開始する `/restart` の問題を修正しました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-11"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-10</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-10</link>
+      <guid isPermaLink="false">github-copilot-cli-497688328</guid>
+      <pubDate>Fri, 25 Dec 2026 20:18:12 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.130-10がリリースされました。ビルトインのGitHub MCPサーバーの独立した認証機能の追加、会話履歴の保持機能の改善、Windows環境での起動および再開の高速化が含まれています。また、URL拒否ルールの適用やプロンプト編集に関する複数の不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;COPILOT_GITHUB_MCP_TOKENを設定することで、Copilotリクエストとは別に内蔵GitHub MCPサーバーの認証が可能になりました。&lt;/li&gt;&lt;li&gt;GPT-6.3 Astraを使用し、可読な再生時間メタデータを持つ短いWAVやMP3クリップを添付した際の会話履歴の保持量を増やしました。&lt;/li&gt;&lt;li&gt;Windows環境でのCopilot CLIセッションの起動と再開が高速化されました。&lt;/li&gt;&lt;li&gt;URLのスキーム後にスラッシュが1つある場合について、URL拒否ルールが正しいホストに適用され、権限プロンプトに正しいホストが表示されるように修正されました。&lt;/li&gt;&lt;li&gt;セッションから一度離れて戻った場合でも、Escキーを2回押すことで未回答のプロンプトを編集用に復元またはアクティブなターンを停止できるようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-10"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.130-9 のリリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-9</link>
@@ -1976,36 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.106-7がリリースされました。Kittyの直接配置を使用したインライン画像レンダリング、VS Codeでのセッションオープンを可能にする/codeコマンド、およびcopilot configでのFusionティア設定が追加されました。また、ブラウザプラグインの更新やClaudeトークン推定の精度向上、多数の不具合修正とセキュリティ向上のためのエスケープシーケンス処理の改善が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Rex端末でKittyの直接配置を使用したインライン画像のレンダリングを追加&lt;/li&gt;&lt;li&gt;現在のセッションをVS Codeで開く/codeコマンドを追加&lt;/li&gt;&lt;li&gt;copilot configにFusionティアの設定を追加&lt;/li&gt;&lt;li&gt;組み込みのbrowser-useプラグインを0.1.0に更新&lt;/li&gt;&lt;li&gt;Claudeのトークン推定を改善し、コンテキストの予算配分とトリミングの精度を向上&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.106-7"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Pre-release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot が JetBrains Air で利用可能になりました</title>
-      <link>https://github.blog/changelog/2026-11-03-github-copilot-is-now-available-in-jetbrains-air</link>
-      <guid isPermaLink="false">github-changelog-2b4786f99076579d8179</guid>
-      <pubDate>Tue, 03 Nov 2026 15:11:46 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot が JetBrains Air に統合され、コーディングタスクの委任、実行のガイド、結果のレビューが可能になりました。統合は Agent Client Protocol (ACP) を使用し、さまざまなタスクをサポートします。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;JetBrains Air で GitHub Copilot が利用可能になった&lt;/li&gt;&lt;li&gt;コーディングタスクの委任、実行ガイド、結果レビュー機能を提供&lt;/li&gt;&lt;li&gt;Agent Client Protocol (ACP) を使用した統合&lt;/li&gt;&lt;li&gt;複数のタスクをサポート&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-03-github-copilot-is-now-available-in-jetbrains-air"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.106-6 のアップデート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.106-6</link>
-      <guid isPermaLink="false">github-copilot-cli-432335526</guid>
-      <pubDate>Tue, 03 Nov 2026 06:11:05 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.106-6がリリースされ、/settingsによる統合ダッシュボードの表示や設定・ローカルリソースのグローバル検索機能が追加されました。また、MCPコンテンツの処理改善、ツール呼び出しエラーの表示拡張、および複数分野にわたる不具合の修正が行われています。さらに、新規セッションでの起動時ヒントの非表示化などの変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;/settingsコマンドで全ユーザー向け統合ダッシュボードを開く機能および設定とローカルリソースのグローバル検索を追加&lt;/li&gt;&lt;li&gt;ユーザー宛てのMCPコンテンツのモデルへの送信を停止し、インタラクティブCLIで画像を表示するよう改善&lt;/li&gt;&lt;li&gt;失敗したツール呼び出しのエントリを展開してタイムラインに完全なエラー出力を表示するように修正&lt;/li&gt;&lt;li&gt;SQLツールのクエリタイムアウト（60秒）の実装や、エスケープシーケンス対策など各種セキュリティ・表示の修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.106-6"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.106-5 の更新情報</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.106-5</link>
-      <guid isPermaLink="false">github-copilot-cli-432145689</guid>
-      <pubDate>Tue, 03 Nov 2026 01:13:23 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.106-5 がリリースされました。ACPモードでの co-authored-by 設定の不具合修正や、各種コマンド・MCP設定の挙動改善が含まれています。また、エラーハンドリングやセッション管理の安定性が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ACPモード（copilot --acp）において `includeCoAuthoredBy: false` が正しく適用されるように修正されました。&lt;/li&gt;&lt;li&gt;無効なHTTPヘวッder値を持つBYOKプロバイダーキーがモデルのエラーやセッションログに表示されないようになりました。&lt;/li&gt;&lt;li&gt;copilot mcp enable がリポジトリで無効化されているサーバーに対して明確なエラーメッセージで失敗するように改善されました。&lt;/li&gt;&lt;li&gt;skillDirectories および関連環境変数内の ~/ パスがホームディレクトリに正しく解決されるようになりました。&lt;/li&gt;&lt;li&gt;Geminiモデル使用時にリクエストが512関数の制限を超えた場合、ツールが検索の背後に自動的に遅延されるようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.106-5"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
       <category>medium</category>
     </item>
   </channel>

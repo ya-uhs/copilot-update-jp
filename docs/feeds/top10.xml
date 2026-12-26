@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 02:09:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:00:39 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -37,6 +37,16 @@
       <category>GitHub Copilot</category>
       <category>GA</category>
       <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-10</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-10</link>
+      <guid isPermaLink="false">github-copilot-cli-497688328</guid>
+      <pubDate>Fri, 25 Dec 2026 20:18:12 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.130-10がリリースされました。ビルトインのGitHub MCPサーバーの独立した認証機能の追加、会話履歴の保持機能の改善、Windows環境での起動および再開の高速化が含まれています。また、URL拒否ルールの適用やプロンプト編集に関する複数の不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;COPILOT_GITHUB_MCP_TOKENを設定することで、Copilotリクエストとは別に内蔵GitHub MCPサーバーの認証が可能になりました。&lt;/li&gt;&lt;li&gt;GPT-6.3 Astraを使用し、可読な再生時間メタデータを持つ短いWAVやMP3クリップを添付した際の会話履歴の保持量を増やしました。&lt;/li&gt;&lt;li&gt;Windows環境でのCopilot CLIセッションの起動と再開が高速化されました。&lt;/li&gt;&lt;li&gt;URLのスキーム後にスラッシュが1つある場合について、URL拒否ルールが正しいホストに適用され、権限プロンプトに正しいホストが表示されるように修正されました。&lt;/li&gt;&lt;li&gt;セッションから一度離れて戻った場合でも、Escキーを2回押すことで未回答のプロンプトを編集用に復元またはアクティブなターンを停止できるようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-10"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
     </item>
     <item>
       <title>GitHub Copilot CLI v1.0.130-7のリリース</title>
@@ -96,16 +106,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot に、作業の委任を容易にする「Copilot Cowork」機能が追加されます。望ましい成果を入力するだけで、メール、会議、メッセージ、ファイル、データに基づいて作業が自動的に根拠付けられます。一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot Cowork機能により、メールや会議、ファイルなどのデータに基づいた作業の自動委任が可能になる&lt;/li&gt;&lt;li&gt;一般提供（GA）の時期は2027年1月を予定している&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583099"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot向けGPT-Adaのプライベートプレビュー提供開始</title>
-      <link>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/</link>
-      <guid isPermaLink="false">github-changelog-6bb05a02ab70ee60eeb2</guid>
-      <pubDate>Mon, 21 Dec 2026 14:43:59 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;OpenAIのGPT-Adaが、一部の限定された顧客を対象にGitHub Copilot向けプライベートプレビューとして提供開始されました。この機能は現在、限られたユーザーグループのみで利用可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;OpenAIのGPT-AdaモデルがGitHub Copilotで利用可能に&lt;/li&gt;&lt;li&gt;限定された顧客グループ向けにプライベートプレビューとして提供&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>Preview</category>
       <category>medium</category>
     </item>
   </channel>
