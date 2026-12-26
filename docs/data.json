@@ -1,5 +1,83 @@
 [
   {
+    "id": "github-copilot-cli-497907951",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-12",
+    "published_at": "2026-12-26T01:19:02Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-12",
+    "excerpt_original": "Fixes and changes",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-12 リリース",
+    "summary_ja": "GitHub Copilot CLIのバージョン1.0.130-12がリリースされました。このバージョンには、不具合の修正と変更が含まれています。",
+    "changes": [
+      "不具合の修正と変更の適用"
+    ],
+    "target_user": [
+      "developers"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2026-12-26T02:00:32Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-26T02:00:29Z"
+  },
+  {
+    "id": "github-copilot-cli-497816259",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-11",
+    "published_at": "2026-12-25T23:12:45Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-11",
+    "excerpt_original": "**Improved** - See the first response begin sooner after startup and resume large sessions faster on Windows. **Fixed** - `/restart` starts the replacement CLI when a session on an AHP host is removed while the runtime shuts it down",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-11",
+    "summary_ja": "GitHub Copilot CLIのバージョン1.0.130-11がリリースされました。起動後の最初の応答速度の向上や、Windows環境における大規模セッションの再開処理の高速化が含まれています。また、AHPホスト上のセッション削除時に発生する不具合の修正が行われました。",
+    "changes": [
+      "起動後の最初の応答開始速度が向上しました",
+      "Windowsでの大規模セッションの再開処理が高速化されました",
+      "AHPホスト上でセッションが削除された際に、ランタイムのシャットダウンと同時に置き換え用CLIを開始する `/restart` の問題を修正しました"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2026-12-26T02:00:34Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-26T02:00:32Z"
+  },
+  {
+    "id": "github-copilot-cli-497688328",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-10",
+    "published_at": "2026-12-25T20:18:12Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-10",
+    "excerpt_original": "**Added** - Set COPILOT_GITHUB_MCP_TOKEN to authenticate the built-in GitHub MCP server separately from Copilot requests. **Improved** - Keep more conversation history when you attach short WAV or MP3 clips with readable duration metadata using GPT-6.3 Astra. - Start and resume Copilot CLI sessions faster on Windows. **Fixed** - Apply URL deny rules to the intended host and show the correct host in permission prompts when a URL has one slash after its scheme. - Press Esc twice to restore an unanswered prompt for editing or stop the active turn, even after switching away from the session and back.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-10",
+    "summary_ja": "GitHub Copilot CLIのバージョン1.0.130-10がリリースされました。ビルトインのGitHub MCPサーバーの独立した認証機能の追加、会話履歴の保持機能の改善、Windows環境での起動および再開の高速化が含まれています。また、URL拒否ルールの適用やプロンプト編集に関する複数の不具合が修正されました。",
+    "changes": [
+      "COPILOT_GITHUB_MCP_TOKENを設定することで、Copilotリクエストとは別に内蔵GitHub MCPサーバーの認証が可能になりました。",
+      "GPT-6.3 Astraを使用し、可読な再生時間メタデータを持つ短いWAVやMP3クリップを添付した際の会話履歴の保持量を増やしました。",
+      "Windows環境でのCopilot CLIセッションの起動と再開が高速化されました。",
+      "URLのスキーム後にスラッシュが1つある場合について、URL拒否ルールが正しいホストに適用され、権限プロンプトに正しいホストが表示されるように修正されました。",
+      "セッションから一度離れて戻った場合でも、Escキーを2回押すことで未回答のプロンプトを編集用に復元またはアクティブなターンを停止できるようになりました。"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-26T02:00:39Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-26T02:00:34Z"
+  },
+  {
     "id": "github-copilot-cli-496804522",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-9",
@@ -18113,83 +18191,5 @@
     "source_id": "m365-release-notes",
     "family": "microsoft365",
     "translation_attempted_at": "2026-09-29T10:23:55Z"
-  },
-  {
-    "id": "github-copilot-cli-497907951",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-12",
-    "published_at": "2026-12-26T01:19:02Z",
-    "title_original": "GitHub Copilot CLI v1.0.130-12",
-    "excerpt_original": "Fixes and changes",
-    "product": "GitHub Copilot CLI",
-    "status": "Preview",
-    "title_ja": "GitHub Copilot CLI v1.0.130-12 リリース",
-    "summary_ja": "GitHub Copilot CLIのバージョン1.0.130-12がリリースされました。このバージョンには、不具合の修正と変更が含まれています。",
-    "changes": [
-      "不具合の修正と変更の適用"
-    ],
-    "target_user": [
-      "developers"
-    ],
-    "importance": "low",
-    "translated": true,
-    "processed_at": "2026-12-26T02:00:32Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-26T02:00:29Z"
-  },
-  {
-    "id": "github-copilot-cli-497816259",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-11",
-    "published_at": "2026-12-25T23:12:45Z",
-    "title_original": "GitHub Copilot CLI v1.0.130-11",
-    "excerpt_original": "**Improved** - See the first response begin sooner after startup and resume large sessions faster on Windows. **Fixed** - `/restart` starts the replacement CLI when a session on an AHP host is removed while the runtime shuts it down",
-    "product": "GitHub Copilot CLI",
-    "status": "Preview",
-    "title_ja": "GitHub Copilot CLI v1.0.130-11",
-    "summary_ja": "GitHub Copilot CLIのバージョン1.0.130-11がリリースされました。起動後の最初の応答速度の向上や、Windows環境における大規模セッションの再開処理の高速化が含まれています。また、AHPホスト上のセッション削除時に発生する不具合の修正が行われました。",
-    "changes": [
-      "起動後の最初の応答開始速度が向上しました",
-      "Windowsでの大規模セッションの再開処理が高速化されました",
-      "AHPホスト上でセッションが削除された際に、ランタイムのシャットダウンと同時に置き換え用CLIを開始する `/restart` の問題を修正しました"
-    ],
-    "target_user": [
-      "Developer"
-    ],
-    "importance": "low",
-    "translated": true,
-    "processed_at": "2026-12-26T02:00:34Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-26T02:00:32Z"
-  },
-  {
-    "id": "github-copilot-cli-497688328",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-10",
-    "published_at": "2026-12-25T20:18:12Z",
-    "title_original": "GitHub Copilot CLI v1.0.130-10",
-    "excerpt_original": "**Added** - Set COPILOT_GITHUB_MCP_TOKEN to authenticate the built-in GitHub MCP server separately from Copilot requests. **Improved** - Keep more conversation history when you attach short WAV or MP3 clips with readable duration metadata using GPT-6.3 Astra. - Start and resume Copilot CLI sessions faster on Windows. **Fixed** - Apply URL deny rules to the intended host and show the correct host in permission prompts when a URL has one slash after its scheme. - Press Esc twice to restore an unanswered prompt for editing or stop the active turn, even after switching away from the session and back.",
-    "product": "GitHub Copilot CLI",
-    "status": "Preview",
-    "title_ja": "GitHub Copilot CLI v1.0.130-10",
-    "summary_ja": "GitHub Copilot CLIのバージョン1.0.130-10がリリースされました。ビルトインのGitHub MCPサーバーの独立した認証機能の追加、会話履歴の保持機能の改善、Windows環境での起動および再開の高速化が含まれています。また、URL拒否ルールの適用やプロンプト編集に関する複数の不具合が修正されました。",
-    "changes": [
-      "COPILOT_GITHUB_MCP_TOKENを設定することで、Copilotリクエストとは別に内蔵GitHub MCPサーバーの認証が可能になりました。",
-      "GPT-6.3 Astraを使用し、可読な再生時間メタデータを持つ短いWAVやMP3クリップを添付した際の会話履歴の保持量を増やしました。",
-      "Windows環境でのCopilot CLIセッションの起動と再開が高速化されました。",
-      "URLのスキーム後にスラッシュが1つある場合について、URL拒否ルールが正しいホストに適用され、権限プロンプトに正しいホストが表示されるように修正されました。",
-      "セッションから一度離れて戻った場合でも、Escキーを2回押すことで未回答のプロンプトを編集用に復元またはアクティブなターンを停止できるようになりました。"
-    ],
-    "target_user": [
-      "Developer"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2026-12-26T02:00:39Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2026-12-26T02:00:34Z"
   }
 ]
