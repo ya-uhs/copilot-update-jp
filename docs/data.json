@@ -18191,5 +18191,33 @@
     "source_id": "m365-release-notes",
     "family": "microsoft365",
     "translation_attempted_at": "2026-09-29T10:23:55Z"
+  },
+  {
+    "id": "github-copilot-cli-501406001",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-13",
+    "published_at": "2026-12-28T20:09:20Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-13",
+    "excerpt_original": "**Improved** - With saved command rules, a script that reads a file outside the allowed folders through a quoted variable now asks for permission, unless it also runs a script file. Use --add-dir to allow a folder **Fixed** - Fix inconsistent line wrapping, table alignment, and truncation for emoji and other Unicode text in the CLI. - Custom agent files no longer warn about `metadata` or `target: github-copilot`. For other target values, Copilot explains that the target does not affect whether the agent loads. - `copilot -p --autopilot` exits with code 1 when a `userPromptSubmitted` hook blocks the prompt, instead of hanging (not yet with `--fleet`) - `copilot -p` with options such as `--mode`, `--resume` or `--agent` waits for a prompt held in the queue, for example during a managed settings refresh, instead of exiting with code 0 and no answer - Copilot can still use tools it found in a search when another tool from the same search becomes unavailable. - The CLI sign-in prompt preserves valid Unicode characters in malformed pasted text, and `/settings` correctly rounds large hexadecimal, octal, and binary values.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-13 のリリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.130-13 がリリースされました。保存されたコマンドルールによるファイルアクセス時の確認プロンプトの改善や、CLI上の表示・Unicode文字の不具合修正が含まれています。また、プロンプトブロック時の終了コードの修正や、オプション指定時の動作安定化なども行われました。",
+    "changes": [
+      "保存されたコマンドルールを使用する際、許可されたフォルダ外のファイルを読み取るスクリプトで許可を求めるように改善（--add-dirでフォルダの追加が可能）",
+      "CLIにおける絵文字やその他のUnicodeテキストに関する、一貫性のない改行、テーブルの配置、切り詰めの問題を修正",
+      "カスタムエージェントファイルにおける `metadata` や `target: github-copilot` に関する不要な警告を削除",
+      "`userPromptSubmitted` フックがプロンプトをブロックした際、`copilot -p --autopilot` がハングアップせずに終了コード 1 で終了するように修正",
+      "`--mode` などのオプションを指定した `copilot -p` が、コード 0 で終了せずキュー内のプロンプトを待機するように修正"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-28T20:30:23Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-28T20:30:20Z"
   }
 ]

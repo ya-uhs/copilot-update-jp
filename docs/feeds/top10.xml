@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:00:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:30:23 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -37,6 +37,16 @@
       <category>GitHub Copilot</category>
       <category>GA</category>
       <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-13 のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-13</link>
+      <guid isPermaLink="false">github-copilot-cli-501406001</guid>
+      <pubDate>Mon, 28 Dec 2026 20:09:20 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-13 がリリースされました。保存されたコマンドルールによるファイルアクセス時の確認プロンプトの改善や、CLI上の表示・Unicode文字の不具合修正が含まれています。また、プロンプトブロック時の終了コードの修正や、オプション指定時の動作安定化なども行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;保存されたコマンドルールを使用する際、許可されたフォルダ外のファイルを読み取るスクリプトで許可を求めるように改善（--add-dirでフォルダの追加が可能）&lt;/li&gt;&lt;li&gt;CLIにおける絵文字やその他のUnicodeテキストに関する、一貫性のない改行、テーブルの配置、切り詰めの問題を修正&lt;/li&gt;&lt;li&gt;カスタムエージェントファイルにおける `metadata` や `target: github-copilot` に関する不要な警告を削除&lt;/li&gt;&lt;li&gt;`userPromptSubmitted` フックがプロンプトをブロックした際、`copilot -p --autopilot` がハングアップせずに終了コード 1 で終了するように修正&lt;/li&gt;&lt;li&gt;`--mode` などのオプションを指定した `copilot -p` が、コード 0 で終了せずキュー内のプロンプトを待機するように修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-13"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
     </item>
     <item>
       <title>GitHub Copilot CLI v1.0.130-10</title>
@@ -96,16 +106,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-4では、前回終了時のセッションを復元する機能が追加されました。また、短いターミナルでのパーミッションプロンプトの改善や、特定の操作における確認頻度の削減が行われています。さらに、警告の重複表示の修正や、Classicモードでのフォールバックリリースノートの表示対応などが行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;コマンド copilot --resume-all を使用して、前回の終了時に読み込んでいたローカルセッションを再開可能になりました。&lt;/li&gt;&lt;li&gt;短いターミナル画面において、承認の選択肢がスクロール可能なツール出力を分離して表示されるようになりました。&lt;/li&gt;&lt;li&gt;自身のレポジトリへの通常プッシュや通常のローカルGit操作、指定したサポートチケットや顧客レコードの参照における確認頻度が削減されました。&lt;/li&gt;&lt;li&gt;必須の組織管理プラグインの読み込み失敗時に、同一の警告が重複して表示される不具合が修正されました。&lt;/li&gt;&lt;li&gt;Classicモードにおいて、最新のバンドルされたリリースにエントリがない場合、/changelog last 1 がフォールバックリリースノートを表示するようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-4"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Copilot Cowork の GCC High 向け提供</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583099</link>
-      <guid isPermaLink="false">m365-roadmap-afa1c8555137cbceb952</guid>
-      <pubDate>Tue, 22 Dec 2026 00:03:26 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot に、作業の委任を容易にする「Copilot Cowork」機能が追加されます。望ましい成果を入力するだけで、メール、会議、メッセージ、ファイル、データに基づいて作業が自動的に根拠付けられます。一般提供（GA）は2027年1月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot Cowork機能により、メールや会議、ファイルなどのデータに基づいた作業の自動委任が可能になる&lt;/li&gt;&lt;li&gt;一般提供（GA）の時期は2027年1月を予定している&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583099"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
       <category>medium</category>
     </item>
   </channel>
