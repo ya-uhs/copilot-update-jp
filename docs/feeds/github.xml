@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:30:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:07:16 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-15</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-15</link>
+      <guid isPermaLink="false">github-copilot-cli-501699307</guid>
+      <pubDate>Tue, 29 Dec 2026 01:11:50 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;このリリースでは、WebSocket 対応モデルへのフォローアップリクエストが、サーバーが前回の応答を認識しなくなった場合でも回復し、400 内部サーバーエラーで失敗しないように修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;フォローアップリクエストがサーバーの応答不認識時に回復し、400 エラーが発生しないように修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-15"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>unknown</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-14 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-14</link>
+      <guid isPermaLink="false">github-copilot-cli-501581113</guid>
+      <pubDate>Mon, 28 Dec 2026 22:56:24 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.130-14がリリースされました。ZedなどのACPクライアントにおけるシェルコマンド出力のインライン表示に関する不具合が修正され、管理ポリシーの更新待ちなどの理由で実行が遅れた未回答プロンプトも「Esc」キーを2回押すことで編集用に復元できるようになりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Zedおよびターミナル出力をサポートするその他のACPクライアントにおいて、シェルコマンドの出力をインラインで表示するように修正しました。&lt;/li&gt;&lt;li&gt;マネージドポリシーの更新などで実行が待機状態になった場合でも、Escキーを2回押すことで未回答のプロンプトを編集用に復元できるようにしました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-14"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>low</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.130-13 のリリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-13</link>
@@ -1987,26 +2007,6 @@
       <category>GitHub Copilot in VS Code</category>
       <category>Release</category>
       <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.106-8 のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.106-8</link>
-      <guid isPermaLink="false">github-copilot-cli-433469540</guid>
-      <pubDate>Wed, 04 Nov 2026 03:14:29 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.106-8では、Windowsでのローカルモデルダウンロードにおけるllama.cppの自動インストールと進捗表示の改善が行われました。また、メモリスコープの表示や、複数にわたるバグ修正と動作の安定化が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Windowsでのローカルモデルダウンロード時にllama.cppが自動インストールされ、進行状況が表示されるようになった&lt;/li&gt;&lt;li&gt;無効なセッション設定、データベースコピーの失敗、UTF-8 BOM付きフック設定ファイルなどの多数のバグが修正された&lt;/li&gt;&lt;li&gt;/shareによるHTMLエクスポートやリッチテキストコピーでリストの保持やHTMLブロックの処理が改善された&lt;/li&gt;&lt;li&gt;ネットワーク接続エラー時のモデル読み込みの迅速化とプロキシ解決失敗時のフォールバック機能が追加された&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.106-8"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>Copilot usage APIにおけるBYOKおよびエンタープライズカスタムモデルのサポート</title>
-      <link>https://github.blog/changelog/2026-11-03-byok-and-enterprise-custom-models-in-the-copilot-usage-api</link>
-      <guid isPermaLink="false">github-changelog-3120cb53fbc5954ecff0</guid>
-      <pubDate>Wed, 04 Nov 2026 00:32:19 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilotのusage metrics APIが、BYOK（Bring Your Own Key）の利用状況を表示するようになりました。これにより、Copilotホステッドモデルの利用分と分離して確認できるようになります。レポートは2種類の利用状況を網羅しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot usage metrics APIでBYOKの利用状況の表示に対応&lt;/li&gt;&lt;li&gt;BYOK利用分とCopilotホステッドモデルの利用分の分離が可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-03-byok-and-enterprise-custom-models-in-the-copilot-usage-api"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>

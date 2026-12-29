@@ -1,5 +1,201 @@
 [
   {
+    "id": "github-copilot-cli-501699307",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-15",
+    "published_at": "2026-12-29T01:11:50Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-15",
+    "excerpt_original": "**Fixed** - Follow-up requests to WebSocket-enabled models recover when the server no longer recognizes the previous response, instead of failing with a 400 internal server error.",
+    "product": "GitHub Copilot CLI",
+    "status": "unknown",
+    "title_ja": "GitHub Copilot CLI v1.0.130-15",
+    "summary_ja": "このリリースでは、WebSocket 対応モデルへのフォローアップリクエストが、サーバーが前回の応答を認識しなくなった場合でも回復し、400 内部サーバーエラーで失敗しないように修正されました。",
+    "changes": [
+      "フォローアップリクエストがサーバーの応答不認識時に回復し、400 エラーが発生しないように修正"
+    ],
+    "target_user": [
+      "開発者",
+      "CLI ユーザー"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-29T04:07:09Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-29T04:07:06Z",
+    "llm_provider": "Groq"
+  },
+  {
+    "id": "m365-roadmap-0f7cdf6d801d2cb82911",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583881",
+    "published_at": "2026-12-29T00:15:13Z",
+    "title_original": "[Roadmap] Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
+    "excerpt_original": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with when reopening Share. Co-owners can edit and run the workflow. GA date: February CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Copilot Studio: GCC Highでの共同編集のための共同所有者とのワークフロー共有",
+    "summary_ja": "Makersは、他のユーザーを共同所有者としてワークフローを共有し、表示、編集、管理を行えるようになります。共有時にはワークフローが使用する接続とその権限を確認でき、共同所有者はワークフローの編集と実行が可能になります。この機能のGA（一般提供）は2027年2月を予定しています。",
+    "changes": [
+      "他のユーザーを共同所有者としてワークフローを共有し、表示・編集・管理が可能になる",
+      "ワークフローのページまたはデザイナーから共有操作が行える",
+      "共有前にワークフローが使用する接続と権限を確認できる",
+      "共同所有者はワークフローの編集と実行ができる"
+    ],
+    "target_user": [
+      "Makers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-29T04:07:10Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-29T04:07:09Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "m365-roadmap-dd56a356cb1d80d24a67",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583880",
+    "published_at": "2026-12-29T00:15:13Z",
+    "title_original": "[Roadmap] Copilot Studio: Share workflows with co-owners for collaborative editing in GCC",
+    "excerpt_original": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with when reopening Share. Co-owners can edit and run the workflow. GA date: January CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Copilot Studio: GCCにおける共同編集のための共同所有者とのワークフロー共有機能",
+    "summary_ja": "Copilot Studioにおいて、作成者がワークフローを他のユーザーと共同所有者として共有し、共同編集や管理を行える機能が追加されます。共同所有者はワークフローの閲覧、編集、実行が可能になります。この機能はGCC（Government Community Cloud）環境を対象としています。",
+    "changes": [
+      "ワークフローのページまたはデザイナーから他のユーザーを共同所有者として追加可能",
+      "共有前にワークフローで使用する接続とその権限を確認可能",
+      "再共有時に現在の共有相手を確認可能",
+      "共同所有者によるワークフローの編集と実行に対応"
+    ],
+    "target_user": [
+      "Makers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-29T04:07:11Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-29T04:07:10Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "m365-roadmap-ebbcc7e2c87ce57f224b",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583879",
+    "published_at": "2026-12-29T00:15:13Z",
+    "title_original": "[Roadmap] Copilot Studio: Service principal owner for workflows in GCC High",
+    "excerpt_original": "Workflows can now be owned by a service principal (a Microsoft Entra app registration) instead of a named user account. GA date: February CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Copilot Studio: GCC Highにおけるワークフローのサービスプリンシパル所有権",
+    "summary_ja": "Copilot Studioにおいて、ワークフローの所有権を特定ユーザーのアカウントではなく、サービスプリンシパル（Microsoft Entraアプリ登録）に設定できるようになりました。この機能はGCC High環境を対象としています。一般提供（GA）の時期は2027年2月が予定されています。",
+    "changes": [
+      "ワークフローをサービスプリンシパル（Microsoft Entraアプリ登録）が所有可能に"
+    ],
+    "target_user": [
+      "Administrator",
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-29T04:07:13Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-29T04:07:11Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "m365-roadmap-32e324db0c50e2ab14a1",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583878",
+    "published_at": "2026-12-29T00:15:13Z",
+    "title_original": "[Roadmap] Copilot Studio: Service principal owner for workflows in GCC",
+    "excerpt_original": "In GCC, workflows can now be owned by a service principal, a Microsoft Entra app registration, instead of a named user account. GA date: January CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Copilot Studio：GCCにおけるワークフローのサービスプリンシパル所有者",
+    "summary_ja": "GCC環境において、Copilot Studioのワークフローを名前付きユーザーアカウントではなく、サービスプリンシパル（Microsoft Entraアプリ登録）が所有できるようになりました。この機能は一般提供（GA）が2027年1月に予定されています。",
+    "changes": [
+      "ワークフローの所有者を名前付きユーザーアカウントからサービスプリンシパル（Microsoft Entraアプリ登録）に変更可能になりました。"
+    ],
+    "target_user": [
+      "administrators",
+      "developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-29T04:07:14Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-29T04:07:13Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "m365-roadmap-9b8d080321949df8ad6e",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=582581",
+    "published_at": "2026-12-29T00:04:11Z",
+    "title_original": "[Roadmap] Power Automate: Build and maintain desktop flows with AI coding assistants using the Power Automate for desktop MCP server",
+    "excerpt_original": "We're introducing the Power Automate for desktop MCP server in public preview, enabling makers to create, troubleshoot, and maintain desktop flows using their preferred AI coding assistants, including GitHub Copilot CLI , Claude Code , Codex , Cursor , and OpenCode . By connecting AI coding assistants to Power Automate for desktop through the Model Context Protocol (MCP), makers can describe what they want to automate in natural language and use AI to build or modify desktop flows. What's new AI-assisted flow authoring : Create desktop flows from natural language instructions, reducing the need to manually configure individual actions. Troubleshooting and maintenance: Use AI coding assistants to understand existing flows, investigate issues, and make changes through natural language instructions. Bring your preferred AI coding assistant: Connect compatible AI coding CLIs to Power Automate for desktop through the MCP server. Computer use-assisted UI automation authoring: Leverage the computer use capabilities of supported AI models to interact with applications, identify UI elements, capture selectors, and generate deterministic UI automation actions. Integrated designer terminal: Access your AI coding CLI directly within the Power Automate for desktop designer to create, modify, and troubleshoot flows without switching between applications. AI-assisted authoring with deterministic execution The MCP server enables makers to use AI during flow creation while retaining traditional RPA execution. For example, an AI coding assistant can use computer use capabilities to identify UI elements and generate corresponding Power Automate for desktop actions. Once created, these actions execute through PAD's automation framework without requiring the AI model to repeat the same interactions at runtime. This approach helps organizations reduce AI consumption during recurring executions while continuing to use their existing Power Automate licensing. GA date: March CY2027 Preview date: February CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Power Automate: Power Automate for desktop MCPサーバーを利用したAIコーディングアシスタントによるデスクトップフローの構築と保守",
+    "summary_ja": "Microsoftは、Power Automate for desktop向けのMCPサーバーのパブリックプレビューを発表しました。これにより、作成者はModel Context Protocol（MCP）を通じて好みのAIコーディングアシスタントを接続し、自然言語でデスクトップフローの作成、トラブルシューティング、保守を行うことができます。AIによって生成されたアクションは従来のRPAフレームワークで実行されるため、実行時のAI消費を削減しつつ効率的な自動化が可能になります。",
+    "changes": [
+      "AI支援によるフローオーサリング: 自然言語の指示からデスクトップフローを作成し、手動でのアクション設定を削減",
+      "トラブルシューティングと保守: AIコーディングアシスタントを使用して既存のフローを理解し、問題の調査や変更を実施",
+      "好みのAIコーディングアシスタントの活用: GitHub Copilot CLI、Claude Code、Codex、Cursor、OpenCodeなどの互換性のあるAIコーディングCLIを接続可能",
+      "コンピュータuse支援によるUI自動化オーサリング: 対応AIモデルのコンピュータuse機能を利用してアプリケーションと対話し、UI要素の特定やセレクターのキャプチャ、決定論的なUI自動化アクションの生成を実行",
+      "統合デザイナーターミナル: アプリケーションを切り替えることなく、Power Automate for desktopデザイナー内で直接AIコーディングCLIにアクセス"
+    ],
+    "target_user": [
+      "Makers",
+      "Developers"
+    ],
+    "importance": "high",
+    "translated": true,
+    "processed_at": "2026-12-29T04:07:15Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-29T04:07:14Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-501581113",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-14",
+    "published_at": "2026-12-28T22:56:24Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-14",
+    "excerpt_original": "**Fixed** - Show shell command output inline in Zed and other ACP clients that support terminal output. - Pressing Esc twice restores an unanswered prompt for editing even if it had to wait before it ran, for example during a managed policy refresh",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.130-14 リリースノート",
+    "summary_ja": "GitHub Copilot CLIのバージョン1.0.130-14がリリースされました。ZedなどのACPクライアントにおけるシェルコマンド出力のインライン表示に関する不具合が修正され、管理ポリシーの更新待ちなどの理由で実行が遅れた未回答プロンプトも「Esc」キーを2回押すことで編集用に復元できるようになりました。",
+    "changes": [
+      "Zedおよびターミナル出力をサポートするその他のACPクライアントにおいて、シェルコマンドの出力をインラインで表示するように修正しました。",
+      "マネージドポリシーの更新などで実行が待機状態になった場合でも、Escキーを2回押すことで未回答のプロンプトを編集用に復元できるようにしました。"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI users",
+      "Developers using Zed or ACP clients"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2026-12-29T04:07:16Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-29T04:07:15Z",
+    "llm_provider": "Gemini"
+  },
+  {
     "id": "github-copilot-cli-501406001",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-13",

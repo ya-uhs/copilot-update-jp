@@ -5,9 +5,59 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:57:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:07:16 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/microsoft365.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Copilot Studio: GCC Highでの共同編集のための共同所有者とのワークフロー共有</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583881</link>
+      <guid isPermaLink="false">m365-roadmap-0f7cdf6d801d2cb82911</guid>
+      <pubDate>Tue, 29 Dec 2026 00:15:13 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Makersは、他のユーザーを共同所有者としてワークフローを共有し、表示、編集、管理を行えるようになります。共有時にはワークフローが使用する接続とその権限を確認でき、共同所有者はワークフローの編集と実行が可能になります。この機能のGA（一般提供）は2027年2月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;他のユーザーを共同所有者としてワークフローを共有し、表示・編集・管理が可能になる&lt;/li&gt;&lt;li&gt;ワークフローのページまたはデザイナーから共有操作が行える&lt;/li&gt;&lt;li&gt;共有前にワークフローが使用する接続と権限を確認できる&lt;/li&gt;&lt;li&gt;共同所有者はワークフローの編集と実行ができる&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583881"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Copilot Studio: GCCにおける共同編集のための共同所有者とのワークフロー共有機能</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583880</link>
+      <guid isPermaLink="false">m365-roadmap-dd56a356cb1d80d24a67</guid>
+      <pubDate>Tue, 29 Dec 2026 00:15:13 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Copilot Studioにおいて、作成者がワークフローを他のユーザーと共同所有者として共有し、共同編集や管理を行える機能が追加されます。共同所有者はワークフローの閲覧、編集、実行が可能になります。この機能はGCC（Government Community Cloud）環境を対象としています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ワークフローのページまたはデザイナーから他のユーザーを共同所有者として追加可能&lt;/li&gt;&lt;li&gt;共有前にワークフローで使用する接続とその権限を確認可能&lt;/li&gt;&lt;li&gt;再共有時に現在の共有相手を確認可能&lt;/li&gt;&lt;li&gt;共同所有者によるワークフローの編集と実行に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583880"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Copilot Studio: GCC Highにおけるワークフローのサービスプリンシパル所有権</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583879</link>
+      <guid isPermaLink="false">m365-roadmap-ebbcc7e2c87ce57f224b</guid>
+      <pubDate>Tue, 29 Dec 2026 00:15:13 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Copilot Studioにおいて、ワークフローの所有権を特定ユーザーのアカウントではなく、サービスプリンシパル（Microsoft Entraアプリ登録）に設定できるようになりました。この機能はGCC High環境を対象としています。一般提供（GA）の時期は2027年2月が予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ワークフローをサービスプリンシパル（Microsoft Entraアプリ登録）が所有可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583879"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Copilot Studio：GCCにおけるワークフローのサービスプリンシパル所有者</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583878</link>
+      <guid isPermaLink="false">m365-roadmap-32e324db0c50e2ab14a1</guid>
+      <pubDate>Tue, 29 Dec 2026 00:15:13 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GCC環境において、Copilot Studioのワークフローを名前付きユーザーアカウントではなく、サービスプリンシパル（Microsoft Entraアプリ登録）が所有できるようになりました。この機能は一般提供（GA）が2027年1月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ワークフローの所有者を名前付きユーザーアカウントからサービスプリンシパル（Microsoft Entraアプリ登録）に変更可能になりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583878"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Power Automate: Power Automate for desktop MCPサーバーを利用したAIコーディングアシスタントによるデスクトップフローの構築と保守</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582581</link>
+      <guid isPermaLink="false">m365-roadmap-9b8d080321949df8ad6e</guid>
+      <pubDate>Tue, 29 Dec 2026 00:04:11 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoftは、Power Automate for desktop向けのMCPサーバーのパブリックプレビューを発表しました。これにより、作成者はModel Context Protocol（MCP）を通じて好みのAIコーディングアシスタントを接続し、自然言語でデスクトップフローの作成、トラブルシューティング、保守を行うことができます。AIによって生成されたアクションは従来のRPAフレームワークで実行されるため、実行時のAI消費を削減しつつ効率的な自動化が可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;AI支援によるフローオーサリング: 自然言語の指示からデスクトップフローを作成し、手動でのアクション設定を削減&lt;/li&gt;&lt;li&gt;トラブルシューティングと保守: AIコーディングアシスタントを使用して既存のフローを理解し、問題の調査や変更を実施&lt;/li&gt;&lt;li&gt;好みのAIコーディングアシスタントの活用: GitHub Copilot CLI、Claude Code、Codex、Cursor、OpenCodeなどの互換性のあるAIコーディングCLIを接続可能&lt;/li&gt;&lt;li&gt;コンピュータuse支援によるUI自動化オーサリング: 対応AIモデルのコンピュータuse機能を利用してアプリケーションと対話し、UI要素の特定やセレクターのキャプチャ、決定論的なUI自動化アクションの生成を実行&lt;/li&gt;&lt;li&gt;統合デザイナーターミナル: アプリケーションを切り替えることなく、Power Automate for desktopデザイナー内で直接AIコーディングCLIにアクセス&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582581"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] SharePoint：AIを活用したワークフロー</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=583886</link>
@@ -1954,56 +2004,6 @@
       <guid isPermaLink="false">m365-roadmap-e6e4a6866fbc3a50d032</guid>
       <pubDate>Tue, 13 Oct 2026 23:01:05 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot向けに、進捗追跡、結果の後からの取得、キャンセル機能を備えた耐久性の高い長期間実行A2AおよびMCPタスクが有効になります。プレビュー版の提供は2026年10月、一般提供（GA）は2026年11月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;長期間実行されるA2AおよびMCPタスクのサポート&lt;/li&gt;&lt;li&gt;タスクの進捗追跡機能の追加&lt;/li&gt;&lt;li&gt;タスク結果の後からの取得機能の追加&lt;/li&gt;&lt;li&gt;タスクのキャンセル機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570851"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] [ロードマップ] Work IQ: 取得機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=570673</link>
-      <guid isPermaLink="false">m365-roadmap-2f0c2fbbcb5f250ed74b</guid>
-      <pubDate>Tue, 13 Oct 2026 23:01:05 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotにおいて、エージェントがWork IQを介して関連するMicrosoft 365のコンテンツやコンテキストを取得できるようになります。プレビュー提供は2026年10月、一般提供（GA）は2026年11月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Work IQを通じた関連Microsoft 365コンテンツおよびコンテキストのエージェントによる取得有効化&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570673"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Sales Development agentとSalesforceの統合</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=574105</link>
-      <guid isPermaLink="false">m365-roadmap-c55f87aff9bac74ee82b</guid>
-      <pubDate>Mon, 12 Oct 2026 23:01:05 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Sales Development AgentがSalesforceと統合され、組織が既存のSalesforce CRMと連携して利用できるようになります。この機能はMicrosoftのSalesforce Model Context Protocol (MCP)サーバーを使用して接続を実現します。GA（一般提供）は2026年10月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Sales Development AgentとSalesforce CRMの統合機能の追加&lt;/li&gt;&lt;li&gt;リードへのアクセス、見込み客レコードの管理、営業活動のログ記録、CRMワークフローとの連動に対応&lt;/li&gt;&lt;li&gt;MicrosoftのSalesforce Model Context Protocol (MCP)サーバーを使用した接続方式の採用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=574105"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Power Apps: Work IQにおけるモデル駆動型アプリケーション</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=571888</link>
-      <guid isPermaLink="false">m365-roadmap-d2ce2513f8ed889c7ef3</guid>
-      <pubDate>Mon, 12 Oct 2026 23:01:05 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Power Appsのモデル駆動型アプリがWork IQのビジネスアプリとして利用可能になりました。ユーザーはCopilot StudioのWork IQ (Preview) ツールやWork IQ MCPによる自然言語チャットを通じて、レコードの閲覧、作成、更新、削除を行うことができます。変更の送信前には、提示された値に対する明示的なユーザー確認が必要です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Work IQのビジネスアプリとしてPower Appsモデル駆動型アプリを利用可能化&lt;/li&gt;&lt;li&gt;Copilot StudioのWork IQ (Preview) ツールまたはWork IQ MCPによる自然言語チャットでのアクセスに対応&lt;/li&gt;&lt;li&gt;自然言語プロンプトを通じたレコードのリスト表示、閲覧、作成、更新、削除機能の提供&lt;/li&gt;&lt;li&gt;作成および更新時のフィールドマッピングと、変更送信前の明示的なユーザー確認の必須化&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=571888"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Work IQ: Officeドキュメントの更新機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=570871</link>
-      <guid isPermaLink="false">m365-roadmap-af483f97710e307bc602</guid>
-      <pubDate>Mon, 12 Oct 2026 23:01:05 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Work IQにより、エージェントは組織のコンテキストを活用してMicrosoft Officeドキュメントの作成および編集が可能になります。これにより、ユーザーはより効率的にコンテンツの作成と更新を行えるようになります。プレビューは2026年11月、一般提供（GA）は2027年1月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;組織のコンテキストを使用したMicrosoft Officeドキュメントの作成および編集機能の追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=570871"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft 365 Copilot: Copilotによるスケジュール管理機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=573220</link>
-      <guid isPermaLink="false">m365-roadmap-e16f0fbeeb6fa40fc299</guid>
-      <pubDate>Fri, 09 Oct 2026 22:04:35 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;ユーザーはチャットから直接、予定や会議の作成ができるようになります。Copilotに依頼することで、空き時間の検索、会議室の予約、アジェンダのドラフト作成、招待の送信をチャット内で実行可能です。一般提供（GA）は2026年10月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;チャットからの直接的な予定および会議のスケジュール設定&lt;/li&gt;&lt;li&gt;空き時間の検索、会議室の予約、アジェンダ作成、招待送信の自動化&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=573220"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>

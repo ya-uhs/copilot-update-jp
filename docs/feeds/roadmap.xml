@@ -5,9 +5,59 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:57:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:07:16 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/roadmap.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Copilot Studio: GCC Highでの共同編集のための共同所有者とのワークフロー共有</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583881</link>
+      <guid isPermaLink="false">m365-roadmap-0f7cdf6d801d2cb82911</guid>
+      <pubDate>Tue, 29 Dec 2026 00:15:13 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Makersは、他のユーザーを共同所有者としてワークフローを共有し、表示、編集、管理を行えるようになります。共有時にはワークフローが使用する接続とその権限を確認でき、共同所有者はワークフローの編集と実行が可能になります。この機能のGA（一般提供）は2027年2月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;他のユーザーを共同所有者としてワークフローを共有し、表示・編集・管理が可能になる&lt;/li&gt;&lt;li&gt;ワークフローのページまたはデザイナーから共有操作が行える&lt;/li&gt;&lt;li&gt;共有前にワークフローが使用する接続と権限を確認できる&lt;/li&gt;&lt;li&gt;共同所有者はワークフローの編集と実行ができる&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583881"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Copilot Studio: GCCにおける共同編集のための共同所有者とのワークフロー共有機能</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583880</link>
+      <guid isPermaLink="false">m365-roadmap-dd56a356cb1d80d24a67</guid>
+      <pubDate>Tue, 29 Dec 2026 00:15:13 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Copilot Studioにおいて、作成者がワークフローを他のユーザーと共同所有者として共有し、共同編集や管理を行える機能が追加されます。共同所有者はワークフローの閲覧、編集、実行が可能になります。この機能はGCC（Government Community Cloud）環境を対象としています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ワークフローのページまたはデザイナーから他のユーザーを共同所有者として追加可能&lt;/li&gt;&lt;li&gt;共有前にワークフローで使用する接続とその権限を確認可能&lt;/li&gt;&lt;li&gt;再共有時に現在の共有相手を確認可能&lt;/li&gt;&lt;li&gt;共同所有者によるワークフローの編集と実行に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583880"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Copilot Studio: GCC Highにおけるワークフローのサービスプリンシパル所有権</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583879</link>
+      <guid isPermaLink="false">m365-roadmap-ebbcc7e2c87ce57f224b</guid>
+      <pubDate>Tue, 29 Dec 2026 00:15:13 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Copilot Studioにおいて、ワークフローの所有権を特定ユーザーのアカウントではなく、サービスプリンシパル（Microsoft Entraアプリ登録）に設定できるようになりました。この機能はGCC High環境を対象としています。一般提供（GA）の時期は2027年2月が予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ワークフローをサービスプリンシパル（Microsoft Entraアプリ登録）が所有可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583879"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Copilot Studio：GCCにおけるワークフローのサービスプリンシパル所有者</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583878</link>
+      <guid isPermaLink="false">m365-roadmap-32e324db0c50e2ab14a1</guid>
+      <pubDate>Tue, 29 Dec 2026 00:15:13 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GCC環境において、Copilot Studioのワークフローを名前付きユーザーアカウントではなく、サービスプリンシパル（Microsoft Entraアプリ登録）が所有できるようになりました。この機能は一般提供（GA）が2027年1月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ワークフローの所有者を名前付きユーザーアカウントからサービスプリンシパル（Microsoft Entraアプリ登録）に変更可能になりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583878"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>[提供予定・ロードマップ] Power Automate: Power Automate for desktop MCPサーバーを利用したAIコーディングアシスタントによるデスクトップフローの構築と保守</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=582581</link>
+      <guid isPermaLink="false">m365-roadmap-9b8d080321949df8ad6e</guid>
+      <pubDate>Tue, 29 Dec 2026 00:04:11 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;Microsoftは、Power Automate for desktop向けのMCPサーバーのパブリックプレビューを発表しました。これにより、作成者はModel Context Protocol（MCP）を通じて好みのAIコーディングアシスタントを接続し、自然言語でデスクトップフローの作成、トラブルシューティング、保守を行うことができます。AIによって生成されたアクションは従来のRPAフレームワークで実行されるため、実行時のAI消費を削減しつつ効率的な自動化が可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;AI支援によるフローオーサリング: 自然言語の指示からデスクトップフローを作成し、手動でのアクション設定を削減&lt;/li&gt;&lt;li&gt;トラブルシューティングと保守: AIコーディングアシスタントを使用して既存のフローを理解し、問題の調査や変更を実施&lt;/li&gt;&lt;li&gt;好みのAIコーディングアシスタントの活用: GitHub Copilot CLI、Claude Code、Codex、Cursor、OpenCodeなどの互換性のあるAIコーディングCLIを接続可能&lt;/li&gt;&lt;li&gt;コンピュータuse支援によるUI自動化オーサリング: 対応AIモデルのコンピュータuse機能を利用してアプリケーションと対話し、UI要素の特定やセレクターのキャプチャ、決定論的なUI自動化アクションの生成を実行&lt;/li&gt;&lt;li&gt;統合デザイナーターミナル: アプリケーションを切り替えることなく、Power Automate for desktopデザイナー内で直接AIコーディングCLIにアクセス&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=582581"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>high</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] SharePoint：AIを活用したワークフロー</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=583886</link>
@@ -954,56 +1004,6 @@
       <guid isPermaLink="false">m365-roadmap-0a94e9f318d623777637</guid>
       <pubDate>Wed, 28 Oct 2026 23:04:31 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Contact Centerに、待機時間に応じて対応可能な担当者の範囲を段階的に自動拡大するブルズアイ・ルーティング機能が追加されます。管理者はユーザーグループをキューに関連付け、各階層の待機時間閾値を定義することで、最適な担当者への優先割り当てと長期待機の防止を両立できます。プレビューは2026年7月、GAは2026年10月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;待ち時間の上昇に伴い、対応可能な担当者のプールを同心円状に段階的かつ自動で拡大するルーティング機能を追加&lt;/li&gt;&lt;li&gt;管理者がユーザーグループとキューを関連付け、階層ごとの待機時間閾値を設定可能&lt;/li&gt;&lt;li&gt;最適な担当者への優先割り当てを行いつつ、一次プールが上限に達した際の過度な待機時間を抑制&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=576606"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Customer Service: 履歴レポート用共有アナリティクス</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=574112</link>
-      <guid isPermaLink="false">m365-roadmap-3845fa438adc1a6e43b9</guid>
-      <pubDate>Wed, 28 Oct 2026 23:04:31 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Customer Serviceは、拡張性とAIに対応した共有アナリティクス基盤を活用した、標準の履歴レポート機能を提供します。レイクハウスベースのアーキテクチャを採用し、データ量に応じたスケーリングや、レポート、エージェント、copilots間での一貫したレポート作成とセマンティック定義を実現します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;共有アナリティクス基盤に基づく標準の履歴レポート機能を提供&lt;/li&gt;&lt;li&gt;データ量に応じて拡張可能なレイクハウスベースのアーキテクチャを採用&lt;/li&gt;&lt;li&gt;レポート、エージェント、copilots間での一貫したレポートとセマンティック定義をサポート&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=574112"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Power Automate: AIを活用したUI自動化の修復機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=577869</link>
-      <guid isPermaLink="false">m365-roadmap-7361349da16ccb4c14bc</guid>
-      <pubDate>Tue, 27 Oct 2026 23:05:02 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Power Automateのフローデザイナーに、AIを活用した新しいエージェント型デバッグ実行機能が追加されます。フロー実行中にUI自動化の修復インターフェースが起動し、セレクターの検証と、ユーザーの参照用要素取得に基づく新しいセレクターの提案を行います。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;フローデザイナーにエージェント型のデバッグ実行機能を追加&lt;/li&gt;&lt;li&gt;フロー実行中にUI自動化の修復インターフェースが各セレクターを検証&lt;/li&gt;&lt;li&gt;既存のセレクターが機能しない場合に新しいセレクターを提案&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577869"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] [ロードマップ] Microsoft Copilot (Microsoft 365): Copilotアプリモードのハンドオフ機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=577841</link>
-      <guid isPermaLink="false">m365-roadmap-59de0fd3a78a48a306b7</guid>
-      <pubDate>Tue, 27 Oct 2026 23:05:02 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Copilotアプリのチャット体験において、ユーザーのプロンプトに基づいて最適なモードを提案する機能が追加されます。ユーザーは提案カードからモードを切り替えることができ、チャットの会話内容は新しいモードのプロンプトに引き継がれます。一般提供（GA）は2026年11月が予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;プロンプトに基づき、Coworkなどの最適なモードを提案するカードを表示&lt;/li&gt;&lt;li&gt;提案されたモードへ切り替えるオプションを提供&lt;/li&gt;&lt;li&gt;モード切替時もこれまでのチャット会話コンテキストを維持&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577841"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft Viva InsightsおよびCopilot AnalyticsのDoD環境への導入</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=576277</link>
-      <guid isPermaLink="false">m365-roadmap-393e2ecfe39012dfbf18</guid>
-      <pubDate>Tue, 27 Oct 2026 23:05:02 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft Viva InsightsとCopilot AnalyticsがMicrosoft 365のDepartment of Defense (DoD)環境に導入されます。これにより、適格な組織はプライバシーが保護されたロールベースの分析を通じて、Microsoft 365 Copilotの採用、利用状況、影響を把握できるようになります。また、従業員のコラボレーションに関するデータ駆動型の行動インサイトを提供し、DoD環境内での生産性とウェルビーイングの向上を支援します。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Microsoft 365 Department of Defense (DoD) 環境向けに Microsoft Viva Insights および Copilot Analytics を提供開始&lt;/li&gt;&lt;li&gt;Microsoft 365 Copilot の採用、利用状況、影響を把握するためのプライバシー保護されたロールベースの分析機能を追加&lt;/li&gt;&lt;li&gt;従業員のコラボレーション方法に関するデータ駆動型の行動インサイトを通じて、生産性とウェルビーイングの向上を支援&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=576277"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Excel：Copilotを活用したデータの取得と変換機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=577745</link>
-      <guid isPermaLink="false">m365-roadmap-3daa25499aca746dc363</guid>
-      <pubDate>Mon, 26 Oct 2026 23:15:50 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilotの新機能により、自然言語で指示するだけでデータの取得や準備を行えるようになります。Power Queryを介してデータの接続と変換、ワークブックへの読み込みが自動で行われ、生成されたクエリの確認や編集、更新が可能です。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語での指示によるデータの取得と準備&lt;/li&gt;&lt;li&gt;Power Queryを使用したデータ接続・変換・ワークブックへの読み込み&lt;/li&gt;&lt;li&gt;自動生成されたクエリの確認、編集、更新機能&lt;/li&gt;&lt;li&gt;データソースに応じた認証の必要性&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=577745"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>
