@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:07:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:24:35 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -19,14 +19,34 @@
       <category>high</category>
     </item>
     <item>
-      <title>[提供予定・ロードマップ] SharePoint：AIを活用したワークフロー</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583886</link>
-      <guid isPermaLink="false">m365-roadmap-012ec1ba5d470f0b1f50</guid>
-      <pubDate>Wed, 23 Dec 2026 00:15:15 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;ユーザーは自然言語を使用してワークフローを作成し、AI機能と既存のワークフローアクションを組み合わせてビジネスプロセスを自動化できます。AIステップではSharePointコンテンツの分析と推論が可能であり、トリガーやスケジュールに基づいてワークフローを自動実行できます。AIステップの実行にはCopilot Creditsが消費されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;自然言語によるワークフローの作成とAI機能の統合&lt;/li&gt;&lt;li&gt;SharePointコンテンツを分析・推論するAIステップの追加&lt;/li&gt;&lt;li&gt;トリガーやスケジュールに基づくワークフローの自動実行&lt;/li&gt;&lt;li&gt;AIステップ実行時のCopilot Creditsの消費&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583886"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <title>[提供予定・ロードマップ] Copilot Studio: GCCHigh向けエージェントトリガー</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583883</link>
+      <guid isPermaLink="false">m365-roadmap-f1c24f696abc3899026c</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:14 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 CopilotのCopilot Studioにおいて、GCCHigh環境向けのエージェントトリガー機能が提供されます。トリガーを活用することで、ユーザーの会話開始を待たずに、エージェントがイベントやスケジュールに応じて応答できるようになります。これにより、手動作業の削減やプロセスの迅速化が可能となります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;エージェントがイベントやスケジュールに反応して実行される機能の追加&lt;/li&gt;&lt;li&gt;新規リクエストへの対応、ビジネス更新への応答、定型業務の処理を自動化&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583883"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
-      <category>high</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-17のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-17</link>
+      <guid isPermaLink="false">github-copilot-cli-503146781</guid>
+      <pubDate>Tue, 29 Dec 2026 23:05:55 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-17がリリースされました。Copilot Fusionにおけるプロンプト処理の高速化や、無効なマニフェストJSONを持つプラグインが存在する場合でも正常な拡張機能を起動する修正などが含まれています。また、AIクレジット制限到達時のオートパイロット停止動作の改善や、ACPセッションのピッカーにおける設定済みモデルの表示改善が行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Copilot Fusionがサポート対象のGPTモデルにルーティングする際、最初のプロンプトの処理を開始する速度が向上しました。&lt;/li&gt;&lt;li&gt;インストール済みプラグインのマニフェストJSONが無効な場合でも、新規および再開されたセッションで正常な拡張機能が起動するように修正されました。&lt;/li&gt;&lt;li&gt;セッションのAIクレジット制限に達した際、追加のターンを実行しようとする代わりにオートパイロットが即座に停止するように修正されました。&lt;/li&gt;&lt;li&gt;ピッカーのデフォルトと同じ事前プロンプト制御を使用している場合に、新規ACPセッションのピッカーで設定済みモデルが表示されるようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-17"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-16 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-16</link>
+      <guid isPermaLink="false">github-copilot-cli-502944009</guid>
+      <pubDate>Tue, 29 Dec 2026 19:59:26 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-16がリリースされました。macOS、Windows、Linuxにおけるダウンロードおよびインストールサイズの削減が行われました。また、初回メッセージ送信前のコンテキスト使用量表示の修正や、大規模なローカル履歴における`/chronicle reindex`のパフォーマンス改善など、複数の不具合修正と改善が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;macOS、Windows、LinuxにおけるCopilot CLIのダウンロードおよびインストールサイズを削減&lt;/li&gt;&lt;li&gt;初回メッセージ送信前のCLIフッターに正しいコンテキスト使用量を表示するように修正&lt;/li&gt;&lt;li&gt;大規模なローカル履歴における `/chronicle reindex` の処理速度を向上させ、中断時のインデックス作成済み作業を維持&lt;/li&gt;&lt;li&gt;ターミナルが短くなった際にリストのハイライトされた選択項目を表示し続け、ダイアログヒントに重ならないように修正&lt;/li&gt;&lt;li&gt;CLIセッションの切り替え時に前回のセッションからの権限プロンプトが表示されないように修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-16"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
     </item>
     <item>
       <title>GitHub Copilot CLI v1.0.130-15</title>
@@ -86,26 +106,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-13 がリリースされました。保存されたコマンドルールによるファイルアクセス時の確認プロンプトの改善や、CLI上の表示・Unicode文字の不具合修正が含まれています。また、プロンプトブロック時の終了コードの修正や、オプション指定時の動作安定化なども行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;保存されたコマンドルールを使用する際、許可されたフォルダ外のファイルを読み取るスクリプトで許可を求めるように改善（--add-dirでフォルダの追加が可能）&lt;/li&gt;&lt;li&gt;CLIにおける絵文字やその他のUnicodeテキストに関する、一貫性のない改行、テーブルの配置、切り詰めの問題を修正&lt;/li&gt;&lt;li&gt;カスタムエージェントファイルにおける `metadata` や `target: github-copilot` に関する不要な警告を削除&lt;/li&gt;&lt;li&gt;`userPromptSubmitted` フックがプロンプトをブロックした際、`copilot -p --autopilot` がハングアップせずに終了コード 1 で終了するように修正&lt;/li&gt;&lt;li&gt;`--mode` などのオプションを指定した `copilot -p` が、コード 0 で終了せずキュー内のプロンプトを待機するように修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-13"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.130-10</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-10</link>
-      <guid isPermaLink="false">github-copilot-cli-497688328</guid>
-      <pubDate>Fri, 25 Dec 2026 20:18:12 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.130-10がリリースされました。ビルトインのGitHub MCPサーバーの独立した認証機能の追加、会話履歴の保持機能の改善、Windows環境での起動および再開の高速化が含まれています。また、URL拒否ルールの適用やプロンプト編集に関する複数の不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;COPILOT_GITHUB_MCP_TOKENを設定することで、Copilotリクエストとは別に内蔵GitHub MCPサーバーの認証が可能になりました。&lt;/li&gt;&lt;li&gt;GPT-6.3 Astraを使用し、可読な再生時間メタデータを持つ短いWAVやMP3クリップを添付した際の会話履歴の保持量を増やしました。&lt;/li&gt;&lt;li&gt;Windows環境でのCopilot CLIセッションの起動と再開が高速化されました。&lt;/li&gt;&lt;li&gt;URLのスキーム後にスラッシュが1つある場合について、URL拒否ルールが正しいホストに適用され、権限プロンプトに正しいホストが表示されるように修正されました。&lt;/li&gt;&lt;li&gt;セッションから一度離れて戻った場合でも、Escキーを2回押すことで未回答のプロンプトを編集用に復元またはアクティブなターンを停止できるようになりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-10"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.130-7のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-7</link>
-      <guid isPermaLink="false">github-copilot-cli-496556638</guid>
-      <pubDate>Thu, 24 Dec 2026 20:01:37 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-7では、パッケージキャッシュが空の際の起動速度が向上し、長時間のセッションにおけるAIクレジット消費の最適化が行われました。また、MCPサーバーの検出やAHPホストでの再起動処理、ログイン時のセキュリティに関する不具合などが修正されました。セッション管理やメッセージ履歴の保持に関する安定性も向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;パッケージキャッシュが空の場合のCopilot CLIの起動速度を向上。&lt;/li&gt;&lt;li&gt;長時間のCLIセッションにおいて、デフォルトの判定機能による自動レビューのAIクレジット消費量を削減。&lt;/li&gt;&lt;li&gt;ポリシーがキャッシュされていない場合でも、エンタープライズ管理プラグインから `copilot mcp list` および `copilot mcp get` がサーバーを検出できるように修正。&lt;/li&gt;&lt;li&gt;AHPホスト上のセッション終了とランタイムが同時に発生した場合に `/restart` が置換CLIを起動するように修正。&lt;/li&gt;&lt;li&gt;プロンプト表示中にシグナルによってログインが終了した場合、`copilot mcp` や `copilot login --with-token` で入力されたテキストがシェルに漏れないように修正。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-7"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
       <category>medium</category>
     </item>
   </channel>

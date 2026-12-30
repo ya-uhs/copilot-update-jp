@@ -1,5 +1,121 @@
 [
   {
+    "id": "github-copilot-cli-503262902",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-18",
+    "published_at": "2026-12-30T01:19:11Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-18",
+    "excerpt_original": "**Fixed** - Prevent repeated automatic conversation compaction on consecutive turns when it frees too little context space. - Copilot Fusion subagents avoid reusing models that have already been rejected as unsupported in the session. - Copilot Fusion reviews no longer pause for permission to inspect files outside the workspace and are less likely to time out.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-18のリリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.130-18がリリースされました。連続するターンでの過度な自動会話圧縮の防止、Copilot Fusionサブエージェントにおける未サポートモデルの再利用回避などの修正が含まれています。また、Copilot Fusionのコードレビューにおいてワークスペース外のファイル確認時の許可プロンプトが不要になり、タイムアウトしにくくなりました。",
+    "changes": [
+      "連続するターンでコンテキスト領域の空きが少ない場合に、繰り返し発生する自動会話圧縮を防止するように修正しました。",
+      "Copilot Fusionサブエージェントが、セッション内で未サポートとして既に拒否されたモデルを再利用しないように修正しました。",
+      "Copilot Fusionのレビューにおいて、ワークスペース外のファイルを検査する際の許可確認で一時停止しなくなり、タイムアウトの可能性を軽減しました。"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI ユーザー",
+      "開発者"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2026-12-30T02:24:30Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-30T02:24:29Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "m365-roadmap-f1c24f696abc3899026c",
+    "source": "Microsoft 365 Roadmap",
+    "source_url": "https://www.microsoft.com/microsoft-365/roadmap?id=583883",
+    "published_at": "2026-12-30T00:00:14Z",
+    "title_original": "[Roadmap] Copilot Studio: Agent triggers for GCCHigh",
+    "excerpt_original": "Triggers let agents respond to events or run on a schedule instead of waiting for someone to start a conversation. They can follow up on a new request, respond to a business update, or handle recurring tasks. This helps teams reduce manual effort, act sooner, and keep work moving. More info: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger GA date: February CY2027",
+    "product": "Microsoft 365 Copilot",
+    "status": "Roadmap",
+    "title_ja": "[提供予定・ロードマップ] Copilot Studio: GCCHigh向けエージェントトリガー",
+    "summary_ja": "Microsoft 365 CopilotのCopilot Studioにおいて、GCCHigh環境向けのエージェントトリガー機能が提供されます。トリガーを活用することで、ユーザーの会話開始を待たずに、エージェントがイベントやスケジュールに応じて応答できるようになります。これにより、手動作業の削減やプロセスの迅速化が可能となります。",
+    "changes": [
+      "エージェントがイベントやスケジュールに反応して実行される機能の追加",
+      "新規リクエストへの対応、ビジネス更新への応答、定型業務の処理を自動化"
+    ],
+    "target_user": [
+      "開発者",
+      "管理者",
+      "チームメンバー"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-30T02:24:32Z",
+    "content_type": "roadmap",
+    "source_id": "m365-roadmap",
+    "family": "microsoft365",
+    "translation_attempted_at": "2026-12-30T02:24:30Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-503146781",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-17",
+    "published_at": "2026-12-29T23:05:55Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-17",
+    "excerpt_original": "**Improved** - Copilot Fusion starts processing the first prompt faster when it routes to a supported GPT model. **Fixed** - Start healthy extensions in new and resumed sessions even when an installed plugin has invalid manifest JSON. - Autopilot stops as soon as the session's AI credit limit is reached instead of attempting more turns. - Show the configured model in a new ACP session's picker when it uses the same pre-prompt controls as the picker default.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-17のリリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.130-17がリリースされました。Copilot Fusionにおけるプロンプト処理の高速化や、無効なマニフェストJSONを持つプラグインが存在する場合でも正常な拡張機能を起動する修正などが含まれています。また、AIクレジット制限到達時のオートパイロット停止動作の改善や、ACPセッションのピッカーにおける設定済みモデルの表示改善が行われました。",
+    "changes": [
+      "Copilot Fusionがサポート対象のGPTモデルにルーティングする際、最初のプロンプトの処理を開始する速度が向上しました。",
+      "インストール済みプラグインのマニフェストJSONが無効な場合でも、新規および再開されたセッションで正常な拡張機能が起動するように修正されました。",
+      "セッションのAIクレジット制限に達した際、追加のターンを実行しようとする代わりにオートパイロットが即座に停止するように修正されました。",
+      "ピッカーのデフォルトと同じ事前プロンプト制御を使用している場合に、新規ACPセッションのピッカーで設定済みモデルが表示されるようになりました。"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI ユーザー",
+      "開発者"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-30T02:24:33Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-30T02:24:32Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-502944009",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-16",
+    "published_at": "2026-12-29T19:59:26Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-16",
+    "excerpt_original": "**Improved** - Reduce Copilot CLI download and installation sizes on macOS, Windows, and Linux **Fixed** - Show the correct context usage in the CLI footer before you send your first message. - `/chronicle reindex` finishes faster on large local histories and preserves completed indexing work if interrupted. - Lists keep the highlighted choice visible when the terminal gets shorter, and no longer draw over dialog hints on short terminals - Switching CLI sessions no longer shows permission prompts from the previous session.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-16 リリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.130-16がリリースされました。macOS、Windows、Linuxにおけるダウンロードおよびインストールサイズの削減が行われました。また、初回メッセージ送信前のコンテキスト使用量表示の修正や、大規模なローカル履歴における`/chronicle reindex`のパフォーマンス改善など、複数の不具合修正と改善が含まれています。",
+    "changes": [
+      "macOS、Windows、LinuxにおけるCopilot CLIのダウンロードおよびインストールサイズを削減",
+      "初回メッセージ送信前のCLIフッターに正しいコンテキスト使用量を表示するように修正",
+      "大規模なローカル履歴における `/chronicle reindex` の処理速度を向上させ、中断時のインデックス作成済み作業を維持",
+      "ターミナルが短くなった際にリストのハイライトされた選択項目を表示し続け、ダイアログヒントに重ならないように修正",
+      "CLIセッションの切り替え時に前回のセッションからの権限プロンプトが表示されないように修正"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI ユーザー",
+      "開発者"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-30T02:24:35Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-30T02:24:33Z",
+    "llm_provider": "Gemini"
+  },
+  {
     "id": "github-copilot-cli-501699307",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-15",

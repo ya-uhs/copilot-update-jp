@@ -5,9 +5,19 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:07:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:24:35 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/roadmap.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>[提供予定・ロードマップ] Copilot Studio: GCCHigh向けエージェントトリガー</title>
+      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583883</link>
+      <guid isPermaLink="false">m365-roadmap-f1c24f696abc3899026c</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:14 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Microsoft 365 CopilotのCopilot Studioにおいて、GCCHigh環境向けのエージェントトリガー機能が提供されます。トリガーを活用することで、ユーザーの会話開始を待たずに、エージェントがイベントやスケジュールに応じて応答できるようになります。これにより、手動作業の削減やプロセスの迅速化が可能となります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;エージェントがイベントやスケジュールに反応して実行される機能の追加&lt;/li&gt;&lt;li&gt;新規リクエストへの対応、ビジネス更新への応答、定型業務の処理を自動化&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583883"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Microsoft 365 Copilot</category>
+      <category>Roadmap</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>[提供予定・ロードマップ] Copilot Studio: GCC Highでの共同編集のための共同所有者とのワークフロー共有</title>
       <link>https://www.microsoft.com/microsoft-365/roadmap?id=583881</link>
@@ -995,16 +1005,6 @@
       <pubDate>Thu, 29 Oct 2026 23:01:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Dynamics 365 Customer Service&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Customer Serviceは、拡張性とAIに対応したレイクハウスベースの共有アナリティクス基盤を活用した、標準の履歴レポート機能を提供します。本基盤により、データ量に応じたスケーリング、直接クエリ用のキュレーション済みアナリティクスデータセットのサポート、およびレポートやエージェント、Copilot間での一貫したレポート作成とセマンティック定義が可能になります。一般提供（GA）は2026年10月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;レイクハウスベースのアーキテクチャによる、データ量に応じたスケーリング対応の拡張可能なデータ基盤の導入&lt;/li&gt;&lt;li&gt;直接クエリをサポートするキュレーション済みアナリティクスデータセットの提供&lt;/li&gt;&lt;li&gt;レポート、エージェント、Copilot間での一貫したレポート作成とセマンティック定義の有効化&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=574114"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Dynamics 365 Customer Service</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Dynamics 365 Contact Center: ユーザーグループによるブルズアイ（同心円状）ルーティングを活用した会話のオーケストレーション</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=576606</link>
-      <guid isPermaLink="false">m365-roadmap-0a94e9f318d623777637</guid>
-      <pubDate>Wed, 28 Oct 2026 23:04:31 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Dynamics 365 Contact Centerに、待機時間に応じて対応可能な担当者の範囲を段階的に自動拡大するブルズアイ・ルーティング機能が追加されます。管理者はユーザーグループをキューに関連付け、各階層の待機時間閾値を定義することで、最適な担当者への優先割り当てと長期待機の防止を両立できます。プレビューは2026年7月、GAは2026年10月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;待ち時間の上昇に伴い、対応可能な担当者のプールを同心円状に段階的かつ自動で拡大するルーティング機能を追加&lt;/li&gt;&lt;li&gt;管理者がユーザーグループとキューを関連付け、階層ごとの待機時間閾値を設定可能&lt;/li&gt;&lt;li&gt;最適な担当者への優先割り当てを行いつつ、一次プールが上限に達した際の過度な待機時間を抑制&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=576606"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>
     </item>
