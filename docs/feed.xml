@@ -5,9 +5,29 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:24:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:08:13 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-20 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-20</link>
+      <guid isPermaLink="false">github-copilot-cli-504713539</guid>
+      <pubDate>Thu, 31 Dec 2026 00:37:27 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-20がリリースされました。今回のアップデートでは、Geminiにおける再帰的マップ値を持つMCPツールの処理修正、コンテキスト使用量の表示改善、画像拒否エラーの防止など、複数の不具合修正が含まれています。また、モデルの出力制限到達時のエラー表示や、セッション再開時の400エラー防止、Windows環境でのPowerShellに関するシェル許可ルールの改善も行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Geminiが、Azure DevOps作業項目ツールを含む再帰的マップ値を定義する有効なMCPツールによるプロンプトを拒否しないように修正しました。&lt;/li&gt;&lt;li&gt;/contextおよびフッターが、最初のリクエスト前に遅延MCPツールのコンテキスト使用量を過大評価しないように修正しました。&lt;/li&gt;&lt;li&gt;セッションの継続、コンパクト化、または再開時に、繰り返し発生する画像拒否エラーを防止しました。&lt;/li&gt;&lt;li&gt;モデルが返答なしで出力制限に繰り返し達した場合に、推論労力の削減またはリクエストの絞り込みを提案するエラーを表示するようにしました。&lt;/li&gt;&lt;li&gt;再開されたセッションに異なるモデルプロバイダーからのツール呼び出しIDが含まれている場合の400無効なリクエストエラーを防止しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-20"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-19 の更新情報</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-19</link>
+      <guid isPermaLink="false">github-copilot-cli-504617563</guid>
+      <pubDate>Wed, 30 Dec 2026 22:57:25 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;このリリースでは、ツールが多用された会話の要約時の圧縮信頼性が向上しました。また、Copilot Fusion がターン中のメッセージを保持し続けるよう修正され、インタラクティブ CLI での Enter キーが大きな貼り付け後に反応しない問題が解消されました。さらに、セッション再開時のクレジット使用量削減や、大量出力によるセッション停止防止、画像添付の自動リサイズなどが追加されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;圧縮信頼性の向上（ツール重視の会話で別モデルが要約する場合）&lt;/li&gt;&lt;li&gt;Copilot Fusion がターン中のメッセージをコンテキストに保持&lt;/li&gt;&lt;li&gt;大きな貼り付け後の Enter キーがプロンプト送信しない不具合を修正&lt;/li&gt;&lt;li&gt;セッション開始フックで新しいコンテキストが返ってもプロンプトキャッシュを保持し、クレジット使用量を削減&lt;/li&gt;&lt;li&gt;大量出力のシェルコマンドで CLI セッションが停止しないようにし、画像添付をサイズ調整して送信&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-19"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.130-18のリリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-18</link>
@@ -1986,26 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Word、Excel、PowerPoint、OneNoteなどのMicrosoft 365 Copilotがメモリ機能を利用できるようになります。これにより、ユーザーの作業パターンを学習し、時間の経過とともに好みやパーソナライズされた応答に適応することが可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Word、Excel、PowerPoint、OneNote、WorkspacesのCopilot Appでメモリ機能が導入される&lt;/li&gt;&lt;li&gt;ユーザーの作業パターンを学習し、より関連性の高い提案やパーソナライズされた応答を提供する&lt;/li&gt;&lt;li&gt;プレビューおよび一般提供（GA）の開始時期は2026年11月を予定している&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=580889"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.115-8</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.115-8</link>
-      <guid isPermaLink="false">github-copilot-cli-455867204</guid>
-      <pubDate>Mon, 23 Nov 2026 19:10:51 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.115-8 では、`--usage-output-file` がサブエージェントの使用状況を名前単位で集計し、起動回数を報告するよう改善されました。Assisted Permissions が最初のレビューが停止または失敗した際に別モデルを試行し、同一リクエストに対しては同一セッション内で承認を再利用できるようになり、不要な承認プロンプトが減少します。その他、セッション再開時にフッターに現在のモデルと推論コストを表示、`/worktree new` の作成確認表示の安定化、複数リンクワークツリーや大容量ディレクトリを含むリポジトリでのサンドボックス化された `git add`/`commit` が可能になりました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;`--usage-output-file` がサブエージェント名で使用状況をグループ化し、起動回数を報告&lt;/li&gt;&lt;li&gt;Assisted Permissions が失敗時に別レビュー・モデルを試行し、同一リクエストの承認を再利用できるよう改善&lt;/li&gt;&lt;li&gt;セッション再開時にフッターに現在のモデルと推論コストを表示&lt;/li&gt;&lt;li&gt;`/worktree new` が新しいセッションへの切替後に作成確認を確実に表示&lt;/li&gt;&lt;li&gt;多数のリンクワークツリーや大容量 `.git` ディレクトリを含むリポジトリでサンドボックス化された `git add` と `commit` が可能&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.115-8"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.115-7 リリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.115-7</link>
-      <guid isPermaLink="false">github-copilot-cli-454405342</guid>
-      <pubDate>Sun, 22 Nov 2026 11:40:49 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.115-7がリリースされました。今回のアップデートでは、--ui-serverを使用するクライアントがサーバー起動直後に再開されたCLIセッションへ接続できるよう修正されました。また、npm版Copilot CLIの起動中に停止処理を行った際、バックグラウンドで動作し続ける問題が解消されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;--ui-serverを使用するクライアントが、サーバーのリスニング開始と同時に再開されたCLIセッションにアタッチできるよう修正&lt;/li&gt;&lt;li&gt;npm版Copilot CLIの起動中に停止した際、バックグラウンドでプロセスが残り続ける不具合を修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.115-7"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Pre-release</category>
       <category>medium</category>
     </item>
   </channel>

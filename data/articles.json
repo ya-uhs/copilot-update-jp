@@ -1,5 +1,64 @@
 [
   {
+    "id": "github-copilot-cli-504713539",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-20",
+    "published_at": "2026-12-31T00:37:27Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-20",
+    "excerpt_original": "**Fixed** - Gemini no longer rejects prompts when enabled MCP tools define recursive map values, including Azure DevOps work-item tools. - Prevent /context and the footer from overstating context usage for deferred MCP tools before the first request. - Prevent repeated image rejection errors when continuing, compacting, or resuming a session. - When a model repeatedly hits its output limit without replying, show an error that suggests lowering the reasoning effort or narrowing the request. - Prevent 400 invalid request errors when resumed sessions contain tool-call IDs from mixed model providers - On Windows, shell allow rules now cover PowerShell commands that only merge output streams, such as with `2>&1`.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-20 リリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.130-20がリリースされました。今回のアップデートでは、Geminiにおける再帰的マップ値を持つMCPツールの処理修正、コンテキスト使用量の表示改善、画像拒否エラーの防止など、複数の不具合修正が含まれています。また、モデルの出力制限到達時のエラー表示や、セッション再開時の400エラー防止、Windows環境でのPowerShellに関するシェル許可ルールの改善も行われています。",
+    "changes": [
+      "Geminiが、Azure DevOps作業項目ツールを含む再帰的マップ値を定義する有効なMCPツールによるプロンプトを拒否しないように修正しました。",
+      "/contextおよびフッターが、最初のリクエスト前に遅延MCPツールのコンテキスト使用量を過大評価しないように修正しました。",
+      "セッションの継続、コンパクト化、または再開時に、繰り返し発生する画像拒否エラーを防止しました。",
+      "モデルが返答なしで出力制限に繰り返し達した場合に、推論労力の削減またはリクエストの絞り込みを提案するエラーを表示するようにしました。",
+      "再開されたセッションに異なるモデルプロバイダーからのツール呼び出しIDが含まれている場合の400無効なリクエストエラーを防止しました。"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-31T02:08:07Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-31T02:08:04Z",
+    "llm_provider": "Gemini"
+  },
+  {
+    "id": "github-copilot-cli-504617563",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-19",
+    "published_at": "2026-12-30T22:57:25Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-19",
+    "excerpt_original": "**Improved** - Improve compaction reliability when a different model summarizes a tool-heavy conversation. **Fixed** - Copilot Fusion keeps messages you send during a turn in context when it later compacts the conversation. - Fix Enter sometimes not submitting the prompt after a large paste in the interactive CLI. - Reduce credit usage when resuming a session by keeping the prompt cache intact even when a sessionStart hook returns new context. - Prevent shell commands that produce large amounts of output from stalling the CLI session. - Copilot Fusion no longer interrupts interactive sessions with permission prompts for file reads during background reviews. - Resize oversized image attachments before sending them to Copilot-hosted Anthropic models with adaptive thinking that the CLI doesn't yet recognize. - Copilot Fusion Standard uses the routed model's preferred context window instead of carrying over the previous model's context size.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-19 の更新情報",
+    "summary_ja": "このリリースでは、ツールが多用された会話の要約時の圧縮信頼性が向上しました。また、Copilot Fusion がターン中のメッセージを保持し続けるよう修正され、インタラクティブ CLI での Enter キーが大きな貼り付け後に反応しない問題が解消されました。さらに、セッション再開時のクレジット使用量削減や、大量出力によるセッション停止防止、画像添付の自動リサイズなどが追加されています。",
+    "changes": [
+      "圧縮信頼性の向上（ツール重視の会話で別モデルが要約する場合）",
+      "Copilot Fusion がターン中のメッセージをコンテキストに保持",
+      "大きな貼り付け後の Enter キーがプロンプト送信しない不具合を修正",
+      "セッション開始フックで新しいコンテキストが返ってもプロンプトキャッシュを保持し、クレジット使用量を削減",
+      "大量出力のシェルコマンドで CLI セッションが停止しないようにし、画像添付をサイズ調整して送信"
+    ],
+    "target_user": [
+      "Developers",
+      "CLI users"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2026-12-31T02:08:13Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2026-12-31T02:08:07Z",
+    "llm_provider": "Groq"
+  },
+  {
     "id": "github-copilot-cli-503262902",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-18",

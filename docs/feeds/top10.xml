@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:24:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:08:13 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -17,6 +17,26 @@
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-20 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-20</link>
+      <guid isPermaLink="false">github-copilot-cli-504713539</guid>
+      <pubDate>Thu, 31 Dec 2026 00:37:27 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-20がリリースされました。今回のアップデートでは、Geminiにおける再帰的マップ値を持つMCPツールの処理修正、コンテキスト使用量の表示改善、画像拒否エラーの防止など、複数の不具合修正が含まれています。また、モデルの出力制限到達時のエラー表示や、セッション再開時の400エラー防止、Windows環境でのPowerShellに関するシェル許可ルールの改善も行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Geminiが、Azure DevOps作業項目ツールを含む再帰的マップ値を定義する有効なMCPツールによるプロンプトを拒否しないように修正しました。&lt;/li&gt;&lt;li&gt;/contextおよびフッターが、最初のリクエスト前に遅延MCPツールのコンテキスト使用量を過大評価しないように修正しました。&lt;/li&gt;&lt;li&gt;セッションの継続、コンパクト化、または再開時に、繰り返し発生する画像拒否エラーを防止しました。&lt;/li&gt;&lt;li&gt;モデルが返答なしで出力制限に繰り返し達した場合に、推論労力の削減またはリクエストの絞り込みを提案するエラーを表示するようにしました。&lt;/li&gt;&lt;li&gt;再開されたセッションに異なるモデルプロバイダーからのツール呼び出しIDが含まれている場合の400無効なリクエストエラーを防止しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-20"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-19 の更新情報</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-19</link>
+      <guid isPermaLink="false">github-copilot-cli-504617563</guid>
+      <pubDate>Wed, 30 Dec 2026 22:57:25 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;このリリースでは、ツールが多用された会話の要約時の圧縮信頼性が向上しました。また、Copilot Fusion がターン中のメッセージを保持し続けるよう修正され、インタラクティブ CLI での Enter キーが大きな貼り付け後に反応しない問題が解消されました。さらに、セッション再開時のクレジット使用量削減や、大量出力によるセッション停止防止、画像添付の自動リサイズなどが追加されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;圧縮信頼性の向上（ツール重視の会話で別モデルが要約する場合）&lt;/li&gt;&lt;li&gt;Copilot Fusion がターン中のメッセージをコンテキストに保持&lt;/li&gt;&lt;li&gt;大きな貼り付け後の Enter キーがプロンプト送信しない不具合を修正&lt;/li&gt;&lt;li&gt;セッション開始フックで新しいコンテキストが返ってもプロンプトキャッシュを保持し、クレジット使用量を削減&lt;/li&gt;&lt;li&gt;大量出力のシェルコマンドで CLI セッションが停止しないようにし、画像添付をサイズ調整して送信&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-19"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
     </item>
     <item>
       <title>[提供予定・ロードマップ] Copilot Studio: GCCHigh向けエージェントトリガー</title>
@@ -86,26 +106,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Copilot Studioにおいて、ワークフローの所有権を特定ユーザーのアカウントではなく、サービスプリンシパル（Microsoft Entraアプリ登録）に設定できるようになりました。この機能はGCC High環境を対象としています。一般提供（GA）の時期は2027年2月が予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ワークフローをサービスプリンシパル（Microsoft Entraアプリ登録）が所有可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583879"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Copilot Studio：GCCにおけるワークフローのサービスプリンシパル所有者</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583878</link>
-      <guid isPermaLink="false">m365-roadmap-32e324db0c50e2ab14a1</guid>
-      <pubDate>Tue, 29 Dec 2026 00:15:13 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GCC環境において、Copilot Studioのワークフローを名前付きユーザーアカウントではなく、サービスプリンシパル（Microsoft Entraアプリ登録）が所有できるようになりました。この機能は一般提供（GA）が2027年1月に予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ワークフローの所有者を名前付きユーザーアカウントからサービスプリンシパル（Microsoft Entraアプリ登録）に変更可能になりました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583878"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.130-13 のリリース</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-13</link>
-      <guid isPermaLink="false">github-copilot-cli-501406001</guid>
-      <pubDate>Mon, 28 Dec 2026 20:09:20 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-13 がリリースされました。保存されたコマンドルールによるファイルアクセス時の確認プロンプトの改善や、CLI上の表示・Unicode文字の不具合修正が含まれています。また、プロンプトブロック時の終了コードの修正や、オプション指定時の動作安定化なども行われました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;保存されたコマンドルールを使用する際、許可されたフォルダ外のファイルを読み取るスクリプトで許可を求めるように改善（--add-dirでフォルダの追加が可能）&lt;/li&gt;&lt;li&gt;CLIにおける絵文字やその他のUnicodeテキストに関する、一貫性のない改行、テーブルの配置、切り詰めの問題を修正&lt;/li&gt;&lt;li&gt;カスタムエージェントファイルにおける `metadata` や `target: github-copilot` に関する不要な警告を削除&lt;/li&gt;&lt;li&gt;`userPromptSubmitted` フックがプロンプトをブロックした際、`copilot -p --autopilot` がハングアップせずに終了コード 1 で終了するように修正&lt;/li&gt;&lt;li&gt;`--mode` などのオプションを指定した `copilot -p` が、コード 0 で終了せずキュー内のプロンプトを待機するように修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-13"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
       <category>medium</category>
     </item>
   </channel>
