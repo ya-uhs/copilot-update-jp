@@ -1,5 +1,86 @@
 [
   {
+    "id": "github-copilot-cli-505994864",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-23",
+    "published_at": "2027-01-01T01:02:30Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-23",
+    "excerpt_original": "**Improved** - Reduce Copilot CLI download and installation sizes on macOS, Windows, and Linux. - `/chronicle reindex` uses less memory when rebuilding the index for large sessions. **Fixed** - Require review for shell commands that set non-formatting environment variables or can execute code during syntax checks, and keep file approvals within their configured scope.",
+    "product": "GitHub Copilot CLI",
+    "status": "Pre-release",
+    "title_ja": "GitHub Copilot CLI v1.0.130-23のリリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.130-23がリリースされました。本バージョンでは、macOS、Windows、Linuxにおけるダウンロードサイズとインストールサイズが削減され、大規模セッション時のインデックス再構築におけるメモリ使用量が最適化されました。さらに、環境変数を設定するシェルコマンドや構文チェック時にコードを実行する可能性のあるコマンドに対するレビュー要件が追加され、ファイル承認機能のスコープが適切に維持されるように修正されました。",
+    "changes": [
+      "macOS、Windows、LinuxにおけるCopilot CLIのダウンロードおよびインストールサイズを削減",
+      "大規模セッションのインデックス再構築時に消費するメモリ量を削減",
+      "/chronicle reindexコマンドのメモリ効率を改善",
+      "非フォーマット系環境変数の設定や構文チェック時のコード実行を行うシェルコマンドにレビューを必須化",
+      "ファイル承認機能の動作を構成されたスコープ内に維持"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI users",
+      "Developers"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2027-01-01T02:25:08Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2027-01-01T02:25:07Z"
+  },
+  {
+    "id": "github-copilot-cli-505908148",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-22",
+    "published_at": "2026-12-31T22:50:14Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-22",
+    "excerpt_original": "**Fixed** - A session opens again when the file behind an attached image was replaced by a named pipe or a device",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-22 リリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.130-22がリリースされました。添付画像の背後にあるファイルが名前付きパイプやデバイスに置き換えられた際に、セッションが再度開くようになる不具合が修正されました。",
+    "changes": [
+      "添付画像の背後にあるファイルが名前付きパイプまたはデバイスに置き換えられた際、セッションが再び開く問題を修正"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2027-01-01T02:25:09Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2027-01-01T02:25:08Z"
+  },
+  {
+    "id": "github-copilot-cli-505782440",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-21",
+    "published_at": "2026-12-31T20:00:21Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-21",
+    "excerpt_original": "**Added** - Set `timelineView` to `chronological` to see every message and tool call in order when starting or resuming a CLI session. **Fixed** - Restarting a local MCP server from /mcp now applies changes to your env setting without restarting Copilot CLI. - Run installed plugin hooks when Copilot CLI starts in an untrusted home directory, or in a folder of a home directory that is a Git repository (a dotfiles checkout), while keeping repository hooks disabled until the folder is trusted. - Rewinding to a command such as /review or /research in the current CLI session restores the original command so you can run it again. - Keep generated session titles in Chinese, Russian, and other non-Latin scripts, both automatically and when using /rename without a name. - Custom sub-agents' Stop hooks receive the same session ID as their other hooks, so completion checks can match earlier hook activity. - Prevent the CLI from running out of memory when content exclusion checks encounter devices that return an endless stream of data. - Legacy HTTP MCP servers now show authentication required after rejected background probes instead of appearing connected. - Claude-format PermissionRequest hooks matching Write or create now apply their allow or deny decisions when the create tool creates a file - Resumed sessions retain the context that tool hooks added to the conversation - ACP clients now receive a notice during the turn when content filtering leaves a model response empty, without needing to reload the session. - Keep the previously selected Microsoft Entra account when a new CLI session reauthorizes an MCP server after its sign-in expires. - disableAllHooks in user settings disables user, repository, and plugin hooks across repositories - Requests an extension makes through the extension fetch API now follow the extension's sandbox network and filesystem policy - Fix silent sign-in on macOS for Microsoft Entra-protected MCP servers that haven't preauthorized Copilot CLI.",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-21 のリリース",
+    "summary_ja": "GitHub Copilot CLI v1.0.130-21では、時系列ビューの設定追加やローカルMCPサーバーの再起動時の環境設定反映など、複数の不具合修正と機能改善が行われました。セッションの再開やフック処理、メモリ管理に関する安定性が向上しています。",
+    "changes": [
+      "タイムラインビューを chronological に設定し、CLIセッションの開始時または再開時にすべてのメッセージとツール呼び出しを順番に表示できるようにしました。",
+      "/mcp からローカルのMCPサーバーを再起動した際、Copilot CLIを再起動しなくても環境設定の変更が適用されるように修正しました。",
+      "信頼されていないホームディレクトリなどでCopilot CLIが起動した際に、インストールされたプラグインフックを実行するようにしました。",
+      "/review や /research などのコマンドへの巻き戻し時に元のコマンドが復元され、再度実行できるように修正しました。",
+      "コンテンツ除外チェックが無制限にデータを返すデバイスに遭遇した際、CLIのメモリ不足が発生するのを防止しました。"
+    ],
+    "target_user": [
+      "Developer"
+    ],
+    "importance": "medium",
+    "translated": true,
+    "processed_at": "2027-01-01T02:25:10Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2027-01-01T02:25:09Z"
+  },
+  {
     "id": "github-copilot-cli-504713539",
     "source": "GitHub Copilot CLI Releases",
     "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-20",
@@ -18577,86 +18658,5 @@
     "source_id": "m365-release-notes",
     "family": "microsoft365",
     "translation_attempted_at": "2026-09-29T10:23:55Z"
-  },
-  {
-    "id": "github-copilot-cli-505994864",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-23",
-    "published_at": "2027-01-01T01:02:30Z",
-    "title_original": "GitHub Copilot CLI v1.0.130-23",
-    "excerpt_original": "**Improved** - Reduce Copilot CLI download and installation sizes on macOS, Windows, and Linux. - `/chronicle reindex` uses less memory when rebuilding the index for large sessions. **Fixed** - Require review for shell commands that set non-formatting environment variables or can execute code during syntax checks, and keep file approvals within their configured scope.",
-    "product": "GitHub Copilot CLI",
-    "status": "Pre-release",
-    "title_ja": "GitHub Copilot CLI v1.0.130-23のリリース",
-    "summary_ja": "GitHub Copilot CLI v1.0.130-23がリリースされました。本バージョンでは、macOS、Windows、Linuxにおけるダウンロードサイズとインストールサイズが削減され、大規模セッション時のインデックス再構築におけるメモリ使用量が最適化されました。さらに、環境変数を設定するシェルコマンドや構文チェック時にコードを実行する可能性のあるコマンドに対するレビュー要件が追加され、ファイル承認機能のスコープが適切に維持されるように修正されました。",
-    "changes": [
-      "macOS、Windows、LinuxにおけるCopilot CLIのダウンロードおよびインストールサイズを削減",
-      "大規模セッションのインデックス再構築時に消費するメモリ量を削減",
-      "/chronicle reindexコマンドのメモリ効率を改善",
-      "非フォーマット系環境変数の設定や構文チェック時のコード実行を行うシェルコマンドにレビューを必須化",
-      "ファイル承認機能の動作を構成されたスコープ内に維持"
-    ],
-    "target_user": [
-      "GitHub Copilot CLI users",
-      "Developers"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2027-01-01T02:25:08Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2027-01-01T02:25:07Z"
-  },
-  {
-    "id": "github-copilot-cli-505908148",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-22",
-    "published_at": "2026-12-31T22:50:14Z",
-    "title_original": "GitHub Copilot CLI v1.0.130-22",
-    "excerpt_original": "**Fixed** - A session opens again when the file behind an attached image was replaced by a named pipe or a device",
-    "product": "GitHub Copilot CLI",
-    "status": "Preview",
-    "title_ja": "GitHub Copilot CLI v1.0.130-22 リリース",
-    "summary_ja": "GitHub Copilot CLI v1.0.130-22がリリースされました。添付画像の背後にあるファイルが名前付きパイプやデバイスに置き換えられた際に、セッションが再度開くようになる不具合が修正されました。",
-    "changes": [
-      "添付画像の背後にあるファイルが名前付きパイプまたはデバイスに置き換えられた際、セッションが再び開く問題を修正"
-    ],
-    "target_user": [
-      "Developer"
-    ],
-    "importance": "low",
-    "translated": true,
-    "processed_at": "2027-01-01T02:25:09Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2027-01-01T02:25:08Z"
-  },
-  {
-    "id": "github-copilot-cli-505782440",
-    "source": "GitHub Copilot CLI Releases",
-    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-21",
-    "published_at": "2026-12-31T20:00:21Z",
-    "title_original": "GitHub Copilot CLI v1.0.130-21",
-    "excerpt_original": "**Added** - Set `timelineView` to `chronological` to see every message and tool call in order when starting or resuming a CLI session. **Fixed** - Restarting a local MCP server from /mcp now applies changes to your env setting without restarting Copilot CLI. - Run installed plugin hooks when Copilot CLI starts in an untrusted home directory, or in a folder of a home directory that is a Git repository (a dotfiles checkout), while keeping repository hooks disabled until the folder is trusted. - Rewinding to a command such as /review or /research in the current CLI session restores the original command so you can run it again. - Keep generated session titles in Chinese, Russian, and other non-Latin scripts, both automatically and when using /rename without a name. - Custom sub-agents' Stop hooks receive the same session ID as their other hooks, so completion checks can match earlier hook activity. - Prevent the CLI from running out of memory when content exclusion checks encounter devices that return an endless stream of data. - Legacy HTTP MCP servers now show authentication required after rejected background probes instead of appearing connected. - Claude-format PermissionRequest hooks matching Write or create now apply their allow or deny decisions when the create tool creates a file - Resumed sessions retain the context that tool hooks added to the conversation - ACP clients now receive a notice during the turn when content filtering leaves a model response empty, without needing to reload the session. - Keep the previously selected Microsoft Entra account when a new CLI session reauthorizes an MCP server after its sign-in expires. - disableAllHooks in user settings disables user, repository, and plugin hooks across repositories - Requests an extension makes through the extension fetch API now follow the extension's sandbox network and filesystem policy - Fix silent sign-in on macOS for Microsoft Entra-protected MCP servers that haven't preauthorized Copilot CLI.",
-    "product": "GitHub Copilot CLI",
-    "status": "Preview",
-    "title_ja": "GitHub Copilot CLI v1.0.130-21 のリリース",
-    "summary_ja": "GitHub Copilot CLI v1.0.130-21では、時系列ビューの設定追加やローカルMCPサーバーの再起動時の環境設定反映など、複数の不具合修正と機能改善が行われました。セッションの再開やフック処理、メモリ管理に関する安定性が向上しています。",
-    "changes": [
-      "タイムラインビューを chronological に設定し、CLIセッションの開始時または再開時にすべてのメッセージとツール呼び出しを順番に表示できるようにしました。",
-      "/mcp からローカルのMCPサーバーを再起動した際、Copilot CLIを再起動しなくても環境設定の変更が適用されるように修正しました。",
-      "信頼されていないホームディレクトリなどでCopilot CLIが起動した際に、インストールされたプラグインフックを実行するようにしました。",
-      "/review や /research などのコマンドへの巻き戻し時に元のコマンドが復元され、再度実行できるように修正しました。",
-      "コンテンツ除外チェックが無制限にデータを返すデバイスに遭遇した際、CLIのメモリ不足が発生するのを防止しました。"
-    ],
-    "target_user": [
-      "Developer"
-    ],
-    "importance": "medium",
-    "translated": true,
-    "processed_at": "2027-01-01T02:25:10Z",
-    "source_id": "github-copilot-cli",
-    "family": "github",
-    "translation_attempted_at": "2027-01-01T02:25:09Z"
   }
 ]
