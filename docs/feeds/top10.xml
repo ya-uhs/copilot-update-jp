@@ -5,7 +5,7 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:08:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:25:10 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/top10.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
     <item>
@@ -17,6 +17,26 @@
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>high</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-23のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-23</link>
+      <guid isPermaLink="false">github-copilot-cli-505994864</guid>
+      <pubDate>Fri, 01 Jan 2027 01:02:30 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-23がリリースされました。本バージョンでは、macOS、Windows、Linuxにおけるダウンロードサイズとインストールサイズが削減され、大規模セッション時のインデックス再構築におけるメモリ使用量が最適化されました。さらに、環境変数を設定するシェルコマンドや構文チェック時にコードを実行する可能性のあるコマンドに対するレビュー要件が追加され、ファイル承認機能のスコープが適切に維持されるように修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;macOS、Windows、LinuxにおけるCopilot CLIのダウンロードおよびインストールサイズを削減&lt;/li&gt;&lt;li&gt;大規模セッションのインデックス再構築時に消費するメモリ量を削減&lt;/li&gt;&lt;li&gt;/chronicle reindexコマンドのメモリ効率を改善&lt;/li&gt;&lt;li&gt;非フォーマット系環境変数の設定や構文チェック時のコード実行を行うシェルコマンドにレビューを必須化&lt;/li&gt;&lt;li&gt;ファイル承認機能の動作を構成されたスコープ内に維持&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-23"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-21 のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-21</link>
+      <guid isPermaLink="false">github-copilot-cli-505782440</guid>
+      <pubDate>Thu, 31 Dec 2026 20:00:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-21では、時系列ビューの設定追加やローカルMCPサーバーの再起動時の環境設定反映など、複数の不具合修正と機能改善が行われました。セッションの再開やフック処理、メモリ管理に関する安定性が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;タイムラインビューを chronological に設定し、CLIセッションの開始時または再開時にすべてのメッセージとツール呼び出しを順番に表示できるようにしました。&lt;/li&gt;&lt;li&gt;/mcp からローカルのMCPサーバーを再起動した際、Copilot CLIを再起動しなくても環境設定の変更が適用されるように修正しました。&lt;/li&gt;&lt;li&gt;信頼されていないホームディレクトリなどでCopilot CLIが起動した際に、インストールされたプラグインフックを実行するようにしました。&lt;/li&gt;&lt;li&gt;/review や /research などのコマンドへの巻き戻し時に元のコマンドが復元され、再度実行できるように修正しました。&lt;/li&gt;&lt;li&gt;コンテンツ除外チェックが無制限にデータを返すデバイスに遭遇した際、CLIのメモリ不足が発生するのを防止しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-21"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
     </item>
     <item>
       <title>GitHub Copilot CLI v1.0.130-20 リリース</title>
@@ -84,26 +104,6 @@
       <guid isPermaLink="false">m365-roadmap-0f7cdf6d801d2cb82911</guid>
       <pubDate>Tue, 29 Dec 2026 00:15:13 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Makersは、他のユーザーを共同所有者としてワークフローを共有し、表示、編集、管理を行えるようになります。共有時にはワークフローが使用する接続とその権限を確認でき、共同所有者はワークフローの編集と実行が可能になります。この機能のGA（一般提供）は2027年2月を予定しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;他のユーザーを共同所有者としてワークフローを共有し、表示・編集・管理が可能になる&lt;/li&gt;&lt;li&gt;ワークフローのページまたはデザイナーから共有操作が行える&lt;/li&gt;&lt;li&gt;共有前にワークフローが使用する接続と権限を確認できる&lt;/li&gt;&lt;li&gt;共同所有者はワークフローの編集と実行ができる&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583881"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Copilot Studio: GCCにおける共同編集のための共同所有者とのワークフロー共有機能</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583880</link>
-      <guid isPermaLink="false">m365-roadmap-dd56a356cb1d80d24a67</guid>
-      <pubDate>Tue, 29 Dec 2026 00:15:13 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Copilot Studioにおいて、作成者がワークフローを他のユーザーと共同所有者として共有し、共同編集や管理を行える機能が追加されます。共同所有者はワークフローの閲覧、編集、実行が可能になります。この機能はGCC（Government Community Cloud）環境を対象としています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ワークフローのページまたはデザイナーから他のユーザーを共同所有者として追加可能&lt;/li&gt;&lt;li&gt;共有前にワークフローで使用する接続とその権限を確認可能&lt;/li&gt;&lt;li&gt;再共有時に現在の共有相手を確認可能&lt;/li&gt;&lt;li&gt;共同所有者によるワークフローの編集と実行に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583880"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Copilot Studio: GCC Highにおけるワークフローのサービスプリンシパル所有権</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=583879</link>
-      <guid isPermaLink="false">m365-roadmap-ebbcc7e2c87ce57f224b</guid>
-      <pubDate>Tue, 29 Dec 2026 00:15:13 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Copilot Studioにおいて、ワークフローの所有権を特定ユーザーのアカウントではなく、サービスプリンシパル（Microsoft Entraアプリ登録）に設定できるようになりました。この機能はGCC High環境を対象としています。一般提供（GA）の時期は2027年2月が予定されています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ワークフローをサービスプリンシパル（Microsoft Entraアプリ登録）が所有可能に&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=583879"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>Microsoft 365 Copilot</category>
       <category>Roadmap</category>
       <category>medium</category>

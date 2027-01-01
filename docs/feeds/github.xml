@@ -5,9 +5,39 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:08:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:25:10 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-23のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-23</link>
+      <guid isPermaLink="false">github-copilot-cli-505994864</guid>
+      <pubDate>Fri, 01 Jan 2027 01:02:30 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-23がリリースされました。本バージョンでは、macOS、Windows、Linuxにおけるダウンロードサイズとインストールサイズが削減され、大規模セッション時のインデックス再構築におけるメモリ使用量が最適化されました。さらに、環境変数を設定するシェルコマンドや構文チェック時にコードを実行する可能性のあるコマンドに対するレビュー要件が追加され、ファイル承認機能のスコープが適切に維持されるように修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;macOS、Windows、LinuxにおけるCopilot CLIのダウンロードおよびインストールサイズを削減&lt;/li&gt;&lt;li&gt;大規模セッションのインデックス再構築時に消費するメモリ量を削減&lt;/li&gt;&lt;li&gt;/chronicle reindexコマンドのメモリ効率を改善&lt;/li&gt;&lt;li&gt;非フォーマット系環境変数の設定や構文チェック時のコード実行を行うシェルコマンドにレビューを必須化&lt;/li&gt;&lt;li&gt;ファイル承認機能の動作を構成されたスコープ内に維持&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-23"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-22 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-22</link>
+      <guid isPermaLink="false">github-copilot-cli-505908148</guid>
+      <pubDate>Thu, 31 Dec 2026 22:50:14 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-22がリリースされました。添付画像の背後にあるファイルが名前付きパイプやデバイスに置き換えられた際に、セッションが再度開くようになる不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;添付画像の背後にあるファイルが名前付きパイプまたはデバイスに置き換えられた際、セッションが再び開く問題を修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-22"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-21 のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-21</link>
+      <guid isPermaLink="false">github-copilot-cli-505782440</guid>
+      <pubDate>Thu, 31 Dec 2026 20:00:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-21では、時系列ビューの設定追加やローカルMCPサーバーの再起動時の環境設定反映など、複数の不具合修正と機能改善が行われました。セッションの再開やフック処理、メモリ管理に関する安定性が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;タイムラインビューを chronological に設定し、CLIセッションの開始時または再開時にすべてのメッセージとツール呼び出しを順番に表示できるようにしました。&lt;/li&gt;&lt;li&gt;/mcp からローカルのMCPサーバーを再起動した際、Copilot CLIを再起動しなくても環境設定の変更が適用されるように修正しました。&lt;/li&gt;&lt;li&gt;信頼されていないホームディレクトリなどでCopilot CLIが起動した際に、インストールされたプラグインフックを実行するようにしました。&lt;/li&gt;&lt;li&gt;/review や /research などのコマンドへの巻き戻し時に元のコマンドが復元され、再度実行できるように修正しました。&lt;/li&gt;&lt;li&gt;コンテンツ除外チェックが無制限にデータを返すデバイスに遭遇した際、CLIのメモリ不足が発生するのを防止しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-21"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.130-20 リリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-20</link>
@@ -1977,36 +2007,6 @@
       <category>GitHub Copilot</category>
       <category>GA</category>
       <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.106 リリースノート</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.106</link>
-      <guid isPermaLink="false">github-copilot-cli-435988160</guid>
-      <pubDate>Fri, 06 Nov 2026 01:47:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.106がリリースされました。今回のアップデートでは、Kitty直接配置によるインライン画像描画のサポート、VS Codeでセッションを開くための `/code` コマンドの追加、設定やローカルリソースを横断するグローバル検索機能など、多数の新機能と不具合修正が含まれています。また、各種ヘルプドキュメントの正確性向上のほか、サンドボックス環境やMCPサーバーにおける安定性とセキュリティの改善が行われています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;VS Codeで現在のセッションを開く `/code` コマンドを追加&lt;/li&gt;&lt;li&gt;copilot config に Fusion ティアの設定を追加&lt;/li&gt;&lt;li&gt;オプトインによるセッション管理ツールとローカルセッション向けの @mentions を追加&lt;/li&gt;&lt;li&gt;利用可能なアカウントにおいて、新規モデルとして GPT-6.1 Terra を選択可能に拡張&lt;/li&gt;&lt;li&gt;サンドボックス内での拡張機能プロセス実行を制御する Sandbox extensions 設定を追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.106"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>利用状況メトリクスAPIにコードレビューの詳細と対応率が追加</title>
-      <link>https://github.blog/changelog/2026-11-05-usage-metrics-api-adds-code-review-details-and-addressed-rate</link>
-      <guid isPermaLink="false">github-changelog-525555dfe497cbaa420f</guid>
-      <pubDate>Fri, 06 Nov 2026 00:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Enterpriseおよび組織レベルのCopilot利用状況メトリクスレポートで、Copilotのコードレビューフィードバックに関する情報が表示されるようになりました。リポジトリごとの1日単位のデータ行に新しい「copilot_code_review」オブジェクトが追加され、Copilotがレビューした件数などの詳細が報告されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;リポジトリレベルのCopilot利用状況メトリクスレポートにコードレビューのフィードバック詳細を追加&lt;/li&gt;&lt;li&gt;日次データ行に新しい「copilot_code_review」オブジェクトを導入&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-05-usage-metrics-api-adds-code-review-details-and-addressed-rate"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>Usage metrics APIがテレメトリとバージョンのギャップをフラグ表示</title>
-      <link>https://github.blog/changelog/2026-11-05-usage-metrics-api-flags-telemetry-and-version-gaps</link>
-      <guid isPermaLink="false">github-changelog-0778fb85d9153ba6e8af</guid>
-      <pubDate>Fri, 06 Nov 2026 00:08:31 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub CopilotのUsage metrics APIが更新され、クライアントテレメトリが不足しているユーザーや、最低要件を下回るIDE・拡張機能バージョンを使用しているユーザーを特定できるようになりました。これにより、個別のユーザーに関する新しいフィールドがAPIに追加されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;クライアントテレメトリが欠落しているユーザーの表示機能を追加&lt;/li&gt;&lt;li&gt;usage metricsの最低要件を下回るIDEまたは拡張機能のバージョンを実行しているユーザーの表示機能を追加&lt;/li&gt;&lt;li&gt;新しいper-userフィールドを追加&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-05-usage-metrics-api-flags-telemetry-and-version-gaps"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
     </item>
   </channel>
 </rss>

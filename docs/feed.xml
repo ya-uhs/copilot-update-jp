@@ -5,9 +5,39 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:08:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:25:10 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-23のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-23</link>
+      <guid isPermaLink="false">github-copilot-cli-505994864</guid>
+      <pubDate>Fri, 01 Jan 2027 01:02:30 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Pre-release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-23がリリースされました。本バージョンでは、macOS、Windows、Linuxにおけるダウンロードサイズとインストールサイズが削減され、大規模セッション時のインデックス再構築におけるメモリ使用量が最適化されました。さらに、環境変数を設定するシェルコマンドや構文チェック時にコードを実行する可能性のあるコマンドに対するレビュー要件が追加され、ファイル承認機能のスコープが適切に維持されるように修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;macOS、Windows、LinuxにおけるCopilot CLIのダウンロードおよびインストールサイズを削減&lt;/li&gt;&lt;li&gt;大規模セッションのインデックス再構築時に消費するメモリ量を削減&lt;/li&gt;&lt;li&gt;/chronicle reindexコマンドのメモリ効率を改善&lt;/li&gt;&lt;li&gt;非フォーマット系環境変数の設定や構文チェック時のコード実行を行うシェルコマンドにレビューを必須化&lt;/li&gt;&lt;li&gt;ファイル承認機能の動作を構成されたスコープ内に維持&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-23"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Pre-release</category>
+      <category>medium</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-22 リリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-22</link>
+      <guid isPermaLink="false">github-copilot-cli-505908148</guid>
+      <pubDate>Thu, 31 Dec 2026 22:50:14 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-22がリリースされました。添付画像の背後にあるファイルが名前付きパイプやデバイスに置き換えられた際に、セッションが再度開くようになる不具合が修正されました。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;添付画像の背後にあるファイルが名前付きパイプまたはデバイスに置き換えられた際、セッションが再び開く問題を修正&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-22"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-21 のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-21</link>
+      <guid isPermaLink="false">github-copilot-cli-505782440</guid>
+      <pubDate>Thu, 31 Dec 2026 20:00:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-21では、時系列ビューの設定追加やローカルMCPサーバーの再起動時の環境設定反映など、複数の不具合修正と機能改善が行われました。セッションの再開やフック処理、メモリ管理に関する安定性が向上しています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;タイムラインビューを chronological に設定し、CLIセッションの開始時または再開時にすべてのメッセージとツール呼び出しを順番に表示できるようにしました。&lt;/li&gt;&lt;li&gt;/mcp からローカルのMCPサーバーを再起動した際、Copilot CLIを再起動しなくても環境設定の変更が適用されるように修正しました。&lt;/li&gt;&lt;li&gt;信頼されていないホームディレクトリなどでCopilot CLIが起動した際に、インストールされたプラグインフックを実行するようにしました。&lt;/li&gt;&lt;li&gt;/review や /research などのコマンドへの巻き戻し時に元のコマンドが復元され、再度実行できるように修正しました。&lt;/li&gt;&lt;li&gt;コンテンツ除外チェックが無制限にデータを返すデバイスに遭遇した際、CLIのメモリ不足が発生するのを防止しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-21"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>medium</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.130-20 リリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-20</link>
@@ -1976,36 +2006,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.116-1がリリースされました。このバージョンでは、プラグインとスタンドアロンMCPサーバーが同じエンドポイントに接続した際の警告追加、プロンプトキャンセル処理の改善、および長時間のセッションにおけるメモリ使用量の削減が行われました。さらに、Unix環境でのバックグラウンド/フォアグラウンド処理の修正や、狭いターミナルでのアクセシビリティ向上などの不具合修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;プラグインとスタンドアロンMCPサーバーが同一エンドポイントに接続した際の警告機能を追加し、/mcpでの無効化手順を表示するようにしました。&lt;/li&gt;&lt;li&gt;保留中のプロンプトをアクティビティの更新を待たずにキャンセルできるようになり、ホスト再接続後にアイドルセッションがビジーと表示される不具合を修正しました。&lt;/li&gt;&lt;li&gt;Unix環境で、キャンセルされたフォアグラウンドシェルコマンドがシャットダウン中の出力を行ってもクリーンアップを完了できるようにしました。&lt;/li&gt;&lt;li&gt;テキスト計測キャッシュのメモリ保持方法を見直し、長時間のセッションにおけるメモリ増加とJavaScriptヒープ枯渇のリスクを軽減しました。&lt;/li&gt;&lt;li&gt;スクリーンリーダーモード有効時、狭いターミナルでハイライトされたテーマとその説明文の視認性を維持するようにしました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.116-1"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
       <category>GitHub Copilot CLI</category>
       <category>Preview</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.116-0</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.116-0</link>
-      <guid isPermaLink="false">github-copilot-cli-457051348</guid>
-      <pubDate>Tue, 24 Nov 2026 16:43:35 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の v1.0.116-0 では、組織管理 MCP サーバーの接続警告を抑制し起動時にサインイン要件をサマリ表示する改善や、サンドボックスでブロックされたコマンドに対しセッションで無効化できる旨を通知する機能が追加されました。また、/restart 時に選択したカスタムエージェントが保持され、設定ファイルのコメントや末尾カンマを許容して MCP サーバーをロードできるようになり、長時間の Copilot Fusion 応答遅延が軽減されました。さらに、拡張機能の有効/無効制御やログ出力先の統一、Bun コマンドのキャッシュ利用など多数のバグ修正と機能強化が含まれます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;組織管理 MCP サーバーの遅延接続警告をスキップし、起動サマリでサインイン要件を表示&lt;/li&gt;&lt;li&gt;サンドボックスがコマンドをブロックした際に、セッションでサンドボックスを無効化できる旨を通知&lt;/li&gt;&lt;li&gt;/restart コマンドで選択したカスタムエージェントが保持され、--agent オプションに戻らない&lt;/li&gt;&lt;li&gt;.mcp.json と .github/mcp.json のコメントや末尾カンマを許容してワークスペース MCP サーバーをロード&lt;/li&gt;&lt;li&gt;/diff がディレクトリを多数のファイルで置き換えるシンボリックリンクのパッチを正しく表示&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.116-0"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Preview</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.115</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.115</link>
-      <guid isPermaLink="false">github-copilot-cli-456773309</guid>
-      <pubDate>Tue, 24 Nov 2026 13:03:50 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI の v1.0.115 では、ACP エディタでの構造化質問機能や Windows のサンドボックスパッケージクエリのデフォルト有効化など、複数の機能強化が行われました。また、Gemini 4 Hydrogen や GPT‑6.2 Astra といった新しいモデルが利用可能になり、/model コマンドから直接管理できるようになりました。さらに、/sandbox ポリシー表示やタイムラインタイムスタンプ表示など、ユーザーインターフェイスの改善も多数含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ACP エディタで構造化された確認質問をサポートし、フォーム対応エディタで利用可能にした。&lt;/li&gt;&lt;li&gt;Windows でサンドボックスパッケージクエリをデフォルトで有効化し、sandbox.userPolicy.capabilities を空配列に設定することでオプトアウトできるようにした。&lt;/li&gt;&lt;li&gt;Gemini 4 Hydrogen と GPT‑6.2 Astra をモデルピッカーに追加し、/model コマンドから新モデルを選択・管理できるようにした。&lt;/li&gt;&lt;li&gt;showTimelineTimestamps 設定を追加し、タイムライン項目に開始時刻・終了時刻・経過時間を表示できるようにした。&lt;/li&gt;&lt;li&gt;サンドボックス化された Git の add/commit が多数のリンクされた worktree や大容量ディレクトリでも動作するよう改善した。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.115"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>high</category>
-    </item>
-    <item>
-      <title>[提供予定・ロードマップ] Microsoft 365 Copilotのメモリ機能追加</title>
-      <link>https://www.microsoft.com/microsoft-365/roadmap?id=580889</link>
-      <guid isPermaLink="false">m365-roadmap-1c26f76433198593f8b8</guid>
-      <pubDate>Tue, 24 Nov 2026 00:13:11 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; Microsoft 365 Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Roadmap&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;Word、Excel、PowerPoint、OneNoteなどのMicrosoft 365 Copilotがメモリ機能を利用できるようになります。これにより、ユーザーの作業パターンを学習し、時間の経過とともに好みやパーソナライズされた応答に適応することが可能になります。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Word、Excel、PowerPoint、OneNote、WorkspacesのCopilot Appでメモリ機能が導入される&lt;/li&gt;&lt;li&gt;ユーザーの作業パターンを学習し、より関連性の高い提案やパーソナライズされた応答を提供する&lt;/li&gt;&lt;li&gt;プレビューおよび一般提供（GA）の開始時期は2026年11月を予定している&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.microsoft.com/microsoft-365/roadmap?id=580889"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Microsoft 365 Copilot</category>
-      <category>Roadmap</category>
       <category>medium</category>
     </item>
   </channel>
