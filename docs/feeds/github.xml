@@ -5,9 +5,39 @@
     <link>https://ya-uhs.github.io/copilot-update-jp/</link>
     <description>Microsoft 365 Copilot と GitHub Copilot の公式更新情報</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:25:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:24:56 +0000</lastBuildDate>
     <atom:link href="https://ya-uhs.github.io/copilot-update-jp/feeds/github.xml" rel="self" type="application/rss+xml" />
     <ttl>360</ttl>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-26 のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-26</link>
+      <guid isPermaLink="false">github-copilot-cli-507081465</guid>
+      <pubDate>Sat, 02 Jan 2027 00:48:31 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI のバージョン v1.0.130-26 がリリースされました。このアップデートには、不具合の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;不具合の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-26"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Release</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-25のリリース</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-25</link>
+      <guid isPermaLink="false">github-copilot-cli-506981704</guid>
+      <pubDate>Fri, 01 Jan 2027 22:39:59 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLIのバージョン1.0.130-25がリリースされました。今回のアップデートには、各種の修正と変更が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;各種の修正と変更の適用&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-25"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>unknown</category>
+      <category>low</category>
+    </item>
+    <item>
+      <title>GitHub Copilot CLI v1.0.130-24 リリースノート</title>
+      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-24</link>
+      <guid isPermaLink="false">github-copilot-cli-506839959</guid>
+      <pubDate>Fri, 01 Jan 2027 19:49:24 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Preview&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; low&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.130-24がリリースされました。実行中のターン内で行われたモデル切り替えが、ターンの終了を待たずに次のモデルリクエストから即時適用されるように改善されました。また、コンパクション後のセッション履歴における完了済みツール呼び出しの表示維持や、Planモードでのファイル書き込み処理に関する修正が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;実行中のターン内でのモデル切り替えが、ターンの終了を待たずに次のモデルリクエストから適用されるように改善&lt;/li&gt;&lt;li&gt;コンパクション後もセッション履歴内で完了したツール呼び出しが非表示にならず維持されるよう修正&lt;/li&gt;&lt;li&gt;Plan modeにおいて、複数の値をセッションファイルへプレーンなPowerShellで書き込めるように修正し、指定された値のいずれかがセッションファイルを指す場合に別のファイルへの書き込みを拒否する動作を調整&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.130-24"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
+      <category>GitHub Copilot CLI</category>
+      <category>Preview</category>
+      <category>low</category>
+    </item>
     <item>
       <title>GitHub Copilot CLI v1.0.130-23のリリース</title>
       <link>https://github.com/github/copilot-cli/releases/tag/v1.0.130-23</link>
@@ -1977,36 +2007,6 @@
       <category>GitHub Copilot</category>
       <category>unknown</category>
       <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot 週間リリース（11月2日）</title>
-      <link>https://github.blog/changelog/2026-11-06-github-copilot-weekly-releases-november-2</link>
-      <guid isPermaLink="false">github-changelog-353c4d26111c8c919ddf</guid>
-      <pubDate>Fri, 06 Nov 2026 21:00:26 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; unknown&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;今週のGitHub Copilotのアップデートにより、JetBrains AirおよびXcodeのコーディングアシスタントに対応しました。さらに、プルリクエスト、設定、エージェントセッションを管理するための機能更新が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;JetBrains AirおよびXcodeのコーディングアシスタントへの対応&lt;/li&gt;&lt;li&gt;プルリクエスト、設定、エージェントセッションの管理機能の更新&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-06-github-copilot-weekly-releases-november-2"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>unknown</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>GitHub Copilot CLI v1.0.107 更新情報</title>
-      <link>https://github.com/github/copilot-cli/releases/tag/v1.0.107</link>
-      <guid isPermaLink="false">github-copilot-cli-437001392</guid>
-      <pubDate>Fri, 06 Nov 2026 20:37:19 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot CLI&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; Release&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; medium&lt;/p&gt;&lt;p&gt;GitHub Copilot CLI v1.0.107がリリースされました。本バージョンでは、ターミナルでのインライン画像描画のサポート、VS Codeでセッションを開く新しい`/code`コマンドの追加、モデル選択やサンドボックス設定の改善が行われています。また、多数の不具合修正やヘルプ・認証関連の改善が含まれています。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Kitty直接配置を使用したターミナルでのインライン画像描画に対応しました。&lt;/li&gt;&lt;li&gt;現在のセッションをVS Codeで開く`/code`コマンドを追加しました。&lt;/li&gt;&lt;li&gt;アカウントで利用可能な場合に、新しいモデルとして「GPT-6.1 Terra」を選択可能になりました。&lt;/li&gt;&lt;li&gt;サンドボックス内で拡張機能プロセスを実行するためのサンドボックス拡張機能設定を追加しました。&lt;/li&gt;&lt;li&gt;タスクサービスが応答しない場合の`copilot --resume &amp;lt;id&amp;gt;`のタイムアウト処理を追加しました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/github/copilot-cli/releases/tag/v1.0.107"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot CLI</category>
-      <category>Release</category>
-      <category>medium</category>
-    </item>
-    <item>
-      <title>@GitHub in Slack および Teams の一般提供開始と新機能</title>
-      <link>https://github.blog/changelog/2026-11-06-github-copilot-in-slack-and-teams-is-generally-available</link>
-      <guid isPermaLink="false">github-changelog-2b1caf305a698efd8ff3</guid>
-      <pubDate>Fri, 06 Nov 2026 20:31:08 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Product:&lt;/strong&gt; GitHub Copilot&lt;br&gt;&lt;strong&gt;Status:&lt;/strong&gt; GA&lt;br&gt;&lt;strong&gt;Importance:&lt;/strong&gt; high&lt;/p&gt;&lt;p&gt;@GitHub in Slack および Teams の機能が一般提供（GA）開始となりました。ユーザーは会話画面から離れることなく、バグの調査、Issueの作成、変更の実装、プルリクエストの作成を行うことができます。これにより、チャットツール上での共同作業やコード開発が効率化されます。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;@GitHub in Slack および Teams の一般提供（GA）を開始&lt;/li&gt;&lt;li&gt;チャットツールから直接バグの調査やIssueの作成が可能に&lt;/li&gt;&lt;li&gt;チャットツール上でのコード変更の実装とプルリクエストの作成に対応&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.blog/changelog/2026-11-06-github-copilot-in-slack-and-teams-is-generally-available"&gt;Original Source&lt;/a&gt;&lt;/p&gt;</description>
-      <category>GitHub Copilot</category>
-      <category>GA</category>
-      <category>high</category>
     </item>
   </channel>
 </rss>

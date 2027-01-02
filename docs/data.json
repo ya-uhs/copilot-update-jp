@@ -18658,5 +18658,80 @@
     "source_id": "m365-release-notes",
     "family": "microsoft365",
     "translation_attempted_at": "2026-09-29T10:23:55Z"
+  },
+  {
+    "id": "github-copilot-cli-507081465",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-26",
+    "published_at": "2027-01-02T00:48:31Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-26",
+    "excerpt_original": "Fixes and changes",
+    "product": "GitHub Copilot CLI",
+    "status": "Release",
+    "title_ja": "GitHub Copilot CLI v1.0.130-26 のリリース",
+    "summary_ja": "GitHub Copilot CLI のバージョン v1.0.130-26 がリリースされました。このアップデートには、不具合の修正と変更が含まれています。",
+    "changes": [
+      "不具合の修正と変更の適用"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI ユーザー"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2027-01-02T02:24:54Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2027-01-02T02:24:52Z"
+  },
+  {
+    "id": "github-copilot-cli-506981704",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-25",
+    "published_at": "2027-01-01T22:39:59Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-25",
+    "excerpt_original": "Fixes and changes",
+    "product": "GitHub Copilot CLI",
+    "status": "unknown",
+    "title_ja": "GitHub Copilot CLI v1.0.130-25のリリース",
+    "summary_ja": "GitHub Copilot CLIのバージョン1.0.130-25がリリースされました。今回のアップデートには、各種の修正と変更が含まれています。",
+    "changes": [
+      "各種の修正と変更の適用"
+    ],
+    "target_user": [
+      "developers"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2027-01-02T02:24:55Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2027-01-02T02:24:54Z"
+  },
+  {
+    "id": "github-copilot-cli-506839959",
+    "source": "GitHub Copilot CLI Releases",
+    "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-24",
+    "published_at": "2027-01-01T19:49:24Z",
+    "title_original": "GitHub Copilot CLI v1.0.130-24",
+    "excerpt_original": "**Improved** - Most model switches made during a running turn take effect on the next model request instead of waiting for the turn to finish. **Fixed** - Keep completed tool calls visible in session history after compaction - Plan mode allows a plain PowerShell write of several values to a session file, such as $f = '<session file>'; Set-Content -LiteralPath $f -Value 'a','b', and refuses a write to another file when one of the values names a session file",
+    "product": "GitHub Copilot CLI",
+    "status": "Preview",
+    "title_ja": "GitHub Copilot CLI v1.0.130-24 リリースノート",
+    "summary_ja": "GitHub Copilot CLI v1.0.130-24がリリースされました。実行中のターン内で行われたモデル切り替えが、ターンの終了を待たずに次のモデルリクエストから即時適用されるように改善されました。また、コンパクション後のセッション履歴における完了済みツール呼び出しの表示維持や、Planモードでのファイル書き込み処理に関する修正が含まれています。",
+    "changes": [
+      "実行中のターン内でのモデル切り替えが、ターンの終了を待たずに次のモデルリクエストから適用されるように改善",
+      "コンパクション後もセッション履歴内で完了したツール呼び出しが非表示にならず維持されるよう修正",
+      "Plan modeにおいて、複数の値をセッションファイルへプレーンなPowerShellで書き込めるように修正し、指定された値のいずれかがセッションファイルを指す場合に別のファイルへの書き込みを拒否する動作を調整"
+    ],
+    "target_user": [
+      "GitHub Copilot CLI users",
+      "Developers"
+    ],
+    "importance": "low",
+    "translated": true,
+    "processed_at": "2027-01-02T02:24:56Z",
+    "source_id": "github-copilot-cli",
+    "family": "github",
+    "translation_attempted_at": "2027-01-02T02:24:55Z"
   }
 ]
